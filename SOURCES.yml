@@ -589,6 +589,18 @@ nusm-mk14:
   url: https://navalunderseamuseum.org/mk-14/
   used_for: site/torpedo.html (the 1942-43 failures, deep running, the Mark 6's prematures, the bent firing pins)
 
+cincpoa:
+  title: Commander in Chief, Pacific Ocean Areas (Admiral Nimitz), communiqués, as the Navy Department released them
+  kind: press
+  of: us
+  held: Navy Department; transcribed by the Pearl Harbor History Associates (ibiblio), one page a month, with the printed page numbers
+  url: https://www.ibiblio.org/pha/comms/
+  cite: cincpoa:<YYYY-MM>/<communiqué number>, e.g. cincpoa:1945-04/324
+  match: '^cincpoa:(\d{4}-\d{2})/(\d+)$'
+  link: https://www.ibiblio.org/pha/comms/{1}.html
+  used_for: engagements/haynsworth-1945-04-06/events.yml (what the US side announced of 6 April 1945)
+  note: What the command told the public at the time, not its own reckoning.
+
 # ── French and Italian records ─────────────────────────────────────────────────────────────────
 
 gallica:
@@ -725,6 +737,22 @@ sosho:
   cite: sosho:<volume>, with the page in the row's page column (vol. 56 is 海軍捷号作戦 2)
   match: '^sosho:(\d{3})$'
   used_for: reference/jgrid/anchors.csv
+
+nlbsg:
+  title: NewspaperSG, the National Library Board of Singapore's digitised newspapers (the Syonan Shimbun, 1942–45)
+  kind: press
+  of: jp
+  held: National Library Board, Singapore
+  url: https://eresources.nlb.gov.sg/newspapers/
+  rights: Free to view
+  cite: nlbsg:<issue id>/p<page>, e.g. nlbsg:syonantimes19450407-1/p1 (Syonan Shimbun, 7 April 1945)
+  match: '^nlbsg:([a-z]+\d{8}-\d)(?:/p(\d+))?$'
+  link: https://eresources.nlb.gov.sg/newspapers/digitised/issue/{1}
+  used_for: engagements/haynsworth-1945-04-06/events.yml (Imperial General Headquarters' and Dōmei's claims for 6-7 April 1945)
+  note: >-
+    The Syonan Shimbun (Shonan Times) was published in English under the Japanese occupation and printed Imperial
+    General Headquarters' communiqués and Dōmei's dispatches: the Japanese side's claims, not facts. The archive's
+    article titles and text are machine-read: a quotation is from the page image, or says it isn't.
 
 industrialhistoryhk:
   title: Industrial History of Hong Kong Group, posts on the British Army Aid Group (BAAG) records of shipping in Hong Kong, 1944-45

@@ -90,7 +90,10 @@ groups. Either way, this square is where the morning's Suisei were sent [[cite:j
 [[step:s3|Fifth Air Fleet sent 30 bomb-carrying Zeros and 23 Suisei dive bombers (US code name Judy) off one after
 another from 1015]] [[cite:jacar:C16120697000]]. The 210th Air Group's eleven Suisei left First Kokubu at 1020
 [[cite:jacar:C13120082600]]. The straight course to their aiming point is about 300 miles: their actual route isn't
-recorded, and none of the seven that didn't return left a track chart [[cite:jacar:C13120082800]].
+recorded, and none of the seven that didn't return left a track chart [[cite:jacar:C13120082800]]. The crew list
+names the third section's leader, Lt. 兒玉光雄, among the seven [[cite:jacar:C13120082800]]. On 1 August Combined
+Fleet notice 251 credited thirteen of the fourteen men with a body-crash attack on the carrier force south-east of
+Tokunoshima, naming no ship ([[cite:sosho:017]], p. 730).
 
 ## The fighters meet them
 
@@ -115,10 +118,10 @@ melee one short: 1st Lt. J. H. Carpenter was last seen diving on an enemy plane 
 ## Bogey at 22 miles
 
 The 210th's report presumes all seven of its Suisei dived into the carrier force between 1230 and 1300
-[[cite:jacar:C13120082700]]. [[step:s6|At 1232 Haynsworth's SC-3 radar had a bogey bearing 010°, 22 miles; she turned
+[[cite:jacar:C13120082600 p05]]. [[step:s6|At 1232 Haynsworth's SC-3 radar had a bogey bearing 010°, 22 miles; she turned
 to 020° and the fighters were vectored onto it]] ([war diary, p. 3](https://catalog.archives.gov/id/633422068?objectPage=3)).
 At 1245 her crew heard a dog-fight and machine-gun fire to port, and a plane was splashed 1,500 yards off the port
-quarter ([action report, p. 3](https://catalog.archives.gov/id/140065945?objectPage=3)). The map puts her where her
+quarter ([war diary, p. 3](https://catalog.archives.gov/id/633422068?objectPage=3)). The map puts her where her
 diary does, at her noon fix, 26-55N 129-31E, and plots the bogey from there. The picket station shown in the other
 steps is where she was ordered to be, 12 miles 060° from the formation's centre, which no record gives; it lies about
 9 miles from her fix, within the error of a dead-reckoned position.
@@ -126,7 +129,7 @@ steps is where she was ordered to be, 12 miles 060° from the formation's centre
 ## 1250 Item
 
 [[step:s7|A Judy came out of the low cloud in a steep dive with a Corsair on either side]]. All three pulled out short
-of the water, and the Judy flattened out and headed away. Haynsworth opened fire at 1,500 yards; the Judy turned to
+of the water, and the Judy flattened out and headed away. Haynsworth opened fire; the Judy turned to
 starboard, winged over and came back. Its bomb fell 1,000 yards abeam. The plane struck at the twin 40 mm mount 41,
 abaft the bridge, at 1250 ([action report, p. 3](https://catalog.archives.gov/id/140065945?objectPage=3); [war diary,
 p. 3](https://catalog.archives.gov/id/633422068?objectPage=3)). The panels beside the map follow the report step by step,
@@ -201,6 +204,16 @@ Ulithi lagoon at 1355 on the 11th; Haynsworth went alongside the tender Yosemite
 Harbor by way of Eniwetok, then Mare Island for repairs ([war diary, p.
 5](https://catalog.archives.gov/id/633422068?objectPage=5)). The run to Ulithi is beyond the map's box, which is
 drawn to the entries of 5-7 April.
+
+## What each side announced
+
+On 7 April the Japanese-run Syonan Shimbun in Singapore printed Imperial General Headquarters' communiqué under the
+headline "21 Foe Warships Sunk Or Damaged", beside a Dōmei dispatch headed "Three Carriers Accounted For"
+[[cite:nlbsg:syonantimes19450407-1/p1]]; on 12 April a Dōmei report named the Langley among three carriers it said had
+been sunk on 6 and 7 April [[cite:nlbsg:syonantimes19450412-1/p2]] (both as the archive's machine-read text gives
+them). Admiral Nimitz's communiqué no. 324 of 7 April said three destroyers had been sunk and several destroyers and
+smaller craft damaged, and that "No larger fleet units were hit" [[cite:cincpoa:1945-04/324]]. No carrier was sunk;
+Haynsworth was one of the destroyers, not named.
 
 ## Clocks
 
