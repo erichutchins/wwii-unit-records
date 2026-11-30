@@ -230,7 +230,7 @@ ships:
   CV-17:   # USS Bunker Hill
     folder: ships/cv-17-bunker-hill
     records:
-      1945-04: { status: partial, nara: [633434642], first_fix: 1945-04-06, last_fix: 1945-04-06, files: [positions], note: "April 1945 war diary (32 pp.): only the three 6 April fixes (p07) so far, for Task Group 58.3 on the day; zone (-9) stated" }
+      1945-04: { status: partial, nara: [633434642, 101703424], first_fix: 1945-04-06, last_fix: 1945-04-06, files: [positions], note: "April 1945 war diary (32 pp.): only the three 6 April fixes (p07) so far, for Task Group 58.3 on the day; zone (-9) stated; and VMF-221's ACA-1 no. 33 launch position (101703424 p870)" }
   CV-19:   # USS Hancock
     folder: ships/cv-19-hancock
     records:
@@ -279,6 +279,18 @@ ships:
     folder: ships/cv-9-essex
     records:
       1945-04: { status: partial, nara: [140006935], first_fix: 1945-04-06, last_fix: 1945-04-06, files: [positions], note: "April 1945 war diary (10 pp.): only the three 6 April fixes (p03) so far, for Task Group 58.3 on the day; zone stated" }
+  DD-701:   # USS John W. Weeks
+    folder: ships/dd-701-john-w-weeks
+    records:
+      1945-04: { status: partial, nara: [139998308], first_fix: 1945-04-05, last_fix: 1945-04-07, files: [positions], note: "April 1945 war diary: the 5-7 April fixes (p03) so far, picket #2X for Task Group 58.3 on 6 April; zone assumed" }
+  DD-517:   # USS Walker
+    folder: ships/dd-517-walker
+    records:
+      1945-04: { status: partial, nara: [140007760], first_fix: 1945-04-06, last_fix: 1945-04-08, files: [positions], note: "April 1945 war diary: the 6-8 April fixes (p04) so far, picket #12 for Task Group 58.3 on 6 April; the 6 April 0800 and 1200 fixes off the track; zone assumed" }
+  DD-699:   # USS Waldron
+    folder: ships/dd-699-waldron
+    records:
+      1945-04: { status: partial, nara: [139999372], first_fix: 1945-04-05, last_fix: 1945-04-06, files: [positions], note: "April 1945 war diary: the 5-6 April fixes (p04-p05) so far, Task Group 58.3's screen; the 6 April 1200 fix off the track; zone assumed" }
   CVL-24:   # USS Belleau Wood
     folder: ships/cvl-24-belleau-wood
     records:
