@@ -77,8 +77,9 @@
   kind: launch
   words: >-
     Suisei unit, first attack: 11 Suisei from First Kokubu to search for and attack the carrier force (including
-    4 carriers) southeast of Amami-Ōshima, at 「メツミス」. Led by Lt. 野村浩三.
-  source: 210th Air Group action report, narrative, form p. 9
+    4 carriers) southeast of Amami-Ōshima, at 「メツミス」. Led by Lt. 野村浩三, who also leads the first section;
+    the crew list gives the third section's leader as Lt. 兒玉光雄 (plane 3-1).
+  source: 210th Air Group action report, narrative, form p. 9; crew list, form p. 23 (C13120082800 p. 04)
   ref: jacar:C13120082600
   pos: kokubu
   step: s3
@@ -96,7 +97,9 @@
   of: jp
   actor: 210th Air Group
   kind: turnback
-  words: Four Suisei turn back (野村/矢島; 宮尾/佐守; 鈴木/新谷; 新屋/長嶺). The time reads 1015 or 1115.
+  words: >-
+    Four Suisei turn back (野村/矢島; 宮尾/佐守; 鈴木/新谷; 新屋/長嶺), the leader among them. The time reads 1015 or
+    1115. The third section's leader, 兒玉光雄, is among the seven the crew list marks 未帰還 (did not return).
   source: 210th Air Group action report, form p. 9; crew list form p. 23
   ref: jacar:C13120082800
   step: s4
@@ -207,8 +210,10 @@
   lang: ja
   translation: All aircraft presumed to have dived into the enemy carrier force.
   note: The seven aircraft, 1230 to 1300. Results unknown. Planned bombing altitude 400 m.
-  source: 210th Air Group action report, form pp. 9 and 17
-  ref: jacar:C13120082700
+  source: >-
+    210th Air Group action report, narrative, form p. 9 (the phrase); results table, form p. 17 (C13120082700 p. 02:
+    the planned bombing altitude)
+  ref: jacar:C13120082600 p05
   step: s6
 - at: 1945-04-06 1232
   of: us
@@ -226,10 +231,10 @@
   actor: Haynsworth
   kind: fight
   words: >-
-    "The sound of dog-fight and machine gun fire" is heard and tracked from the port bow to the beam. "A Judy or
-    Zeke" is splashed 1,500 yards on the port quarter.
-  source: Action report, p. 3; Irons, Phalanx, 327–30
-  ref: https://catalog.archives.gov/id/140065945?objectPage=3
+    "1245 the sound of dog-fight and MG fire was heard", tracked from the port bow to the beam. "A Judy or Zeke"
+    is splashed 1,500 yards on the port quarter.
+  source: Haynsworth war diary, p. 3; action report, p. 3 ("The sound of MG fire was then tracked"); Irons, Phalanx, 327–30
+  ref: https://catalog.archives.gov/id/633422068?objectPage=3
   pos: st-hay
   step: s6
 - at: 1945-04-06 1246
@@ -251,7 +256,8 @@
   actor: Haynsworth
   kind: attack
   words: >-
-    Fire opened at 1,500 yards, altitude 150 ft: 20 mm, 40 mm and 5-inch. The Judy turns to starboard, "wing
+    Fire opened, altitude 150 ft: 20 mm, 40 mm and 5-inch. Neither the report nor the diary gives the range at
+    which she opened fire (the 1,500 yards of 1245 is where the splash was seen). The Judy turns to starboard, "wing
     over" and comes back at the ship. Its bomb, "released or ... knocked off in the turn", falls about 1,000
     yards abeam.
   source: Action report, p. 3
@@ -462,6 +468,33 @@
   source: Irons, Phalanx
   ref: irons
   step: s10
+- at: 1945-04-07
+  of: jp
+  actor: Imperial General Headquarters
+  kind: communique
+  words: >-
+    The Japanese-run Syonan Shimbun in Singapore prints Imperial General Headquarters' communiqué of 4 p.m., 7
+    April, under the headline "21 Foe Warships Sunk Or Damaged", and beside it a Dōmei dispatch from "a Nippon
+    base in the South-Western Islands" headed "Three Carriers Accounted For: Attack Continuing".
+  note: >-
+    The headlines and openings as NewspaperSG's index and machine-read text give them (page 1); not yet read on
+    the page image. A claim, not a result: no carrier was sunk.
+  source: Syonan Shimbun, 7 April 1945, p. 1
+  ref: nlbsg:syonantimes19450407-1/p1
+  step: s10
+- at: 1945-04-07
+  of: us
+  actor: CINCPOA
+  kind: communique
+  words: >-
+    Communiqué no. 324: of the aircraft that attacked the ships off Okinawa on the afternoon and evening of the
+    6th, "One hundred sixteen of these enemy aircraft were destroyed"; they succeeded "in sinking three of our
+    destroyers and damaging several destroyers and smaller craft. No larger fleet units were hit." The carriers'
+    aircraft "had destroyed 245 enemy aircraft on April 6".
+  note: Haynsworth is one of the "several destroyers", not named.
+  source: CINCPOA communiqué no. 324, 7 April 1945
+  ref: cincpoa:1945-04/324
+  step: s10
 - at: 1945-04-09 1315
   of: us
   actor: Haynsworth
@@ -496,6 +529,20 @@
   source: Haynsworth war diary, p. 5
   ref: https://catalog.archives.gov/id/633422068?objectPage=5
   step: s11
+- at: 1945-04-12
+  of: jp
+  actor: Dōmei
+  kind: claim
+  words: >-
+    A Dōmei report from Tokyo of 11 April says "the three American air-craft-carriers which were sunk by Nippon
+    aircraft in the attack on the enemy task force in Okinawa waters during the period from April 6 to April 7
+    were the Langley" and two others.
+  note: >-
+    As NewspaperSG's machine-read text gives it (page 2), its OCR's "ware" read as "were"; not yet read on the
+    page image. No carrier was sunk.
+  source: Syonan Shimbun, 12 April 1945, p. 2
+  ref: nlbsg:syonantimes19450412-1/p2
+  step: s11
 - at: 1945-04-17 0612
   of: us
   actor: Haynsworth
@@ -506,3 +553,16 @@
   source: Haynsworth war diary, p. 5
   ref: https://catalog.archives.gov/id/633422068?objectPage=5
   step: s11
+- at: 1945-08-01
+  of: jp
+  actor: Combined Fleet
+  kind: report
+  original: 昭和二十年四月六日徳之島東南方海面ノ敵機動部隊ニ体当リ攻撃ヲ敢行ス
+  lang: ja
+  translation: On 6 April 1945 carried out a body-crash attack on the enemy carrier force in the sea south-east of Tokunoshima.
+  note: >-
+    Secret Combined Fleet notice 251 (機密聯合艦隊告示（布）第二五一号), as the war history reprints it, credits
+    thirteen men of the 210th Air Group's Suisei unit with the attack. The war history's table of 6 April (p. 374)
+    gives the 210th's losses as 7 aircraft under this notice. No ship is named.
+  source: 戦史叢書 vol. 17, p. 730
+  ref: sosho:017
