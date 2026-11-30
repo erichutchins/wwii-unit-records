@@ -12,6 +12,15 @@ participants:
     kind: destroyer
     sil: sumner
     track: dd-700-haynsworth
+  - {id: weeks, name: John W. Weeks, of: us, kind: destroyer, hull: DD-701, sil: sumner, note: "Picket #2X, 12 miles 000° from the group; her war diary's three fixes"}
+  - {id: walker, name: Walker, of: us, kind: destroyer, hull: DD-517, sil: fletcher, note: "Picket #12, 12 miles 300°; her war diary's three fixes (the 1200 latitude as typed is 35 miles south of the group)"}
+  - {id: waldron, name: Waldron, of: us, kind: destroyer, hull: DD-699, sil: sumner, note: "In the screen; took Haynsworth's picket station #1 after 1330"}
+  - {id: essex, name: Essex, of: us, kind: carrier, hull: CV-9, sil: essex, note: "Guide of TG 58.3; her action report's timed log and her war diary's fixes"}
+  - {id: bunker-hill, name: Bunker Hill, of: us, kind: carrier, hull: CV-17, sil: essex, note: "Her report's narrative, fixes and fighter-direction plot of the noon raids"}
+  - {id: cabot, name: Cabot, of: us, kind: light carrier, hull: CVL-28, sil: independence, note: "Her two AA action reports give her own position at 1227 and 1305"}
+  - {id: hancock, name: Hancock, of: us, kind: carrier, hull: CV-19, sil: essex}
+  - {id: ag-83, name: "Air Group 83 (VF-83, VBF-83), Essex", of: us, kind: air group, sil: corsair, note: "TG CAP #2, 8 F6F and 8 F4U, airborne 0900-1325; the squadrons' own ACA-1 reports for the day are not online"}
+  - {id: vmf-221, name: "VMF-221, Bunker Hill", of: us, kind: air group, sil: corsair, note: "Maj. Roberts's 8-plane CAP from 0904 (with Lt. Volney of VMF-451); 1st Lt. Carpenter missing from it"}
 places:
   - {name: Kyushu, lon: 130.55, lat: 31.55}
   - {name: Tanegashima, lon: 131.2, lat: 30.55, small: true}
@@ -72,7 +81,15 @@ Ryukyus, launching strikes on Okinawa and the islands to its north. Three destro
 the formation as radar pickets, to see raids coming and to put the fighters on them before they reached the carriers
 ([COMDESRON 62 war diary, p. 7](https://catalog.archives.gov/id/140016153?objectPage=7)). [[step:s1|Haynsworth took
 station #1, bearing 060° from the group, at 1700 on 5 April]] ([war diary, p.
-3](https://catalog.archives.gov/id/633422068?objectPage=3)).
+3](https://catalog.archives.gov/id/633422068?objectPage=3)). Waldron, in the screen, logged the same hour: "Walker,
+Weeks, Haynsworth assigned picket stations ... We have been informed that the enemy plans to attack in force
+tomorrow" ([Waldron war diary, p. 4](https://catalog.archives.gov/id/139999372?objectPage=4)). At 0100 Task Group 58.1
+joined, the two groups formed one disposition with TG 58.3 as guide, and at 0422 its axis swung to 015° (the same page).
+The other two pickets kept their own diaries: John W. Weeks on #2X, due north, and Walker on #12, to the north-west
+([Weeks war diary, p. 3](https://catalog.archives.gov/id/139998308?objectPage=3); [Walker war diary, p.
+4](https://catalog.archives.gov/id/140007760?objectPage=4)). Each typed three fixes for the day, so each is drawn at
+0800, 1200 and 2000; Walker's noon latitude, as typed, is 35 miles south of where her station would put her, and is
+drawn as typed.
 
 ## Found
 
@@ -99,7 +116,13 @@ Tokunoshima, naming no ship ([[cite:sosho:017]], p. 730).
 
 The task group's combat air patrol met the raids to the north and north-east, on Haynsworth's side of the formation.
 [[step:s4|Essex's fighters shot down two Judys at 1140, 35 miles out on 035°, and another at 1159, 20 miles due
-north]] ([Essex chronology, p. 34](https://catalog.archives.gov/id/101731703?objectPage=34)). The 210th's escort, over
+north]] ([Essex chronology, p. 34](https://catalog.archives.gov/id/101731703?objectPage=34)). Bunker Hill's fighter
+director drew the noon raids on a plot: two came down from the north at 1145, picked up at 80 miles on 015° and 355°
+on a course of 190, and were met 40 to 45 miles out, the first by two of Essex's divisions under Cabot's control at
+1155, the second by two of Bunker Hill's at 1200, Zekes at 14,000 and 20,000 feet ([Bunker Hill report, p.
+246](https://catalog.archives.gov/id/140018742?objectPage=246) and [257](https://catalog.archives.gov/id/140018742?objectPage=257)).
+Bunker Hill's two divisions were VMF-221's eight Corsairs, up since 0904 under Maj. Roberts ([VMF-221 war diary, p.
+18](https://catalog.archives.gov/id/633449819?objectPage=18)). The map draws both raids and both vectors from the plot. The 210th's escort, over
 Amami at 1140, fought Hellcats ten minutes later ([pico3298's transcription of the 210th's sortie,
 secondary](https://ameblo.jp/pico3298/entry-10001925591.html)). At noon Haynsworth was at 26-55N 129-31E ([war diary,
 p. 3](https://catalog.archives.gov/id/633422068?objectPage=3)). Between 1130 and 1420 the scouts reported four carrier
@@ -111,7 +134,12 @@ both [[cite:jacar:C13120384700 p13]] [[cite:jacar:C13120531300 p09]].
 [[step:s5|Seven Zekes were caught 15 miles north at 1201]] ([Essex chronology, p.
 34](https://catalog.archives.gov/id/101731703?objectPage=34)). Under cover of that fight a Judy slipped into the
 formation and dived on Cabot at 1226; its bomb missed by 100 yards and the plane fell off her bow ([Cabot war diary,
-p. 12](https://catalog.archives.gov/id/139967685?objectPage=12)). Bunker Hill's Marine Corsairs came home from the
+p. 12](https://catalog.archives.gov/id/139967685?objectPage=12)). Cabot's AA report puts her at 26-38N 129-27E at 1227,
+on course 030° ([Cabot AA action report, p. 38](https://catalog.archives.gov/id/139967685?objectPage=38)), and her second
+at 26-50N 129-29E at 1305 ([p. 40](https://catalog.archives.gov/id/139967685?objectPage=40)): the only positions any
+ship of the group typed between noon and evening. Weeks fired on a plane at 1223 that turned away at 10,000 yards, and
+at 1242 picked up a Bunker Hill fighter pilot from the water ([Weeks war diary, p.
+3](https://catalog.archives.gov/id/139998308?objectPage=3)). Bunker Hill's Marine Corsairs came home from the
 melee one short: 1st Lt. J. H. Carpenter was last seen diving on an enemy plane ([Bunker Hill war diary, p.
 8](https://catalog.archives.gov/id/633434642?objectPage=8)).
 
@@ -133,7 +161,13 @@ of the water, and the Judy flattened out and headed away. Haynsworth opened fire
 starboard, winged over and came back. Its bomb fell 1,000 yards abeam. The plane struck at the twin 40 mm mount 41,
 abaft the bridge, at 1250 ([action report, p. 3](https://catalog.archives.gov/id/140065945?objectPage=3); [war diary,
 p. 3](https://catalog.archives.gov/id/633422068?objectPage=3)). The panels beside the map follow the report step by step,
-and draw the plane beside the ship to scale.
+and draw the plane beside the ship to scale. Whose the two Corsairs were, no record read here says. Two flights of
+them were near: Essex's eight of the combat air patrol, up from 0900 to 1312, and VMF-221's eight from Bunker Hill,
+landing between the two attacks on Cabot ([Essex action report, p.
+34](https://catalog.archives.gov/id/101731703?objectPage=34); [Bunker Hill report, p.
+27](https://catalog.archives.gov/id/140018742?objectPage=27)); the squadrons' combat reports would settle it, and are
+not online. Cabot, near the formation's centre, was at about 26-45N 129-28E at 1250, between her two typed positions
+if she held her speed (ours).
 
 ## Fire
 
@@ -146,7 +180,9 @@ squadron diary logs the hit at 1318 ([COMDESRON 62 war diary, p.
 Dakota war diary](https://catalog.archives.gov/id/633438508)). Ten minutes after the hit, a suicide Zeke clipped
 Cabot's radar ([Cabot war diary, p. 12](https://catalog.archives.gov/id/139967685?objectPage=12)), and a friendly
 5-inch shell killed three men on North Carolina ([North Carolina war diary, p.
-5](https://catalog.archives.gov/id/139988591?objectPage=5)).
+5](https://catalog.archives.gov/id/139988591?objectPage=5)). [[step:s8|At 1330 Waldron logged: "Haynsworth rejoined
+formation having been hit on starboard side aft of bridge by suicide plane. Waldron designated to fill picket station
+#1 vacated by Haynsworth."]] ([Waldron war diary, p. 5](https://catalog.archives.gov/id/139999372?objectPage=5))
 
 ## The afternoon
 
@@ -167,7 +203,7 @@ of it; and that afternoon's rain to the north-east. Haynsworth was at 27-23N 130
 ## The day, from both sides
 
 The clock under the map runs the day from both sides: play it, or step through it from the entries. The other ships'
-positions are recorded only at 0800, 1200 and 2000, and drawn on straight lines between; Haynsworth's track runs
+positions are recorded only at 0800, 1200 and 2000, but for Cabot's at 1227 and 1305; Haynsworth's track runs
 from her noon fix to the hit, which is drawn on her picket station, since her position at 1250 is not recorded. The
 Japanese charts give the planes' routes but seldom their times. The 252nd Air Group's attack chart has two routes from
 Kokubu: west of the Tokara islands to Yokoate-jima, then three legs fanning south before turning west into the
@@ -228,8 +264,16 @@ report](https://catalog.archives.gov/id/140065945) (with the Report of Casualtie
 report); the war diaries of [COMDESRON 62](https://catalog.archives.gov/id/140016153),
 [Cabot](https://catalog.archives.gov/id/139967685), [Bunker Hill](https://catalog.archives.gov/id/633434642), [South
 Dakota](https://catalog.archives.gov/id/633438508), [North Carolina](https://catalog.archives.gov/id/139988591) and
-[Bennington](https://catalog.archives.gov/id/633421783); the [Essex chronology](https://catalog.archives.gov/id/101731703);
-the [TG 58.3 report](https://catalog.archives.gov/id/140054760). The Japanese side, on JACAR: the Fifth Air Fleet
+[Bennington](https://catalog.archives.gov/id/633421783), and of the pickets [John W.
+Weeks](https://catalog.archives.gov/id/139998308) and [Walker](https://catalog.archives.gov/id/140007760), of
+[Waldron](https://catalog.archives.gov/id/139999372), [Essex](https://catalog.archives.gov/id/140006935) and
+[Hancock](https://catalog.archives.gov/id/633427363); the [Essex chronology](https://catalog.archives.gov/id/101731703);
+Cabot's AA action reports, in [her report](https://catalog.archives.gov/id/139967685); [Bunker Hill's
+report](https://catalog.archives.gov/id/140018742), with its fighter-direction plot; the war diaries of
+[VMF-221](https://catalog.archives.gov/id/633449819) and [VMF-451](https://catalog.archives.gov/id/101725137) and [Air
+Group 83's history](https://catalog.archives.gov/id/77684942); the [TG 58.3
+report](https://catalog.archives.gov/id/140054760). The fighter squadrons' own combat reports (ACA-1) for the day are
+not among the online records. The Japanese side, on JACAR: the Fifth Air Fleet
 operations record [[cite:jacar:C16120697000]]; the 210th Air Group's action report, crew list and track chart
 [[cite:jacar:C13120082600]] [[cite:jacar:C13120082700]] [[cite:jacar:C13120082800]]; the 252nd's
 [[cite:jacar:C13120531300 p09]] and the 601st's [[cite:jacar:C13120018600]]; Reconnaissance Squadron 11's message log
