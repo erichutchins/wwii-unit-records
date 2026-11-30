@@ -16,6 +16,11 @@
 # Keys follow the hull numbers, as in other patrol datasets (SS-385 patrol 1 = SS-385-P01).
 
 boats:
+  SS-193:   # SWORDFISH, Sargo class
+    folder: boats/ss-193-swordfish
+    patrols:
+      9: { status: available, nara: [74853187], note: "Ninth War Patrol, to Midway 5 December 1943 (p21; folder pp. 02-19; the cover sheet titles the folder Ninth / Tenth)" }
+      10: { status: transcribed, nara: [74853187], first_fix: 1943-12-29, last_fix: 1944-01-17, files: [positions, japanese, claims, attacks], note: "Tenth War Patrol, Midway 29 December 1943 (left in company with STEELHEAD, p21), the Izu Islands south of Tokyo (folder pp. 20-70). The narrative types no positions: entered so far are the departure, ship contacts 1-14 (p41-p42), aircraft contacts 1-4 (p43) and attacks 1-2 (sheets p45-p48), to 17 January. Attack 2 sank the decoy ship Delhi Maru, paired with her own action report (jacar:C08030764000). Not yet: ship contacts 15-37, aircraft contacts 5 on, attacks 3-4 (17 and 27 January, p49-p52), the return" }
   SS-200:   # THRESHER, Tambor class
     folder: boats/ss-200-thresher
     patrols:

@@ -1,0 +1,14 @@
+# USS SWORDFISH (SS-193). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: SWORDFISH
+hull: SS-193
+class: Sargo         # the report doesn't name her class; DANFS, "Swordfish I (SS-193)", and the hull numbers SS-188 to SS-199 (Sargo class)
+# no silhouette yet: silhouettes/silhouettes.yml has no Sargo profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Sargo class: her tenth war patrol, from Midway to the Izu Islands south of Tokyo in January 1944, where she sank the Imperial Navy's decoy ship Delhi Maru"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Sargo class); the check allows 30 nm of DR on top. The narrative (p25) has her making 15 knots on two engines on 13 January
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 10, name: Tenth War Patrol, dates: 29 Dec 1943 – 17 Jan 1944 }   # so far only to 17 January is transcribed
