@@ -13,10 +13,21 @@
   actor: Waldron
   kind: order
   words: >-
-    Walker, Weeks and Haynsworth assigned picket stations; "enemy plans to attack in force tomorrow" (as quoted
-    by Irons; not yet checked on the scan).
-  source: Irons, Phalanx, quoting Waldron's war diary
-  ref: https://catalog.archives.gov/id/139999372
+    "1700 - Walker, Weeks, Haynsworth assigned picket stations, English on plane guard, fueling exercise completed.
+    Proceeding to northward to cover landing forces on Okinawa Gunto. We have been informed that the enemy plans to
+    attack in force tomorrow."
+  source: Waldron war diary, Apr 1945, p. 4
+  ref: https://catalog.archives.gov/id/139999372?objectPage=4
+  step: s1
+- at: 1945-04-06 0100
+  of: us
+  actor: Waldron
+  kind: position
+  words: >-
+    "Task Group 58.1 joined Task Group 58.3 formed disposition 5-W, axis 040°T, guide Task Group 58.3, Task Group
+    58.1 in station #3." At 0422 "Changed formation axis to 015°T."
+  source: Waldron war diary, Apr 1945, p. 4
+  ref: https://catalog.archives.gov/id/139999372?objectPage=4
   step: s1
 - at: 1945-04-06 0530
   of: us
@@ -29,6 +40,25 @@
   ref: https://catalog.archives.gov/id/140016153?objectPage=7
   pos: tf-0530
   step: s1
+- at: 1945-04-06 0540
+  of: us
+  actor: Hancock
+  kind: launch
+  words: >-
+    "at 0540 first CAP of 8 VF and fighter sweep of 8 VF and 8 VFB were launched from approximate position 26°50'N
+    129°10'E, the latter flight having Kikai Jima airfields as its objective."
+  source: Hancock war diary, Apr 1945, p. 5
+  ref: https://catalog.archives.gov/id/633427363?objectPage=5
+  pos: han-0540
+- at: 1945-04-06 0543
+  of: us
+  actor: Bunker Hill
+  kind: launch
+  words: >-
+    "At 0543 launched search #1, 19 VF and sweep #1, 16 VF." The sweep strafed an SD and an SC around Amami-Ōshima
+    and set six grounded aircraft afire at Tokuno; no airborne enemy aircraft were seen.
+  source: Bunker Hill report of air operations, p. 27 (III-21)
+  ref: https://catalog.archives.gov/id/140018742?objectPage=27
 - at: 1945-04-06 0700
   of: jp
   actor: Fifth Air Fleet
@@ -59,6 +89,27 @@
   ref: https://catalog.archives.gov/id/633422068?objectPage=3
   pos: hay-0800
   step: s2
+- at: 1945-04-06 0900
+  of: us
+  actor: Essex
+  kind: cap
+  words: '"0900-0905 Launched TG CAP #2 of 8 F6F and 8 F4U." Landed 1312-1325: these sixteen were over the group all through the noon raids.'
+  source: Essex action report, Okinawa, pp. 33-34 (Part III, pp. 20-21)
+  ref: https://catalog.archives.gov/id/101731703?objectPage=33
+- at: 1945-04-06 0904
+  of: us
+  actor: VMF-221
+  kind: cap
+  words: >-
+    Bunker Hill's "share of the task group combat air patrol, 8 VF, was launched at 0904." VMF-221's diary: "Maj.
+    Roberts led an 8-plane CAP (including Lt. Volney from VMF-451) which destroyed 4 Jap planes airborne and
+    damaged 2. 2ndLt. Cameron got a DINAH and a ZEKE 52, 1stLt. MacFarlane a ZEKE 52, 1stLt. Volney a ZEKE 52 ...
+    1stLt. Carpenter is reported missing in action from this flight. See ACA-1 report no. 33."
+  source: Bunker Hill report, p. 27; VMF-221 (Forward Echelon) war diary, p. 18; VMF-451 (CV component) war diary, p. 3
+  ref: https://catalog.archives.gov/id/633449819?objectPage=18
+  note: >-
+    VMF-451's diary times Volney's take-off "at 0900". ACA-1 report no. 33, which would time and place each
+    combat, is not among the online records.
 - at: 1945-04-06 1015
   of: jp
   actor: Fifth Air Fleet
@@ -83,6 +134,18 @@
   ref: jacar:C13120082600
   pos: kokubu
   step: s3
+- at: 1945-04-06 1030
+  of: us
+  actor: Bunker Hill
+  kind: cap
+  words: >-
+    "On 6 April at 1030(I) one BUNKER HILL division controlled by the CABOT intercepted a PBM at 270° - 40 miles. A
+    bogey was then picked up to the northwest and this same division was given a north-easterly vector. One Dinah
+    was tally-hoed and splashed at 305° - 28."
+  source: Bunker Hill report, Part VI D, fighter direction, p. 246
+  ref: https://catalog.archives.gov/id/140018742?objectPage=246
+  pos: dinah-bh
+  note: Essex's log has the Dinah at 1056, 330-29, by the TG CAP. VMF-221's diary credits 2nd Lt. Cameron with a Dinah.
 - at: 1945-04-06 1056
   of: us
   actor: TG 58.3 CAP
@@ -124,6 +187,18 @@
   ref: https://catalog.archives.gov/id/101731703?objectPage=34
   pos: k-1140
   step: s4
+- at: 1945-04-06 1145
+  of: us
+  actor: Bunker Hill
+  kind: radar
+  words: >-
+    "At 1145(I) on the same day several raids started closing the formation from the north and northwest. Raid one
+    was picked up at 015° - 80 miles on a course of 190. At the same time Raid two was picked up at 355° - 80 miles
+    on the same course."
+  source: Bunker Hill report, Part VI D, fighter direction, p. 246; plot, p. 257
+  ref: https://catalog.archives.gov/id/140018742?objectPage=246
+  pos: raid1-1145
+  step: s4
 - at: 1945-04-06 1149
   of: us
   actor: Bunker Hill CAP
@@ -141,6 +216,17 @@
   source: pico3298 transcription of the 210th's sortie (secondary)
   ref: https://ameblo.jp/pico3298/entry-10001925591.html
   pos: esc-1150
+  step: s4
+- at: 1945-04-06 1155
+  of: us
+  actor: Air Group 83
+  kind: kill
+  words: >-
+    "Two ESSEX divisions controlled by the CABOT intercepted raid one, a single plane, at 45 miles and splashed a
+    Zeke." The plot marks it "Splash 1 Zeke by Essex" at 1155; Cabot's track chart, "Splash 1 Zeke, 1155 VF-83".
+  source: Bunker Hill report, pp. 246, 257; Cabot report, track chart no. 6, p. 23
+  ref: https://catalog.archives.gov/id/140018742?objectPage=257
+  pos: raid1-1155
   step: s4
 - at: 1945-04-06 1159
   of: us
@@ -160,6 +246,23 @@
   ref: https://catalog.archives.gov/id/633422068?objectPage=3
   pos: hay-1200
   step: s4
+- at: 1945-04-06 1200
+  of: us
+  actor: VMF-221
+  kind: fight
+  words: >-
+    "Interception of raid two by two divisions of BUNKER HILL fighters controlled by the BUNKER HILL was made at
+    350° - 45. Radar altitude was 14,000 feet and the intercepting fighters were at 16,000 feet. The tally-ho was
+    two Zekes at 14,000 feet and many more at 20,000 feet. Two Zekes were splashed by the BUNKER HILL divisions. The
+    two ESSEX divisions after splashing raid one intercepted raid two and splashed many planes. No further intercepts
+    were made and many bogeys succeeded in breaking through"
+  source: Bunker Hill report, Part VI D, fighter direction, p. 246; plot, p. 257
+  ref: https://catalog.archives.gov/id/140018742?objectPage=246
+  pos: raid2-1200
+  step: s4
+  note: >-
+    Bunker Hill's divisions on the CAP were VMF-221's (above). Its report: "At about 1200, a flight of about ten
+    "ZEKE's was found. Three were destroyed" (p. 27).
 - at: 1945-04-06 1201
   of: us
   actor: Essex and Bunker Hill CAP
@@ -171,6 +274,18 @@
   ref: https://catalog.archives.gov/id/139967685?objectPage=12
   pos: k-1201
   step: s5
+- at: 1945-04-06 1203
+  of: us
+  actor: Air Group 83
+  kind: kill
+  words: >-
+    Air Group 83's history: "About noon, eight Corsairs and six Hellcats on combat air patrol intercepted
+    approximately twenty Oscars, Zekes, and Judys and brought down thirteen of them." Cabot's track chart: "Splash 3
+    Judys, 8 Zekes, 1 Oscar, 1202 VF-83 4-6-45 Controlled by Cabot".
+  source: Commander Air Group 83 war history, p. 23; Cabot report, track chart no. 6, p. 23
+  ref: https://catalog.archives.gov/id/77684942?objectPage=23
+  pos: raid2-essex
+  step: s5
 - at: 1945-04-06 1211
   of: us
   actor: South Dakota
@@ -179,6 +294,30 @@
   source: South Dakota war diary, pp. 4-8
   ref: https://catalog.archives.gov/id/633438508
   pos: centre
+  step: s5
+- at: 1945-04-06 1211
+  of: us
+  actor: Bunker Hill
+  kind: launch
+  words: >-
+    "At 1211 commenced launching the strike. During the launch, the ship went to General Quarters. Shortly
+    afterward, U.S.S. HANCOCK opened fire on an enemy aircraft which was not seen. Ceased launching the strike and
+    made emergency turn in formation. Turned back into wind three minutes later". Lt. (jg) H. Matthews of VF-84
+    went into the water on the take-off. Essex: "1211 ... TG 58.3 formed cruising disposition 5-V"; "1212-1234
+    Launched Strike "B" of 12 F6F, 8 F4U, 12 SB2C, 14 TBM ... though several VF were diverted by CIC to intercept
+    enemy planes."
+  source: Bunker Hill report, p. 27; Essex action report, p. 34
+  ref: https://catalog.archives.gov/id/140018742?objectPage=27
+  step: s5
+- at: 1945-04-06 1223
+  of: us
+  actor: Weeks
+  kind: fire
+  words: >-
+    "At 1223 commenced firing on one Jap plane that closed within 10,000 yards of T.G. Plane reversed course when
+    firing commenced. Expended 40 rounds 5"/38 caliber ammunition."
+  source: John W. Weeks war diary, Apr 1945, p. 3
+  ref: https://catalog.archives.gov/id/139998308?objectPage=3
   step: s5
 - at: 1945-04-06 1226
   of: us
@@ -192,6 +331,16 @@
   ref: https://catalog.archives.gov/id/139967685?objectPage=12
   pos: cabot-1226
   step: s5
+- at: 1945-04-06 1226
+  of: us
+  actor: Walker
+  kind: witness
+  words: >-
+    "At 1226 prepared to repel air attack. Observed Task Group to be under air attack. At 1227 Observed one Jap
+    plane shot down by AA fire over the Task Group."
+  source: Walker war diary, Apr 1945, p. 4 (page 22)
+  ref: https://catalog.archives.gov/id/140007760?objectPage=4
+  step: s5
 - at: 1945-04-06 1227
   of: us
   actor: Bunker Hill
@@ -202,6 +351,20 @@
   source: Bunker Hill war diary, p. 8
   ref: https://catalog.archives.gov/id/633434642?objectPage=8
   step: s5
+- at: 1945-04-06 1227
+  of: us
+  actor: Cabot
+  kind: attack
+  words: >-
+    AA report: one Judy, picked up "first by radar, then by eye" at less than 5 miles; approach 300 knots, 3,500
+    feet; bomb released at about 500 feet, "250 Kis (?)", splash about 100 yards from the ship; 366 rounds of 40 mm
+    and 980 of 20 mm in 15 seconds; "one SURE (ASSIST)". Ship on course 030°(t). Waldron: ""Judy" shot down by
+    Cabot AA fire, 210°T, 5000 yards."
+  source: Cabot AA action report, 1227 (enclosure G), pp. 38-39; Waldron war diary, p. 5
+  ref: https://catalog.archives.gov/id/139967685?objectPage=38
+  pos: cabot-1226
+  step: s5
+  note: Essex's war diary has "1228 One ZEKE was shot down by anti-aircraft fire about 1,000 yards on the port quarter" (p. 3), probably the same plane under another name.
 - at: 1945-04-06 1230
   of: jp
   actor: 210th Air Group
@@ -226,6 +389,34 @@
   ref: https://catalog.archives.gov/id/633422068?objectPage=3
   pos: bogey-1232
   step: s6
+- at: 1945-04-06 1239
+  of: jp
+  actor: 131st Air Group (Himeji unit)
+  kind: launch
+  original: 神風特別攻撃隊第三御盾隊（三）部隊姫路隊（姫路海軍航空隊） 基地發進時刻 一二三九 一二四〇 一二四一 一二四二 目標突入時刻 一六二一 攻撃目標 不明
+  lang: ja
+  translation: >-
+    Special Attack Corps, 3rd Mitate unit (3), Himeji section (Himeji Naval Air Group): left base at 1239, 1240,
+    1241 and 1242 (aircraft ヒメ313, 335, 342, 314); entered the target at 1621; target not known. The third,
+    ヒメ342: "at 1621 it signalled 「突撃ス」 (attacking), and contact was lost; presumed to have dived into an
+    unknown target". The other three: presumed to have dived into an unknown target, "probably the same target as
+    the third aircraft".
+  source: 131st Air Group action report, Kikusui No. 1 (Kushira), 2. 経過, p. 2
+  ref: jacar:C13120265000 p02
+  note: >-
+    Four planes from Kushira, after Haynsworth was hit: their 1621 is the afternoon's, not the noon raid's. The
+    table names the aircraft but not their type.
+- at: 1945-04-06 1242
+  of: us
+  actor: Weeks
+  kind: rescue
+  words: '"At 1242 picked up Lt. (jg) MATTHEWS who crashed into the sea while attempting a landing."'
+  source: John W. Weeks war diary, Apr 1945, p. 3
+  ref: https://catalog.archives.gov/id/139998308?objectPage=3
+  step: s6
+  note: >-
+    Bunker Hill's report says Matthews went in on the take-off and "was picked up by the U.S.S. STEMBEL" (p. 27).
+    The two records disagree on the rescuing ship and on take-off or landing.
 - at: 1945-04-06 1245
   of: us
   actor: Haynsworth
@@ -309,6 +500,14 @@
   ref: https://catalog.archives.gov/id/139967685?objectPage=12
   pos: cabot-1302
   step: s8
+- at: 1945-04-06 1302
+  of: us
+  actor: Hancock
+  kind: kill
+  words: '"At 1302 the U.S.S. WASHINGTON shot down a suicide Zeke attacking the HANCOCK from the port quarter." Waldron: "1302 - Enemy plane shot down by Task Group AA fire, bearing 280°T, 5 miles."'
+  source: Hancock war diary, Apr 1945, p. 5; Waldron war diary, p. 5
+  ref: https://catalog.archives.gov/id/633427363?objectPage=5
+  step: s8
 - at: 1945-04-06 1305
   of: us
   actor: North Carolina
@@ -317,6 +516,19 @@
   source: North Carolina war diary, p. 5
   ref: https://catalog.archives.gov/id/139988591?objectPage=5
   pos: centre
+  step: s8
+- at: 1945-04-06 1305
+  of: us
+  actor: Cabot
+  kind: attack
+  words: >-
+    AA report: "Radar warned approach of two planes. The attack apparently split to form a coordinated attack, but
+    fire prevented this and made the two planes make separate attacks. Plane hit radar antenna and splashed very
+    close aboard on starboard beam." A Zeke, picked up by radar at 30 miles, approach 250 knots at 800 feet; the
+    ship completing a 60° turn left to 260°(t); 735 rounds of 40 mm and 1,413 of 20 mm in 40 seconds.
+  source: Cabot AA action report, 1305 (enclosure H), pp. 40-41
+  ref: https://catalog.archives.gov/id/139967685?objectPage=40
+  pos: cabot-1302
   step: s8
 - at: 1945-04-06 1310
   of: jp
@@ -331,6 +543,14 @@
   source: 252nd Air Group action report, message log p. 09
   ref: jacar:C13120531300 p09
   pos: sq-sufu-1310
+- at: 1945-04-06 1312
+  of: us
+  actor: Essex
+  kind: cap
+  words: '"1312-1325 Landed TG CAP #2."'
+  source: Essex action report, p. 34
+  ref: https://catalog.archives.gov/id/101731703?objectPage=34
+  step: s8
 - at: 1945-04-06 1318
   of: us
   actor: COMDESRON 62
@@ -351,6 +571,16 @@
   source: South Dakota war diary, pp. 4-8
   ref: https://catalog.archives.gov/id/633438508
   step: s8
+- at: 1945-04-06 1330
+  of: us
+  actor: Waldron
+  kind: report
+  words: >-
+    "Haynsworth rejoined formation having been hit on starboard side aft of bridge by suicide plane. Waldron
+    designated to fill picket station #1 vacated by Haynsworth."
+  source: Waldron war diary, Apr 1945, p. 5
+  ref: https://catalog.archives.gov/id/139999372?objectPage=5
+  step: s8
 - at: 1945-04-06 1337
   of: us
   actor: South Dakota
@@ -361,6 +591,13 @@
   source: South Dakota war diary; TG 58.3 report p. 38
   ref: https://catalog.archives.gov/id/140054760?objectPage=38
   step: s8
+- at: 1945-04-06 1347
+  of: us
+  actor: Walker
+  kind: status
+  words: '"At 1347 area reported clear. Carriers launched strikes during the day against NANSEI SHOTO and maintained ASP and CAP patrols."'
+  source: Walker war diary, Apr 1945, p. 4 (page 22)
+  ref: https://catalog.archives.gov/id/140007760?objectPage=4
 - at: 1945-04-06 1400
   of: jp
   actor: 210th Air Group
@@ -415,6 +652,15 @@
   ref: https://catalog.archives.gov/id/633422068?objectPage=3
   pos: hay-2000
   step: s9
+- at: 1945-04-06 2130
+  of: us
+  actor: Waldron
+  kind: position
+  words: >-
+    "Task Group 58.1 took station #1 in disposition 5-W. Weeks returned to screen from picket station #2-X. Lind took
+    picket station #3-X." Earlier, "1827 - DesDiv 96 rejoined screen from advance picket duty."
+  source: Waldron war diary, Apr 1945, p. 5
+  ref: https://catalog.archives.gov/id/139999372?objectPage=5
 - at: 1945-04-06
   placed: No time recorded
   of: us
