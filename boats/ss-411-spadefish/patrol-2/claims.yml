@@ -1,0 +1,50 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+- attack: Attack 2A
+  record: J01
+  relation: hit
+  note: >-
+    SPADEFISH fired six bow torpedoes at 2303 I and saw the first hit at 2305 (narrative p12). The division's table
+    has Shinyō sunk at 2307, two minutes after the first hit, at N32-59 E123-38, about 5 miles from the sheet's
+    33-02N 123-33E. No other boat attacked HI-81 that night. JANAC credits SPADEFISH (printed "Jinyo"), at the
+    sheet's own position
+  janac:
+    - &shinyo {ship: Jinyo, date: 1944-11-17, type: Escort Aircraft Carrier, tons: "21,000", lat_raw: 33-02N,
+       lon_raw: 123-33E, agent: SPADEFISH, probable: false, ref: janac:3/p18, appendix: janac:6/p45,
+       note: "the appendix prints the longitude 1123-33E"}
+- attack: Attack 2A
+  record: J02
+  relation: hit
+  note: The route chart's note of the same loss (counts once with J01)
+  janac: [*shinyo]
+- attack: Attack 2B
+  record: J02
+  relation: miss
+  note: >-
+    Four stern torpedoes at the convoy's large tanker a minute after Attack 2A; SPADEFISH claimed it damaged from one
+    timed explosion. Neither the chart nor the damaged-ships table has an HI-81 ship damaged that night; the timed
+    explosion may have been a torpedo reaching the sinking carrier or the bottom (inferred)
+- attack: Attack 3
+  record: J01
+  relation: no_loss
+  note: >-
+    Claimed a large escort, probably a destroyer, sunk at 0007 I on the 18th. The division's table of warships lost
+    has no HI-81 escort. JANAC lists Submarine Chaser No. 156 as probably sunk on the 18th at 33-07N 123-09E and
+    credits SPADEFISH (janac:3/p18; janac:6/p45); the subchaser was not one of HI-81's escorts in the chart's
+    convoy column (J02), and this diary, which lists only its own convoys' losses, says nothing of her
+  janac:
+    - {ship: Special Submarine Chaser No 156, date: 1944-11-18, type: Special Submarine Chaser, tons: "100e",
+       lat_raw: 33-07N, lon_raw: 123-09E, agent: SPADEFISH, probable: false, ref: janac:3/p18, appendix: janac:6/p45,
+       note: "listed as Probably sunk, not with the asterisk; the appendix prints Submarine Chaser No 156, 100 e"}
+- attack: Attack 1
+  record: J03
+  relation: possible
+  note: >-
+    SPADEFISH's target was a large AK "towed by a small unidentified vessel ... headed for SHANGHAI" with three
+    escorts, 31-04N 123-56E, 14 November 0108 I. The table has Gyokuyo Maru sunk with BARB's attack on MOMA-07 on
+    the 12th (ss-220-barb/10 Attack 3), about 100 miles east-north-east. JANAC instead has her sunk on the 14th at
+    SPADEFISH's position and credits SPADEFISH ("Gyukuyo" in the appendix). A ship damaged on the 12th, taken in tow
+    and sunk on the 14th would fit both records; the table may have counted her when she was hit. These pages don't
+    settle it (inferred)
+  janac:
+    - {ship: Gyokuyo Maru, date: 1944-11-14, type: Cargo, tons: "5,396", lat_raw: 31-04N, lon_raw: 123-56E,
+       agent: SPADEFISH, probable: false, ref: janac:4/p75, appendix: janac:6/p45, note: "the appendix prints Gyukuyo"}
