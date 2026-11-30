@@ -1,0 +1,83 @@
+# The Japanese record of this patrol's attacks, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# All from the 1st Surface Escort Division's war diary for November 1944 (第一海上護衛隊戦時日誌), handwritten tables.
+- id: J01
+  source: jacar:C08030141700
+  page: p49
+  ship: Shinyo
+  convoy: HI-81
+  event: sank
+  date: 1944-11-17
+  time: '2307'
+  zone: I
+  lat_raw: 32-59N
+  lon_raw: 123-38E
+  original: 被害艦艇 敵潜ニ依ル被害 … 神鷹 沈没 17日2307 N32-59 E123-38 ヒ81
+  translation: 'Warships lost, by enemy submarine: Shinyo, sunk, 17th 2307, N 32°59′ E 123°38′; convoy HI-81'
+  note: >-
+    別表第一別紙, the table of warships lost (被害艦艇), first row. Shinyō (神鷹) was the convoy's escort carrier. The only
+    HI-81 warship in the table: no escort of the convoy is listed lost in November
+- id: J02
+  source: jacar:C08030141700
+  page: p52
+  ship: Shinyo
+  convoy: HI-81
+  event: sank
+  date: 1944-11-17
+  time: '2307'
+  zone: I
+  lat_raw: 32-59N
+  lon_raw: 123-38E
+  original: 17日2307 N32-59 E123-38 神鷹(沈没)
+  translation: '17th 2307, N 32°59′ E 123°38′: Shinyo (sunk)'
+  note: >-
+    Same diary, 別表第三 船団護衛状況 (convoy escort chart, Moji–Shonan route), beside the ヒ81 track. The same
+    headquarters' summary of the same loss as J01, so it counts once. The chart and the merchant table (p48) have
+    HI-81's other losses that week as Akitsu Maru on the 15th (QUEENFISH) and Mayasan Maru on the 17th at 1812
+    (PICUDA). The damaged-ships table (p49) lists four ships, none of them in HI-81, so neither record has an
+    HI-81 ship damaged that night
+- id: J03
+  source: jacar:C08030141700
+  page: p48
+  ship: Gyokuyo Maru
+  convoy: MOMA-07
+  event: sank
+  date: 1944-11-12
+  time: '0402'
+  zone: I
+  original: 玉洋丸 5300 〃(沈没) 1?日0402 N31-3? E125-57 〃(モマ07)
+  translation: 'Gyokuyo Maru, 5,300 tons, sunk, 1?th 0402, N 31°3?′ E 125°57′; convoy MOMA-07 (ditto)'
+  note: >-
+    別表第一別紙, ships lost to enemy submarines. The day's second figure and the latitude's minutes are faint; the
+    Formosa route chart (p51, ss-220-barb/10 J06) gives the 12th and N31-30 for this ship and Naruo Maru together,
+    the hour of BARB's attacks on MOMA-07. The date is entered as the 12th from the chart; the position is left out
+    of the columns (partly illegible), as written in original. The same page is ss-220-barb/10 J05
+- id: J04
+  source: jacar:C08030141700
+  page: p48
+  convoy: HI-81
+  event: sub_sighted
+  date: 1944-11-18
+  time: '0105'
+  zone: I
+  original: 3.敵潜撃沈数及艦名場所 … 8.大東 18日0105 N33-2? E124-40 確実
+  translation: 'Enemy submarines sunk, ships and places: … 8. Daito, 18th 0105, N 33°2?′ E 124°40′, certain'
+  note: >-
+    One of eight claims of a submarine sunk (確実, certain) or damaged (撃破) in the division's convoys in November.
+    Daitō was one of HI-81's escorts (J02 chart's convoy column). No US submarine was lost there; the claim's
+    position is about 70 miles east of SPADEFISH's Attack 3 an hour earlier. Position partly illegible, left out of
+    the columns
+- id: J05
+  source: jacar:C08030141700
+  page: p48
+  convoy: HI-81
+  event: sub_sighted
+  date: 1944-11-18
+  time: '0313'
+  zone: I
+  original: 7.對馬 18日0313 N32-5? E12?-38 確実
+  translation: 'Tsushima, 18th 0313, N 32°5?′ E 12?°38′, certain'
+  note: >-
+    Same list. Tsushima was another HI-81 escort. The degree of longitude is blotted (123 or 125); at 123-38E the
+    position is some 10 miles south of Shinyō's loss (J01). SPADEFISH's narrative after 0007 has not been entered,
+    so whether the claim was against her is not known. Position partly illegible, left out
+    of the columns
