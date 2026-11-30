@@ -1,0 +1,20 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# Attack 2 is the torpedoing of the decoy ship Delhi Maru: the minute (0020 I on both sides), the place (about 6 nm apart)
+# and the lone "merchant ship" with escorts all agree. Attack 1 (14 January) has no Japanese record entered yet.
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    Fired three bow torpedoes at 00-20-00 I at 34-04N 139-56E and saw the first hit at 00-20-58 I; Delhi Maru's report
+    has her torpedoed at 0020 near the port bow, 070° 20 nm from Mikura-jima (about 33-59N 139-59E), with no track
+    seen. One hit in her record against the boat's three
+- attack: Attack 2
+  record: J04
+  relation: hit
+  note: >-
+    She sank at 0340 I, three hours after the hit, at the same bearing and distance from Mikura-jima; the boat, deep
+    under depth charges, judged her sunk about 0040. No other submarine is known to have attacked her
+  janac:
+    - {ship: Delhi Maru, date: 1944-01-16, type: Converted Gunboat, tons: "2,182", lat_raw: 34-04N, lon_raw: 139-56E,
+       agent: SWORDFISH, probable: false, ref: janac:4/p50, appendix: janac:6/p48,
+       note: "the list: United States Submarine; the appendix lists her under USS Swordfish. Listed with the merchant losses although a converted gunboat"}

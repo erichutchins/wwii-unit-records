@@ -1,0 +1,531 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 10,
+    "start": "1943-12-30T04:03Z",
+    "end": "1944-01-17T02:45Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3833,
+      28.2
+     ],
+     [
+      139.2833,
+      33.4667
+     ],
+     [
+      139.3,
+      33.6667
+     ],
+     [
+      139.3333,
+      33.5667
+     ],
+     [
+      139.5,
+      33.2667
+     ],
+     [
+      139.9333,
+      34.0667
+     ],
+     [
+      139.0,
+      33.2167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-30T04:03Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-23W",
+    "local": "1943-12-29 1603(Y)",
+    "page": "rg38-74853187/p21",
+    "note": "29 Dec. 1943. Operation Order No. 311-43. 'Left Midway with air escort, in company with Steelhead'; 1700 Y changed course to 300 T proceeding independently and soon lost contact with Steelhead. 30 Dec 'Omitted from calendar. Crossed date line' (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3833,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-09T12:07Z",
+    "lat_raw": "34-05N",
+    "lon_raw": "142-01E",
+    "local": "1944-01-09 2107(I)",
+    "page": "rg38-74853187/p41",
+    "note": "Ship contact 1: Patrol or Sampan, 3000 yds, radar, not seen. Narrative (p23): 2107 I radar contact 3000 yards, turned away on 4 engines, 'Probably a sampan, not sighted'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0167,
+     34.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-09T14:17Z",
+    "lat_raw": "34-05N",
+    "lon_raw": "141-40E",
+    "local": "1944-01-09 2317(I)",
+    "page": "rg38-74853187/p41",
+    "note": "Ship contact 2: Patrol, 7000 yds, various, SN; large trawler type. Narrative (p23): 2317 I sighted object on horizon, not on radar screen; 'a patrol vessel, trawler type'; did an end around and continued toward area. 10 Jan 0030 I entered area",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6667,
+     34.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-12T22:18Z",
+    "lat_raw": "33-28N",
+    "lon_raw": "139-17E",
+    "local": "1944-01-13 0718(I)",
+    "page": "rg38-74853187/p43",
+    "note": "Aircraft contact 1: Probably Susie, 4 miles, periscope; patrolling area. Narrative (p24): reconnaissance of Inamba Shima, 'Closed to 3 miles when 0718 I - sighted plane (probably Susie)'. The table's minute is faint, read 0718 as the narrative types it",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2833,
+     33.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-13T00:45Z",
+    "lat_raw": "33-40N",
+    "lon_raw": "139-18E",
+    "local": "1944-01-13 0945(I)",
+    "page": "rg38-74853187/p43",
+    "note": "Aircraft contact 2: Twin Eng. Bomber, 2 miles, periscope; patrolling area. Narrative (p24): 'A twin engine medium bomber appeared in view just over the island, headed at us'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.3,
+     33.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-13T01:35Z",
+    "lat_raw": "33-34N",
+    "lon_raw": "139-20E",
+    "local": "1944-01-13 1035(I)",
+    "page": "rg38-74853187/p43",
+    "note": "Aircraft contact 3: Twin Eng. Bomber, 1 mile, periscope; probably same plane as No. 2. Narrative (p24): 'Bomber's setting sun insignia was only a mile away'; the negative tank would not flood and was out of commission for the patrol",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.3333,
+     33.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-13T03:40Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "139-26E",
+    "typed": "3?-30N 139-26E",
+    "local": "1944-01-13 1240(I)",
+    "page": "rg38-74853187/p41",
+    "note": "Ship contact 3: Patrol, 4000 yds, 130 - 6K, P & JK; not over 500 tons. The time's third figure and the latitude's second are faded; the narrative (p25) types 1240 I, 'a 500 ton coal burning patrol boat searching the area'",
+    "fix": "The time and the latitude are faded; the narrative (p25) types 1240 I, and the contacts before and after are at 33 degrees north"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.4333,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-13T07:44Z",
+    "lat_raw": "33-41N",
+    "lon_raw": "139-33E",
+    "local": "1944-01-13 1644(I)",
+    "page": "rg38-74853187/p41",
+    "note": "Ship contact 4: 3 Patrols, 3000 yds, various, P & JK; searching, evaded. Narrative (p25): 1644 I 'Sighted two patrol vessels and heard a third. Were nicely boxed in on the up-current side of two islands'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.55,
+     33.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-13T13:23Z",
+    "lat_raw": "33-16N",
+    "lon_raw": "139-30E",
+    "local": "1944-01-13 2223(I)",
+    "page": "rg38-74853187/p41",
+    "note": "Ship contact 5: Stationary Convoy. 3 AKs - 3 Escorts, 18000 yds, stopped, SN; Attack No. 1. Narrative (p25-p26): 2223 I radar and smoke contact at 18000 yards; tracked as a convoy 'on courses from North to 160 and speeds from 0 to 11 knots'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.5,
+     33.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-13T15:37Z",
+    "lat_raw": "33-16N",
+    "lon_raw": "139-30E",
+    "local": "1944-01-14 0037(I)",
+    "page": "rg38-74853187/p45",
+    "note": "Torpedo attack No. 1, Time 0037 I: four bow torpedoes at a convoy of 3 or 4 AKs, 1 DD, 1 Chidori or PC type and 1 coal burning escort, stopped, range 3,000 yds; claims a 7,500 ton AK probably sunk, two timed hits and breaking-up noises to 0054 I. Narrative (p26-p27): 0037 fired spread of 4 torpedoes designed to get 2 hits; 0039 two timed high order torpedo explosions; 24 depth charges to 0344 I",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.5,
+     33.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-13T19:16Z",
+    "lat_raw": "33-19N",
+    "lon_raw": "139-47E",
+    "local": "1944-01-14 0416(I)",
+    "page": "rg38-74853187/p41",
+    "note": "Ship contact 6: Escort, 5000 yds, searching for us, SN; challenged us with blinker, evaded. Narrative (p27): 0415 I surfaced; 0416 I 'One of the escorts astern of us challenged us on yellow blinker'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7833,
+     33.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-13T20:30Z",
+    "lat_raw": "33-21N",
+    "lon_raw": "139-58E",
+    "local": "1944-01-14 0530(I)",
+    "page": "rg38-74853187/p41",
+    "note": "Ship contact 7: Patrol or Sampan, 3600 yds, 135 - 8K, radar; he followed us. Narrative (p27): 0530 I radar contact 3600 yds, unsighted small vessel; 0548 I 'A memorable dive'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9667,
+     33.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-13T21:22Z",
+    "lat_raw": "33-17N",
+    "lon_raw": "140-02E",
+    "local": "1944-01-14 0622(I)",
+    "page": "rg38-74853187/p41",
+    "note": "Ship contact 8: Patrol, 4000 yds, various, JK; evaded. Narrative (p28): ran deep all day on one propeller 'while avoiding two patrol vessels'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0333,
+     33.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-13T22:38Z",
+    "lat_raw": "33-18N",
+    "lon_raw": "140-05E",
+    "local": "1944-01-14 0738(I)",
+    "page": "rg38-74853187/p41",
+    "note": "Ship contact 9: Patrol, 4000 yds, various, JK; evaded",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0833,
+     33.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-15T13:16Z",
+    "lat_raw": "34-19N",
+    "lon_raw": "139-48E",
+    "local": "1944-01-15 2216(I)",
+    "page": "rg38-74853187/p41",
+    "note": "Ship contact 10: Escort, 13500 yds, 170 - 9K, JK; heard echo ranging. Narrative (p28): 15 Jan 'Patrolling warship Tokyo - Truk lanes 12 miles east of Mikura Shima'; 2216 I 'Echo ranging heard in direction of Sagami Nada (Tokyo)'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8,
+     34.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-15T13:17Z",
+    "lat_raw": "34-19N",
+    "lon_raw": "139-48E",
+    "local": "1944-01-15 2217(I)",
+    "page": "rg38-74853187/p41",
+    "note": "Ship contact 11: AK or AP, 14000 yds, 170 - 9K, radar; Attack No. 2. Narrative (p28): 2217 I radar contact 14000 yds; held him at 12000 yds 'because we were silhouetted against a moon three-quarters full'. Delhi Maru (japanese.yml J02: course 172, about 8 knots)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8,
+     34.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-15T13:47Z",
+    "lat_raw": "34-15N",
+    "lon_raw": "139-48E",
+    "local": "1944-01-15 2247(I)",
+    "page": "rg38-74853187/p41",
+    "note": "Ship contact 12: Second Escort, 8850 yds, 160 - 9K, radar. Narrative (p28): 2247 I 'Radar contacted one escort, 8650 yds'; tracked his base course as 160 T 'with two escorts, one on each beam'. The table types 8850, the narrative 8650",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8,
+     34.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-15T15:20Z",
+    "lat_raw": "34-04N",
+    "lon_raw": "139-56E",
+    "local": "1944-01-16 0020(I)",
+    "page": "rg38-74853187/p47",
+    "note": "Torpedo attack No. 2, Time 0020 I: three bow torpedoes at one 5,901 ton AK or AP with two escorts, 70 port track, 1500 yds; three hits; 'Ship Sunk 1 AK, 5901 tons similar Chile Maru class'. Narrative (p28-p29): 00-20-00 I fired 3 torpedoes; 00-20-58 I first of 3 hits seen and heard; 0025-0040 I many explosions 'Sounded as if he carried ammunition'; 'Consider he sank about 0040'. She was the decoy ship Delhi Maru, which sank at 0340 I (japanese.yml)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9333,
+     34.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-15T18:19Z",
+    "lat_raw": "34-03N",
+    "lon_raw": "139-57E",
+    "local": "1944-01-16 0319(I)",
+    "page": "rg38-74853187/p41",
+    "note": "Ship contact 13: Chidori Escort, 8000 yds, various, SN; searching for us. Narrative (p29): 0318 I surfaced; 0319 I 'Sighted him - probably a Chidori - 4 miles astern'; cleared the area, 'putting 35 miles between us before diving'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.95,
+     34.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-16T09:20Z",
+    "lat_raw": "33-40N",
+    "lon_raw": "140-58E",
+    "local": "1944-01-16 1820(I)",
+    "page": "rg38-74853187/p42",
+    "note": "Ship contact 14: Signal Lights, 12000 yds, SN; probably patrol boats (two). Narrative (p29): 1820 I 'Sighted two signalling lights to seaward, just over horizon upon surfacing'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.9667,
+     33.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-17T02:45Z",
+    "lat_raw": "33-13N",
+    "lon_raw": "139-00E",
+    "local": "1944-01-17 1145(I)",
+    "page": "rg38-74853187/p43",
+    "note": "Aircraft contact 4: Land type, 4 miles, periscope; patrolling area. Narrative (p29): 17 Jan 'Patrolling west of Hachijo Shima, having shifted position 160 miles during the night'; 1145 sighted land type plane distant 4 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.0,
+     33.2167
+    ]
+   }
+  }
+ ]
+}
