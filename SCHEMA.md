@@ -185,6 +185,35 @@ one ring. Hand-edited; the build writes
 | `basis` | `reported` (the battery's place and weapon both in its own records), `inferred` (the weapon from another record, a sister battery's or the battalion's), `assumed` (the place assumed, near the unit it defended) |
 | `source`, `ref`, `note` | The manual and its page, cited as in `events.yml`; what's assumed |
 
+## An engagement's decisions (decisions.yml)
+
+The choices the records show a ship or a command making, each set beside what the fleet's own bulletins said to do:
+one published while the war was on, one with hindsight. A list, in time order; the build writes `decisions` into
+`engagement.json`, and the engagement page draws each as a card.
+
+| Field | Meaning |
+|---|---|
+| `id` | A short key (a page's sketch for the decision is keyed by it) |
+| `at` | `YYYY-MM-DD HHMM`, on the engagement's clock: when the record shows the choice made |
+| `actor`, `title` | Who chose, in words; the choice, in a line |
+| `did` | `{words, source, ref}`: what the record says was done, in its words, cited as in `events.yml` |
+| `advice` | A list of `{as, words, ref}`: what a bulletin said, in its words; `as` is `then` (published before or during the engagement) or `later` (afterwards, with hindsight), `ref` a page of it (`cominch-p009:3-5`) |
+| `verdict`, `verdict_words` | `matched`, `differed` or `unclear`: the record beside the advice, in a line. Ours, and the page says so |
+
+## An engagement's attack (attack.yml)
+
+One air attack on a ship, reconstructed second by second from the ship's own antiaircraft action form. A mapping;
+the build checks it and writes `attack` into `engagement.json`, and `Engage.attackFit` (the kit's `site/engage.js`)
+fits a path to it on the page.
+
+| Field | Meaning |
+|---|---|
+| `ship`, `plane`, `escort` | The ship (a participant id); the plane's and its pursuers' silhouettes (`silhouettes.yml` aircraft ids) |
+| `first_shot`, `hit` | `YYYY-MM-DD HHMM`: the clock time of the first shot (placed, when the form gives none) and of the hit |
+| `recorded` | name -> `{value, source, ref}`, each from the record: `course` and `speed_kn` (the ship's), `first_shot_rel`, `first_shot_yd`, `first_shot_ft`, `last_shot_rel` (degrees relative to the bow, yards, feet), `firing_s`, `tracking_s`, `first_hits_s` (seconds), `approach_kn`, `approach_ft`, `turn` (`right` or `left`: the plane's), `swing` (`port` or `starboard`: the ship's first turn), `bomb_yd`, `cloud_ft` |
+| `assumed` | name -> `{value, basis}`: what the record doesn't give and the fit needs: `swing_rate_dps` (the ship's rate of turn), `bomb_at` (`farthest-aft`: where on the run the bomb fell), `reverse_at` (`plane-turn`: when the ship's swing reversed), `path` (`straight-turn-straight`) |
+| `note` | What the fit does and doesn't claim |
+
 ## positions.csv columns (boats/*/patrol-N/, ships/*/)
 
 One file per war patrol, or per ship: the same columns for both.

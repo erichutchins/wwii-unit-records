@@ -1,0 +1,32 @@
+# The Judy's attack on Haynsworth, from her antiaircraft action form (action report, enclosure (C), pp. 20-21), with
+# what the form doesn't give said as assumed. Hand-edited; fields in records/SCHEMA.md (An engagement's attack).
+ship: haynsworth
+plane: judy
+escort: corsair
+first_shot: 1945-04-06 1248
+hit: 1945-04-06 1250
+recorded:
+  course: {value: 20, source: "war diary, p. 3 (1232, course changed to 020°T)", ref: "https://catalog.archives.gov/id/633422068?objectPage=3"}
+  speed_kn: {value: 25, source: "war diary, p. 3 (\"Speed was increased to 25 knots\")", ref: "https://catalog.archives.gov/id/633422068?objectPage=3"}
+  first_shot_rel: {value: 40, source: "AA action form, p. 20 (first shot, relative bearing 040)", ref: "https://catalog.archives.gov/id/140065945?objectPage=20"}
+  first_shot_yd: {value: 1500, source: "AA action form, p. 20 (first shot, range 1500 yds)", ref: "https://catalog.archives.gov/id/140065945?objectPage=20"}
+  first_shot_ft: {value: 150, source: "AA action form, p. 20 (first shot, altitude 150 ft)", ref: "https://catalog.archives.gov/id/140065945?objectPage=20"}
+  last_shot_rel: {value: 130, source: "AA action form, p. 20 (last shot, relative bearing 130)", ref: "https://catalog.archives.gov/id/140065945?objectPage=20"}
+  firing_s: {value: 20, source: "AA action form, p. 20 (first shot to last shot, 20 sec.)", ref: "https://catalog.archives.gov/id/140065945?objectPage=20"}
+  tracking_s: {value: 5, source: "AA action form, p. 20 (tracking to first shot, 5 sec.)", ref: "https://catalog.archives.gov/id/140065945?objectPage=20"}
+  first_hits_s: {value: 10, source: "AA action form, p. 20 (first hits, 10 sec., 40 mm)", ref: "https://catalog.archives.gov/id/140065945?objectPage=20"}
+  approach_kn: {value: 280, source: "AA action form, p. 20 (approach, 280 kts)", ref: "https://catalog.archives.gov/id/140065945?objectPage=20"}
+  approach_ft: {value: 100, source: "AA action form, p. 20 (approach, 100 ft)", ref: "https://catalog.archives.gov/id/140065945?objectPage=20"}
+  turn: {value: right, source: "war diary, p. 3 (\"As the Judy turned right\"); AA action form's sketch, p. 21 (\"Steep bank\")", ref: "https://catalog.archives.gov/id/633422068?objectPage=3"}
+  swing: {value: port, source: "AA action form's sketch, p. 21 (\"Ship was turned to port at initial firing\"); war diary, p. 3", ref: "https://catalog.archives.gov/id/140065945?objectPage=21"}
+  bomb_yd: {value: 1000, source: "war diary, p. 3 (\"about 1000yds abeam\"); on the form's sketch, starboard, where the turn reaches farthest aft (p. 21)", ref: "https://catalog.archives.gov/id/633422068?objectPage=3"}
+  cloud_ft: {value: 1500, source: "AA action form's sketch, p. 21 (\"emerged from cloud-1500ft, F4U's behind\")", ref: "https://catalog.archives.gov/id/140065945?objectPage=21"}
+assumed:
+  swing_rate_dps: {value: 1.6, basis: "Ours: neither report gives her heads or the rudder ordered. A rate small enough that the swing the war diary says was \"checked\" stays a few degrees, about 10° to port before she swings back."}
+  reverse_at: {value: plane-turn, basis: "The war diary checks the left swing \"as the Judy turned right\": the ship's swing reverses when the plane's turn in begins."}
+  path: {value: straight-turn-straight, basis: "From the first shot the plane runs straight aft down her starboard side, makes one steady right turn, and comes in straight at where she will be; the form's sketch draws one smooth curve. Its speed is the approach speed throughout."}
+  bomb_at: {value: farthest-aft, basis: "The form's sketch puts \"Dropped bomb\" at the lowest point of the curve, farthest aft; the war diary has it about 1,000 yards abeam."}
+note: >-
+  The fit: the run aft, the turn's radius and the plane's heading at the first shot are worked out on the page so that
+  the run takes the twenty seconds the form gives, ends from 130° relative, and reaches farthest aft about 1,000 yards
+  out. Every bearing, range, speed and time above is the record's; the path between them is ours.
