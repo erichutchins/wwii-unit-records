@@ -1,0 +1,29 @@
+# USS Waldron (DD-699): April 1945 war diary, 5-7 April only so far. Hand-edited; see ../dd-700-haynsworth/ship.yml.
+name: Waldron
+hull: DD-699
+class: Allen M. Sumner
+kind: destroyer
+plain: "a destroyer of the Allen M. Sumner class in the screen of Task Group 58.3 off Okinawa, who took Haynsworth's picket station on 6 April 1945; two days of her war diary"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 34.0      # the class's design speed; the diary gives no higher figure
+dives: false
+silhouette: sumner     # her class's profile in silhouettes/silhouettes.yml
+
+map:
+  title: USS Waldron (DD-699)
+  intro: "Waldron's war diary positions for 5 and 6 April 1945 (0800, 1200, 2000 each day), in Task Group 58.3. Only these days are transcribed so far. Transcribed from the "
+  introLink: National Archives scans
+  introEnd: . Click any point to see the page it came from.
+  periods:
+    - { n: 1, name: "War diary April 1945 (5-6 April)", area: Okinawa · east of Okinawa, co: "" }
+  home: [[129.5, 26.8]]
+  ports: []
+  places:
+    - { name: OKINAWA, lon: 127.9, lat: 26.5 }
+  listTitle: April 1945
+  daysLabel: Days covered
+  pageNoun: war diary page
+  docAlt: war diary
+  labels: { event: Logged event }
+  counts: []
+  legend:
+    - { cls: fix, text: War diary position }
