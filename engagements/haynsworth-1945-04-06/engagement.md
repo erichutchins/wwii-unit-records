@@ -61,6 +61,22 @@ steps:
   s9: {view: theater, when: "6 April, 1400-2000"}
   s10: {view: wounded, when: "6-7 April"}
   s11: {view: ulithi, when: "9-17 April"}
+# the formation figure: TG 58.3 from its centre, from the bearings and ranges the records give (positions with
+# `from: centre`), not from each ship's own fix, which disagree by more than the formation's width
+formation:
+  centre: centre
+  name: TG 58.3's centre
+  span: {from: 1945-04-06 1000, to: 1945-04-06 1345}
+  core: {nm: 3, label: "the carriers, battleships, cruisers and screen, disposition 5-V (its size assumed)"}
+  stations:
+    haynsworth: {at: st-hay, until: 1945-04-06 1250, rejoined: 1945-04-06 1330, note: "hit on her station at 1250; rejoined the formation at 1330 (Waldron's war diary, p. 5)"}
+    weeks: {at: st-weeks, note: "on #2X until 2130 (Waldron's war diary, p. 5)"}
+    walker: {at: st-walker}
+  as:
+    hay-1200: st-hay        # her 1232 bogey, 010° 22 miles from her: taken from her station, where she was posted
+    cabot-1226: centre      # Cabot inside the formation: the Judy at her
+    cabot-1302: centre      # the Zeke at Cabot and Hancock
+  note: "Every mark here is placed by a bearing and range a record gives from the formation's centre (the fighter director's), or by a picket's ordered station. The ships' own noon positions, each worked out alone, scatter by more than the formation's width; they are drawn beside the plot, not in it."
 ---
 
 The kamikaze hit on USS Haynsworth, on picket station 12 miles from Task Group 58.3's carriers off Okinawa, on the
