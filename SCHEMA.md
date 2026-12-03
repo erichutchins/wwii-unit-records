@@ -295,12 +295,19 @@ fix first.
 | Column | Meaning |
 |---|---|
 | `date`, `time`, `zone` | As typed in the narrative (zone letters as in positions.csv). Where the report gives no time, the `quote` says how it was estimated |
-| `event` | `dive` (submerged; depth not given), `surface`, `periscope` (back to periscope depth), `radar_depth`, `depth` (a depth ordered or reached), `passing` (a depth noted on the way down, not an order), `bottom` (sat on the seabed), `charges` (depth charges heard with no depth change), `quake`, `routine` (a summary like "submerged during daylight" covering several days without itemized times; the span ends at the date in the quote) |
+| `event` | `dive` (submerged; depth not given), `surface`, `periscope` (back to periscope depth), `radar_depth`, `depth` (a depth ordered or reached), `passing` (a depth noted on the way down, not an order), `bottom` (sat on the seabed), `charges` (depth charges heard with no depth change), `bombs` (bombs or depth bombs dropped by aircraft), `quake`, `routine` (a summary like "submerged during daylight" covering several days without itemized times; the span ends at the date in the quote) |
 | `depth_ft` | Depth in feet as logged |
-| `charges` | Depth charges (or, Patrol 6, bombs) counted in that entry, as the captain tallied them |
+| `charges` | Depth charges (or bombs: BANG's Patrol 6 counts them on `charges` rows, other patrols on `bombs` rows) counted in that entry, as the captain tallied them; blank where he gives no number |
 | `proximity` | How close the captain judged them ("very close", "distant", ...) |
 | `quote` | The captain's words, abridged with `...`; editorial notes in parentheses |
 | `page` | Scan file, as in positions.csv |
+
+A full depth log (BANG's) holds every dive, depth order and attack in the narrative. Other patrols may have only the
+counter-attacks: a depths.csv of `charges` and `bombs` rows alone, read from the whole narrative and checked against the
+report's anti-submarine section, with no dives (so no dive profile is drawn from it). The inventory's `antisub` says
+which pages were read; a patrol with `antisub` and no depths.csv logged none. Charges heard at a distance are entered with their
+`proximity` as written; bombs or charges the record says were not aimed at the boat (a friendly plane bombing another
+boat, a load jettisoned in a raid) are entered too, their quote opening "(Not at this boat: ...)".
 
 Where a dive gives no depth, none is written. The kit's dive profile fills those gaps with labelled assumptions
 (periscope depth, about 60 ft; each logged depth held until the next entry).
