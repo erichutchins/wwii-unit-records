@@ -450,6 +450,71 @@ where it was bound.
 | `note` | The words read, and anything assumed |
 | `sil`, `sil_basis` | Her silhouette (an id in `silhouettes/silhouettes.yml`, or a kind: `cargo`, `tanker`, `escort`, `gunboat`, `destroyer`), and what the plate is to her: `own`, `class` (her class's plate lists her), `class, assumed: ...` (it doesn't name her), `representative` (a type standing for her) |
 
+## The escort command's convoy tables (convoys/*.csv)
+
+Every convoy the 1st Surface Escort Division (第一海上護衛隊, its diaries opening on 10 April 1942) ran on its trunk
+routes, month by month from its war diaries (`jacar:C08030137700` to `C08030142200`, April 1942 to March 1945). Each month's diary carries a
+statistics table (船団護衛状況統計表), route charts (each convoy a line from the day it left one port to the day it
+reached the other, with its number, escort, commodore's team and ships written over its sailing day) and, in
+1942, a 戦闘詳報 whose table (護衛実施経過概要) writes each convoy's dates. Four tables hold them, every value as
+written (kanji or Arabic numerals as on the page, `?` for an illegible character, empty for a blank cell), each row
+citing its pages in `source` (`jacar:<code> pNN`, several separated by `; `). These are the convoys as their own
+command counted them; a convoy with a page of its own is in `convoys/<id>/convoy.md`.
+
+`escort-routes.csv`: one row per route and direction per month, from the statistics table.
+
+| Field | Meaning |
+|---|---|
+| `month` | `YYYY-MM` |
+| `region`, `route`, `direction` | As written: 北区域, 西区域, 東区域; the route's header (馬公六連間); 南航 or 北航. The 其他 (other) column is route `其他` |
+| `route_en` | The route in English, ports joined by an en dash (Mako–Mutsure), as the header orders them |
+| `convoys`, `ships` | 回数 and 船舶数: convoys and ships sailing that month |
+| `max_ships`, `min_ships`, `mean_ships` | 一個船団最大隻数, 最小隻数, 平均隻数 |
+| `escorted_own`, `escorted_other`, `unescorted` | Convoys escorted by the command's own ships, by another command's, and sailed without escort (護衛兵力ヲ附セザルモノ) |
+
+`escort-months.csv`: one row per month, the totals under the table: ships and convoys escorted, convoys that met a
+submarine (and the per cent written), submarines claimed sunk, ships lost (and the per cent), the same since the
+war (or the command's operations) began (`cum_`), and `notes_ja`, the 記事 cell as written.
+
+`sailings.csv`: one row per convoy.
+
+| Field | Meaning |
+|---|---|
+| `month`, `chart` | The month and the chart's or table's title as written |
+| `route_en`, `from_port`, `to_port` | The route in English; the ports as written (六連, 馬公) |
+| `convoy` | Its number or name as written (一〇一, 583, ヒ67); right-to-left writing put in reading order, and said so in `note` |
+| `escort`, `command_team`, `ships` | As written, escorts in the order written; ナシ (none) as written |
+| `sailed`, `arrived` | `YYYY-MM-DD`. `arrived` is empty when the record does not give it |
+| `arrived_basis` | `written` (the table or chart writes the date) or `line` (read from where the convoy's line meets the port on the chart, to the day) |
+
+`marks.csv`: every attack, loss or submarine sighting the charts and tables mark, and every row of a loss table:
+`month`, `convoy`, `ship`, `event` (`torpedoed`, `sank`, `attacked`, `sub_sighted`, `mined`, `air_attack`, ...),
+`date`, `time` (Tokyo time, zone I), `position_raw` (as written), `original` (the Japanese as written),
+`translation`. A mark paired with a boat's attack is entered again in the patrol's `japanese.yml` with its
+`claims.yml` pairing; this table keeps every mark, paired or not.
+
+## The Navy's daily summary of ships attacked (convoys/attacked-ships.csv)
+
+Every ship attack in the Imperial Navy General Staff's handwritten day-by-day summary, 大東亜戦争経過概要（護衛対潜関係）
+(December 1941 – December 1943, `jacar:C16120656400` to `C16120658800`; January 1944 – February 1945,
+`jacar:C16120659200` to `C16120660500`; one part a month), and the loss tables some months add. One row per ship per
+entry, every value as written (`?` for an illegible character). The summary compiles the Combined Fleet's signals,
+so it repeats a ship's own telegrams, can date a bare entry when the loss was reported, and leaves out what never
+reached it (guides/JAPANESE-RECORDS.md, "The daily summary"): its silence is not evidence.
+
+| Field | Meaning |
+|---|---|
+| `month`, `date`, `time` | The part's month (a line filed in the next month's part keeps that part's month); the day the line is under (`YYYY-MM-DD`, or the month where the day is not read); the time as written |
+| `entry` | `daily` (a line of the day-by-day narrative) or `table` (a row of a month's table of ships sunk and damaged, or of a raid's losses). A ship can be in both: the table often completes the line's name |
+| `ship_ja`, `ship` | As written; romanized as in English references |
+| `class`, `kind`, `tons` | The requisition class (A Army, B Navy, C civil), the kind (貨 cargo, 油 tanker, 貨客, or a warship's type) and tons, as written |
+| `cargo_ja`, `cargo`, `passengers` | The cargo as written and in English; passengers (便乗者) as written |
+| `place_ja`, `place`, `lat_raw`, `lon_raw` | The place as written and in English; figures only where the page writes them |
+| `attacker` | `submarine`, `aircraft`, `mine`, `surface`, `unknown`, from the page's sign or word |
+| `result_ja`, `result` | As written; `sunk`, `heavily damaged`, `damaged`, `slightly damaged`, `beached`, `no damage`, `torpedoed`, `missing`; empty where the line gives none. Groundings, collisions and storm losses the page ticks are kept, `attacker` `unknown`, the cause in `note` |
+| `convoy` | Only where written |
+| `original`, `translation` | The line as written, abridged with `…`, and in English |
+
 ## US radio intelligence (frupac.yml)
 
 The National Museum of the Pacific War's Fleet Radio Unit Pacific map
