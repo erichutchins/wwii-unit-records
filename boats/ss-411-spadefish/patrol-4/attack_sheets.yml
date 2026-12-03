@@ -6,7 +6,8 @@
 # depth_set as typed (10, 8); the sheet has no power row (Mark 18 electric torpedoes), so `power` is empty; hit and
 # erratic as typed (Hit, Miss, No). Gyro angles typed in degrees and minutes are in decimal degrees, to two places
 # (027-30 -> 027.5; 031-10 -> 031.17; 027-20 -> 027.33). `spread` is the kind the sheet types for the salvo.
-# Read on the scans: Attack 1, pp. 31-32, the only attack of the patrol entered so far.
+# Read on the scans: every torpedo attack of the patrol, pp. 31-40 (Attacks 2A-2D share one sheet, pp. 33-34, and so do
+# 4A and 4B, pp. 37-38). The gun attack sheet (p41) is a row in positions.csv.
 # target_line and own_ship are the sheet's lines as typed.
 
 - attack: Attack 1
@@ -41,3 +42,258 @@
     sheet's courses give (52.5P, tools/check_attacks.py); both are as typed. The remarks give the track as 50 port.
     The description has the convoy as four ships, two transports and two freighters; the narrative (p06) "four
     transports and four or five escort vessels" at 1530
+
+- attack: Attack 2A
+  heading: "Torpedo Attacks No. 2A,B,C,D, Patrol No. 4"
+  type_attack: >-
+    This was a daylight torpedo attack. Targets were under sail, picked up and tracked by periscope during submerged
+    patrol.
+  description: >-
+    Targets were two-masted 150 foot schooners. Seventeen were contacted during the day. Attacks 2A, and 2B were made
+    on one schooner, and 2C and 2D on another. Seas were calm and targets tracked at less than one knot by periscope
+    bearings and ranges.
+  sunk: One two-masted, 150-foot schooner (MIS).
+  determined_by: Torpedo in attack 2B was seen to hit. Target disintegrated.
+  target_line: Target Draft 8' Course 270 Speed 0.5 Range 700 (at firing)
+  own_ship: "Speed 3 Course 187 Depth 67' Angle ½°D (at firing)"
+  spread: No firing interval or spread used
+  sea: Force (1)
+  overhaul: USS PROTEUS
+  remarks: >-
+    Seas were flat calm, with targets making less than one knot. Firing range for all torpedoes was near 800 yards.
+    The first torpedo appeared to run at set depth. Torpedo did not broach, but ripples were seen to pass ahead of
+    target. Believe the gyro was too large for target length. Stern was swung for attack 2B. This torpedo broached
+    all the way to the target and hit MOT. Explosion was timed for range and torpedo speed set on TDC. Torpedo in
+    attack 2C was not seen or heard to run. Sound reported immediately after firing that this torpedo was not
+    running. ... Hydrogen burner was on until firing indicating this torpedo did not flood. There is no explanation
+    for this failure. Swung stern and fired at same target (attack 2D). Sound tracked torpedo to target, but believe
+    this torpedo ran under. Torpedoes were set at four feet to remove all tension from depth spring. Hold down nuts
+    were not installed as a speed reduction for six feet was used.
+  page: rg38-74850330/p33
+  table_page: rg38-74850330/p34
+  note: >-
+    One sheet for the four attacks, with one time, 1550(I), and one position; the narrative (p12) fires at 1550
+    for this one. The tracks are typed 90S (125S for 2D) with the target at half a knot and the boat swinging between
+    shots, so they do not follow from the gyros and courses (tools/check_attacks.py); all as typed. Actuation actual
+    Cont for 2B only.
+- attack: Attack 2B
+  heading: "Torpedo Attacks No. 2A,B,C,D, Patrol No. 4"
+  type_attack: >-
+    This was a daylight torpedo attack. Targets were under sail, picked up and tracked by periscope during submerged
+    patrol.
+  description: >-
+    Targets were two-masted 150 foot schooners. Seventeen were contacted during the day. Attacks 2A, and 2B were made
+    on one schooner, and 2C and 2D on another. Seas were calm and targets tracked at less than one knot by periscope
+    bearings and ranges.
+  sunk: One two-masted, 150-foot schooner (MIS).
+  determined_by: Torpedo in attack 2B was seen to hit. Target disintegrated.
+  target_line: Target Draft 8' Course 270 Speed 0.5 Range 700 (at firing)
+  own_ship: "Speed 4½ Course 092 Depth 67½' Angle ½°D (at firing)"
+  spread: No firing interval or spread used
+  sea: Force (1)
+  overhaul: USS PROTEUS
+  remarks: >-
+    Seas were flat calm, with targets making less than one knot. Firing range for all torpedoes was near 800 yards.
+    The first torpedo appeared to run at set depth. Torpedo did not broach, but ripples were seen to pass ahead of
+    target. Believe the gyro was too large for target length. Stern was swung for attack 2B. This torpedo broached
+    all the way to the target and hit MOT. Explosion was timed for range and torpedo speed set on TDC. Torpedo in
+    attack 2C was not seen or heard to run. Sound reported immediately after firing that this torpedo was not
+    running. ... Hydrogen burner was on until firing indicating this torpedo did not flood. There is no explanation
+    for this failure. Swung stern and fired at same target (attack 2D). Sound tracked torpedo to target, but believe
+    this torpedo ran under. Torpedoes were set at four feet to remove all tension from depth spring. Hold down nuts
+    were not installed as a speed reduction for six feet was used.
+  page: rg38-74850330/p33
+  table_page: rg38-74850330/p34
+  note: >-
+    One sheet for the four attacks, with one time, 1550(I), and one position; the narrative (p12) fires at 1559
+    for this one. The tracks are typed 90S (125S for 2D) with the target at half a knot and the boat swinging between
+    shots, so they do not follow from the gyros and courses (tools/check_attacks.py); all as typed. Actuation actual
+    Cont for 2B only.
+- attack: Attack 2C
+  heading: "Torpedo Attacks No. 2A,B,C,D, Patrol No. 4"
+  type_attack: >-
+    This was a daylight torpedo attack. Targets were under sail, picked up and tracked by periscope during submerged
+    patrol.
+  description: >-
+    Targets were two-masted 150 foot schooners. Seventeen were contacted during the day. Attacks 2A, and 2B were made
+    on one schooner, and 2C and 2D on another. Seas were calm and targets tracked at less than one knot by periscope
+    bearings and ranges.
+  sunk: One two-masted, 150-foot schooner (MIS).
+  determined_by: Torpedo in attack 2B was seen to hit. Target disintegrated.
+  target_line: Target Draft 8' Course 270 Speed 0.5 Range 700 (at firing)
+  own_ship: "Speed 4½ Course 211 Depth 68' Angle 1/4°D (at firing)"
+  spread: No firing interval or spread used
+  sea: Force (1)
+  overhaul: USS PROTEUS
+  remarks: >-
+    Seas were flat calm, with targets making less than one knot. Firing range for all torpedoes was near 800 yards.
+    The first torpedo appeared to run at set depth. Torpedo did not broach, but ripples were seen to pass ahead of
+    target. Believe the gyro was too large for target length. Stern was swung for attack 2B. This torpedo broached
+    all the way to the target and hit MOT. Explosion was timed for range and torpedo speed set on TDC. Torpedo in
+    attack 2C was not seen or heard to run. Sound reported immediately after firing that this torpedo was not
+    running. ... Hydrogen burner was on until firing indicating this torpedo did not flood. There is no explanation
+    for this failure. Swung stern and fired at same target (attack 2D). Sound tracked torpedo to target, but believe
+    this torpedo ran under. Torpedoes were set at four feet to remove all tension from depth spring. Hold down nuts
+    were not installed as a speed reduction for six feet was used.
+  page: rg38-74850330/p33
+  table_page: rg38-74850330/p34
+  note: >-
+    One sheet for the four attacks, with one time, 1550(I), and one position; the narrative (p12) fires at 1605
+    for this one. The tracks are typed 90S (125S for 2D) with the target at half a knot and the boat swinging between
+    shots, so they do not follow from the gyros and courses (tools/check_attacks.py); all as typed. Actuation actual
+    Cont for 2B only.
+- attack: Attack 2D
+  heading: "Torpedo Attacks No. 2A,B,C,D, Patrol No. 4"
+  type_attack: >-
+    This was a daylight torpedo attack. Targets were under sail, picked up and tracked by periscope during submerged
+    patrol.
+  description: >-
+    Targets were two-masted 150 foot schooners. Seventeen were contacted during the day. Attacks 2A, and 2B were made
+    on one schooner, and 2C and 2D on another. Seas were calm and targets tracked at less than one knot by periscope
+    bearings and ranges.
+  sunk: One two-masted, 150-foot schooner (MIS).
+  determined_by: Torpedo in attack 2B was seen to hit. Target disintegrated.
+  target_line: Target Draft 8' Course 270 Speed 0.5 Range 700 (at firing)
+  own_ship: "Speed 4½ Course 087 Depth 68' Angle ½°R (at firing)"
+  spread: No firing interval or spread used
+  sea: Force (1)
+  overhaul: USS PROTEUS
+  remarks: >-
+    Seas were flat calm, with targets making less than one knot. Firing range for all torpedoes was near 800 yards.
+    The first torpedo appeared to run at set depth. Torpedo did not broach, but ripples were seen to pass ahead of
+    target. Believe the gyro was too large for target length. Stern was swung for attack 2B. This torpedo broached
+    all the way to the target and hit MOT. Explosion was timed for range and torpedo speed set on TDC. Torpedo in
+    attack 2C was not seen or heard to run. Sound reported immediately after firing that this torpedo was not
+    running. ... Hydrogen burner was on until firing indicating this torpedo did not flood. There is no explanation
+    for this failure. Swung stern and fired at same target (attack 2D). Sound tracked torpedo to target, but believe
+    this torpedo ran under. Torpedoes were set at four feet to remove all tension from depth spring. Hold down nuts
+    were not installed as a speed reduction for six feet was used.
+  page: rg38-74850330/p33
+  table_page: rg38-74850330/p34
+  note: >-
+    One sheet for the four attacks, with one time, 1550(I), and one position; the narrative (p12) fires at 1610
+    for this one. The tracks are typed 90S (125S for 2D) with the target at half a knot and the boat swinging between
+    shots, so they do not follow from the gyros and courses (tools/check_attacks.py); all as typed. Actuation actual
+    Cont for 2B only.
+- attack: Attack 3
+  heading: "Torpedo Attack No. 3, Patrol No. 4"
+  type_attack: >-
+    This was a night radar attack made on the surface. Seas were calm, target visible from bridge at 6,000 yards.
+    TBT bearings were used.
+  description: >-
+    Large AK (EU), similar to AKIURA MARU class, page 170 ONI 208-J (Revised). Target was picked up on radar at
+    34,000 yards. Target was loaded and unescorted and running a straight course along the coast. Attack was made on
+    the surface, using TBT bearings and radar ranges.
+  sunk: None
+  damaged: None
+  determined_by: >-
+    One minor explosion, possibly a dud hitting the target, was heard three minutes after firing the last torpedo.
+    This timed for a torpedo speed of 21 knots. The target slowed to a stop and changed course radically. No
+    explosion was seen from the bridge.
+  target_line: Target Draft 18' Course 140 Speed 9 Range 2500 (at firing)
+  own_ship: Speed 10 Course 060 Depth Surface Angle --- (at firing)
+  spread: Divergent
+  sea: Force (1)
+  overhaul: USS PROTEUS
+  remarks: >-
+    If a dud resulted from the last torpedo fired, the torpedo speed was 21 knots. Target was loaded, estimated draft
+    18 feet, so depth setting of eight feet would not have ran under. Speed reduction for 8 foot depth setting was
+    used. All fire control gear and even input to the TDC checked perfectly. It is believed these torpedoes were
+    erratic in speed. Battery temperature, 52. Injection, 40.
+  page: rg38-74850330/p35
+  table_page: rg38-74850330/p36
+  note: >-
+    The narrative (p17) fires four bow torpedoes 2047-2049 at 2500 yards on a 90 starboard track; the sheet types
+    2050(I). Tube 4's track, typed 85S, is 17 degrees from the one its gyro (002-20) and the sheet's courses give;
+    the other three are within 6 degrees; as typed.
+
+- attack: Attack 4A
+  heading: "Torpedo Attacks No. 4A,4B, Patrol No. 4"
+  type_attack: >-
+    This was a night radar attack made on the target in attack #3. Seas were calm, target visible from bridge at
+    6,000 yards. TBT bearings were used.
+  description: Same target as attack No. 3.
+  sunk: None
+  damaged: One large AK (EU).
+  determined_by: &d4 >-
+    After attack #3, target had stopped. At this time target had gotten underway at 3 to 4 knots and resumed his
+    course along the coast. The last torpedo from attack 4B was seen to hit the target aft. Target again slowed to a
+    stop, then turned toward the beach and got underway again. Target headed for closest 5-fathom bank, and
+    apparently was trying to beach herself. Radar contact was lost on this target at 14,000 yards, whereas it had
+    been picked up originally at 34,000 yards, indicating she had settled down in the water considerably.
+  target_line: Target Draft 18' Course 140 Speed 4 Range 1600-1300 (at firing)
+  own_ship: Speed 10 Course 100 Depth Surface Angle --- (at firing)
+  spread: None
+  sea: Force (1)
+  overhaul: USS PROTEUS
+  remarks: &r4 >-
+    Two torpedoes forward were fired to hit; torpedo run 1200, track 110. Both missed. The four after tubes were then
+    fired on a 90 track, 1500 yard run with a full 200% spread. The last torpedo, spread 5¼° right hit in the stern.
+    This timed for a torpedo speed of 20 knots. All torpedoes were set at six feet, and a speed reduction for this
+    depth was used. All torpedoes are believed to have been erratic in speed. Battery temperature, 52; injection,
+    41.
+  page: rg38-74850330/p37
+  table_page: rg38-74850330/p38
+  note: >-
+    One sheet for 4A and 4B, one time, 2122(I) (the zone letter is blotted), and one own course, 100. The narrative
+    (p17) fires two bow torpedoes at 2120 and four stern at 2123. The tracks are typed without a side (108, 110); the
+    sheet's course gives 117 and 119 starboard (tools/check_attacks.py).
+
+- attack: Attack 4B
+  heading: "Torpedo Attacks No. 4A,4B, Patrol No. 4"
+  type_attack: >-
+    This was a night radar attack made on the target in attack #3. Seas were calm, target visible from bridge at
+    6,000 yards. TBT bearings were used.
+  description: Same target as attack No. 3.
+  sunk: None
+  damaged: One large AK (EU).
+  determined_by: *d4
+  target_line: Target Draft 18' Course 140 Speed 4 Range 1600-1300 (at firing)
+  own_ship: Speed 10 Course 100 Depth Surface Angle --- (at firing)
+  spread: Divergent
+  sea: Force (1)
+  overhaul: USS PROTEUS
+  remarks: *r4
+  page: rg38-74850330/p37
+  table_page: rg38-74850330/p38
+  note: >-
+    The four stern tubes (9, 10, 7, 8, in the table's order), fired three minutes after 4A (narrative p17: 2123).
+    The sheet types one own course, 100, for both salvos; with the stern gyros (173-30 to 183-30) it gives tracks
+    near 43 port, not the typed 92-95 (no side), so the boat had swung before the stern shots, as for a 90 track
+    (the remarks). Tube 10's torpedo is the hit; actuation actual Cont for it alone.
+
+- attack: Attack 5
+  heading: "Torpedo Attack No. 5, Patrol No. 4"
+  type_attack: >-
+    This was a night radar attack, using TBT bearings and radar ranges. Seas were calm.
+  description: >-
+    Two unidentified anti-submarine vessels (EU). Targets were picked up at 66,000 yards by radar, lost at 52,000
+    yards, and regained at 10,000 yards. Attack was made on the surface when targets were overlapping. All torpedoes
+    were fired to hit.
+  sunk: None
+  damaged: None
+  determined_by: >-
+    The second target may have been hit and sunk, but evidence is not conclusive. Five minutes after firing, one
+    torpedo was seen and heard to explode in the target area. One minute later a very loud explosion was heard,
+    unlike the depth charges. Shortly thereafter, the first target, which had turned toward, reversed course and
+    headed back toward the second ship, came alongside and stopped. From that time until contact was lost at 14,000
+    yards, radar had but one contact. The torpedo run was 2900 yards to second target, giving a torpedo speed of 17
+    knots for a hit. Twenty minutes after firing, this target had stopped, and the first target had came alongside.
+    Four depth charges were dropped, two after the torpedo explosion, and two about one hour after firing.
+  target_line: Target Draft 8' Course 105 Speed 5.5 Range 1500 (At firing)
+  own_ship: Speed 10 Course 010 Depth Surface Angle --- (At firing)
+  spread: None
+  sea: Force (1)
+  overhaul: USS PROTEUS
+  remarks: >-
+    All fire control instruments had been checked and found to be in good working order. The first two torpedoes
+    were fired using the targets best speed of 6.4; the third using his average speed 5.6. All were fired to hit MOT
+    closest target. The second target was overlapping ahead. One possible hit was observed giving a torpedo speed of
+    17 knots. All three torpedoes (zero depth setting) may have ran under, but it is believed they were erratic in
+    speed due to the cold water. Injection, 40; electrolyte, 52. Speed reduction for six foot depth setting was used.
+  page: rg38-74850330/p39
+  table_page: rg38-74850330/p40
+  note: >-
+    The narrative (p21) fires three torpedoes at 2319, range 1500, on a 90 starboard track with gyro 5 right, depth
+    zero. The table types tube 2's torpedo "Poss. Hit"; the sheet claims nothing sunk or damaged. The firing
+    interval's first figure is faint (read 10 seconds, as on the other sheets).

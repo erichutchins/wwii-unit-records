@@ -1,0 +1,257 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1945-04-06T11:00Z",
+    "end": "1945-04-08T11:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      130.05,
+      27.15
+     ],
+     [
+      129.4,
+      26.6833
+     ],
+     [
+      129.65,
+      26.9833
+     ],
+     [
+      130.35,
+      26.8167
+     ],
+     [
+      128.8667,
+      26.3
+     ],
+     [
+      129.1,
+      26.3333
+     ],
+     [
+      130.2167,
+      26.0333
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1945-04-05T23:00Z",
+    "lat_raw": "26-21N",
+    "lon_raw": "129-09E",
+    "local": "1945-04-06 0800(I)",
+    "page": "rg38-140007760/p04",
+    "note": "Typed \"26\u00b0 21' N\" \"129\u00b0 09' E\" in the 6 April table. Zone I (-9) assumed: the page states none",
+    "fix": "Not on the track: 35-40 miles south of the group, where her station was 12 miles 300\u00b0 from it, and she watched the 1227 shoot-down over the group (same page). Not corrected: no reading of the slip is certain"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.15,
+     26.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1945-04-06T03:00Z",
+    "lat_raw": "26-07N",
+    "lon_raw": "129-08E",
+    "local": "1945-04-06 1200(I)",
+    "page": "rg38-140007760/p04",
+    "note": "Zone as the first row (assumed)",
+    "fix": "Not on the track, as the 0800 row; not corrected"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.1333,
+     26.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-06T11:00Z",
+    "lat_raw": "27-09N",
+    "lon_raw": "130-03E",
+    "local": "1945-04-06 2000(I)",
+    "page": "rg38-140007760/p04",
+    "note": "Zone as the first row (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.05,
+     27.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-06T23:00Z",
+    "lat_raw": "26-41N",
+    "lon_raw": "129-24E",
+    "typed": "26-41E 129-24N",
+    "local": "1945-04-07 0800(I)",
+    "page": "rg38-140007760/p04",
+    "note": "Typed \"26\u00b0 41' E\" under Latitude and \"129\u00b0 24' N\" under Longitude: the letters swapped as typed. Zone as the first row (assumed)",
+    "fix": "The hemisphere letters typed swapped; read as latitude N, longitude E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4,
+     26.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-07T03:00Z",
+    "lat_raw": "26-59N",
+    "lon_raw": "129-39E",
+    "typed": "26-59E 129-39N",
+    "local": "1945-04-07 1200(I)",
+    "page": "rg38-140007760/p04",
+    "note": "As typed, letters swapped. Zone as the first row (assumed)",
+    "fix": "The hemisphere letters typed swapped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.65,
+     26.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-07T11:00Z",
+    "lat_raw": "26-49N",
+    "lon_raw": "130-21E",
+    "typed": "26-49E 130-21N",
+    "local": "1945-04-07 2000(I)",
+    "page": "rg38-140007760/p04",
+    "note": "As typed, letters swapped. Zone as the first row (assumed)",
+    "fix": "The hemisphere letters typed swapped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.35,
+     26.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-07T23:00Z",
+    "lat_raw": "26-18N",
+    "lon_raw": "128-52E",
+    "local": "1945-04-08 0800(I)",
+    "page": "rg38-140007760/p04",
+    "note": "Zone as the first row (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.8667,
+     26.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-08T03:00Z",
+    "lat_raw": "26-20N",
+    "lon_raw": "129-06E",
+    "local": "1945-04-08 1200(I)",
+    "page": "rg38-140007760/p04",
+    "note": "Zone as the first row (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.1,
+     26.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-08T11:00Z",
+    "lat_raw": "26-02N",
+    "lon_raw": "130-13E",
+    "local": "1945-04-08 2000(I)",
+    "page": "rg38-140007760/p04",
+    "note": "Zone as the first row (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.2167,
+     26.0333
+    ]
+   }
+  }
+ ]
+}

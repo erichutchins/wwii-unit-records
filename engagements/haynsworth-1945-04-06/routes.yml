@@ -1,0 +1,52 @@
+# The aircraft's paths, as far as the records give them (records/SCHEMA.md, "An engagement's routes"). Hand-edited.
+# sketched: a line on a fighter-director's plot, read off its rings; the plot's centre is taken as the formation centre.
+
+- id: raid1
+  label: Raid one, from 015° at 80 miles to its interception
+  of: jp
+  by: air
+  basis: sketched
+  points: [raid1-1145, raid1-1155]
+  time: "1145-1155"
+  source: Bunker Hill report, Part VI D, fighter direction, p. 246, and its plot, p. 257
+  ref: https://catalog.archives.gov/id/140018742?objectPage=257
+  note: >-
+    The plot draws raid one as a line of crosses from 015°, 80 miles (1145), in to the splash at 1155, about 42 miles out
+    (the text: "a single plane, at 45 miles"). Two Essex divisions under Cabot's control met it.
+
+- id: raid2
+  label: Raid two, from 355° at 80 miles to its interception
+  of: jp
+  by: air
+  basis: sketched
+  points: [raid2-1150, raid2-1200]
+  time: "1150-1200"
+  source: Bunker Hill report, Part VI D, fighter direction, p. 246, and its plot, p. 257
+  ref: https://catalog.archives.gov/id/140018742?objectPage=257
+  note: >-
+    The plot draws raid two from 355°, 80 miles (labelled 1150), on course about 190, to its interception at 350°, 45
+    miles, at 1200 by two Bunker Hill divisions, joined by the two Essex divisions after raid one.
+
+- id: cap-essex-raid1
+  label: Essex's two divisions vectored onto raid one, under Cabot's control
+  of: us
+  actor: ag-83
+  by: air
+  basis: sketched
+  points: [centre, raid1-1155]
+  time: "1145-1155"
+  source: Bunker Hill report, plot, p. 257
+  ref: https://catalog.archives.gov/id/140018742?objectPage=257
+  note: The plot's line of circles from the centre out to the 1155 splash, then across to raid two.
+
+- id: cap-bh-raid2
+  label: Bunker Hill's two divisions (VMF-221) vectored onto raid two
+  of: us
+  actor: vmf-221
+  by: air
+  basis: sketched
+  points: [centre, raid2-1200]
+  time: "1150-1200"
+  source: Bunker Hill report, plot, p. 257
+  ref: https://catalog.archives.gov/id/140018742?objectPage=257
+  note: The plot's line of circles from the centre out to the interception at 350°, 45 miles, "angels 16".

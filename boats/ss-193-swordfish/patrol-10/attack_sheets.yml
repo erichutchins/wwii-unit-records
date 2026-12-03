@@ -1,0 +1,84 @@
+# The attack data sheets' words, as typed (section (H) ATTACK DATA, pp. 26-29 of the report, scans p45-p48).
+# Hand-edited; the numbers are in attacks.csv. Each sheet runs over two scans: `page` (time, position, target and
+# own-ship data, type of attack) and `table_page` (one column per torpedo). attacks.csv cites `page`.
+# attacks.csv units, as typed: courses degrees (T), speeds kts, ranges yds, depths and drafts ft; the firing interval
+# typed "---" for the first torpedo and "8 sec." after, written 8s; a figure too faded to read is ?. Type spread is
+# typed per torpedo in degrees ((L 1 1/2), (0), (2 L)), so attacks.csv's offset holds it, ½ written .5.
+# Attacks 3 and 4 (17 and 27 January) are on p49-p52 and not yet transcribed.
+
+- attack: Attack 1
+  time: "0037 I"
+  date: January 14, 1944
+  position: "Lat. 33-16N Long. 139-30E"
+  description: >-
+    Convoy of 3 or 4 AK's, 1 DD, 1 Chidori or PC type, and 1 coal burning escort. Sighted smoke at night followed
+    by radar. At least two of these AK's were over 7,000 tons.
+  probably_sunk: >-
+    7,500 ton AK (Unidentified). Double well deck, raked bow, probably cruiser stern, composite ss, 460 ft. long by
+    measurement.
+  determined_by: >-
+    Two timed high order hits heard through hull, and continuous breaking up noises heard by sound during the period
+    from two to fifteen minutes after hitting. No more noises heard after 0054 I. Time of torp run 1' - 55".
+  target_line: "Target Draft 2?' (est). Course 1?5 Speed 0 Range 3,000"
+  own_ship: "Speed 3 Course 270 Depth 64' Angle 0"
+  type_attack: >-
+    Attack was begun on the surface with radar tracking at extreme range. Because of bright moon and because some of
+    targets were barely visible at 16000 yds we tracked at 16000 yds. Radar bearings were poor. Finally established
+    that convoy was stopped and that escorts were circling at slow speed. Headed in, dived to radar depth (40') at
+    9800 yds to avoid being sighted, used radar ranges and periscope bearings until range was 6500 yds, and
+    thereafter went to 64' and used periscope only. Fired by Mk I TDC. Attack was hurried (range was 3000 yds)
+    because escorts picked us up by echo ranging at 2000 yds and began counterattack.
+  tubes: "1, 2, 3, 4"
+  track: Mean Track Angle 90° Port
+  gyro: "2°, 5°, 7°, 7°"
+  hits: Hit, Hit, Miss, Miss
+  actuation_actual: Contact, Contact, Miss, Miss
+  spread: "Total of 5° divergent, set at TDC. (L 1 1/2) (R 1 1/2) (R 3 1/2) (R 3 1/2)"
+  sea: Nearly smooth - few whitecaps.
+  overhaul: Submarine Base, Midway.
+  remarks: >-
+    No. 4 was fired just before the spread was applied. It should be noted that the two torpedoes set to depth 5'
+    made good runs and got hits. No. 3 and No. 4 missed because spread outside of target limits.
+  page: rg38-74853187/p45
+  table_page: rg38-74853187/p46
+  note: >-
+    The target line's draft (26 or 28) and the course's middle figure are faded, and the firing intervals of tubes 2
+    and 3; the last reads 8 sec. JANAC credits SWORDFISH with Yamakuni Maru, passenger-cargo, 6,921 tons, sunk on 14
+    January at the sheet's position (janac:4/p50, janac:6/p48); no Japanese record of this attack is entered yet
+
+- attack: Attack 2
+  time: "0020 I"
+  date: January 16, 1944
+  position: "Lat. 34-04N Long. 139-56E"
+  description: One 5,901 ton AK or AP with two escorts.
+  sunk: 1 AK, 5901 tons similar Chile Maru class.
+  determined_by: >-
+    Three high order torpedo hits seen and heard. Target was obscured by smoke 200 ft. high 15 seconds after the
+    torpedoes hit. Many loud internal explosions heard through hull from 0025 - 0040. Sounded as though he carried
+    ammunition. No more sounds heard after 0040. Consider he sank about 0040.
+  target_line: "Target Draft 24' (est). Course 160 Speed 9 Range 1500"
+  own_ship: "Speed 3 Kts. Course 265 Depth 64' Angle 0°."
+  type_attack: >-
+    Night periscope. Initial contact was made by sound. Echo ranging was heard, followed almost immediately by radar
+    contact. Target was tracked by radar, and an end around run begun to gain position ahead. Then dived to radar
+    depth, and started in. When target clearly in sight in periscope, went to 64' and completed approach and attack
+    at periscope depth. Intended to turn away from track and fire stern shots, but a target zig just before we were
+    to turn presented us with a nice bow shot, 70° track, 1500 yard torpedo run. Used divergent spread set in on Mk I
+    TDC.
+  tubes: "1, 2, 3"
+  track: Mean Track Angle 70° Port.
+  gyro: "5°R, 1 1/2°R, 4°R"
+  hits: Hit, Hit, Hit
+  actuation_actual: Contact, Contact, Contact
+  spread: "Total of 4° divergent, set on Mk I TDC. (0) (2 L) (2 R)"
+  sea: Moderate
+  overhaul: Submarine Base, Midway.
+  remarks: Ship Sank about 0040.
+  page: rg38-74853187/p47
+  table_page: rg38-74853187/p48
+  note: >-
+    The third torpedo's firing interval is faded. Tube 2's gyro (1 1/2°R) computes a 73.5° port track against the
+    typed mean of 70°: the 2° left of its divergent spread. The target was the Imperial Navy's decoy ship Delhi Maru (2,182 tons
+    in JANAC, a converted gunboat), steering 172 at about 8 knots with Subchaser No. 50 on her beam (japanese.yml
+    J02); she was torpedoed once on the port bow at 0020 I and sank at 0340 I, three hours after the sheet's "about
+    0040". The internal explosions heard to 0040 are not in her report

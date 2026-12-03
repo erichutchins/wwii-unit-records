@@ -589,6 +589,18 @@ nusm-mk14:
   url: https://navalunderseamuseum.org/mk-14/
   used_for: site/torpedo.html (the 1942-43 failures, deep running, the Mark 6's prematures, the bent firing pins)
 
+cincpoa:
+  title: Commander in Chief, Pacific Ocean Areas (Admiral Nimitz), communiqués, as the Navy Department released them
+  kind: press
+  of: us
+  held: Navy Department; transcribed by the Pearl Harbor History Associates (ibiblio), one page a month, with the printed page numbers
+  url: https://www.ibiblio.org/pha/comms/
+  cite: cincpoa:<YYYY-MM>/<communiqué number>, e.g. cincpoa:1945-04/324
+  match: '^cincpoa:(\d{4}-\d{2})/(\d+)$'
+  link: https://www.ibiblio.org/pha/comms/{1}.html
+  used_for: engagements/haynsworth-1945-04-06/events.yml (what the US side announced of 6 April 1945)
+  note: What the command told the public at the time, not its own reckoning.
+
 # ── French and Italian records ─────────────────────────────────────────────────────────────────
 
 gallica:
@@ -725,6 +737,22 @@ sosho:
   cite: sosho:<volume>, with the page in the row's page column (vol. 56 is 海軍捷号作戦 2)
   match: '^sosho:(\d{3})$'
   used_for: reference/jgrid/anchors.csv
+
+nlbsg:
+  title: NewspaperSG, the National Library Board of Singapore's digitised newspapers (the Syonan Shimbun, 1942–45)
+  kind: press
+  of: jp
+  held: National Library Board, Singapore
+  url: https://eresources.nlb.gov.sg/newspapers/
+  rights: Free to view
+  cite: nlbsg:<issue id>/p<page>, e.g. nlbsg:syonantimes19450407-1/p1 (Syonan Shimbun, 7 April 1945)
+  match: '^nlbsg:([a-z]+\d{8}-\d)(?:/p(\d+))?$'
+  link: https://eresources.nlb.gov.sg/newspapers/digitised/issue/{1}
+  used_for: engagements/haynsworth-1945-04-06/events.yml (Imperial General Headquarters' and Dōmei's claims for 6-7 April 1945)
+  note: >-
+    The Syonan Shimbun (Shonan Times) was published in English under the Japanese occupation and printed Imperial
+    General Headquarters' communiqués and Dōmei's dispatches: the Japanese side's claims, not facts. The archive's
+    article titles and text are machine-read: a quotation is from the page image, or says it isn't.
 
 industrialhistoryhk:
   title: Industrial History of Hong Kong Group, posts on the British Army Aid Group (BAAG) records of shipping in Hong Kong, 1944-45
@@ -963,6 +991,41 @@ usshaynsworth-org:
     photos, mostly postwar (the ship served until 1970); dates and places in captions are checked
     against the ship's own records before they are used.
 
+cominch-p009:
+  title: "Antiaircraft Action Summary: Suicide Attacks, April 1945 (COMINCH P-009)"
+  by: Commander in Chief, United States Fleet (Readiness Division), 30 April 1945
+  kind: assessment
+  of: us
+  held: Naval History and Heritage Command, online reading room (transcribed in full)
+  url: https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/a/suicide-attacks-apr-1945.html
+  rights: Public domain (U.S. government publication)
+  cite: cominch-p009:<the bulletin's page, chapter-page>      # e.g. cominch-p009:3-5
+  match: '^cominch-p009:(\d+-\d+)$'
+  link: https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/a/suicide-attacks-apr-1945.html
+  short: COMINCH P-009
+  used_for: engagements/*/decisions.yml (what the fleet had learned of suicide attacks before Okinawa)
+  note: >-
+    The fleet's own reckoning of the suicide attacks from October 1944 to January 1945, issued while the Okinawa
+    attacks were going on: tactics seen, the ships' reports quoted, and the lessons drawn. The online page is one
+    transcription; its page numbers (3-1 to 7-7) are the printed bulletin's, kept as footers in the text.
+
+cominch-p0011:
+  title: "Anti-Suicide Action Summary (COMINCH P-0011)"
+  by: Commander in Chief, United States Fleet, 31 August 1945
+  kind: assessment
+  of: us
+  held: Naval History and Heritage Command, online reading room (transcribed in full)
+  url: https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/a/anti-suicide-action-summary.html
+  rights: Public domain (U.S. government publication)
+  cite: cominch-p0011:<the summary's page>      # e.g. cominch-p0011:21
+  match: '^cominch-p0011:(\d+)$'
+  link: https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/a/anti-suicide-action-summary.html
+  short: COMINCH P-0011
+  used_for: engagements/*/decisions.yml (the fleet's reckoning of the whole kamikaze campaign, with hindsight)
+  note: >-
+    Written after the war's end from the whole campaign, Okinawa included: fighter direction, picket stations, ship
+    handling and gunnery against suicide planes. Its page numbers are the printed summary's, kept in the online text.
+
 # ── Recognition plates (silhouettes/silhouettes.yml) ───────────────────────────────────────────
 
 cincpac-105-45:
@@ -983,7 +1046,10 @@ taic-1:
   held: Internet Archive
   url: https://archive.org/details/japanese-aircraft-performance-characteristics-taic-manual
   rights: Public domain (U.S. government publication)
-  used_for: silhouettes/silhouettes.yml (TONY; the level-6 drawings' propeller diameters and blade counts for the Japanese types)
+  cite: taic-1/n<leaf>      # the Internet Archive's leaf, e.g. taic-1/n114 (JUDY 33, sheet 206C-2)
+  match: '^taic-1/n(\d+)$'
+  link: https://archive.org/details/japanese-aircraft-performance-characteristics-taic-manual/page/n{1}/mode/1up
+  used_for: silhouettes/silhouettes.yml (TONY; the level-6 drawings' propeller diameters and blade counts for the Japanese types); air/aircraft.yml (JUDY 33)
 
 pby-5a-erection:
   title: Erection and Maintenance Instructions for Model PBY-5A Airplane (June 1942)
@@ -1086,6 +1152,24 @@ galland-1953:
   match: '^galland-1953/n(\d+)$'
   link: https://archive.org/details/die-ersten-und-die-letzten/page/n{1}/mode/1up
   used_for: engagements/neuburg-1945-04-26 (his last mission, 26 April 1945, leaves n385-n388)
+
+ia-dd692bogp1968:
+  title: "Booklet of General Plans, U.S.S. Sumner (DD-692) (Federal Shipbuilding & Dry Dock Co., Kearny; Gibbs & Cox, design agents)"
+  by: Bureau of Ships; Federal Shipbuilding & Dry Dock Co.
+  kind: reference
+  of: us
+  held: Internet Archive, item dd692bogp1968 ("USA - DD-692 USS Allen M Sumner Booklet of General Plans (1968)")
+  url: https://archive.org/details/dd692bogp1968
+  rights: Public domain (U.S. government work)
+  short: Sumner class Booklet of General Plans
+  cite: ia-dd692bogp1968/sheet<sheet>      # the item's sheet, e.g. ia-dd692bogp1968/sheet04 (superstructure deck, main deck, first platform)
+  match: '^ia-dd692bogp1968/sheet(\d+)$'
+  link: https://archive.org/details/dd692bogp1968
+  used_for: silhouettes/silhouettes.yml (the SUMNER class's plan view, the main deck's edge on sheet 4, plate 7)
+  note: >-
+    Drawing DD 692-01030-1, sheet 4 (C&R No. 565902), approved 1943 and kept up to date to 1968: the hull and its main
+    deck are the 1943 design, the superstructure aft carries the FRAM II changes (a helicopter hangar, Mk 32 torpedo
+    tubes). Only the deck edge, unchanged by the conversion, is traced from it.
 
 fm-30-30:
   title: FM 30-30 / BuAer 3, Recognition Pictorial Manual (April 1943)

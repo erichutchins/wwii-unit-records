@@ -39,13 +39,21 @@
     attack
   janac: [*kotoku, *yunagi]
 - attack: Attack 3
-  record: J02
-  relation: no_loss
+  record: J05
+  relation: hit
   note: >-
-    PICUDA claimed three medium AKs sunk at 1232 H (1332 I) at 21-15.5N 121-29E. The summary's only loss that day,
-    J02 (a tanker sunk and a cargo ship heavily damaged), is 2 hours 43 minutes later and about 49 nm north-west of
-    her (20 nm ENE of Garanbi). It is an hour after REDFISH's attack (1415 H, 1515 I, a tanker damaged), which fits it
-    better. No entry for three ships sunk
+    PICUDA claimed three medium AKs sunk at 1232 H (1332 I) at 21-15.5N 121-29E. The escort division's chart has
+    Tokushima Maru sunk at 1335 I at 21-27N 121-35E (J05): three minutes after, about 13 nm north-north-east. The one
+    loss the chart puts at her time
+- attack: Attack 3
+  record: J02
+  relation: possible
+  note: >-
+    The Navy's summary gives the day one entry at 1615, No. 2 Ogura Maru sunk and Tokushima Maru heavily damaged,
+    20 nm ENE of Garanbi. The escort division's chart separates them: Tokushima Maru sunk at 1335 (J05, PICUDA's
+    minute) and No. 2 Ogura Maru at 1516 (J06), a minute after REDFISH's attack (1415 H, 1515 I, a tanker
+    damaged). So the summary's entry is two attacks, PICUDA's and REDFISH's, under one time; no record has three
+    ships sunk
 - attack: Attack 4
   record: J03
   relation: hit
@@ -63,3 +71,17 @@
        agent: PICUDA, probable: false, ref: janac:4/p68, appendix: janac:6/p29}
     - {ship: Mizuho Maru, date: 1944-09-21, type: Transport, tons: "8,506", lat_raw: 18-35N, lon_raw: 120-39E,
        agent: REDFISH, probable: false, ref: janac:4/p68, appendix: janac:6/p34}
+- attack: Attack 4
+  record: J07
+  relation: hit
+  note: >-
+    PICUDA fired at 0559 H (0659 I) at 18-43N 120-52E, claiming a medium freighter sunk. The chart has Awaji sunk at
+    0705 I at 18-4?N 120-50E (J07): six minutes after, within a few miles (the latitude's last figure is not read).
+    JANAC credits Awaji Maru to PICUDA (above)
+- attack: Attack 4
+  record: J08
+  relation: probable
+  note: >-
+    Mizuho Maru sank at 0835 I (J08), an hour and a half after PICUDA's attack, at 18-37N (the longitude not read),
+    about 6 nm south of PICUDA's position. PICUDA claimed a large transport damaged; REDFISH attacked after her, and
+    JANAC credits Mizuho Maru to REDFISH (above). PICUDA's hit may have contributed; the chart doesn't say whose
