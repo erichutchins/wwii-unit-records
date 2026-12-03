@@ -14,7 +14,7 @@ sources:
   - jacar:C08030141700 p51   # November chart 船団護衛状況 臺灣航路: モマ07 leaves 門司 on the 10th, 12 ships, team 〈五〉, escorts; held at 泗礁山?; the 11th and 12th attacks; reaches 高雄 on the 19th
   - jacar:C08030141700 p48   # November loss table: 鳴尾丸, 辰羽丸, 玉洋丸 sunk, with times and positions
   - jacar:C08030141700 p49   # November damage table: 美保丸 slightly damaged on the 11th
-route: []   # the chart holds the convoy at 泗礁山 on the China coast, which reference/lanes/lanes.yml has no node for; the losses (31-30N 125-57E) lie on that crossing, not on the lanes' straight run past Formosa
+route: [moji, w-genkai, w-goto, w-ecs-n, sishan, w-zhoushan, w-chekiang, w-strait-n, w-strait, takao]   # through reference/lanes/lanes.yml; assumed waypoints are drawn dotted. The chart holds the convoy at 泗礁山 and ends at 高雄 (Takao); the leg on to Manila is not drawn
 voyage:                     # stops and known points, Tokyo time (I), each cited
   - {at: 1944-11-10, place: moji, event: sailed, words: "モマ07 written over the 10th, leaving 門司 with 12 ships", source: jacar:C08030141700 p51, basis: reported}
   - {at: 1944-11-13, event: passed, words: "the line is held at a stop written 泗礁山? (Sishan anchorage) about the 13th to 15th", source: jacar:C08030141700 p51, basis: reported, approx: true}
