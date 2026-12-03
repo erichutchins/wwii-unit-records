@@ -2465,7 +2465,12 @@ ships:
       - ["box", 60.3, 72.0, 20.5, 17.5]   # bridge rails
       - ["box", 77.6, 83.3, 10.4, 6.0]   # winch
       - ["mast", 84.6, 11.9, 7.0, 0.6]   # ventilator
-      - ["poly", [[88.4, 8.2], [90.7, 38.7], [91.7, 38.7], [95.3, 8.2]]]   # foremast, lattice
+      - ["poly", [[88.3, 8.2], [90.6, 38.7], [91.2, 38.7], [88.9, 8.2]]]   # foremast, lattice: after leg
+      - ["poly", [[94.8, 8.2], [91.2, 38.7], [91.8, 38.7], [95.4, 8.2]]]   # foremast, lattice: fore leg
+      - ["box", 89.1, 94.3, 15.3, 14.7]   # lattice rung
+      - ["box", 89.6, 93.5, 22.4, 21.6]   # lattice rung
+      - ["box", 90.2, 92.6, 29.4, 28.6]   # lattice rung
+      - ["box", 90.6, 91.9, 35.4, 34.6]   # lattice rung
       - ["mast", 91.2, 59.6, 38.0, 0.8]   # topmast
       - ["box", 91.2, 94.0, 46.6, 42.2]   # radar
       - ["mast", 96.9, 13.2, 8.5, 0.6]   # ventilator
