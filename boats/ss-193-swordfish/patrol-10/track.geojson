@@ -7,7 +7,7 @@
     "kind": "track",
     "patrol": 10,
     "start": "1943-12-30T04:03Z",
-    "end": "1944-01-17T02:45Z"
+    "end": "1944-01-26T01:55Z"
    },
    "geometry": {
     "type": "LineString",
@@ -39,6 +39,26 @@
      [
       139.0,
       33.2167
+     ],
+     [
+      139.8667,
+      33.5
+     ],
+     [
+      139.8667,
+      33.5
+     ],
+     [
+      138.3167,
+      34.5833
+     ],
+     [
+      138.6167,
+      34.5833
+     ],
+     [
+      138.5333,
+      34.55
      ]
     ]
    }
@@ -123,7 +143,7 @@
     "lat_raw": "33-28N",
     "lon_raw": "139-17E",
     "local": "1944-01-13 0718(I)",
-    "page": "rg38-74853187/p43",
+    "page": "rg38-74853187/p44",
     "note": "Aircraft contact 1: Probably Susie, 4 miles, periscope; patrolling area. Narrative (p24): reconnaissance of Inamba Shima, 'Closed to 3 miles when 0718 I - sighted plane (probably Susie)'. The table's minute is faint, read 0718 as the narrative types it",
     "fix": ""
    },
@@ -146,7 +166,7 @@
     "lat_raw": "33-40N",
     "lon_raw": "139-18E",
     "local": "1944-01-13 0945(I)",
-    "page": "rg38-74853187/p43",
+    "page": "rg38-74853187/p44",
     "note": "Aircraft contact 2: Twin Eng. Bomber, 2 miles, periscope; patrolling area. Narrative (p24): 'A twin engine medium bomber appeared in view just over the island, headed at us'",
     "fix": ""
    },
@@ -169,7 +189,7 @@
     "lat_raw": "33-34N",
     "lon_raw": "139-20E",
     "local": "1944-01-13 1035(I)",
-    "page": "rg38-74853187/p43",
+    "page": "rg38-74853187/p44",
     "note": "Aircraft contact 3: Twin Eng. Bomber, 1 mile, periscope; probably same plane as No. 2. Narrative (p24): 'Bomber's setting sun insignia was only a mile away'; the negative tank would not flood and was out of commission for the patrol",
     "fix": ""
    },
@@ -515,7 +535,7 @@
     "lat_raw": "33-13N",
     "lon_raw": "139-00E",
     "local": "1944-01-17 1145(I)",
-    "page": "rg38-74853187/p43",
+    "page": "rg38-74853187/p44",
     "note": "Aircraft contact 4: Land type, 4 miles, periscope; patrolling area. Narrative (p29): 17 Jan 'Patrolling west of Hachijo Shima, having shifted position 160 miles during the night'; 1145 sighted land type plane distant 4 miles",
     "fix": ""
    },
@@ -524,6 +544,121 @@
     "coordinates": [
      139.0,
      33.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-18T20:31Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "139-52E",
+    "local": "1944-01-19 0531(I)",
+    "page": "rg38-74853187/p44",
+    "note": "Aircraft contact 5: Plane Flare, 1/2 mile, SN; 'Plane itself was never sighted and only one lookout saw the flare and lights, so there may be some question as to the existence of this plane. Probably radar-equipped.' Narrative (p32): 0531 I lookout saw flare nearly overhead, 'Perhaps a dud flare and perhaps imagination'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8667,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-18T20:32Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "139-52E",
+    "local": "1944-01-19 0532(I)",
+    "page": "rg38-74853187/p44",
+    "note": "Aircraft contact 6: Wing Lights of Plane, 1/2 mile, SN; remarks as No. 5. Narrative (p32): 0532 I 'he plainly sighted green and blue wing lights of a plane, near location of flare'; dived 13 miles southeast of Mikura Shima",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8667,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-25T22:21Z",
+    "lat_raw": "34-35N",
+    "lon_raw": "138-19E",
+    "local": "1944-01-26 0721(I)",
+    "page": "rg38-74853187/p44",
+    "note": "Aircraft contact 7: Unidentified, 8 miles (the figure's left side is faded: 8, possibly 6), periscope; patrolling. Narrative (p35): 0721 I 'Sighted plane over Omai Saki'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.3167,
+     34.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-26T01:23Z",
+    "lat_raw": "34-35N",
+    "lon_raw": "138-37E",
+    "local": "1944-01-26 1023(I)",
+    "page": "rg38-74853187/p44",
+    "note": "Aircraft contact 8: Land plane, 3 miles, periscope; patrolling, obsolete type. Narrative (p35): 1023 I 'Sighted land plane, (fixed wheels) 3 miles away'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.6167,
+     34.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-26T01:55Z",
+    "lat_raw": "34-33N",
+    "lon_raw": "138-32E",
+    "local": "1944-01-26 1055(I)",
+    "page": "rg38-74853187/p44",
+    "note": "Aircraft contact 9: Seaplane - probably 2 Engs., 1 1/2 mile, periscope; patrolling. Narrative (p35): 1055 I 'Sighted large seaplane, probably twin-engined, 1 1/2 miles away'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.5333,
+     34.55
     ]
    }
   }

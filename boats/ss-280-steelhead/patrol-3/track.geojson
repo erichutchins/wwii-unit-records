@@ -7,7 +7,7 @@
     "kind": "track",
     "patrol": 3,
     "start": "1943-10-05T16:36Z",
-    "end": "1943-10-06T22:05Z"
+    "end": "1943-11-23T20:05Z"
    },
    "geometry": {
     "type": "LineString",
@@ -19,6 +19,54 @@
      [
       148.0,
       10.2667
+     ],
+     [
+      148.8833,
+      7.0833
+     ],
+     [
+      134.6333,
+      7.1333
+     ],
+     [
+      148.4417,
+      0.15
+     ],
+     [
+      148.6,
+      0.0833
+     ],
+     [
+      148.8167,
+      -0.1167
+     ],
+     [
+      154.0667,
+      2.8917
+     ],
+     [
+      154.1917,
+      2.88
+     ],
+     [
+      157.5833,
+      2.7333
+     ],
+     [
+      160.7333,
+      2.55
+     ],
+     [
+      -169.5833,
+      16.6333
+     ],
+     [
+      -169.7167,
+      16.6833
+     ],
+     [
+      -166.4167,
+      18.25
      ]
     ]
    }
@@ -113,6 +161,282 @@
     "coordinates": [
      148.0,
      10.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2A",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-10-12T00:11Z",
+    "lat_raw": "7-05N",
+    "lon_raw": "148-53E",
+    "local": "1943-10-12 1011(K)",
+    "page": "rg38-74851315/p20",
+    "note": "Aircraft contact 2A: not identified, 10 mi., 180, periscope; two eng. bombers, 8 or 9 in formation. Narrative (p06): 1011(K) 'Sighted twin engine bombers at great distance flying south'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.8833,
+     7.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3A",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-01T05:45Z",
+    "lat_raw": "7-08N",
+    "lon_raw": "134-38E",
+    "local": "1943-11-01 1445(I)",
+    "page": "rg38-74851315/p20",
+    "note": "Aircraft contact 3A: not identified, 14 mi., circling, periscope; circling over Palau Island. Narrative (p10): 1445(I) 'Sighted plane flying over Islands, distance 10 miles' (the table says 14)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6333,
+     7.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4A",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-08T00:47Z",
+    "lat_raw": "0-09N",
+    "lon_raw": "148-26.5E",
+    "local": "1943-11-08 1047(K)",
+    "page": "rg38-74851315/p20",
+    "note": "Aircraft contact 4A: Zero Float, 7 mi., radar; circling over convoy. Narrative (p15): 1047(K) 'Sighted plane about 9 miles ahead and to left of convoy headed for us. Made quick dive'; 1101(K) 'Two bombs, not close'. The longitude's third figure is faint, read 148",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.4417,
+     0.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5A",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-08T03:58Z",
+    "lat_raw": "0-05N",
+    "lon_raw": "148-36E",
+    "local": "1943-11-08 1358(K)",
+    "page": "rg38-74851315/p20",
+    "note": "Aircraft contact 5A: Zero Float, 14 mi., SD (surface, day); circling over convoy. Narrative (p15): 1358(K) 'Sighted two planes over convoy, made quick dive'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.6,
+     0.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6A",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-08T07:20Z",
+    "lat_raw": "0-07S",
+    "lon_raw": "148-49E",
+    "local": "1943-11-08 1720(K)",
+    "page": "rg38-74851315/p20",
+    "note": "Aircraft contact 6A: Zero Float, 9 mi., 000 T., SD; circling behind convoy. Narrative (p15): 1720(K) 'Sighted plane about nine miles away on port bow. Made quick dive'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.8167,
+     -0.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7A",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-09T20:11Z",
+    "lat_raw": "2-53.5N",
+    "lon_raw": "154-04E",
+    "local": "1943-11-10 0611(K)",
+    "page": "rg38-74851315/p20",
+    "note": "Aircraft contact 7A: not identified, 10 mi., 000 T., SD; appeared to be 2 motor bombers. The table types no zone; K from the narrative (p16): 0611(K) 'Made quick dive, two planes sighted'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.0667,
+     2.8917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8A",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-09T22:00Z",
+    "lat_raw": "2-52.8N",
+    "lon_raw": "154-11.5E",
+    "local": "1943-11-10 0800(K)",
+    "page": "rg38-74851315/p21",
+    "note": "Aircraft contact 8A: not identified, 14 mi., 000 T., SD; appeared to be bombers. The table types no zone; K from the narrative (p16): 08?0(K) 'Sighted one plane over horizon astern, did not dive'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.1917,
+     2.88
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9A",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-11T00:03Z",
+    "lat_raw": "2-44N",
+    "lon_raw": "157-35E",
+    "local": "1943-11-11 1003(K)",
+    "page": "rg38-74851315/p21",
+    "note": "Aircraft contact 9A: not identified, 14 mi., 090 T., R & SD; coming toward sub. The table types no zone; K from the narrative (p16-p17): 1003(K) 'Made quick dive on SD and visual contact of plane coming in fast, four engine bomber'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     157.5833,
+     2.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10A",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-12T01:10Z",
+    "lat_raw": "2-33N",
+    "lon_raw": "160-44E",
+    "local": "1943-11-12 1210(L)",
+    "page": "rg38-74851315/p21",
+    "note": "Aircraft contact 10A: not identified, 7 mi., radar; not sighted. The table types no zone; L from the narrative (p17): 1210(L) 'Made quick dive on SD contact'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     160.7333,
+     2.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11A",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-23T04:30Z",
+    "lat_raw": "16-38N",
+    "lon_raw": "169-35W",
+    "local": "1943-11-22 1730(X)",
+    "page": "rg38-74851315/p21",
+    "note": "Aircraft contact 11A: two SBD, 6 mi., 260 T., SD; did not close sub (friendly). The table's date is faint, read Nov. 22 from the narrative (p17): 22 Nov., after leaving Johnston Island, 1730(X) 'Plane contact #11A'; zone X from the narrative",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5833,
+     16.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12A",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-23T04:48Z",
+    "lat_raw": "16-41N",
+    "lon_raw": "169-43W",
+    "local": "1943-11-22 1748(X)",
+    "page": "rg38-74851315/p21",
+    "note": "Aircraft contact 12A: Med. Bomber, 8 mi., 050 T., R & SD; 2 motor bomber, did not close sub (friendly waters). Zone X from the narrative (p17): 1748(X) 'Plane contact #12A'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.7167,
+     16.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13A",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-23T20:05Z",
+    "lat_raw": "18-15N",
+    "lon_raw": "166-25W",
+    "local": "1943-11-23 0905(X)",
+    "page": "rg38-74851315/p21",
+    "note": "Aircraft contact 13A: Liberator bomber, 8 mi., 060 T., SD; did not close sub (friendly). Zone X from the narrative (p17): 23 Nov. 0905(X) 'Plane contact #13A'. The longitude's third figure is faint, read 166",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -166.4167,
+     18.25
     ]
    }
   }
