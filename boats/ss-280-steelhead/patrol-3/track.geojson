@@ -6,12 +6,24 @@
    "properties": {
     "kind": "track",
     "patrol": 3,
-    "start": "1943-10-05T16:36Z",
-    "end": "1943-11-23T20:05Z"
+    "start": "1943-09-12T22:30Z",
+    "end": "1943-11-25T19:30Z"
    },
    "geometry": {
     "type": "LineString",
     "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -169.5167,
+      16.7333
+     ],
+     [
+      -169.5167,
+      16.7333
+     ],
      [
       146.4917,
       10.4333
@@ -25,8 +37,60 @@
       7.0833
      ],
      [
+      138.2,
+      4.85
+     ],
+     [
+      141.8333,
+      8.4333
+     ],
+     [
+      141.8,
+      8.3417
+     ],
+     [
+      134.6917,
+      7.0833
+     ],
+     [
       134.6333,
       7.1333
+     ],
+     [
+      134.5333,
+      6.9167
+     ],
+     [
+      134.55,
+      7.2167
+     ],
+     [
+      134.8167,
+      5.8833
+     ],
+     [
+      135.05,
+      6.0333
+     ],
+     [
+      136.5333,
+      4.95
+     ],
+     [
+      137.1667,
+      5.0
+     ],
+     [
+      139.9667,
+      5.0167
+     ],
+     [
+      141.05,
+      5.4167
+     ],
+     [
+      144.3667,
+      4.2
      ],
      [
       148.4417,
@@ -39,6 +103,14 @@
      [
       148.8167,
       -0.1167
+     ],
+     [
+      148.9,
+      -0.2167
+     ],
+     [
+      149.1083,
+      -0.0917
      ],
      [
       154.0667,
@@ -57,6 +129,14 @@
       2.55
      ],
      [
+      -169.5167,
+      16.7333
+     ],
+     [
+      -169.5167,
+      16.7333
+     ],
+     [
       -169.5833,
       16.6333
      ],
@@ -67,7 +147,103 @@
      [
       -166.4167,
       18.25
+     ],
+     [
+      -157.9667,
+      21.35
      ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-09-12T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-09-12 1300(VW)",
+    "page": "rg38-74851315/p03",
+    "note": "Departed Pearl in accordance with ComSubsPac operation order 197-43 as modified by ComSubsPac \"Special Mission Orders\" ... Escorted by PC 586 (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-09-14T18:18Z",
+    "lat_raw": "14-07N",
+    "lon_raw": "168-44W",
+    "local": "1943-09-14 0718(X)",
+    "page": "rg38-74851315/p19",
+    "note": "Ship contact 1 (on special mission): SS, SD 20000, C-055 S-12 knots; exchanged identification signals with GREENLING. Narrative (p03): contacted U.S.S. GREENLING at 0718(X) on September 14th",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -168.7333,
+     14.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Johnston",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-09-24T23:00Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "local": "1943-09-24 1300(W)",
+    "page": "rg38-74851315/p03",
+    "note": "Arrived Johnston Island. Took on 57,900 gallons of fuel oil and a small amount of provisions (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Johnston",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-09-25T17:00Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "local": "1943-09-25 0700(W)",
+    "page": "rg38-74851315/p04",
+    "note": "Underway from Johnston Island enroute assigned patrol area following prescribed route. Dropped one day on September 27th on crossing 180th meridian (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
     ]
    }
   },
@@ -176,13 +352,220 @@
     "lon_raw": "148-53E",
     "local": "1943-10-12 1011(K)",
     "page": "rg38-74851315/p20",
-    "note": "Aircraft contact 2A: not identified, 10 mi., 180, periscope; two eng. bombers, 8 or 9 in formation. Narrative (p06): 1011(K) 'Sighted twin engine bombers at great distance flying south'",
+    "note": "Aircraft contact 2A: not identified, 10 mi., 180, P; two eng. bombers, 8 or 9 in formation. The table gives own position",
     "fix": ""
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      148.8833,
+     7.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "smoke",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-10-16T23:37Z",
+    "lat_raw": "4-51N",
+    "lon_raw": "138-12E",
+    "local": "1943-10-17 0937(K)",
+    "page": "rg38-74851315/p06",
+    "note": "Oct. 17 Lat. 4-51 N., Long. 138-12 E. Sighted smoke bearing 247 T. Commenced tracking on the surface ahead of target. 1430 identified target as hospital ship, medium size (Contact #4); 1445 took pictures at range 1500 yards to 2000 yards. No zone letter typed on the day's times; K, as the entries before",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.2,
+     4.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-10-16T23:37Z",
+    "lat_raw": "4-51N",
+    "lon_raw": "138-12E",
+    "local": "1943-10-17 0937(K)",
+    "page": "rg38-74851315/p19",
+    "note": "Ship contact 4: Hospital, SD 20,000, C-110 T. S-14 knots; hospital ship of about 6000 tons. The table types the time 0937(J), a letter the zone system doesn't use; the narrative (p06) types no letter that day; zone K here, as the narrative's entries before. The table repeats the narrative's day position",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.2,
+     4.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-10-20T13:18Z",
+    "lat_raw": "8-10.5N",
+    "lon_raw": "142-41E",
+    "local": "1943-10-20 2218(I)",
+    "page": "rg38-74851315/p19",
+    "note": "Ship contact 5: 2 AK 1 DD, R (SJ) 15,000, C-290 T. S-15 knots; Attack #2. One medium and one large AK. Two torpedo hits in smaller AK. The table repeats the narrative's day position (p07)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.6833,
+     8.175
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-10-20T16:54Z",
+    "lat_raw": "8-26N",
+    "lon_raw": "141-50E",
+    "local": "1943-10-21 0154(I)",
+    "page": "rg38-74851315/p23",
+    "note": "Torpedo attack No. 2, TIME 01-54-00(I): three stern torpedoes at the smaller of two freighters (Goyo Maru class, 8500 tons), one escort, range 1150 yards; two hits, one miss; claims one damaged. Narrative (p07): 0154 Lat. 8-25 N., Long. 141-50 E., fired 3 torpedoes from stern tubes at left hand target, immediately went deep to avoid collision with right hand target; 0154-45 heard 2 torpedo explosions about 9 seconds apart, then seven depth charges; 0234 last depth charge (total dropped 22)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8333,
+     8.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "daybreak",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-10-20T19:50Z",
+    "lat_raw": "8-20.5N",
+    "lon_raw": "141-48E",
+    "local": "1943-10-21 0450(I)",
+    "page": "rg38-74851315/p08",
+    "note": "Daybreak. Sighted ship dead ahead (Contact #6) silhouetted on horizon. 0452 made out escort circling ship. Ship appeared stopped",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8,
+     8.3417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-10-20T19:50Z",
+    "lat_raw": "8-20.5N",
+    "lon_raw": "141-48E",
+    "local": "1943-10-21 0450(I)",
+    "page": "rg38-74851315/p19",
+    "note": "Ship contact 6: 1 AK 1 Escort, SD 14,000, 275 a.m. 300 p.m. 8-9 knots; possibly an escort. AK identified as GOYO MARU, 8,500 tons, believed to be AK damaged in night attack. The first of three times and positions typed in the cell (0450, 0759, 1536); 0450 repeats the narrative's own position (p08)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8,
+     8.3417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-10-20T22:59Z",
+    "lat_raw": "8-38N",
+    "lon_raw": "141-28E",
+    "local": "1943-10-21 0759(I)",
+    "page": "rg38-74851315/p19",
+    "note": "Ship contact 6, second time and position in the cell (narrative p08: 0759 made out smoke, stack and masts of freighter; commenced end around)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.4667,
+     8.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-10-21T06:36Z",
+    "lat_raw": "8-53N",
+    "lon_raw": "140-24.5E",
+    "local": "1943-10-21 1536(I)",
+    "page": "rg38-74851315/p19",
+    "note": "Ship contact 6, third time and position in the cell (narrative p08: 1536 regained periscope contact, target bearing 039 T.; base course changed from 275 to 300, speed about 9 knots)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4083,
+     8.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Palau",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-01T04:34Z",
+    "lat_raw": "7-05N",
+    "lon_raw": "134-41.5E",
+    "local": "1943-11-01 1334(I)",
+    "page": "rg38-74851315/p10",
+    "note": "Sighted smoke and heard pinging of patrol vessel off southeast entrance. 1143 made land fall on Palau Island",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6917,
      7.0833
     ]
    }
@@ -199,7 +582,7 @@
     "lon_raw": "134-38E",
     "local": "1943-11-01 1445(I)",
     "page": "rg38-74851315/p20",
-    "note": "Aircraft contact 3A: not identified, 14 mi., circling, periscope; circling over Palau Island. Narrative (p10): 1445(I) 'Sighted plane flying over Islands, distance 10 miles' (the table says 14)",
+    "note": "Aircraft contact 3A: not identified, 14 mi., circling, P; circling over Palau Island. Narrative (p10): distance 10 miles",
     "fix": ""
    },
    "geometry": {
@@ -207,6 +590,282 @@
     "coordinates": [
      134.6333,
      7.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-11-01T19:45Z",
+    "lat_raw": "6-51N",
+    "lon_raw": "134-32E",
+    "local": "1943-11-02 0445(I)",
+    "page": "rg38-74851315/p19",
+    "note": "Ship contact 7: Patrol, Sound 20,000, 135 T.; not sighted, heard pinging",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5333,
+     6.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-11-01T22:14Z",
+    "lat_raw": "6-55N",
+    "lon_raw": "134-33E",
+    "local": "1943-11-02 0714(I)",
+    "page": "rg38-74851315/p19",
+    "note": "Ship contact 8: 4 AKs 1 PC, Sound 20,000, 000 T. 11 knots; ships stood on to the north and then in S.E. entrance Palau. No zone letter on the time; I, as the table's others that day",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.55,
+     6.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "convoy",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-01T22:42Z",
+    "lat_raw": "6-55N",
+    "lon_raw": "134-32E",
+    "local": "1943-11-02 0742(I)",
+    "page": "rg38-74851315/p10",
+    "note": "Pinging bearing 097.5 ... sighted masts of three small ships in periscope, angle on bow about 90 port, course 000 T., range about 18,000 yards. Started approach ... Convoy consisted of four",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5333,
+     6.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-11-02T07:11Z",
+    "lat_raw": "7-13N",
+    "lon_raw": "134-33E",
+    "local": "1943-11-02 1611(I)",
+    "page": "rg38-74851315/p20",
+    "note": "Ship contact 9: 2 AP 1 AK 1 AO 3 escorts, Sound, Radar & Sight; this convoy tracked until evening of 11-8-43. Three attacks were made. No zone letter on the time. The narrative (p11) types 7-13N 134-33E at 1637",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.55,
+     7.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "convoy leaves",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-02T07:37Z",
+    "lat_raw": "7-13N",
+    "lon_raw": "134-33E",
+    "local": "1943-11-02 1637(I)",
+    "page": "rg38-74851315/p11",
+    "note": "Observed smoke from a convoy standing out of harbor entrance. Convoy turned due south as it came out. Started approach (Contact #9). 1827 obtained position 6,500-7,000 yards, 150 port track, targets on course 170 true, speed about 12 knots. Decided not to fire low power spread but to surface after dark and overtake and make night attack",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.55,
+     7.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-02T17:47Z",
+    "lat_raw": "5-53N",
+    "lon_raw": "134-49E",
+    "local": "1943-11-03 0247(I)",
+    "page": "rg38-74851315/p25",
+    "note": "Torpedo attack No. 3, TIME 02-47-00(I): night surface attack on a seven ship convoy (two transports, one tanker, one freighter, three escorts) from Palau; six bow torpedoes at two overlapping freighters, range 3100 yards, and the stern torpedo at 2300 yards; all misses or duds. Narrative (p11): 0247 Lat. 5-58 N., Long. 134-49 E., fired six torpedoes from bow tubes, swung and at 0252 fired one remaining torpedo from stern tube; no explosions heard. The sheet's 53 and the narrative's 58 are 5 nm apart; the sheet is kept",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.8167,
+     5.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "convoy smoke",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-02T20:49Z",
+    "lat_raw": "6-02N",
+    "lon_raw": "135-03E",
+    "local": "1943-11-03 0549(I)",
+    "page": "rg38-74851315/p12",
+    "note": "Made sight contact of smoke from convoy, started end around to get ahead of targets. (0336 at 260 feet the gasket on after battery hatch split and blew inboard ... admitting a great deal of water; 0405 surfaced, repairs; 0505 new gasket satisfactory.) 1201 sighted smoke and masts of a convoy to the north ... apparently on an opposite course; sent our 031215 report (Contact #10)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.05,
+     6.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-03T09:02Z",
+    "lat_raw": "4-57N",
+    "lon_raw": "136-32E",
+    "local": "1943-11-03 1802(I)",
+    "page": "rg38-74851315/p26",
+    "note": "Torpedo attack No. 4, TIME 18-02-00(I): periscope attack at sunset on the same convoy; five bow torpedoes at a large AK, range 3000 yards, the sixth at a smaller AK, 2100 yards; all misses or duds. Narrative (p13): 1802 Lat. 4-51 N., Long. 136-32 E., fired all six bow tubes at two overlapping freighters, no explosions; 1806 escort headed for sub, went deep; 1810-12 three depth charges, not very close. The sheet's 57 and the narrative's 51 are 6 nm apart; the sheet is kept",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.5333,
+     4.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "SJ contact",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-03T14:18Z",
+    "lat_raw": "5-00N",
+    "lon_raw": "137-10E",
+    "local": "1943-11-03 2318(I)",
+    "page": "rg38-74851315/p13",
+    "note": "SJ contact on convoy, range 11,150 yards. (1954 surfaced and commenced search for convoy)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.1667,
+     5.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-04T07:56Z",
+    "lat_raw": "5-01N",
+    "lon_raw": "139-58E",
+    "local": "1943-11-04 1656(I)",
+    "page": "rg38-74851315/p28",
+    "note": "Torpedo attack No. 5, TIME 16-56-00 (no zone typed; the narrative's are I): periscope attack, the last four torpedoes from the bow tubes at a large AK, range 2100 yards (the target line types 2,000), track about 108 starboard; all misses or duds. Narrative (p13-p14): 1636(I) Lat. 5-01 N., Long. 139-58 E., fired four remaining torpedoes from bow tubes; 1637 after torpedo room reported two dull thuds about one minute and 15 seconds after firing; 1702-03 pattern of five depth charges, first three very close. The sheet's 1656 and the narrative's 1636 are 20 minutes apart at the same position; the sheet is kept here",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9667,
+     5.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "trailing",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-04T15:18Z",
+    "lat_raw": "5-25N",
+    "lon_raw": "141-03E",
+    "local": "1943-11-05 0018(I)",
+    "page": "rg38-74851315/p14",
+    "note": "SJ contact, range 17,5000 yards (as typed). Closed and determined it was our convoy. 0125 sent SS280 dispatch 041616 to ComSubsPac informing him of results of three attacks (17 torpedoes) and that we were trailing target until further orders",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.05,
+     5.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "explosions",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-05T18:31Z",
+    "lat_raw": "4-12N",
+    "lon_raw": "144-22E",
+    "local": "1943-11-06 0431(K)",
+    "page": "rg38-74851315/p14",
+    "note": "While dropping astern from radar range to daylight trailing range at daybreak, heard 2 explosions about 8 seconds apart and a third one about 30 seconds later. These were believed to have been torpedo explosions. (0200 set clocks ahead to zone minus ten)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.3667,
+     4.2
     ]
    }
   },
@@ -222,7 +881,7 @@
     "lon_raw": "148-26.5E",
     "local": "1943-11-08 1047(K)",
     "page": "rg38-74851315/p20",
-    "note": "Aircraft contact 4A: Zero Float, 7 mi., radar; circling over convoy. Narrative (p15): 1047(K) 'Sighted plane about 9 miles ahead and to left of convoy headed for us. Made quick dive'; 1101(K) 'Two bombs, not close'. The longitude's third figure is faint, read 148",
+    "note": "Aircraft contact 4A: Zero Float, 7 mi., R; circling over convoy. Narrative (p15): plane about 9 miles ahead and to left of convoy headed for us; made quick dive; 1101 two bombs, not close",
     "fix": ""
    },
    "geometry": {
@@ -245,7 +904,7 @@
     "lon_raw": "148-36E",
     "local": "1943-11-08 1358(K)",
     "page": "rg38-74851315/p20",
-    "note": "Aircraft contact 5A: Zero Float, 14 mi., SD (surface, day); circling over convoy. Narrative (p15): 1358(K) 'Sighted two planes over convoy, made quick dive'",
+    "note": "Aircraft contact 5A: Zero Float, 14 mi., SD; circling over convoy. Narrative (p15): two planes over convoy, made quick dive",
     "fix": ""
    },
    "geometry": {
@@ -268,7 +927,7 @@
     "lon_raw": "148-49E",
     "local": "1943-11-08 1720(K)",
     "page": "rg38-74851315/p20",
-    "note": "Aircraft contact 6A: Zero Float, 9 mi., 000 T., SD; circling behind convoy. Narrative (p15): 1720(K) 'Sighted plane about nine miles away on port bow. Made quick dive'",
+    "note": "Aircraft contact 6A: Zero Float, 9 mi., 000 T., SD; circling behind convoy. Narrative (p15): plane about nine miles away on port bow. Made quick dive",
     "fix": ""
    },
    "geometry": {
@@ -276,6 +935,98 @@
     "coordinates": [
      148.8167,
      -0.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "contact 11",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-08T09:52Z",
+    "lat_raw": "0-13S",
+    "lon_raw": "148-54E",
+    "local": "1943-11-08 1952(K)",
+    "page": "rg38-74851315/p16",
+    "note": "Sighted unidentified vessel 335 T. just showing on horizon. From SJ radar interference believe this vessel was one of our subs. Altered course away (Contact #11). The page opens with this entry and 2105 under no date heading, after Nov. 8's 2020 entry (p15); the 2105 entry's \"081145 contact report\" (1145 GCT on the 8th) dates them 8 November",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.9,
+     -0.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-11-08T09:52Z",
+    "lat_raw": "0-13S",
+    "lon_raw": "148-54E",
+    "local": "1943-11-08 1952(K)",
+    "page": "rg38-74851315/p20",
+    "note": "Ship contact 11: SN 20,000, Unknown; sub or patrol vessel. The latitude is typed 0-13S N. (S struck over with an N after it); the narrative (p16) types 0-13 S.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.9,
+     -0.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "contact 12",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-08T11:05Z",
+    "lat_raw": "0-05.5S",
+    "lon_raw": "149-06.5E",
+    "local": "1943-11-08 2105(K)",
+    "page": "rg38-74851315/p16",
+    "note": "Sighted large unidentified vessel with escort. Appeared to be either an XCV or a CL. Could not close. Sent our 081145 contact report (Contact #12)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.1083,
+     -0.0917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-11-08T11:05Z",
+    "lat_raw": "0-5.5S",
+    "lon_raw": "149-06.5E",
+    "local": "1943-11-08 2105(K)",
+    "page": "rg38-74851315/p20",
+    "note": "Ship contact 12: SN 15,000, Unknown; not identified. XCV or CL with escort",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.1083,
+     -0.0917
     ]
    }
   },
@@ -291,7 +1042,7 @@
     "lon_raw": "154-04E",
     "local": "1943-11-10 0611(K)",
     "page": "rg38-74851315/p20",
-    "note": "Aircraft contact 7A: not identified, 10 mi., 000 T., SD; appeared to be 2 motor bombers. The table types no zone; K from the narrative (p16): 0611(K) 'Made quick dive, two planes sighted'",
+    "note": "Aircraft contact 7A: not identified, 10 mi., 000 T., SD; appeared to be 2 motor bomber. No zone letter in the table; the narrative (p16) types 0611(K): made quick dive, two planes sighted",
     "fix": ""
    },
    "geometry": {
@@ -314,7 +1065,7 @@
     "lon_raw": "154-11.5E",
     "local": "1943-11-10 0800(K)",
     "page": "rg38-74851315/p21",
-    "note": "Aircraft contact 8A: not identified, 14 mi., 000 T., SD; appeared to be bombers. The table types no zone; K from the narrative (p16): 08?0(K) 'Sighted one plane over horizon astern, did not dive'",
+    "note": "Aircraft contact 8A: not identified, 14 mi., 000 T., SD; appeared to be bombers. No zone letter in the table; narrative (p16) 08??(K), last figures faint: sighted one plane over horizon astern, did not dive",
     "fix": ""
    },
    "geometry": {
@@ -337,7 +1088,7 @@
     "lon_raw": "157-35E",
     "local": "1943-11-11 1003(K)",
     "page": "rg38-74851315/p21",
-    "note": "Aircraft contact 9A: not identified, 14 mi., 090 T., R & SD; coming toward sub. The table types no zone; K from the narrative (p16-p17): 1003(K) 'Made quick dive on SD and visual contact of plane coming in fast, four engine bomber'",
+    "note": "Aircraft contact 9A: not identified, 14 mi., 090 T., R & SD; coming toward sub. No zone letter in the table; narrative (p16) 1003(K): quick dive on SD and visual contact of plane coming in fast, four engine bomber",
     "fix": ""
    },
    "geometry": {
@@ -360,7 +1111,7 @@
     "lon_raw": "160-44E",
     "local": "1943-11-12 1210(L)",
     "page": "rg38-74851315/p21",
-    "note": "Aircraft contact 10A: not identified, 7 mi., radar; not sighted. The table types no zone; L from the narrative (p17): 1210(L) 'Made quick dive on SD contact'",
+    "note": "Aircraft contact 10A: not identified, 7 mi., R; not sighted. No zone letter in the table; narrative (p16) 1210(L): quick dive on SD contact",
     "fix": ""
    },
    "geometry": {
@@ -368,6 +1119,52 @@
     "coordinates": [
      160.7333,
      2.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Johnston",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-22T19:40Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "local": "1943-11-22 0840(X)",
+    "page": "rg38-74851315/p16",
+    "note": "Arrived Johnston Island. Took on 20,000 gallons fuel oil (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Johnston",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-23T01:00Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "local": "1943-11-22 1400(X)",
+    "page": "rg38-74851315/p16",
+    "note": "Departed Johnston Island enroute Pearl (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
     ]
    }
   },
@@ -383,7 +1180,7 @@
     "lon_raw": "169-35W",
     "local": "1943-11-22 1730(X)",
     "page": "rg38-74851315/p21",
-    "note": "Aircraft contact 11A: two SBD, 6 mi., 260 T., SD; did not close sub (friendly). The table's date is faint, read Nov. 22 from the narrative (p17): 22 Nov., after leaving Johnston Island, 1730(X) 'Plane contact #11A'; zone X from the narrative",
+    "note": "Aircraft contact 11A: Two SBD, 6 mi., 260 T., SD; did not close sub. The date is typed Nov. '2 (the first 2 faint or struck); the narrative (p16) has plane contact #11A at 1730(X) on 22 November, after leaving Johnston at 1400",
     "fix": ""
    },
    "geometry": {
@@ -406,7 +1203,7 @@
     "lon_raw": "169-43W",
     "local": "1943-11-22 1748(X)",
     "page": "rg38-74851315/p21",
-    "note": "Aircraft contact 12A: Med. Bomber, 8 mi., 050 T., R & SD; 2 motor bomber, did not close sub (friendly waters). Zone X from the narrative (p17): 1748(X) 'Plane contact #12A'",
+    "note": "Aircraft contact 12A: Med. Bomber, 8 mi., 050 T., R & SD; 2 motor bomber. Did not close sub. No zone letter in the table; narrative (p16) 1748(X)",
     "fix": ""
    },
    "geometry": {
@@ -429,7 +1226,7 @@
     "lon_raw": "166-25W",
     "local": "1943-11-23 0905(X)",
     "page": "rg38-74851315/p21",
-    "note": "Aircraft contact 13A: Liberator bomber, 8 mi., 060 T., SD; did not close sub (friendly). Zone X from the narrative (p17): 23 Nov. 0905(X) 'Plane contact #13A'. The longitude's third figure is faint, read 166",
+    "note": "Aircraft contact 13A: Liberator bomber, 8 mi., 060 T., SD; did not close sub. No zone letter in the table; narrative (p16) 0905(X)",
     "fix": ""
    },
    "geometry": {
@@ -437,6 +1234,29 @@
     "coordinates": [
      -166.4167,
      18.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-25T19:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-11-25 1000(VW)",
+    "page": "rg38-74851315/p17",
+    "note": "Moored Pearl Harbor (no zone letter on the time; VW, as the entries before it). 0605 exchanged recognition signals with the U.S.S. SHAD; 0638 with escort, PC597; proceeding to harbor in company PC597 and U.S.S. SHAD (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
     ]
    }
   }

@@ -4,7 +4,9 @@
 # attacks.csv units, as typed: courses degrees (T), speeds kts, ranges yds, depths and drafts ft; interval typed
 # "--", "10s", "11s", "9s" (seconds since the torpedo before), kept as typed; gyro 179½ written 179.5. Type spread is
 # typed per torpedo (1R, 1L, 4R, 4L), so attacks.csv's offset holds it.
-# Attacks 2-5 (21 October, 4 and 5 November) are on p23-p28 and not yet transcribed.
+# Attack 2's sheet starts at the foot of p23 and its table is on p24; Attacks 3 and 4 share p26 (3's table, 4's
+# heading); Attack 5's table runs onto p29. Hits typed once for a salvo ("All misses or duds") leave attacks.csv's
+# `hit` blank, as SCHEMA.md says, and are `hits` here.
 
 - attack: Attack 1
   time: 02-36-30(K)
@@ -55,3 +57,165 @@
     one heard at 0241 after diving (narrative p05) are two events. The sheet claims one damaged; the first
     endorsement (p34) "two hits and one dud ... severely damaged and later reported sunk by the TINOSA"; ComSubPac's
     endorsement (p37) credits STEELHEAD with "1 - Tanker (class unknown) - 10,500 tons" damaged.
+
+- attack: Attack 2
+  time: 01-54-00(I)
+  date: October 21, 1943
+  position: "Lat. 8°-26' N. Long. 141°-50' E."
+  description: >-
+    Two ships. The smaller freighter was of the Goyo Maru class (8500 tons). Only the smaller vessel was attacked. One
+    escort.
+  sunk: None.
+  damaged_or_probably_sunk: One.
+  determined_by: >-
+    Damage Determined by two explosions, believed to be torpedo explosions heard at times corresponding to 1st and 2nd
+    torpedoes. Subsequent tracking of the target showed a reduction in speed from 15 to 9 knots.
+  target_line: "Target Draft - 20 feet; Course - 312°; Speed 15 knots; Range 1150 yds."
+  own_ship: "Speed - 5 knots; Course- 204°; Depth - 60 feet; Angle - 0°(at firing)"
+  fire_control: >-
+    This was a simple radar to periscope approach which was fired before the track had reached 110 port in order to
+    avoid another freighter which was heading for us, range 500 yards angle on the bow zero. Of the three shots fired
+    from the stern tubes it is believed that two were hits as the timing of the explosions indicated. However it is
+    possible that only one hit was obtained because the depth charging began almost immediately after these
+    explosions and there was no opportunity to observe the target for results. It is believed that the first seven
+    depth charges were dropped by the freighter which passed directly over us. There was no opportunity to obtain a
+    set up on the second target.
+  tubes: "#7, #8, #9"
+  hits: Hit, Hit, Miss
+  spread: 0°, 3L, 3R
+  torpedo_detail: >-
+    Mark 14-3A torpedoes (serials 25458, 25456, 22997), Mark 6-1 exploders (10394, 6335, 5925), actuation set Contact
+    only, actuation actual blank, Mark 16 warheads (342, 338, 11097), TPX. Depth set 10 foot, power High, erratic No
+    on all three. Firing interval --, 10s, 20s.
+  remarks: Torpedoes were heard running towards target.
+  sea: Moderate
+  overhaul: U.S.S. BUSHNELL.
+  page: rg38-74851315/p23
+  table_page: rg38-74851315/p24
+  note: >-
+    The narrative (p07) types the position 8-25 N. 141-50 E. at 0154 and hears "2 torpedo explosions about 9 seconds
+    apart" at 0154-45, then a pattern of seven depth charges, 22 in all to 0234. The third interval, 20s, may be the
+    time since the first rather than since the second (kept as typed in `interval`). Ship contact 6 (p19) names the
+    damaged AK GOYO MARU, 8,500 tons, trailed through 21 October; the narrative's 2145 entry (p09) has her speed
+    reduced to nine knots and heading toward Yap. The first endorsement (p34): "One and possible two hits were made and the AK was
+    damaged or probably sunk"; ComSubPac's (p37) credits "1 - Freighter (GOYO MARU class) - 8,469 tons" damaged.
+- attack: Attack 3
+  time: 02-47-00(I)
+  date: November 3, 1943
+  position: "Lat-5°-53' N. Long. 134°-49' E."
+  description: >-
+    Seven ship convoy, consisting of two transports, one tanker, one freighter and three escorts first sighted leaving
+    southeastern entrance of Palau Harbor.
+  sunk: None.
+  damaged_or_probably_sunk: None.
+  determined_by: See remarks.
+  target_line: "Target Draft - 20 ; Course 256°; Speed 11.5 knots; Range 3100 yards. (at firing) 2300 yds., stern."
+  own_ship: "Speed 13 knots; Course 317°; Depth - surface; Angle 0° (at firing)."
+  fire_control: >-
+    On this night surface attack the visibility was good on all sectors of the horizon except that from which the
+    attack was made. We passed 1500 yards astern of the leading escort and obtained a satisfactory firing position
+    but had to wait over three minutes for the desired range and 110° track to obtain. During this period we may have
+    been sighted because about one minute and thirty seconds after firing the six forward tubes at two overlapping
+    freighters, all of convoy zigged towards us almost ninety degrees. Even so, one ship appeared to pass directly
+    through three of the wakes. As we swung away a perfect set-up was obtained for a stern shot on the original two
+    targets and the one torpedo remaining aft was fired at a range of 2300 yards. Because of the comparatively long
+    range (3100 yards) used on the bow shots, the ability of the targets to avoid is readily understood but how the
+    stern shot (which was observed to be running straight) failed to hit is an enigma. It is possible that some of
+    the torpedoes reached their objectives but did not explode. Grounds for this possibility are based on the fact
+    that prior to this attack the convoy speed was 12 knots pit and subsequent to it, the ships in the convoy never
+    made better than 9 or 10 knots pit.
+  tubes: "#1, #2, #3, #4, #5, #6, #10"
+  hits: All misses or duds
+  spread: 0, ½L, 1L, 1R, 2R, 3R, 0
+  torpedo_detail: >-
+    Mark 14-3A torpedoes (serials 25470, 25477, 24217, 25500, 39266, 39490, 25468), Mark 6-1 exploders (11217, 9605,
+    5960, 6336, 11134, 6470, 10331), actuation set Contact only, actuation actual blank, Mark 16 warheads (5891, 2207,
+    10056, 1299, 1984, 5498, 10122), TPX. Depth set 10, power High, erratic No on all seven. Firing interval --, 8s,
+    11s, 9s, 9s, 8s, --.
+  remarks: >-
+    The torpedoes fired from the bow tubes were seen running by men on the bridge. Lack of results is attributed to
+    misses or failure of torpedoes to explode.
+  sea: Moderate
+  overhaul: U.S.S. BUSHNELL.
+  page: rg38-74851315/p25
+  table_page: rg38-74851315/p26
+  note: >-
+    The narrative (p11) types the position 5-58 N. 134-49 E. and the bow salvo at 0247, the stern torpedo at 0252
+    ("swung and at"); the sheet types one time and one own course, 317, for both, so tube 10's typed track (100P)
+    doesn't follow from 317 + 182 (check_attacks.py): she had swung before the stern shot. Type spread ½L is written
+    0.5L in attacks.csv. The narrative's convoy (p11): one medium tanker and one large freighter in the right column,
+    two smaller passenger freighters in the left, an escort ahead and one on the port quarter, a third found by radar
+    on the starboard quarter after the attack.
+- attack: Attack 4
+  time: 18-02-00(I)
+  date: November 3, 1943
+  position: "Lat. 4°-57' N. Long. 136°-32' E."
+  description: >-
+    Same convoy as Attack No. 3. After surfacing after the morning attack, smoke of the convoy was sighted and an end
+    around approach was made for this evening attack.
+  sunk: None.
+  damaged_or_probably_sunk: None.
+  target_line: "Target Draft - 20 feet; Course 160°; Speed 10 knots; Range 3000 yards 2100 yards."
+  own_ship: "Speed - 3 knots; Course 240°; Depth - 60 feet; Angle 0° (at firing)."
+  fire_control: >-
+    Type Attack: On this attack, a periscope approach at sunset, the first five shots were fired at a large AK, range
+    3000 yards and on 110° port track. The sixth shot was fired on a smaller AK at a range of 2100 yards. As we had to
+    go deep immediately in order to avoid being run down by an AP heading directly for us, neither target was
+    observed after firing. No explosions were heard and the cause of the failure to obtain hits could have been
+    either manouvering by the targets or improper torpedo performance. The T.D.C. checked perfectly prior to each
+    shot but it is possible and probable that because of the ranges, the targets may have changed course enough to
+    change the track to less than 100° port. Only five of the six torpedoes fired were heard to run.
+  tubes: "#1, #2, #3, #4, #5, #6"
+  hits: All misses or duds.
+  erratic: See remarks.
+  spread: 0, 1L, 1R, 3L, 3R, 0
+  torpedo_detail: >-
+    Mark 14-3A torpedoes (serials 25476, 25472, 23150, 39477, 25459, 25508), Mark 6-1 exploders (6150, 17775, 5696,
+    6207, 6144, 17598), actuation set Contact only., actuation actual blank, Mark 16 warheads (10020, 10308, 10120,
+    10108, 10087, 10404), TPX. Depth set 10 foot (the sixth typed 10'), power High. Firing interval --, 9s, 12s, 9s,
+    17s, 28s.
+  remarks: See "Type Attack".
+  sea: Moderate
+  overhaul: U.S.S. BUSHNELL
+  page: rg38-74851315/p26
+  table_page: rg38-74851315/p27
+  note: >-
+    The narrative (p13) types 4-51 N. 136-32 E. at 1802 and "Fired all six bow tubes at two overlapping freighters";
+    the sheet's latitude is 57. The sheet types one target course, 160, for both targets; tube 6 was aimed at the
+    smaller AK, so its typed track (114P) doesn't follow from 240 + 000 against 160 (check_attacks.py). The tracks of
+    tubes 3 and 4 are faint (110P read for both).
+- attack: Attack 5
+  time: 16-56-00
+  date: November 4, 1943
+  position: "Lat. 5°-01' N. Long. 139°-58' E."
+  description: Same convoy as attacks Nos. 3 and 4.
+  sunk: None.
+  damaged_or_probably_sunk: None.
+  target_line: "Target Draft - 20 feet; Course 064°; Speed 10.5 knots;Range 2,000 (at firing)"
+  own_ship: "Speed 2.5 knots; Course 348°; Depth 12 feet; Angle 0°(at firing)."
+  fire_control: >-
+    Type Attack: On this periscope attack, the last four torpedoes were fired from the bow tubes at a large AK, range
+    2100 yards, average track about 108° starboard. The wakes indicated the torpedoes were running to hit and sound
+    reported that the torpedoes intercepted the target's screws. No explosions were heard although the after torpedo
+    room reported two dull thuds nine seconds apart about one minute and fifteen seconds after firing. We were forced
+    down by an escort about one minute after firing and up until this time the target was not observed to maneuver.
+    As the T.D.C. indicated a correct solution prior to firing the cause of the failure to obtain hits is not
+    apparent.
+  tubes: "#1, #2, #3, #4"
+  hits: All misses or duds.
+  spread: 1R, 1L, 3R, 3L
+  torpedo_detail: >-
+    Mark 14-3A torpedoes (serials 25481, 25517, 25482, 25553), Mark 6-1 exploders (6245, 11095, 17655, 5930),
+    actuation set Contact only., actuation actual blank, Mark 16 warheads (2446, 3809, 5892, 3685), TPX. Depth set
+    12', power High, erratic No on all four. Firing interval --, 8s, 14s, 8s.
+  remarks: See "Type Attack.".
+  sea: Calm
+  overhaul: U.S.S. BUSHNELL.
+  page: rg38-74851315/p28
+  table_page: rg38-74851315/p29
+  note: >-
+    The sheet types the time without a zone, 16-56-00; the narrative (p13) fires the four at 1636(I) at the same
+    position and has the two thuds at 1637 and the depth charges at 1702-03 (p14), so one of the two times is 20
+    minutes off; the sheet's is kept in positions.csv. The data line types the range 2,000, the fire control 2100.
+    The gyro of tube 3 is faint (006 read). All 24 of the patrol's torpedoes were now spent (narrative p14: "All
+    torpedoes expended").
