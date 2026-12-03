@@ -486,6 +486,28 @@ war (or the command's operations) began (`cum_`), and `notes_ja`, the 記事 cel
 `translation`. A mark paired with a boat's attack is entered again in the patrol's `japanese.yml` with its
 `claims.yml` pairing; this table keeps every mark, paired or not.
 
+## The Navy's daily summary of ships attacked (convoys/attacked-ships.csv)
+
+Every ship attack in the Imperial Navy General Staff's handwritten day-by-day summary, 大東亜戦争経過概要（護衛対潜関係）
+(December 1941 – December 1943, `jacar:C16120656400` to `C16120658800`; January 1944 – February 1945,
+`jacar:C16120659200` to `C16120660500`; one part a month), and the loss tables some months add. One row per ship per
+entry, every value as written (`?` for an illegible character). The summary compiles the Combined Fleet's signals,
+so it repeats a ship's own telegrams, can date a bare entry when the loss was reported, and leaves out what never
+reached it (guides/JAPANESE-RECORDS.md, "The daily summary"): its silence is not evidence.
+
+| Field | Meaning |
+|---|---|
+| `month`, `date`, `time` | The part's month (a line filed in the next month's part keeps that part's month); the day the line is under (`YYYY-MM-DD`, or the month where the day is not read); the time as written |
+| `entry` | `daily` (a line of the day-by-day narrative) or `table` (a row of a month's table of ships sunk and damaged, or of a raid's losses). A ship can be in both: the table often completes the line's name |
+| `ship_ja`, `ship` | As written; romanized as in English references |
+| `class`, `kind`, `tons` | The requisition class (A Army, B Navy, C civil), the kind (貨 cargo, 油 tanker, 貨客, or a warship's type) and tons, as written |
+| `cargo_ja`, `cargo`, `passengers` | The cargo as written and in English; passengers (便乗者) as written |
+| `place_ja`, `place`, `lat_raw`, `lon_raw` | The place as written and in English; figures only where the page writes them |
+| `attacker` | `submarine`, `aircraft`, `mine`, `surface`, `unknown`, from the page's sign or word |
+| `result_ja`, `result` | As written; `sunk`, `heavily damaged`, `damaged`, `slightly damaged`, `beached`, `no damage`, `torpedoed`, `missing`; empty where the line gives none. Groundings, collisions and storm losses the page ticks are kept, `attacker` `unknown`, the cause in `note` |
+| `convoy` | Only where written |
+| `original`, `translation` | The line as written, abridged with `…`, and in English |
+
 ## US radio intelligence (frupac.yml)
 
 The National Museum of the Pacific War's Fleet Radio Unit Pacific map
