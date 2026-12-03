@@ -1,0 +1,14 @@
+# USS TRIGGER (SS-237). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: TRIGGER
+hull: SS-237
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class: her sixth war patrol, from Pearl Harbor by Johnston Island to the East China Sea north of Formosa, September 1943, where she attacked two convoys and fired all her torpedoes"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 6, name: Sixth War Patrol, dates: 1 Sep 1943 – 30 Sep 1943, area: East China Sea north of Formosa, co: Lt. Cdr. R. E. Dornin }

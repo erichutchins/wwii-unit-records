@@ -4,7 +4,7 @@ hull: SS-393
 class: Balao
 silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
 kind: submarine
-plain: "a fleet submarine of the Balao class, on her second war patrol, leading a pack with PICUDA and BARB"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Balao class, on her second and fourth war patrols, leading a coordinated attack group on each"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao) / 21 (Gato); the check allows 30 nm of DR on top
 dives: false
 
@@ -12,3 +12,4 @@ map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
     - { n: 2, name: Second War Patrol, dates: 4 Nov 1944 – 28 Nov 1944 }
+    - { n: 4, name: Fourth War Patrol, dates: 24 Feb 1945 – 14 Apr 1945 }

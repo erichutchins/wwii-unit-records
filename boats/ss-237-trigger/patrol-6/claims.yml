@@ -1,0 +1,60 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+- attack: Attack 2
+  record: J01
+  relation: no_loss
+  note: >-
+    TRIGGER claimed a GOSYO MARU type freighter of 8,500 tons sunk at 0023 I on 18 September (1523 Z on the 17th), at
+    27-31N 126-57E, after Attack 1's two duds on the same ship. The Navy's September summary (J01's document,
+    jacar:C16120658500 p05) has no entry for the 17th or 18th that matches, and the Takao Guard District's diary
+    (J02's) does not cover these waters, which lay north-west of Okinawa. The record here is the summary's silence,
+    which proves nothing (find-the-other-side). JANAC credits TRIGGER, as a probable agent, with Yowa Maru at the
+    sheet's own position; the Japanese record of her loss is still to find (Sasebo or Okinawa commands)
+  janac:
+    - {ship: Yowa Maru, date: 1943-09-18, type: Cargo, tons: "6,435", lat_raw: 27-31N, lon_raw: 126-57E,
+       agent: TRIGGER, probable: true, ref: janac:4/p44, appendix: janac:6/p52}
+- attack: Attack 3
+  record: J01
+  relation: hit
+  note: >-
+    TRIGGER's first salvo, three torpedoes at 2056 I on 21 September (1156 Z) at the leading tanker of the right-hand
+    column, claimed NIPPON MARU type, 10,000 tons, seen to blow up. The summary has Shiriya, Shoyo Maru and Argun
+    Maru torpedoed and sunk at 2055 I, 90 miles north-east of Keelung. Attacks 3 and 4 were a minute apart on one
+    convoy, so which ship each sank rests on the sheets' descriptions: the naval oiler Shiriya (6,500 tons by JANAC)
+    as the leading tanker is inferred
+  janac:
+    - &shiriya {ship: Shiriya, date: 1943-09-21, type: Tanker, tons: "6,500", lat_raw: 26-27N, lon_raw: 122-40E,
+       agent: TRIGGER, probable: false, ref: janac:4/p44, appendix: janac:6/p52}
+- attack: Attack 4
+  record: J01
+  relation: hit
+  note: >-
+    Three torpedoes at 2057 I at the second tanker; TRIGGER claimed a SYOYO MARU type tanker, 7,500 tons, which burned
+    and blew up at 0055 I on the 22nd, and an ARGUN MARU type freighter, 6,700 tons, in the far column, broken in
+    half. The summary names Shoyo Maru (7,498 tons) and Argun Maru (6,661 tons) among the three sunk at 2055 I: the
+    captain's recognition-manual types are the ships' own names
+  janac:
+    - {ship: Shoyo Maru, date: 1943-09-21, type: Tanker, tons: "7,498", lat_raw: 26-27N, lon_raw: 122-40E,
+       agent: TRIGGER, probable: false, ref: janac:4/p44, appendix: janac:6/p52}
+    - {ship: Argun Maru, date: 1943-09-21, type: Cargo, tons: "6,662", lat_raw: 26-27N, lon_raw: 122-40E,
+       agent: TRIGGER, probable: false, ref: janac:4/p44, appendix: janac:6/p52}
+- attack: Attack 3
+  record: J02
+  relation: hit
+  note: >-
+    The Takao Guard District's first report: one ship of B convoy torpedoed at 2055 I at 26-33N 123-00E, a minute
+    before Attack 3's 2056 I and about 19 nm from the sheet's position. It counts once with J01, the same event
+- attack: Attack 6
+  record: J01
+  relation: no_loss
+  note: >-
+    TRIGGER claimed the third tanker (SAN PEDRO MARU type, 7,300 tons) sunk by one stern torpedo at 2101 I, the
+    captain calling the proof "not completely conclusive" (p14). The summary lists three ships sunk, two of them
+    tankers; with Shiriya and Shoyo Maru taken by attacks 3 and 4, no third tanker is lost or damaged in it. If the
+    stern seen sinking at 2147 was Shiriya's, attack 3's claim is the one without a loss instead (possible either way)
+- attack: Attack 7
+  record: J01
+  relation: no_loss
+  note: >-
+    TRIGGER claimed a LIMA MARU type freighter, 7,000 tons, damaged (two hits in the bow, forecastle awash, last seen
+    making 4 knots after attacks 8 and 9's duds). The summary's entry for the 21st has no damaged ship, and no later
+    entry in September reports one from this convoy
