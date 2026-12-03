@@ -14,7 +14,7 @@ sources:
   - jacar:C08030141700 p52   # November chart 船団護衛状況 (馬來直航航路): ヒ81 from 門司 on the 14th, escorts; held at 泗礁山 and re-headed (ヒ81) 11-2 ships; at 馬公, re-headed 9-5 ships; the losses and the air attack
   - jacar:C08030141700 p48   # November loss table: あきつ丸, 摩耶山丸 (ヒ81); the claims of 昭南, 對馬, 大東
   - jacar:C08030141700 p49   # November warship-loss table: 神鷹 sunk, ヒ81
-route: []   # the chart holds the convoy at 泗礁山 on the China coast and at 馬公, which reference/lanes/lanes.yml has no nodes or lane for; the losses lie off the Goto Islands and in the Yellow Sea, west of the lanes' straight run
+route: [moji, w-genkai, w-jeju-s, w-yangtze, sishan, w-zhoushan, w-chekiang, w-strait-n, mako, w-s91, w-hainan, w-annam, w-scs2, w-scs3, singapore]   # through reference/lanes/lanes.yml; assumed waypoints are drawn dotted. The chart holds the convoy at 泗礁山 and 馬公 and draws no track between them
 voyage:                     # stops and known points, Tokyo time (I), each cited
   - {at: 1944-11-14, place: moji, event: sailed, words: "ヒ81 written over the 14th, from 門司; the ships' cell is lost in the binding", source: jacar:C08030141700 p52, basis: reported}
   - {at: 1944-11-15 1200 I, event: passed, words: "15日1200 白瀬灯台 280° 3?浬 あきつ丸(沈没): Akitsu Maru sunk, Shirase light 280°, 3? miles", source: jacar:C08030141700 p52, basis: reported}
