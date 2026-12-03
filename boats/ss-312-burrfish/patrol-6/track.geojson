@@ -1006,6 +1006,29 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "air",
+    "ref": "Air 50",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1945-04-12T04:00Z",
+    "lat_raw": "22-20N",
+    "lon_raw": "119-23E",
+    "local": "1945-04-12 1200(H)",
+    "page": "rg38-74809762/p09",
+    "note": "Contacted several planes on SJ and SD during strike period but none seen (typed in the noon entry, with its position; numbered here; (G) is prose)",
+    "fix": "the noon row carries the same fix"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.3833,
+     22.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "radar",
     "ref": "APR 15",
     "patrol": 6,
