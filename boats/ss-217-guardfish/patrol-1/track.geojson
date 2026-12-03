@@ -1,0 +1,2250 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1942-08-06T18:30Z",
+    "end": "1942-09-16T00:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -159.75,
+      23.0
+     ],
+     [
+      -177.3833,
+      28.2
+     ],
+     [
+      -177.3833,
+      28.2
+     ],
+     [
+      145.65,
+      38.4333
+     ],
+     [
+      142.1667,
+      39.6667
+     ],
+     [
+      142.1333,
+      39.25
+     ],
+     [
+      141.5,
+      38.2
+     ],
+     [
+      142.0833,
+      40.0667
+     ],
+     [
+      143.0667,
+      41.8167
+     ],
+     [
+      141.6833,
+      40.4667
+     ],
+     [
+      141.85,
+      40.2333
+     ],
+     [
+      141.85,
+      40.2333
+     ],
+     [
+      141.8167,
+      40.2
+     ],
+     [
+      141.8833,
+      40.1667
+     ],
+     [
+      141.8333,
+      38.75
+     ],
+     [
+      -177.3833,
+      28.2
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-06T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-08-06 0900(VW)",
+    "page": "rg38-74818987/p09",
+    "note": "Departed Pearl and joined escort; 1228 (VW) test dive to 275 feet, escort dropped two depth charges for indoctrination; 1930 (WX) set course for Midway, escort departed (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-07T17:30Z",
+    "lat_raw": "23-00N",
+    "lon_raw": "159-45W",
+    "local": "1942-08-07 0700(WX)",
+    "page": "rg38-74818987/p32",
+    "note": "Aircraft sighted: PBY, course N, altitude 1000, time 0700WX, date 8/7/42. Narrative (p09): 'Sighted PBY; exchanged signals and calls'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -159.75,
+     23.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-10T19:26Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-23W",
+    "local": "1942-08-10 0826(X)",
+    "page": "rg38-74818987/p09",
+    "note": "Entered Midway and moored to tender. Received fuel and water (0540 (X) joined up with escort) (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3833,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-11T01:30Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-23W",
+    "local": "1942-08-10 1330(Y)",
+    "page": "rg38-74818987/p09",
+    "note": "Cleared Midway under escort. Zig zagged at high speed due to reported presence of enemy submarine; 1515 (Y) escort departed, set course for patrol station (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3833,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-18T20:25Z",
+    "lat_raw": "38-26N",
+    "lon_raw": "145-39E",
+    "local": "1942-08-19 0625(K)",
+    "page": "rg38-74818987/p25",
+    "note": "Ship contact 1: Navy Auxiliary, goal posts forward, mast aft, one stack, 8000 tons. (course 222, speed 13). The time's third digit is overtyped (2 over another figure); the narrative (p10) types 0625 and gives course 240, speed 13",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.65,
+     38.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-18T20:38Z",
+    "lat_raw": "38-26N",
+    "lon_raw": "145-39E",
+    "local": "1942-08-19 0638(K)",
+    "page": "rg38-74818987/p25",
+    "note": "Ship contact 2: Destroyer (escorting auxiliary listed above). (course 222, speed 13)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.65,
+     38.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-18T20:40Z",
+    "lat_raw": "38-26N",
+    "lon_raw": "145-39E",
+    "local": "1942-08-19 0640(K)",
+    "page": "rg38-74818987/p10",
+    "note": "Position is the contact table's for the target attacked (no attack position is typed); narrative 0625 (K) 'Sighted Japanese Auxiliary of about 8000 tons in Lat. 38-26N, Long. 145-39E distance 5 miles'; 0640 (K) 'Fired a two degree divergent spread of three torpedoes at the auxiliary, range 1300 yards, track angle 95 port'. No damage",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.65,
+     38.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-19T03:20Z",
+    "lat_raw": "38-12N",
+    "lon_raw": "145-20E",
+    "typed": "38-12N ",
+    "local": "1942-08-19 1320(K)",
+    "page": "rg38-74818987/p25",
+    "note": "Ship contact 3: Patrol Vessel, 100 tons, no stack, tripod mast forward with lookout platform on top, stick mast aft, long bow sprit, clipper bow, number 114 marked on it. (course ---, speed Circling on station). No longitude typed; the narrative (p10) 'Sighted masts in Lat. 38-12N, Long. 145-20 E, at 8 miles'",
+    "fix": "no longitude in the table; 145-20E from the narrative's sighting (p10). ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.3333,
+     38.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-21T16:05Z",
+    "lat_raw": "39-34N",
+    "lon_raw": "145-40E",
+    "local": "1942-08-22 0205(K)",
+    "page": "rg38-74818987/p25",
+    "note": "Ship contact 4: Sampan (course ---, speed ---). Narrative (p11): 0205K 'Sighted and avoided a lighted sampan' after 0444K 'Submerged 10 miles off Todo Saki'",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6667,
+     39.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-22T03:39Z",
+    "lat_raw": "39-28N",
+    "lon_raw": "142-27E",
+    "local": "1942-08-22 1339(K)",
+    "page": "rg38-74818987/p25",
+    "note": "Ship contact 5: Patrol Vessel (course --, speed Circling on station)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.45,
+     39.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-22T08:40Z",
+    "lat_raw": "39-38N",
+    "lon_raw": "142-12E",
+    "local": "1942-08-22 1840(K)",
+    "page": "rg38-74818987/p25",
+    "note": "Ship contact 6: Freighter (Masts) (course 0, speed 9). The time's second digit faint; the narrative (p11) types 1840K and 'Lat. 39-3? Long 142-12', its minutes' second digit faint",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.2,
+     39.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-22T09:30Z",
+    "lat_raw": "39-40N",
+    "lon_raw": "142-10E",
+    "local": "1942-08-22 1930(K)",
+    "page": "rg38-74818987/p25",
+    "note": "Ship contact 7: Patrol Vessel (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1667,
+     39.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-22T09:31Z",
+    "lat_raw": "39-40N",
+    "lon_raw": "142-10E",
+    "local": "1942-08-22 1931(K)",
+    "page": "rg38-74818987/p25",
+    "note": "Ship contact 8: Trawler (Sank) (course ---, speed ---). Attack 2 (gun)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1667,
+     39.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-22T09:47Z",
+    "lat_raw": "39-40N",
+    "lon_raw": "142-10E",
+    "local": "1942-08-22 1947(K)",
+    "page": "rg38-74818987/p11",
+    "note": "Position is the contact table's for the target attacked (no attack position is typed); contact 8 (p25) 'Trawler (Sank)'. 1931K sighted a small trawler 3 miles Northeast; 1947K 'Opened fire at 500 yards range'; 2010K 'ablaze from stem to stern and settling slowly'; GUARDFISH 'about five miles off shore' (p12)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1667,
+     39.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-22T18:15Z",
+    "lat_raw": "39-16N",
+    "lon_raw": "142-20E",
+    "local": "1942-08-23 0415(K)",
+    "page": "rg38-74818987/p25",
+    "note": "Ship contact 9: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.3333,
+     39.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-23T00:00Z",
+    "lat_raw": "39-00N",
+    "lon_raw": "142-08E",
+    "local": "1942-08-23 1000(K)",
+    "page": "rg38-74818987/p25",
+    "note": "Ship contact 10: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1333,
+     39.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-23T05:18Z",
+    "lat_raw": "39-15N",
+    "lon_raw": "142-08E",
+    "local": "1942-08-23 1518(K)",
+    "page": "rg38-74818987/p25",
+    "note": "Ship contact 11: Sampan (Sank) (course ---, speed ---). Attack 3 (gun) at 1924K (p12)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1333,
+     39.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Attack 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-23T09:24Z",
+    "lat_raw": "39-15N",
+    "lon_raw": "142-08E",
+    "local": "1942-08-23 1924(K)",
+    "page": "rg38-74818987/p12",
+    "note": "Position is the contact table's for the target attacked (no attack position is typed); contact 11 (p25) 'Sampan (Sank)' at 1518K. 1924K 'Made battle surface and destroyed a large sampan which had been loitering one half mile from our periscope'; 1948K 'The sampan sank seven miles off shore'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1333,
+     39.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-24T00:52Z",
+    "lat_raw": "38-05N",
+    "lon_raw": "141-37E",
+    "local": "1942-08-24 1052(K)",
+    "page": "rg38-74818987/p25",
+    "note": "Ship contact 12: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6167,
+     38.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-24T01:06Z",
+    "lat_raw": "38-05N",
+    "lon_raw": "141-37E",
+    "local": "1942-08-24 1106(K)",
+    "page": "rg38-74818987/p26",
+    "note": "Ship contact 13: Patrol (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6167,
+     38.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-24T01:34Z",
+    "lat_raw": "38-05N",
+    "lon_raw": "141-37E",
+    "local": "1942-08-24 1134(K)",
+    "page": "rg38-74818987/p26",
+    "note": "Ship contact 14: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6167,
+     38.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-24T01:54Z",
+    "lat_raw": "38-05N",
+    "lon_raw": "141-37E",
+    "local": "1942-08-24 1154(K)",
+    "page": "rg38-74818987/p26",
+    "note": "Ship contact 15: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6167,
+     38.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-24T02:35Z",
+    "lat_raw": "38-05N",
+    "lon_raw": "141-37E",
+    "local": "1942-08-24 1235(K)",
+    "page": "rg38-74818987/p26",
+    "note": "Ship contact 16: Patrol Vessel (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6167,
+     38.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-24T04:20Z",
+    "lat_raw": "38-12N",
+    "lon_raw": "141-30E",
+    "local": "1942-08-24 1420(K)",
+    "page": "rg38-74818987/p26",
+    "note": "Ship contact 17: Freighter (course 200, speed 13)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.5,
+     38.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 18",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-24T05:30Z",
+    "lat_raw": "38-12N",
+    "lon_raw": "141-30E",
+    "local": "1942-08-24 1530(K)",
+    "page": "rg38-74818987/p26",
+    "note": "Ship contact 18: Freighter (course 020, speed 10)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.5,
+     38.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 19",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-24T05:59Z",
+    "lat_raw": "38-12N",
+    "lon_raw": "141-30E",
+    "local": "1942-08-24 1559(K)",
+    "page": "rg38-74818987/p26",
+    "note": "Ship contact 19: Freighter (course 020, speed 10)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.5,
+     38.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 20",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-24T06:20Z",
+    "lat_raw": "38-12N",
+    "lon_raw": "141-30E",
+    "local": "1942-08-24 1620(K)",
+    "page": "rg38-74818987/p26",
+    "note": "Ship contact 20: Freighter. Identified as Nojima Maru, 7200 tons (Sank). Naval Transport. (course 020, speed 10). Attack 4 at 1657K; the narrative (p12) names her 'HIJMS Nojima Maru'",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.5,
+     38.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-24T06:57Z",
+    "lat_raw": "38-12N",
+    "lon_raw": "141-30E",
+    "local": "1942-08-24 1657(K)",
+    "page": "rg38-74818987/p12",
+    "note": "Position is the contact table's for the target attacked (no attack position is typed); contact 20 (p26, at 1620K) 'Identified as Nojima Maru, 7200 tons (Sank). Naval Transport.' 1657K 'fired three torpedoes at HIJMS Nojima Maru at 1200 yards range. Two hits'; within 2 miles of Kinkasan",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.5,
+     38.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 21",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-24T07:13Z",
+    "lat_raw": "38-12N",
+    "lon_raw": "141-30E",
+    "local": "1942-08-24 1713(K)",
+    "page": "rg38-74818987/p26",
+    "note": "Ship contact 21: Patrol Vessel (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.5,
+     38.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 22",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-24T16:30Z",
+    "lat_raw": "39-49N",
+    "lon_raw": "142-23E",
+    "local": "1942-08-25 0230(K)",
+    "page": "rg38-74818987/p26",
+    "note": "Ship contact 22: Sampan (course ---, speed ---). Narrative (p13): 'Near collision with darkened sampan'",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.3833,
+     39.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 23",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-24T19:54Z",
+    "lat_raw": "40-04N",
+    "lon_raw": "142-05E",
+    "local": "1942-08-25 0554(K)",
+    "page": "rg38-74818987/p26",
+    "note": "Ship contact 23: Freighter. Identified to be Lyons Maru Calss, 7000 tons. (Damaged) (course 210, speed 10). Attack 5 at 0633K",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0833,
+     40.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-24T20:33Z",
+    "lat_raw": "40-04N",
+    "lon_raw": "142-05E",
+    "local": "1942-08-25 0633(K)",
+    "page": "rg38-74818987/p13",
+    "note": "Position is the contact table's for the target attacked (no attack position is typed); contact 23 (p26, at 0554K) 'Identified to be Lyons Maru Calss, 7000 tons. (Damaged)'. 0633K 'fired a one degree spread of two torpedoes at 1400 yards'; 0635K another torpedo; 'the attack had taken place 5 miles off shore'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0833,
+     40.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 24",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-25T04:15Z",
+    "lat_raw": "39-51N",
+    "lon_raw": "142-32E",
+    "local": "1942-08-25 1415(K)",
+    "page": "rg38-74818987/p26",
+    "note": "Ship contact 24: Patrol Vessel (course 150, speed 8)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.5333,
+     39.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 25",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-25T04:15Z",
+    "lat_raw": "39-51N",
+    "lon_raw": "142-32E",
+    "local": "1942-08-25 1415(K)",
+    "page": "rg38-74818987/p26",
+    "note": "Ship contact 25: Patrol Vessel (course 252, speed 8)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.5333,
+     39.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 26",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-25T06:23Z",
+    "lat_raw": "39-51N",
+    "lon_raw": "142-26E",
+    "local": "1942-08-25 1623(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 26: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.4333,
+     39.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 27",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-25T19:45Z",
+    "lat_raw": "38-52N",
+    "lon_raw": "144-18E",
+    "local": "1942-08-26 0545(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 27: Patrol Vessel (700T) (course 0, speed 10). Narrative (p14): 'a large patrol vessel appeared ... at a range of 4 miles'; '(a 700 ton affair)'",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.3,
+     38.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 28",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-27T21:40Z",
+    "lat_raw": "38-24N",
+    "lon_raw": "141-44E",
+    "local": "1942-08-28 0740(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 28: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.7333,
+     38.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 29",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-29T21:45Z",
+    "lat_raw": "40-20N",
+    "lon_raw": "141-37E",
+    "local": "1942-08-30 0745(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 29: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6167,
+     40.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 30",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-29T22:30Z",
+    "lat_raw": "40-20N",
+    "lon_raw": "141-37E",
+    "local": "1942-08-30 0830(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 30: Sampan (course and speed: ANCHORED). Course and speed: 'ANCHORED' typed across both columns",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6167,
+     40.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 31",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-29T22:30Z",
+    "lat_raw": "40-20N",
+    "lon_raw": "141-37E",
+    "local": "1942-08-30 0830(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 31: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6167,
+     40.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 32",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-30T09:20Z",
+    "lat_raw": "40-36N",
+    "lon_raw": "142-14E",
+    "local": "1942-08-30 1920(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 32: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.2333,
+     40.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 33",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-30T09:20Z",
+    "lat_raw": "40-36N",
+    "lon_raw": "142-14E",
+    "local": "1942-08-30 1920(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 33: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.2333,
+     40.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 34",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-30T09:20Z",
+    "lat_raw": "40-36N",
+    "lon_raw": "142-14E",
+    "local": "1942-08-30 1920(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 34: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.2333,
+     40.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 35",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-31T10:42Z",
+    "lat_raw": "39-43N",
+    "lon_raw": "143-08E",
+    "local": "1942-08-31 2042(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 35: Sampan (course ---, speed ---). Narrative (p15): 'Passed sampan close aboard to port'; 'no fix in past 36 hours'",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.1333,
+     39.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 36",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-31T10:50Z",
+    "lat_raw": "39-43N",
+    "lon_raw": "143-08E",
+    "local": "1942-08-31 2050(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 36: Sampan (course ---, speed ---). Narrative (p15): 'Near collision with sampan to starboard'",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.1333,
+     39.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 37",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-31T19:55Z",
+    "lat_raw": "39-55N",
+    "lon_raw": "143-13E",
+    "local": "1942-09-01 0555(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 37: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.2167,
+     39.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 38",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-31T19:59Z",
+    "lat_raw": "39-55N",
+    "lon_raw": "143-13E",
+    "local": "1942-09-01 0559(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 38: Sampan (course ---, speed ---). Time typed 0559 with no zone letter; K as the rest of the table",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.2167,
+     39.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 39",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-01T09:40Z",
+    "lat_raw": "39-47N",
+    "lon_raw": "143-17E",
+    "local": "1942-09-01 1940(K)",
+    "page": "rg38-74818987/p27",
+    "note": "Ship contact 39: Sampan (course ---, speed ---)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.2833,
+     39.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 40",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-01T20:40Z",
+    "lat_raw": "41-49N",
+    "lon_raw": "143-04E",
+    "local": "1942-09-02 0640(K)",
+    "page": "rg38-74818987/p28",
+    "note": "Ship contact 40: Freighter. Identified as Atago Maru, 7540 tons. (Sank) (course 014, speed 11). Attack 6 at 0844K",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.0667,
+     41.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-01T22:44Z",
+    "lat_raw": "41-49N",
+    "lon_raw": "143-04E",
+    "local": "1942-09-02 0844(K)",
+    "page": "rg38-74818987/p16",
+    "note": "Position is the contact table's for the target attacked (no attack position is typed); contact 40 (p28, at 0640K) 'Identified as Atago Maru, 7540 tons. (Sank)'. 0844K 'Fired a 2 degree divergent spread of 3 torpedoes and obtained two hits'; 0847K a fourth; 0900K 'the ship broke squarely in two just below the bridge and sank rapidly'; 0910K 'cleared out of the shoal water west of the cape'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.0667,
+     41.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 41",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-02T02:16Z",
+    "lat_raw": "41-42N",
+    "lon_raw": "142-53E",
+    "local": "1942-09-02 1216(K)",
+    "page": "rg38-74818987/p28",
+    "note": "Ship contact 41: Patrol Vessel. (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.8833,
+     41.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 42",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-02T21:44Z",
+    "lat_raw": "39-29N",
+    "lon_raw": "142-06E",
+    "local": "1942-09-03 0744(K)",
+    "page": "rg38-74818987/p28",
+    "note": "Ship contact 42: Patrol Vessel. (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1,
+     39.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 43",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-02T23:10Z",
+    "lat_raw": "39-30N",
+    "lon_raw": "142-10E",
+    "local": "1942-09-03 0910(K)",
+    "page": "rg38-74818987/p28",
+    "note": "Ship contact 43: Sampan (course ---, speed --). The time's third digit faint (091?), read 0910",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1667,
+     39.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 44",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-03T00:09Z",
+    "lat_raw": "39-31N",
+    "lon_raw": "142-11E",
+    "local": "1942-09-03 1009(K)",
+    "page": "rg38-74818987/p28",
+    "note": "Ship contact 44: Trawler (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1833,
+     39.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 45",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-03T01:56Z",
+    "lat_raw": "39-32N",
+    "lon_raw": "142-12E",
+    "local": "1942-09-03 1156(K)",
+    "page": "rg38-74818987/p28",
+    "note": "Ship contact 45: Launch (Several men in Uniform on board) (course ---, speed --). Narrative (p17): 'a small cruiser type (i.e. civilian cruiser) launch carrying 15 men in blue uniforms'",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.2,
+     39.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 46",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-03T06:42Z",
+    "lat_raw": "39-33N",
+    "lon_raw": "142-06E",
+    "local": "1942-09-03 1642(K)",
+    "page": "rg38-74818987/p28",
+    "note": "Ship contact 46: Patrol vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1,
+     39.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 47",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-03T08:12Z",
+    "lat_raw": "39-33N",
+    "lon_raw": "142-06E",
+    "local": "1942-09-03 1812(K)",
+    "page": "rg38-74818987/p28",
+    "note": "Ship contact 47: Patrol Vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1,
+     39.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 48",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-03T08:28Z",
+    "lat_raw": "39-33N",
+    "lon_raw": "142-06E",
+    "local": "1942-09-03 1828(K)",
+    "page": "rg38-74818987/p28",
+    "note": "Ship contact 48: Patrol Vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1,
+     39.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 49",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-03T19:43Z",
+    "lat_raw": "40-31N",
+    "lon_raw": "141-54E",
+    "local": "1942-09-04 0543(K)",
+    "page": "rg38-74818987/p28",
+    "note": "Ship contact 49: Sampan (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.9,
+     40.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 50",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-03T21:44Z",
+    "lat_raw": "40-32N",
+    "lon_raw": "141-52E",
+    "local": "1942-09-04 0744(K)",
+    "page": "rg38-74818987/p28",
+    "note": "Ship contact 50: Sampan (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8667,
+     40.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 51",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-03T23:04Z",
+    "lat_raw": "40-28N",
+    "lon_raw": "141-41E",
+    "local": "1942-09-04 0904(K)",
+    "page": "rg38-74818987/p28",
+    "note": "Ship contact 51: Freighter, 6000 tons (course 325, speed 9). The narrative (p17) sights the three freighters at 1117K; Attack 7 at 1246K",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6833,
+     40.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 52",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-03T23:04Z",
+    "lat_raw": "40-28N",
+    "lon_raw": "141-41E",
+    "local": "1942-09-04 0904(K)",
+    "page": "rg38-74818987/p29",
+    "note": "Ship contact 52: Freighter, 9000 tons (course 325, speed 9)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6833,
+     40.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 53",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-03T23:04Z",
+    "lat_raw": "40-28N",
+    "lon_raw": "141-41E",
+    "local": "1942-09-04 0904(K)",
+    "page": "rg38-74818987/p29",
+    "note": "Ship contact 53: Freighter, 6000 tons (course 325, speed 9)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6833,
+     40.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-04T02:46Z",
+    "lat_raw": "40-28N",
+    "lon_raw": "141-41E",
+    "local": "1942-09-04 1246(K)",
+    "page": "rg38-74818987/p17",
+    "note": "Position is the contact table's for the target attacked (no attack position is typed); contacts 51-53 (p28-29, at 0904K, the narrative's 1117K). 1246K 'Fired one torpedo at the two leading freighters, track angle about 120 starboard'; 'no closer than 5000 yards'; claimed damaged",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6833,
+     40.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 54",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-04T04:08Z",
+    "lat_raw": "40-20N",
+    "lon_raw": "141-48E",
+    "local": "1942-09-04 1408(K)",
+    "page": "rg38-74818987/p29",
+    "note": "Ship contact 54: Tanker, 800 tons (course 340, speed 10). Narrative (p18): 'a small oiler of about 800 tons'",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8,
+     40.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 55",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-04T06:34Z",
+    "lat_raw": "40-14N",
+    "lon_raw": "141-51E",
+    "local": "1942-09-04 1634(K)",
+    "page": "rg38-74818987/p29",
+    "note": "Ship contact 55: Freighter, flush deck, 500 feet long approximately, tonnage 11,000 - 13,000. (Sank) (course 340, speed 8). Attack 8 at 1744K",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.85,
+     40.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 56",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-04T06:55Z",
+    "lat_raw": "40-14N",
+    "lon_raw": "141-51E",
+    "local": "1942-09-04 1655(K)",
+    "page": "rg38-74818987/p29",
+    "note": "Ship contact 56: Freighter, similar to (55), tonnage 9000. (Sank) (course 340, speed 8). Attack 9 at 1745K",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.85,
+     40.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 8",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-04T07:44Z",
+    "lat_raw": "40-14N",
+    "lon_raw": "141-51E",
+    "local": "1942-09-04 1744(K)",
+    "page": "rg38-74818987/p18",
+    "note": "Position is the contact table's for the target attacked (no attack position is typed); contact 55 (p29, at 1634K) 'Freighter, flush deck ... tonnage 11,000 - 13,000. (Sank)'. 1744K 'Fired one torpedo (astern shot) at leading ship, range 500 yards'; 'The sinkings occurred one mile off Benten Bana'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.85,
+     40.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 9",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-04T07:45Z",
+    "lat_raw": "40-14N",
+    "lon_raw": "141-51E",
+    "local": "1942-09-04 1745(K)",
+    "page": "rg38-74818987/p18",
+    "note": "Position is the contact table's for the target attacked (no attack position is typed); contact 56 (p29, at 1655K) 'Freighter, similar to (55), tonnage 9000. (Sank)'. 1745K 'fired two stern shots, spread 2 deg at an estimated range of 1000 yards'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.85,
+     40.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 57",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-04T08:20Z",
+    "lat_raw": "40-12N",
+    "lon_raw": "141-49E",
+    "local": "1942-09-04 1820(K)",
+    "page": "rg38-74818987/p29",
+    "note": "Ship contact 57: Freighter, similar to Seattle Maru, tonnage 5800 (Sunk) (course and speed: Anchored). Attack 10 at 1846K",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8167,
+     40.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 10",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-04T08:46Z",
+    "lat_raw": "40-12N",
+    "lon_raw": "141-49E",
+    "local": "1942-09-04 1846(K)",
+    "page": "rg38-74818987/p18",
+    "note": "Position is the contact table's for the target attacked (no attack position is typed); contact 57 (p29, at 1820K) 'Freighter, similar to Seattle Maru, tonnage 5800 (Sunk)', Anchored, in Kuji Wan off the town of Minato. 1846K one bow tube at an estimated 6500 yards; 'actual range was in excess of 7500 yards' (p19), so GUARDFISH was about 4 miles from this position",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8167,
+     40.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 58",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-04T09:05Z",
+    "lat_raw": "40-10N",
+    "lon_raw": "141-53E",
+    "local": "1942-09-04 1905(K)",
+    "page": "rg38-74818987/p29",
+    "note": "Ship contact 58: Freighter, similar to Alaska Maru, but much larger, tonnage 9000 - 11,000 (Sank) (course 343, speed 7.5). Attack 11 at 1926K",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8833,
+     40.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 59",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-04T09:05Z",
+    "lat_raw": "40-12N",
+    "lon_raw": "141-52E",
+    "local": "1942-09-04 1905(K)",
+    "page": "rg38-74818987/p29",
+    "note": "Ship contact 59: Patrol Vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8667,
+     40.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 11",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-04T09:26Z",
+    "lat_raw": "40-10N",
+    "lon_raw": "141-53E",
+    "local": "1942-09-04 1926(K)",
+    "page": "rg38-74818987/p19",
+    "note": "Position is the contact table's for the target attacked (no attack position is typed); contact 58 (p29, at 1905K) 'Freighter, similar to Alaska Maru, but much larger, tonnage 9000 - 11,000 (Sank)'. 1926K 'Fired two bow torpedoes at 1000 yard range'; 1929K another, missed; 1942K sank; 'one mile off shore'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8833,
+     40.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 60",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-04T11:12Z",
+    "lat_raw": "40-12N",
+    "lon_raw": "142-08E",
+    "local": "1942-09-04 2112(K)",
+    "page": "rg38-74818987/p29",
+    "note": "Ship contact 60: Patrol Vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1333,
+     40.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 61",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-04T11:12Z",
+    "lat_raw": "40-12N",
+    "lon_raw": "142-08E",
+    "local": "1942-09-04 2112(K)",
+    "page": "rg38-74818987/p29",
+    "note": "Ship contact 61: Patrol Vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1333,
+     40.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 62",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-04T12:20Z",
+    "lat_raw": "40-21N",
+    "lon_raw": "142-24E",
+    "local": "1942-09-04 2220(K)",
+    "page": "rg38-74818987/p29",
+    "note": "Ship contact 62: Patrol Vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.4,
+     40.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 63",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-05T05:20Z",
+    "lat_raw": "40-11N",
+    "lon_raw": "144-12E",
+    "local": "1942-09-05 1520(K)",
+    "page": "rg38-74818987/p29",
+    "note": "Ship contact 63: Sampan (course ---, speed --). Narrative (p20): 0449K 'Submerged 110 miles off the coast'; 1520K 'Sighted and avoided a sampan'",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.2,
+     40.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 64",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-06T03:20Z",
+    "lat_raw": "42-22N",
+    "lon_raw": "143-50E",
+    "local": "1942-09-06 1320(K)",
+    "page": "rg38-74818987/p30",
+    "note": "Ship contact 64: Freighter, 1500 - 2000 tons (course 220, speed 12). Time typed '1320]' (the zone letter broken); narrative (p20) 1320K 'Freighter, hull down appeared from the Northeastward'",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.8333,
+     42.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 65",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-06T04:36Z",
+    "lat_raw": "42-15N",
+    "lon_raw": "143-45E",
+    "local": "1942-09-06 1436(K)",
+    "page": "rg38-74818987/p30",
+    "note": "Ship contact 65: Minesweeper (course 040, speed 8). Narrative (p20): 'Three mine sweeps in formation (line abreast) steamed along our track'",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.75,
+     42.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 66",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-06T04:36Z",
+    "lat_raw": "42-15N",
+    "lon_raw": "143-45E",
+    "local": "1942-09-06 1436(K)",
+    "page": "rg38-74818987/p30",
+    "note": "Ship contact 66: Minesweeper (course 040, speed 8)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.75,
+     42.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 67",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-06T04:36Z",
+    "lat_raw": "42-15N",
+    "lon_raw": "143-45E",
+    "local": "1942-09-06 1436(K)",
+    "page": "rg38-74818987/p30",
+    "note": "Ship contact 67: Minesweeper (course 040, speed 8)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.75,
+     42.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 68",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-06T05:59Z",
+    "lat_raw": "42-13N",
+    "lon_raw": "143-35E",
+    "local": "1942-09-06 1559(K)",
+    "page": "rg38-74818987/p30",
+    "note": "Ship contact 68: Patrol Vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.5833,
+     42.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 69",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-06T06:03Z",
+    "lat_raw": "42-13N",
+    "lon_raw": "143-35E",
+    "local": "1942-09-06 1603(K)",
+    "page": "rg38-74818987/p30",
+    "note": "Ship contact 69: Patrol Vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.5833,
+     42.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 70",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-06T06:03Z",
+    "lat_raw": "42-13N",
+    "lon_raw": "143-35E",
+    "local": "1942-09-06 1603(K)",
+    "page": "rg38-74818987/p30",
+    "note": "Ship contact 70: Patrol Vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.5833,
+     42.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 71",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-07T05:22Z",
+    "lat_raw": "40-30N",
+    "lon_raw": "144-58E",
+    "local": "1942-09-07 1522(K)",
+    "page": "rg38-74818987/p30",
+    "note": "Ship contact 71: Sampan (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.9667,
+     40.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 72",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-07T07:34Z",
+    "lat_raw": "40-27N",
+    "lon_raw": "144-56E",
+    "local": "1942-09-07 1734(K)",
+    "page": "rg38-74818987/p30",
+    "note": "Ship contact 72: Patrol Vessel (course ---, speed --). Narrative (p20): 'A patrol vessel appeared at 4 miles on our port quarter and closed to within 2 miles'",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.9333,
+     40.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 73",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-08T19:50Z",
+    "lat_raw": "38-41N",
+    "lon_raw": "141-50E",
+    "local": "1942-09-09 0550(K)",
+    "page": "rg38-74818987/p30",
+    "note": "Ship contact 73: Patrol Vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8333,
+     38.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 74",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-08T23:14Z",
+    "lat_raw": "38-45N",
+    "lon_raw": "141-50E",
+    "local": "1942-09-09 0914(K)",
+    "page": "rg38-74818987/p30",
+    "note": "Ship contact 74: Freighter, 9000 tons (course 186, speed 8). Attack 12 at 1031K",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8333,
+     38.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 12",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-09T00:31Z",
+    "lat_raw": "38-45N",
+    "lon_raw": "141-50E",
+    "local": "1942-09-09 1031(K)",
+    "page": "rg38-74818987/p21",
+    "note": "Position is the contact table's for the target attacked (no attack position is typed); contact 74 (p30, at 0914K) 'Freighter, 9000 tons'. 1031K 'fired two torpedoes at an estimated range of 500 yards or less and missed both'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8333,
+     38.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 75",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-09T00:43Z",
+    "lat_raw": "38-45N",
+    "lon_raw": "141-50E",
+    "local": "1942-09-09 1043(K)",
+    "page": "rg38-74818987/p30",
+    "note": "Ship contact 75: Patrol Vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8333,
+     38.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 76",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-09T01:50Z",
+    "lat_raw": "38-51N",
+    "lon_raw": "141-54E",
+    "local": "1942-09-09 1150(K)",
+    "page": "rg38-74818987/p31",
+    "note": "Ship contact 76: Patrol Vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.9,
+     38.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 77",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-09T02:35Z",
+    "lat_raw": "38-51N",
+    "lon_raw": "141-54E",
+    "local": "1942-09-09 1235(K)",
+    "page": "rg38-74818987/p31",
+    "note": "Ship contact 77: Patrol Vessel (course ---, speed --)",
+    "fix": "ship-contact positions are the target, not GUARDFISH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.9,
+     38.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-16T00:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-23W",
+    "local": "1942-09-15 1200(Y)",
+    "page": "rg38-74818987/p40",
+    "note": "'Arrived Midway on September 15, 1942, from First War Patrol' (Second War Patrol report's prologue; the First's narrative ends 'September 11 to 15 Enroute Midway', p22). Port position; no time given, noon assumed; zone Y as the outbound departure from Midway",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3833,
+     28.2
+    ]
+   }
+  }
+ ]
+}

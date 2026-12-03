@@ -1,0 +1,14 @@
+# USS FINBACK (SS-230). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: FINBACK
+hull: SS-230
+class: Gato          # the report doesn't name her class; DANFS, "Finback I (SS-230)", and the hull numbers SS-212 to SS-284 (Gato class)
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class: her second war patrol, off northern Formosa and in the Formosa Strait, October-November 1942"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 2, name: Second War Patrol, dates: 23 Sep 1942 – 20 Nov 1942 }

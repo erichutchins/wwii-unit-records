@@ -1,0 +1,116 @@
+# The Japanese record of this patrol's attacks, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# The Kii Defence Unit (紀伊防備隊), which guarded the Kii Suido, kept a war diary whose section (二) 敵軍ノ情勢 (the
+# enemy situation) tables the submarine events near its area: "敵潜水艦頻繁ニ本邦近海ニ出没シツツアリ（當防備區附近ニ摘記）"
+# (enemy submarines appear frequently in the home waters; those near this defence area noted). Columns: 月日 (date),
+# 時刻 (time), 位置 (longitude above latitude in kanji numerals, or a bearing and distance from a light or cape), 船名
+# (ship), 記事 (remarks). May 1942 is handwritten (jacar:C08030422400, pp. 04-07); June is typed (jacar:C08030423100, p05).
+# No zone is written; taken as I (Tokyo time), assumed. Read from pages rendered at 400-600 dpi from the JACAR PDFs.
+# Searched and not found: the trawler of the gun action on 10 May (a picket boat some 600 miles east of Japan, the
+# 22nd Squadron's patrol line): the 22nd Squadron's war diary (第２２戦隊戦時日誌, jacar:C08030070100) runs from June
+# 1942 and the Northern Patrol Force's (北方哨戒部隊, jacar:C08030069600) ends on 20 April, so May 1942 is not on
+# JACAR under either. The submarine of 13 May: JANAC's naval losses list no Japanese submarine lost in May 1942 but
+# I-28 and I-164 (17 May, credited to other boats; janac:3/p2), and the Kii unit's table has nothing at that time
+# (its one 13 May entry is at 0855, a mile off a light on the Kii coast). 21 May (two misses) and 26 May (one miss at a trawler): no entry at
+# those times; the unit's 21 May 1040 entry (a ship attacked, Shionomisaki 172°, 24 nm) is four hours before
+# SILVERSIDES's attack and well south of it, and is the depth charging she heard that forenoon (p05, p13).
+
+- id: J01
+  source: jacar:C08030422400
+  page: p05
+  ship: Teimusu Maru; Shishiri?? Maru
+  event: torpedoed
+  date: 1942-05-17
+  time: '1717'
+  zone: I
+  lat_raw: 33-28N
+  lon_raw: 135-34E
+  original: 十七 一七一七 一七四五 一三五、三四 三三、二八 テイムス シシリ?? 丸 攻撃ヲ受ク（一九一〇紀伊水道對潛非常警報發令）
+  translation: >-
+    17th, 1717 and 1745, 135°34′ E 33°28′ N: Teimusu Maru and Shishiri?? Maru attacked (1910: anti-submarine emergency
+    alarm issued for the Kii Suido)
+  note: >-
+    Kii Defence Unit war diary, May 1942, enemy-submarine table. The time cell holds two times side by side (1717 and
+    1745), the ship cell two names side by side ending in one 丸: テイムス (Teimusu, the katakana for Thames) and a
+    second read シシリ with the last one or two characters uncertain (シシリユウ?). The remark says only that they were
+    attacked (攻撃ヲ受ク), not hit or sunk; the table's entries for ships hit say 雷撃ヲ受ケ (torpedoed) and the damage.
+    SILVERSIDES fired at a medium freighter at 1723 and a large one at 1740 (her table, zone I), within six minutes of
+    each time, and her contacts table puts both at 33-28 135-33, a minute of longitude from this entry
+- id: J02
+  source: jacar:C08030422400
+  page: p06
+  event: sub_sighted
+  date: 1942-05-17
+  time: '1830'
+  zone: I
+  original: 〃 一八三〇 潮岬二八〇度一七浬 潛沒潛水艦飛行機ヨリ攻撃ス
+  translation: '(17th) 1830, Shionomisaki 280°, 17 nm: a submerged submarine attacked from the air'
+  note: >-
+    The same table, the next entry. 17 nm west of Shionomisaki is off Ichiezaki, a few miles from the 1717 position.
+    SILVERSIDES was deep after her second attack until she surfaced at 2005 and heard "Three other explosions ... an
+    hour later, either on target or from depth charges" (narrative p05)
+- id: J03
+  source: jacar:C08030422400
+  page: p06
+  ship: Naryū
+  event: sub_sighted
+  date: 1942-05-17
+  time: '1915'
+  zone: I
+  original: 〃 一九一五 市江崎一三三度七.八浬 成生 探知攻撃ス
+  translation: '(17th) 1915, Ichiezaki 133°, 7.8 nm: Naryū detected and attacked'
+  note: >-
+    The same table. 成生 is read as the minelayer Naryū (romanization ours); the entry gives no target, under the
+    table's heading of enemy submarines. Fifty minutes before SILVERSIDES surfaced (2005 I, p05)
+- id: J04
+  source: jacar:C08030422400
+  page: p06
+  ship: Asahisan Maru
+  event: torpedoed
+  date: 1942-05-22
+  time: '1145'
+  zone: I
+  original: 二十二 一一四五 市江崎南 三浬 朝日山丸 雷撃ヲ受ケ前部切斷 海岸ニ坐礁
+  translation: >-
+    22nd, 1145, Ichiezaki south, 3 nm: Asahisan Maru torpedoed, her forward part cut off; grounded on the coast
+  note: >-
+    The same table. 朝日山丸 romanized Asahisan Maru (ours; also read Asahiyama). SILVERSIDES fired two torpedoes at
+    1143 I (table) or 1144 I (Part VIII) at a "Nav. Aux Large Freighter" and reported "First blew bow off" and the
+    ship "going down rapidly at 45° angle"; the entry has her bow cut off and beached, not sunk. JANAC lists no loss on
+    22 May 1942 in these waters (janac:4/p31). The table's next entries (22nd 1420 and 1445, bearings from the base
+    and from Ichiezaki) are the unit's aircraft and patrol craft against a submarine; not transcribed
+- id: J05
+  source: jacar:C08030423100
+  page: p05
+  event: sub_sighted
+  date: 1942-06-03
+  time: '1500'
+  zone: I
+  lat_raw: 33-27N
+  lon_raw: 135-33E
+  original: 三日 一五〇〇 一三五、三三 三三、二七 雷跡
+  translation: '3rd, 1500, 135°33′ E 33°27′ N: torpedo track'
+  note: >-
+    Kii Defence Unit war diary, June 1942, the same table, typed. The remark is faint and read with doubt (雷跡,
+    a torpedo track). The position is a minute of latitude from SILVERSIDES's contacts table (33-26 135-33, 1450 I)
+- id: J06
+  source: jacar:C08030423100
+  page: p05
+  ship: Miyazaki Maru
+  event: torpedoed
+  date: 1942-06-03
+  time: '1515'
+  zone: I
+  original: >-
+    三日 一五一五 潮岬二七五度九.二浬 本基地飛行機 宮崎丸雷撃ヲ受ク 爆撃 索敵 ／ 三日 一五三〇 市江埼一三四度一一浬 眞鶴 ｛眞鶴 二高島丸 成生 九日東丸｝
+    爆雷攻撃 効果確實 撃沈ト認ム ／ 三日 一六〇〇 紀伊水道對潛非常警報發令
+  translation: >-
+    3rd, 1515, Shionomisaki 275°, 9.2 nm, aircraft of this base: Miyazaki Maru torpedoed; bombing, search. / 3rd,
+    1530, Ichiezaki 134°, 11 nm, Manazuru: Manazuru, No. 2 Takashima Maru, Naryū and No. 9 Nittō Maru, depth-charge
+    attack, effect certain, judged sunk. / 3rd, 1600: anti-submarine emergency alarm issued for the Kii Suido
+  note: >-
+    The same table, three entries; a brace groups the four ships against the 1515 and 1530 rows. "Judged sunk" is the
+    escorts' claim against the submarine, which surfaced at 2025 (p07). 9.2 nm west of Shionomisaki is off Ichiezaki,
+    about where SILVERSIDES put the tanker. Her table and narrative time the attack 1450 I, her Part VIII (p09) 1514;
+    the entry's 1515 agrees with Part VIII. She claimed a tanker "similar to TATEKAWA MARU 10,100 gross", one hit; the
+    entry names Miyazaki Maru (宮崎丸) torpedoed and says nothing of her damage. JANAC lists no loss on 3 June 1942
+    in these waters (janac:4/p32). Romanizations of the escorts ours

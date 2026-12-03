@@ -1,0 +1,315 @@
+# The attack data sheets' words, as typed (Enclosure (A) pp. 16-33, scans p19-p36). Hand-edited; the numbers are in
+# attacks.csv. Each sheet runs over two scans: `page` (time, position, target and own-ship data, type of attack) and
+# `table_page` (one column per torpedo). attacks.csv cites `page`.
+# attacks.csv units, as typed: courses degrees (T), speeds kts, ranges yds, depths and drafts ft. Every sheet's time is
+# GCT (Z); the narrative's times are zone I (-9). The sheets type track, gyro, erratic, firing interval and spread once
+# for the salvo ("Averaged 80 starboard", "Eight Seconds"), each with a star footnoted "* - Estimates only. It is
+# impossible to get these data during action."; attacks.csv repeats the salvo's value on each torpedo's row, the
+# interval as 0 then 8, and the star is quoted here. A spread typed per torpedo in degrees (0 - 0 - 4R - 4L) is
+# attacks.csv's offset; one typed in words (Middle - Middle - Bow - Stern) is `spread` here alone.
+# Tubes 1-6 are forward and 7-10 aft. The stern tubes' gyro angles are typed from the stern: for attacks 5, 8 and 9,
+# own course + 180 + gyro + 180 - target course gives the typed track, which check_attacks.py (bow tubes assumed)
+# reports as 180 degrees off.
+# Every torpedo: Mark Torpedo Mk. 14-3-A, Mark Exploder Mk. 6-1, Actuation Set Contact, Mark Warhead Mk. 16,
+# Explosive Torpex, Sea Condition SMOOTH, Overhaul Activity U.S.S. BUSHNELL. Serials are in `torpedo_detail`.
+
+- attack: Attack 1
+  sheet_heading: "TORPEDO ATTACK REPORT. U.S.S. TRIGGER TORPEDO ATTACK NO. ONE PATROL NO. SIX"
+  time: "1155 Z"
+  date: Sept. 17, 1943
+  position: "Lat. 27-10 N. Long. 126-15 E."
+  description: >-
+    Second ship in two ship unescorted convoy. Similar GOSYO MARU, page 49, ONI 208 J, 8500 tons. Radar contact.
+    Visibility poor.
+  sunk: None.
+  damaged_or_probably_sunk: None.
+  determined_by: Saw two torpedoes hit, both duds.
+  target_line: "Target draft: 20 Course: 070 Speed: 8 Range 1100 (at firing)"
+  own_ship: "Speed: 5 Course: 345 Depth: Surface Angle: 15 L (at firing)"
+  type_attack: Night surface, with radar, periscope, sound and TBT bearings and ranges.
+  tubes: "#1 #2 #3 #4"
+  track: Averaged 80 starboard *
+  gyro: Averaged 15 left *
+  hits: Two hits - Two misses
+  actuation_actual: None
+  spread: 0 - 0 - 4R - 4L *
+  sea: SMOOTH
+  overhaul: U.S.S. BUSHNELL
+  remarks: Both hits were duds.
+  footnote: "* - Estimates only. It is impossible to get these data during action."
+  torpedo_detail: >-
+    Erratic: None *. Depth: Twelve feet. Power: HIGH. Torpedo serials 25451, 25544, 24286, 20085; exploder serials
+    17578, 6153, 6577, 17431; warhead serials 10582, 2125, 1842, 1927. Firing Interval: Eight Seconds *
+  page: rg38-74857316/p19
+  table_page: rg38-74857316/p20
+  note: >-
+    The narrative (p05) has the attack at 2055 I, four torpedoes on an 80 starboard track at 1100 yards, gyro angles
+    15 L, two hits both duds; the target fired its guns and dropped three depth charges as TRIGGER dived.
+
+- attack: Attack 2
+  sheet_heading: "TORPEDO ATTACK DATA. U.S.S. TRIGGER TORPEDO ATTACK NO. TWO PATROL NO. SIX"
+  time: "1523 Z"
+  date: Sept. 17, 1943
+  position: "Lat. 27-31 N. Long. 126-57 E."
+  description: >-
+    Unescorted new type freighter. Same target as attack #1. Radar contact. Visibility good - bright moon.
+  sunk: The target. GOSYO MARU type - 8500 tons.
+  damaged_or_probably_sunk: None.
+  determined_by: Saw torpedo hit. Saw ship sink.
+  target_line: "Target draft: 20 Course: 130 Speed: 8 Range: 1000 (at firing)"
+  own_ship: "Speed: 4 Course: 010 Depth: 55 ft. Angle: 10 L (at firing)"
+  type_attack: >-
+    Night radar at 40 feet, radar and sound ranges, periscope bearings. Periscope bearings and periscope depth at time
+    of firing.
+  tubes: "#6 #5 #4 #3"
+  track: Average 130 Port *
+  gyro: Average 10 left *
+  hits: Two hits - two misses
+  actuation_actual: One Contact
+  spread: Middle - Middle - Bow - Stern *
+  sea: SMOOTH
+  overhaul: U.S.S. BUSHNELL
+  remarks: One hit was a dud.
+  footnote: "* - Estimates only. It is impossible to get these data during action."
+  torpedo_detail: >-
+    Erratic: No, No, No, No *. Depth: Twelve feet. Power: HIGH. Torpedo serials 23149, 23161, 24255, 23608;
+    exploder serials 11846, 10771, 17667, 17971; warhead serials 13927, 9279, 1?70, 10455. Firing Interval: Eight
+    Seconds *
+  page: rg38-74857316/p21
+  table_page: rg38-74857316/p22
+  note: >-
+    The time, 1523 Z on 17 September, is 0023 I on the 18th, the narrative's time (p06: fired four, 130 port track,
+    1000 yards, gyro angles zero; one hit under the stern, the ship sank in two minutes). The sheet's gyro is 10 left,
+    the narrative's zero. With own course 010 and target course 130 the bow tubes' track works out 50 starboard, not
+    the 130 port typed on the sheet and in the narrative: kept as typed. The second line of Type Attack is typed
+    lighter, as if added later.
+
+- attack: Attack 3
+  sheet_heading: "U.S.S. TRIGGER: TORPEDO ATTACK NO. THREE PATROL NO. SIX."
+  time: "1156 Z"
+  date: Sept. 21, 1943.
+  position: "Lat. 262-7 N. Long. 122-40 E."
+  description: >-
+    Large new type tanker, leading ship, right hand column, of six ship convoy. Heavy tripod masts, forward and aft,
+    and gun mounts on bow and stern.
+  sunk: The target. NIPPON MARU type tanker, 10,000 tons. Page 263, ONI 208 J.
+  damaged_or_probably_sunk: None
+  determined_by: Saw ship blow up.
+  target_line: "Target draft: 30 Course: 080 Speed: 8 Range: 1600 (at firing)"
+  own_ship: "Speed: 10 Course: 350 Depth: Surface Angle: 10 L (at firing)"
+  type_attack: Night surface, with radar,periscope, sound, and TBT bearings and ranges.
+  tubes: "#1 #2 #3"
+  track: Average 80 starboard *
+  gyro: Average 10 left *
+  hits: Two hits
+  actuation_actual: Two Contact
+  spread: 0 - 3R - 3L *
+  sea: SMOOTH
+  overhaul: U.S.S. BUSHNELL
+  remarks: None
+  footnote: "* - Estimates only. It is impossible to get these data during action."
+  torpedo_detail: >-
+    Erratic: No *. Depth Set: Twelve feet. Power: HIGH. Torpedo serials 25473, 25499, 25567; exploder serials 10221,
+    11309, 11073; warhead serials 1993, 2339, 872. Firing Interval: Eight Seconds *
+  page: rg38-74857316/p23
+  table_page: rg38-74857316/p24
+  note: >-
+    The latitude is typed 262-7 N; positions.csv corrects it to 26-27 N, the position of attacks 4 to 9 and of the
+    contact tables. This sheet has no "TORPEDO ATTACK REPORT" heading. Narrative (p08): fired three at TANKER #1 at
+    2056 I, 80 starboard track, gyro angles 10 L, 1600 yards; a hit in the after part and another amidships eight
+    seconds later; gasoline fire.
+
+- attack: Attack 4
+  sheet_heading: "TORPEDO ATTACK REPORT. U.S.S. TRIGGER TORPEDO ATTACK NO. FOUR PATROL NO. SIX"
+  time: "1157 Z"
+  date: September 21, 1943
+  position: "Lat. 26-27 N. Long. 122-40 E."
+  description: Old type tanker, second ship right hand column of six ship convoy.
+  sunk: >-
+    The target. SYOYO MARU type tanker, 7500 tons, page 273, ONI 208-J. Second freighter in far column. ARGUN MARU
+    type, 6700 tons, page 230, ONI 208-J.
+  damaged_or_probably_sunk: None.
+  determined_by: Saw tanker catch on fire and later blow up. Saw freighter break in half and sink immediately.
+  target_line: >-
+    Tanker Draft: 20 Course 080 Speed: 8 Range: 1200 (at firing). Freighter Draft: 20 Course: 080 Speed: 8 Range:
+    2100 (at firing)
+  own_ship: "Speed: 10 Course: 320 Depth: Surface Angle: 0 (at firing)"
+  type_attack: Night surface, with radar, periscope, sound, and TBT bearings and ranges.
+  tubes: "#4 #5 #6"
+  track: Average 60 starboard *
+  gyro: Average 0 *
+  hits: Two hits
+  actuation_actual: Two contact
+  spread: 0 -- 3R -- 3L *
+  sea: SMOOTH
+  overhaul: U.S.S. BUSHNELL
+  remarks: None.
+  footnote: "* - Estimates only. It is impossible to get these data during action."
+  torpedo_detail: >-
+    Erratic: No *. Depth Set: Twelve feet. Power: HIGH. Torpedo serials 25547, 24888, 2?552 (the second figure
+    overtyped); exploder serials 6560, 3426, 6545; warhead serials 10440, 2144, 1041. Firing Interval: Eight Seconds *
+  page: rg38-74857316/p25
+  table_page: rg38-74857316/p26
+  note: >-
+    attacks.csv gives the tanker's range (1200), the ship aimed at; the freighter in the far column (2100 yards) was
+    hit by a torpedo that passed the tanker. Narrative (p08-p09): fired three at TANKER #2 at 2057 I; one hit at
+    2058-10 and one amidships FREIGHTER #2 at 2058-50, which broke in half and sank, its radar pip disappearing; the
+    tanker burned and blew up at 0055 I on the 22nd.
+
+- attack: Attack 5
+  sheet_heading: "TORPEDO ATTACK REPORT. U.S.S. TRIGGER TORPEDO ATTACK NO. FIVE PATROL NO. SIX"
+  time: "1200 Z"
+  date: September 21, 1943
+  position: "Lat. 26-27 N. Long. 122-40 E."
+  description: Old type tanker, third ship right hand column of six ship convoy.
+  sunk: None.
+  damaged_or_probably_sunk: None.
+  determined_by: "- - - -"
+  target_line: "Target Draft: 20 Course: 100 Speed: 8 Range: 1000 (at firing)"
+  own_ship: "Speed: 10 Course: 150 Depth: Surface Angle: 0 (at firing)"
+  type_attack: Night surface, with radar, periscope, and TBT bearings and ranges.
+  tubes: "# 7 # 8 # 9"
+  track: Average 50 starboard *
+  gyro: Average 0 *
+  hits: No hits
+  actuation_actual: None
+  spread: 0 - 3R - 3L *
+  sea: SMOOTH
+  overhaul: U.S.S. BUSHNELL
+  remarks: None.
+  footnote: "* - Estimates only. It is impossible to get these data during action."
+  torpedo_detail: >-
+    Erratic: No *. Power: HIGH. Torpedo serials 24884, 24929, 24235; exploder serials 11890, 10320, 6571; warhead
+    serials 5729, 4728, 1897. Firing interval: EIGHT SECONDS *
+  page: rg38-74857316/p27
+  table_page: rg38-74857316/p28
+  note: >-
+    The torpedo table has no Depth Set line; depth_set is blank. Narrative (p09): fired three aft at 2100 I, 50
+    starboard track, 1000 yards, at the third tanker, which was closing and firing her bow gun; all missed.
+
+- attack: Attack 6
+  sheet_heading: "TORPEDO ATTACK REPORT. U.S.S. TRIGGER TORPEDO ATTACK NO. SIX PATROL NO. SIX"
+  time: "1201 Z"
+  date: Sept. 21, 1943
+  position: "Lat. 26-27 N. Long. 122-40 E."
+  description: "Same target as attack # 5."
+  sunk: Target. SAN PEDRO MARU type tanker, 7300 tons. Page 275, ONI 208-J.
+  damaged_or_probably_sunk: None.
+  determined_by: Saw target hit. Saw target sink.
+  target_line: "Target Draft: 20 Course: 130 Speed: 8 Range: 800 (at firing)"
+  own_ship: "Speed: 12 Course: 150 Depth: Surface Angle: 10 R (at firing)"
+  type_attack: Night surface, with radar, periscope, sound, and TBT bearings and ranges.
+  tubes: "# 10"
+  track: 15 starboard
+  gyro: 10 right
+  hits: Hit
+  actuation_actual: One contact
+  spread: "- - -"
+  sea: Smooth
+  overhaul: USS BUSHNELL
+  remarks: None.
+  torpedo_detail: >-
+    Depth Set: 12 feet. Power: High. Erratic: No. Mark Torpedo: 14-3-a, serial 24153; exploder Mk. 6-1, serial
+    10837; warhead 16, serial 1908. Firing Interval: - - -
+  page: rg38-74857316/p29
+  table_page: rg38-74857316/p30
+  note: >-
+    One stern torpedo, "down the throat" at a zero angle on the bow (narrative p09, 2101 I, 800 yards, gyro 10 R); hit
+    the starboard bow. The typed track (15 starboard) lies between what the stern tube's gyro gives read either way
+    from the stern (10 or 30 starboard). The narrative (p12) has a stern standing vertical at 2142 and going under at
+    2147, believed TANKER #3; the captain called the proof "not completely conclusive" (p14).
+
+- attack: Attack 7
+  sheet_heading: "TORPEDO ATTACK REPORT. U.S.S. TRIGGER TORPEDO ATTACK NO. SEVEN PATROL NO. SIX"
+  time: "1312 Z"
+  date: Sept. 21, 1943
+  position: "Lat. 26-27 N. Long. 122-40 E."
+  description: Old type freighter, third ship in far column of six ship convoy.
+  sunk: None.
+  damaged_or_probably_sunk: Target. LIMA MARU type freighter, 7000 tons, page 227, ONI 208-J.
+  determined_by: Saw two hits in bow. Target sank till bow was awash.
+  target_line: "Target draft: 20 Course: 000 Speed: 7 Range: 1400 (at firing)"
+  own_ship: "Speed: 5 Course: 270 Depth: Surface Angle: 0 (at firing)"
+  type_attack: Night surface, with radar, periscope, sound and TBT bearings and ranges.
+  tubes: "# 1 # 2"
+  track: Average 90 starboard *
+  gyro: Average 0 *
+  hits: Two hits
+  actuation_actual: Two Contact
+  spread: Two degrees *
+  sea: SMOOTH
+  overhaul: U.S.S. BUSHNELL
+  remarks: None.
+  footnote: "* - Estimates only. It is impossible to get these data during action."
+  torpedo_detail: >-
+    Depth Set: Twelve feet. Power: HIGH. Erratic: No. Torpedo serials 39506, 3554 (as typed); exploder serials 6437,
+    6586; warhead serials 3619, 1989. Firing Interval: Eight Seconds *
+  page: rg38-74857316/p31
+  table_page: rg38-74857316/p32
+  note: >-
+    Narrative (p12): fired the last two bow torpedoes at FREIGHTER #3 at 2212 I, 90 starboard track, 1400 yards; two
+    hits in the bow; at 2220 she was down to her main deck forward and dead in the water.
+
+- attack: Attack 8
+  sheet_heading: "TORPEDO ATTACK REPORT. U.S.S. TRIGGER TORPEDO ATTACK NO. EIGHT PATROL NO. SIX"
+  time: "1336 Z"
+  date: Sept. 21, 1943
+  position: "Lat. 26-27 N. Long. 122-40 E."
+  description: "Same target as attack # 7, damaged."
+  sunk: None.
+  damaged_or_probably_sunk: None.
+  determined_by: No results. One dud.
+  target_line: "Target Draft: 30 Course: 345 Speed: 0 Range: 2200 (at firing)"
+  own_ship: "Speed: 10 Course: 235 Depth: Surface Angle: 0 (at firing)"
+  type_attack: Night surface, with radar, periscope, sound, and TBT bearings and ranges.
+  tubes: "#10 # 7"
+  track: Average 110 port *
+  gyro: Average 0 *
+  hits: One miss, one dud
+  actuation_actual: "(dashes only)"
+  spread: Two degrees *
+  sea: SMOOTH
+  overhaul: U.S.S. BUSHNELL
+  remarks: The single hit was a dud.
+  footnote: "* - Estimates only. It is impossible to get these data during action."
+  torpedo_detail: >-
+    Depth Set: Twelve feet. Power: HIGH. Erratic: No *. Torpedo serials 23193, 23462; exploder serials 6608, 6379;
+    warhead serials 5950, 2086. Firing Interval: Eight seconds *
+  page: rg38-74857316/p33
+  table_page: rg38-74857316/p34
+  note: >-
+    Narrative (p13): fired two stern tubes at 2236 I, 110 port track, 2200 yards, "MISSED (OR DUD)". The sheet's
+    target speed is 0 (the narrative has her dead in the water at 2220).
+
+- attack: Attack 9
+  sheet_heading: "TORPEDO ATTACK REPORT. U.S.S. TRIGGER TORPEDO ATTACK NO. NINE PATROL NO. SIX"
+  time: "1522 Z"
+  date: Sept. 21, 1943.
+  position: "Lat. 26-27 N. Long. 122-40 E."
+  description: "Same target as attack # 7, damaged."
+  sunk: None.
+  damaged_or_probably_sunk: None.
+  determined_by: No results. One dud.
+  target_line: "Target Draft: 30 Course: 340 Speed: 4 Range: 1000 (at firing)"
+  own_ship: "Speed: 4 Course: 250 Depth: 40 ft. Angle: 0 (at firing)"
+  type_attack: >-
+    Submerged, night radar attack, using periscope bearings, sound bearings and ranges, and radar ranges.
+  tubes: "# 8 # 9"
+  track: Average 90 port *
+  gyro: Average 0 *
+  hits: One miss, one dud
+  actuation_actual: "(dashes only)"
+  spread: 1/4 inside bow, 1/4 inside stern *
+  sea: SMOOTH
+  overhaul: U.S.S. BUSHNELL
+  remarks: The hit was a dud.
+  footnote: "* - Estimates only. It is impossible to get these data during action."
+  torpedo_detail: >-
+    Depth Set: Twelve Feet. Power: HIGH. Erratic: No *. Torpedo serials 24343, 23459; exploder serials 3781, 14250;
+    warhead serials 1877, 6260. Firing interval: Eight seconds *
+  page: rg38-74857316/p35
+  table_page: rg38-74857316/p36
+  note: >-
+    1522 Z on the 21st is 0022 I on the 22nd, the narrative's time (p13: dived 0010 I; fired the last two torpedoes,
+    90 port track, 1000 yards; one hit and one miss by sound, no detonation). At 0036 she was seen with her
+    forecastle awash, making 4 knots.

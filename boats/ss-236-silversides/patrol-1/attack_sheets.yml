@@ -1,0 +1,162 @@
+# SILVERSIDES's first patrol report (May-June 1942) has no torpedo attack data sheets. Part V (Contacts) and Part
+# VII (Attacks) are one appended table (pp. 14-18), a row per contact, whose right-hand columns (Torp Fired, Depth Set,
+# Track Est, Gyro, Firing Range, Hits) are filled for the seven torpedo attacks; attacks.csv transcribes those cells.
+# Hand-edited; the numbers are in attacks.csv, the words here.
+# Part VII (p08): "Firing interval on all attacks was 10 seconds, point of aim was middle of target (periscope in case of
+# attack #2), estimated draft was one foot less than depth setting. As far as known all torpedoes ran hot, straight and
+# normal." Its "attack #2" is the periscope of 13 May, so the report counts the gun action of 10 May as attack #1:
+# positions.csv gives the gun action ref Attack 1 (source gun, no rows here) and the torpedo attacks Attack 2 to 8.
+# `interval` in attacks.csv is that 10 seconds, 0 on each attack's first torpedo. The table types the track with a
+# lower-case side after it ("120s", "96 s", "102 p"); attacks.csv writes it joined and upper-case (120S, 102P). The
+# table gives one position per contact, the contact's, so the attack rows in positions.csv are off the track.
+# Own course and speed are not typed anywhere in the report, so the track check (tools/check_attacks.py) can't be
+# run. The table's times are zone I, as the narrative's; where the two disagree the CSV keeps the table's and the
+# `note` gives both. Hits are per attack: `hit` in attacks.csv is filled only where the count settles every torpedo
+# (all hit, or none).
+# The credits: COMSUBPAC's endorsement (p01) credits 1 submarine 1,400 tons, 1 trawler 350 tons, supply ships of 5,477
+# and 8,800 tons and a naval auxiliary of 9,600 tons sunk, and a tanker of 10,100 tons damaged; the squadron
+# commander's (p20) has the trawler damaged, the submarine, the 5,477-ton freighter and the 9,600-ton naval auxiliary
+# sunk, and the 8,800-ton freighter and the tanker "damaged and probably sunk".
+
+- attack: Attack 2
+  torpedoes: "1"
+  hits: "1"
+  type_of_target: Submarine
+  description: Periscope sighted
+  shot: stern tube (narrative)
+  location: 33-52 137-09
+  page: rg38-133928356/p14
+  remarks: >-
+    Periscope disappeared after torp. explosion. Explosion at 3' felt thru-out the ship.
+  narrative: >-
+    13 May 1630 I. While proceeding on surface, 40 miles south of HONSHU sighted periscope distance 1000 yards. Swung
+    and fired one torpedo from stern tube. Torpedo hit 3 minutes after firing. Periscope was never lowered until
+    torpedo hit. Full credit for sighting and sinking this submarine should go to the OOD, Lieutenant R.W. DAVENPORT,
+    USN, who had the situation well in hand when the Commanding Officer arrived on the bridge.
+  basis: >-
+    Everything from the table, rg38-133928356/p14 (target course 180, speed 3, initial range 1000, depth set 40, track
+    0, gyro 180, firing range 3000, 1 hit); the shot from the narrative (p04).
+  note: >-
+    The table's firing range (3000) is three times its initial range and the narrative's sighting distance (1000
+    yards); the narrative's hit "3 minutes after firing" fits the longer run. Point of aim the periscope (Part VII,
+    p08). COMSUBPAC credits "1 Submarine - 1,400 tons" sunk (p01); the squadron commander "Submarine - sunk" (p20).
+
+- attack: Attack 3
+  torpedoes: "3"
+  hits: "2"
+  type_of_target: Medium Freighter
+  description: >-
+    5000 ton island type freighter similar to TASAN MARU 5477 gross photo #36. Reciprocating engines. Flying call and
+    merchant flag
+  location: 33-28 135-33
+  page: rg38-133928356/p15
+  remarks: Ship blew up after heading for beach
+  narrative: >-
+    17 May 1647 I. Sighted freighter of about 5000 tons outboard from KOBE close inshore rounding SHIONO MISAKI under
+    escort of patrol vessel #63. Fired 3 torpedoes, 2 hit. Ship stopped then headed for beach about one mile distant.
+    Heavy black smoke. Having sighted larger ship astern during attack, fired 2 torpedoes at maximum range at it. Two
+    hits. Immediately after firing at second target, first freighter blew up, disintegrating in hugh cloud of smoke.
+    ... Targets identified as TASAN MARU and ASOSAN MARU class respectively.
+  basis: >-
+    Everything from the table, rg38-133928356/p15 (target course 115, speed 8, initial range 8000, depth set 15,
+    track 120s, gyro 345, firing range 4300, 2 hits).
+  note: >-
+    The table types 1723 I; the narrative's 1647 I (p05) is the time she sighted the freighter, and its account runs
+    on to the second attack without another time. Which two of the three torpedoes hit is not said.
+
+- attack: Attack 4
+  torpedoes: "2"
+  hits: "2"
+  type_of_target: Large Freighter
+  description: >-
+    9000 ton freighter similar to ASOSAN MARU 8800 gross Photo #263. Turbines. Flying call and merchant flag
+  location: 33-28 135-33
+  page: rg38-133928356/p15
+  remarks: Went deep before hits seen. 4 explosions heard after torpedo exploded
+  narrative: >-
+    As explosion was at first thought to be a depth charge from patrol, went to deep submergence without waiting to
+    see effects on second ship. Fourteen minutes after hitting second freighter another loud explosion was heard,
+    believed to be on second target. Three other explosions occurred an hour later, either on target or from depth
+    charges. ... Upon surfacing at 2005 I., searchlights from beach were seen.
+  basis: >-
+    Everything from the table, rg38-133928356/p15 (target course "120 then 80", speed "15 then 7", initial range
+    7000, depth set 15, track 96 s, gyro 180, firing range 5000, 2 hits).
+  note: >-
+    Target course and speed are typed "120 then 80" and "15 then 7"; attacks.csv writes them 120-80 and 15-7. Fired
+    "at maximum range" (narrative p05).
+
+- attack: Attack 5
+  torpedoes: "2"
+  hits: "0"
+  type_of_target: Medium Freighter
+  description: About 5000 tons. Enroute KOBE
+  location: 33-27 135-34
+  page: rg38-133928356/p15
+  narrative: >-
+    21 May 1500 I. Attacked medium freighter off ICHIYE SAKI bound for KOBE. Fired 2 torpedoes, both missed. Patrol
+    vessel came down track but we avoided at periscope depth. No depth charges.
+  basis: >-
+    Everything from the table, rg38-133928356/p15 (target course 285, speed 9, initial range 10000, depth set 20,
+    track 90 s, gyro 345, firing range 4000, 0 hits).
+
+- attack: Attack 6
+  torpedoes: "2"
+  hits: "2"
+  type_of_target: Nav. Aux Large Freighter
+  description: >-
+    Similar to PELIAS: Flying man of war flag. Dark war color. Similar to KOSHIN MARU 9600 gross Photo #35 or
+    KIMIKAWA MARU 6853 gross Photo #62-65
+  location: 33-30 135-27
+  page: rg38-133928356/p16
+  remarks: 1st hit blew bow off. Last seen at 45° angle going down fast
+  narrative: >-
+    22 May 1142 I. Sighted large freighter coming out of haze, outbound from KOBE flying man of war flag painted dark
+    war color. Similar to USS PELIAS. Two minutes after sighting, fired two torpedoes, both hit. First blew bow off,
+    second hit under bridge. When last seen, screws were out of water, ship going down rapidly at 45° angle. Patrol
+    vessel #32 commenced depth charge attack (see Part VIII). Last charge at 1720 I.
+  basis: >-
+    Everything from the table, rg38-133928356/p16 (target course 130, speed 12, initial range 4000, depth set 20,
+    track 90 s, gyro 345, firing range 1500, 2 hits).
+  note: >-
+    Table 1143 I, narrative 1142 I (sighted; fired two minutes later), Part VIII (p09) "the torpedoing and sinking
+    of a large naval auxiliary at 1144 I." Nine minutes after the explosions came the first of 28 depth charges, over
+    5 1/2 hours; SILVERSIDES went to 300 and then 325 feet and stayed deep until moonset at midnight (p09).
+
+- attack: Attack 7
+  torpedoes: "1"
+  hits: "0"
+  type_of_target: Trawler
+  description: Large trawler at first thought to be small freighter
+  location: 33-13 135-40
+  page: rg38-133928356/p17
+  remarks: Probably wooden hull. Running without lights
+  narrative: >-
+    26 May 2230 I. Sighted what appeared to be a small freighter offshore south of SHIONO MISAKI. Fired one torpedo,
+    missed. Closed and identified target as trawler, wooden hull, shallow draft, no lights. Since there were several
+    other small vessels in vicinity, all lighted, decided this may have been a trap so withdrew at 18 knots.
+  basis: >-
+    Everything from the table, rg38-133928356/p17 (target course 270, speed 10, initial range 5000, depth set 7,
+    track 90 s, gyro 0, firing range "1000 est.", 0 hits).
+  note: The firing range is typed "1000 est."; attacks.csv has 1000.
+
+- attack: Attack 8
+  torpedoes: "2"
+  hits: "1"
+  type_of_target: Tanker
+  description: >-
+    Enroute KOBE. Escorted by patrol boat. Similar to TATEKAWA MARU 10,100 gross, Photo #S90.
+  location: 33-26 135-33
+  page: rg38-133928356/p18
+  remarks: Did not observe damage Depth charge commenced
+  narrative: >-
+    3 June. At 1450 sighted large tanker close inshore enroute KOBE. Small coastal steamer and patrol boat astern.
+    Attacked with 2 torpedoes, one hit. Went to deep submergence without watching effects. Depth charging commenced
+    immediately, continued for four hours. ... Surfaced at 2025 and cleared area at 18 knots. Lights of about 30
+    small boats in vicinity. Considerable glow, probably burning oil sighted in vicinity of attack.
+  basis: >-
+    Everything from the table, rg38-133928356/p18 (target course 280, speed 12, initial range 7500, depth set 15,
+    track 102 p, gyro 352, firing range 2340, 1 hit).
+  note: >-
+    Table and narrative (p06) give 1450 I, the narrative as the time she sighted the tanker; Part VIII (p09) has "the
+    torpedoing of a tanker off ICHIYE SAKI at 1514, 3 June", depth charging 8 minutes after the torpedo explosion. The
+    only firing in the report with a port track (102 p).

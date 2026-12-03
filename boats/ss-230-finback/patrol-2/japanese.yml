@@ -1,0 +1,46 @@
+# The Japanese record of this patrol's attacks, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Found: the 1st Surface Escort Unit's battle report No. 7 for October 1942 (第一海上護衛隊戦闘詳報 第七號, 1-31 October),
+# filed in the unit's war diary for September-November 1942 (jacar:C08030138200, part (2), jacar:C08030138500). Its
+# table of ships lost (船舶遭難経過概要, p16) has three ships for the month: Teison Maru (14 October, off northern
+# Formosa, J01), Waran Maru (和蘭丸, 17 October, 32-24N 131-44E) and Nisshō Maru (日穂丸, 21 October, 27-28N 123-05E);
+# the last two are not FINBACK's. The battle report's statistics table for October (part (1), jacar:C08030138400 p44)
+# names the same three ships as sunk by enemy submarines.
+# Searched and not found: the two ships JANAC credits to FINBACK on 20 October, Yamafuji Maru (5,359 tons) and Africa
+# Maru (9,475 tons), both at 24-26N 120-26E (janac:4/p34), FINBACK's Attacks 4 and 5. They are not in the 1st Surface
+# Escort Unit's October tables, so they were not in its convoys (the ships may have sailed as Army transports outside
+# them). jacar.py search for あふりか丸 and 山藤丸 (1942-10 to 1942-12, and undated) found nothing on them; the Navy's
+# day-by-day summary of escort and anti-submarine events for October 1942 (大東亜戦争経過概要（護衛対潜関係）,
+# jacar:C16120657400, pp. 05-06, the 14th to the 25th) has no entry seen for them, nor for Teison Maru. Not yet searched:
+# the Mako Guard District's war diary for October 1942, the Takao base's, and the Army's requisitioned-ship movement
+# records (陸軍徴傭船舶行動調書, jacar:C14020211100, 448 pages, found by the search for あふりか丸, not read).
+# FINBACK's Attack 2 (14 October), Attack 3 (18 October, the Seattle Maru type that "made KIRUN"), Attacks 6 and 7 (all
+# missed) have no Japanese record found. Romanization of 帝村丸 as Teison Maru follows JANAC and the 1946 revision of
+# ComSubPac's endorsement (rg38-74814512/p49).
+- id: J01
+  source: jacar:C08030138500
+  page: p16
+  ship: Teison Maru
+  convoy: '174'
+  event: sank
+  date: 1942-10-14
+  time: '1610'
+  zone: I
+  lat_raw: 25-20N
+  lon_raw: 121-01E
+  original: >-
+    帝村丸 174船團 鷺 1610 10-14 E121°01′ N25°20′ 敵潜雷撃ヲ受ケ浸水 一七日一二四五富貴角燈台ノ二六三度三五浬ニ於テ沈没
+    乘員全部救助 鷺爆雷攻撃効果無シ
+  translation: >-
+    Teison Maru; convoy 174; escort Sagi; 1610, 14 October; 121°01′ E, 25°20′ N; torpedoed by an enemy submarine and
+    flooded; sank at 1245 on the 17th, 263 degrees 35 miles from Fuki Kaku light; all the crew rescued. Sagi attacked
+    with depth charges, without effect
+  note: >-
+    1st Surface Escort Unit, battle report No. 7 (1-31 October 1942), table (五) 船舶遭難経過概要 (an outline of ships
+    lost), one column a ship: name, convoy joined (加入船團), escort (護衛艦, 統制官), date and time, place, damage, action
+    taken. Figures in Arabic, the damage in kanji. Zone not stated; taken as I (Tokyo time), assumed. 1610 I is 1510
+    H, three minutes after FINBACK's 1507 H firing, the time of a torpedo's run, and the place is 3 nm west of the
+    convoy's position at 1410 H in FINBACK's contact table (25-22N 121-15E, p36: 13 nm apart). Sagi (鷺) is a
+    torpedo boat of the Ōtori class, the escort FINBACK took for a trawler-type patrol vessel. The table puts the
+    sinking three days later, at 1245 on the 17th, about 35 nm west of Fuki Kaku: FINBACK saw "the auxiliary ... well
+    down by the bow, with about four feet clear of water ... the crew was abandoning ship" at 1546 H on the 14th
+    (p25) and did not see her sink
