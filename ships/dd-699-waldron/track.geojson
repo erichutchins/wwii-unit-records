@@ -1,0 +1,177 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1945-04-04T23:00Z",
+    "end": "1945-04-06T11:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      128.6667,
+      23.4667
+     ],
+     [
+      128.5333,
+      23.85
+     ],
+     [
+      128.6333,
+      25.0333
+     ],
+     [
+      129.6333,
+      26.9333
+     ],
+     [
+      130.6667,
+      27.1667
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-04T23:00Z",
+    "lat_raw": "23-28N",
+    "lon_raw": "128-40E",
+    "local": "1945-04-05 0800(I)",
+    "page": "rg38-139999372/p04",
+    "note": "Typed \"0800 Position 23-28 N 128-40 E\" after the 5 April entries. Zone I (-9) assumed: the page states none",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.6667,
+     23.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-05T03:00Z",
+    "lat_raw": "23-51N",
+    "lon_raw": "128-32E",
+    "local": "1945-04-05 1200(I)",
+    "page": "rg38-139999372/p04",
+    "note": "Zone as the first row (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.5333,
+     23.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-05T11:00Z",
+    "lat_raw": "25-02N",
+    "lon_raw": "128-38E",
+    "local": "1945-04-05 2000(I)",
+    "page": "rg38-139999372/p04",
+    "note": "Zone as the first row (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.6333,
+     25.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-05T23:00Z",
+    "lat_raw": "26-56N",
+    "lon_raw": "129-38E",
+    "local": "1945-04-06 0800(I)",
+    "page": "rg38-139999372/p05",
+    "note": "Zone as the first row (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.6333,
+     26.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1945-04-06T03:00Z",
+    "lat_raw": "27-17N",
+    "lon_raw": "129-58E",
+    "local": "1945-04-06 1200(I)",
+    "page": "rg38-139999372/p05",
+    "note": "Zone as the first row (assumed)",
+    "fix": "Not on the track: 37 miles north-east of Essex's 1200 fix, while at 1226 she saw Cabot's Judy shot down 5000 yards from her (same page). Not corrected"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.9667,
+     27.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-06T11:00Z",
+    "lat_raw": "27-10N",
+    "lon_raw": "130-40E",
+    "local": "1945-04-06 2000(I)",
+    "page": "rg38-139999372/p05",
+    "note": "Zone as the first row (assumed). About 29 miles east of Essex's 2000 fix; as typed",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.6667,
+     27.1667
+    ]
+   }
+  }
+ ]
+}

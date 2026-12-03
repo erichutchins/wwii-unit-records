@@ -1,0 +1,142 @@
+# The Japanese record of this patrol's attacks, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Attack 2, 16 January 1944: the decoy ship (囮船) Delhi Maru (でりい丸), commissioned as a special gunboat (特設砲艦),
+# in the action report of the Yokosuka Naval District's Otsu operation detachment (横鎮乙作戦支隊: Delhi Maru, the
+# destroyer Sawakaze, Minesweeper No. 23 and Subchaser No. 50), 15-19 January 1944, east of Hachijō-jima, signed by
+# Delhi Maru's captain (でりい丸砲艦長) on 29 January (jacar:C08030763800, its first part C08030764000, 53 pages;
+# handwritten). The second part (C08030764100) is not read yet. Zone I (Tokyo time), which SWORDFISH's report keeps
+# too, so the clocks need no conversion: Delhi Maru torpedoed at 0020, the sheet's 0020 I.
+# Positions are bearings and distances from Mikura-jima (御蔵島, its summit 854 m, about 33-52N 139-36E), as the report
+# gives them; worked out, they are in each entry's note and left out of lat_raw/lon_raw.
+# Attack 1 (14 January, the stopped convoy south of Hachijō-jima; JANAC's Yamakuni Maru) has no entry yet.
+- id: J01
+  source: jacar:C08030764000
+  page: p06
+  ship: Delhi Maru
+  event: departed
+  date: 1944-01-15
+  time: '1200'
+  zone: I
+  original: >-
+    八丈島東方海面敵潜誘致求敵掃蕩作戦ニ任ゼシメラル … 別図第一ニ依ル行動海面ヲ選定シ併セテ横須賀方面及八丈島飛行機ト協力圏内ニ於テ行動シ以テ敵潜ヲ八丈島東方海面ニ誘致シ之ヲ捕捉撃滅ヲ期セリ …
+    一月十五日一二〇〇 でりい丸及駆潜五〇ハでりい丸砲艦長指揮シ横須賀ヲ出撃セリ
+  translation: >-
+    [The detachment] was given the operation to lure, seek out and sweep enemy submarines in the sea east of
+    Hachijō-jima … It chose the area of operations in Chart 1 and, acting within range of cooperation with the
+    aircraft of the Yokosuka area and Hachijō-jima, aimed to lure the enemy submarines into the sea east of
+    Hachijō-jima and to catch and destroy them … 15 January, 1200: Delhi Maru and Subchaser No. 50, under the command
+    of Delhi Maru's captain, sortied from Yokosuka
+  note: >-
+    二 計画 (the plan) and 三 経過 (the course of events). The plan (p05-p06) formed the detachment under the Yokosuka
+    Naval District's secret operation order No. 27; Sawakaze and Minesweeper No. 23 were sweeping off Hachijō-jima
+    and were to join later; the passage was planned at 8 knots. The decoy and her escort sailed as a merchant ship
+    with one escort, which is what SWORDFISH tracked: "AK or AP" with escorts (positions.csv Ship 11)
+- id: J02
+  source: jacar:C08030764000
+  page: p07
+  ship: Delhi Maru
+  event: torpedoed
+  date: 1944-01-16
+  time: '0020'
+  zone: I
+  original: >-
+    でりい丸ノ左九十度四粁駆潜五〇ヲ制形警戒ヲ厳ニシ之ト運動ヲ行ヒツツ速力概ネ八節ニテ南下セリ … 二三〇〇近第二哨戒配備ヨリ第三哨戒配備ニ転換針路一七二度トナセリ
+    (ロ) でりい丸被雷時前後 敵潜伏在スルコト概ネ確實ナリ特ニ見張及水測兵器ニ依ル警戒ヲ厳ニシツツ索敵中 十六日〇〇二〇 御蔵島ノ七〇度二〇浬ニ於テ突如左舷艏附近ニ被雷（雷跡ヲ認メ居ラズ）
+  translation: >-
+    With Subchaser No. 50 stationed 4 km on Delhi Maru's port beam and a strict lookout, the two manoeuvred together
+    and steamed south at about 8 knots … About 2300, shifted from the second to the third alert condition; course
+    172°. (b) Delhi Maru's torpedoing. That an enemy submarine lay in wait was nearly certain, and while searching
+    with a strict watch by lookouts and sound gear, on the 16th at 0020, 070° 20 nm from Mikura-jima, she was
+    suddenly torpedoed near the port bow (no torpedo track was seen)
+  note: >-
+    070° 20 nm from Mikura-jima is about 33-59N 139-59E, about 6 nm south-south-east of SWORDFISH's 34-04N 139-56E (attack sheet,
+    rg38-74853187/p47). The minute matches: SWORDFISH fired at 00-20-00 I and saw the first hit at 00-20-58 I. One
+    hit here against the boat's three seen and heard. Her course, 172°, and speed, about 8 knots, against the sheet's
+    160 and 9 and the contact table's 170 - 9K. At 1830 the day before, 3 nm east of Ōshima, Delhi Maru had a contact
+    "like an enemy submarine" close ahead (the bearing and range are hard to read) and searched for it with Subchaser No. 50 for about an hour. The moon
+    (age 20) was on her port bow at 140° and 25° high, the night clear with a west wind of 10 m/s (p09), as SWORDFISH
+    had "a moon three-quarters full"
+- id: J03
+  source: jacar:C08030764000
+  page: p09
+  ship: Subchaser No. 50
+  event: sub_sighted
+  date: 1944-01-16
+  time: '0022'
+  zone: I
+  original: >-
+    駆潜五〇ハ索敵中ノ所 〇〇二二でりい丸ヨリ南四〇度西四浬ニ敵潜ヲ探知シ約十六分間ニ四回ニ亘リ攻撃ヲ行ヒタルモ其ノ効果ヲ確認シ得ザリシヲ以テ附近海面ノ掃蕩ヲ續行セリ
+  translation: >-
+    Subchaser No. 50, searching, at 0022 detected an enemy submarine S40°W 4 nm from Delhi Maru, and attacked four
+    times over about 16 minutes, but could not confirm the result, and so went on sweeping the sea nearby
+  note: >-
+    The distance (四浬, 4 nm) is read with some doubt on the 110 dpi page. SWORDFISH had her first depth charge at
+    0023 I and more at 0024, 0102, 0104, 0222 and 0235 I (narrative, p28-p29): the subchaser's four attacks in 16
+    minutes fit the first of them
+- id: J04
+  source: jacar:C08030764000
+  page: p11
+  ship: Delhi Maru
+  event: sank
+  date: 1944-01-16
+  time: '0340'
+  zone: I
+  original: >-
+    〇三三五（沈没五分前）波浪ノ影響益大トナリシヲ以テ愈沈没モ免レ難シト認メ總員退去ヲ決意シ … 正ニ沈没二分前ノコトナリ突如大波浪来ルト見ル間ニ艦ハ前方ヨリ沈下シ始メ遂ニ沈没セリ 時ニ十六日〇三四〇 位置御蔵島（八五四）ノ七〇度二〇浬ナリ
+  translation: >-
+    0335 (five minutes before sinking): as the effect of the waves grew ever greater, judging the sinking could no
+    longer be avoided, [the captain] decided on abandoning ship … It was just two minutes before she sank: a great
+    wave suddenly came, and in a moment the ship began to go down by the bow and sank at last. The time, the 16th
+    0340; the position, 070° 20 nm from Mikura-jima (854)
+  note: >-
+    Three hours twenty minutes after the hit: SWORDFISH's sheet has her sinking "about 0040" and the explosions heard
+    through the hull ending then (rg38-74853187/p47); the boat was deep under depth charges and did not see her go.
+    The report has her flooding forward, her two after guns kept manned against the submarine, her engines and
+    generators working, coal from the forward bunker thrown overboard and the crew moved aft to keep her afloat, and
+    the wind rising to 15-17 m/s (p08-p10). The captain was swept into the sea and rescued by Subchaser No. 50 about
+    two hours later (p12). JANAC lists her sunk on the 16th at SWORDFISH's position (claims.yml)
+- id: J05
+  source: jacar:C08030764000
+  page: p14
+  ship: Sawakaze
+  event: status
+  date: 1944-01-17
+  zone: I
+  original: >-
+    夜明後現場ヲ調査スルニ攻撃点ヨリ相當多量ノ油湧出シ幅一〇〇米東北方三浬以上流出シアルヲ確認セリ … 地點御蔵島（八五四）ノ七七度二三.五浬ナリ … 五 戦果及被害 (イ) 戦果 敵潜一隻撃沈（確實）
+  translation: >-
+    After dawn, examining the scene, [the detachment] confirmed that a considerable quantity of oil was welling up
+    from the point of attack and had spread more than 3 nm to the north-east in a band 100 m wide … The position,
+    077° 23.5 nm from Mikura-jima (854) … 5. Results and damage. (a) Results: one enemy submarine sunk (certain)
+  note: >-
+    The sweep after the sinking: Sawakaze arrived at 0830 on the 16th and Minesweeper No. 23 at 1200; from 1555 to
+    1815 Sawakaze, guided by an aircraft's bombing, and then Subchaser No. 50 and Minesweeper No. 23 attacked a
+    contact about 10,000 m south-west of Sawakaze (p12-p13); the oil was examined on the morning of the 17th. 077°
+    23.5 nm from Mikura-jima is about 33-57N 140-03E. SWORDFISH was not there: she surfaced at 0318 I, cleared to
+    the east "putting 35 miles between us before diving", ran deep all day to the south and was west of Hachijō-jima
+    on the 17th (narrative, p29), and she patrolled until 27 January. The claim, "certain", is mistaken. The
+    detachment returned to Yokosuka at 1000 on the 19th (p15)
+- id: J06
+  source: jacar:C08030764000
+  page: p21
+  ship: Delhi Maru
+  event: status
+  date: 1944-01-29
+  zone: I
+  original: >-
+    (ロ) … 今次重大事故ヲ生起シタリト謂フベシ 當面作戰任務遂行ニ支障ヲ來シ且ツハ帝國海軍ノ戰備ニ欠陷ヲ生ゼシメタルノミナラズでりい丸ヲ以テスル新作戰法ニ關シ何等得ル所ナカラシメタリ …
+    (七) 之ヲ要スルニ舊船式トシテ使用セントスル場合でりい丸ニ鑑ミ左記考慮セザレバ再ビでりい丸事故ヲ生起スルコト必セリ … (2) 用法ニ關シテ更ニ工夫ヲ要スベキモノアルヲ認ム 誘致法消極的ニ流ルレバ敵ハ警戒シ之ニ乘リ來タラズ 大膽ニ過グレバ敵ヨリ反撃ヲ受ク 要ハ敵ト刺シ違ヘテ悔ナキでりい丸カ否カニ依リテ決スベキモノニ非ズヤト思料ス
+  translation: >-
+    (b) … it must be said that [I] caused this grave accident: it hindered the operation in hand, made a gap in the
+    Imperial Navy's war preparations, and moreover gained nothing for the new tactic to be carried out with Delhi
+    Maru … (7) In sum, where an old ship is to be used in this way, unless the following are considered in the light
+    of Delhi Maru, a Delhi Maru accident is bound to happen again … (2) On how she is used, further ingenuity is
+    needed: if the luring is too passive, the enemy stays wary and does not take the bait; if it is too bold, she
+    is counterattacked by the enemy. Is it not, in the end, to be decided by whether she is a Delhi Maru we can
+    trade for the enemy without regret?
+  note: >-
+    八 参考戦訓所見等 (lessons and opinions, p16-p21), dated by the report's covering page (p02, 29 January 1944). The
+    main causes the captain gives for her loss (p16): a bright moon (age 20, rising 2130) and good visibility, and no
+    torpedo track seen despite lookouts, the active and passive sound gear, so no chance to evade; and Subchaser No.
+    50's night station, 4 km (she was at about 3 km), too far out. For the next such ship he asks for an
+    unsinkable hull (Delhi Maru was 33 years old and her structure gave way), anti-torpedo nets (which cost her
+    speed), radar, a radar detector and a radio direction finder, and better sonar and hydrophones (p18-p20)

@@ -97,12 +97,28 @@
       24.4667
      ],
      [
+      145.25,
+      21.2167
+     ],
+     [
+      144.95,
+      21.1333
+     ],
+     [
       142.7,
       20.825
      ],
      [
+      142.3667,
+      20.8333
+     ],
+     [
       141.0833,
       20.7667
+     ],
+     [
+      137.5333,
+      21.05
      ],
      [
       137.3367,
@@ -217,8 +233,20 @@
       19.9
      ],
      [
+      119.0833,
+      19.7583
+     ],
+     [
       119.1483,
       19.755
+     ],
+     [
+      119.3933,
+      19.7333
+     ],
+     [
+      119.525,
+      19.7333
      ],
      [
       119.7333,
@@ -233,8 +261,24 @@
       19.0667
      ],
      [
-      133.5333,
+      138.4333,
+      22.1667
+     ],
+     [
+      138.5333,
       22.0567
+     ],
+     [
+      139.66,
+      22.1417
+     ],
+     [
+      146.3833,
+      22.0417
+     ],
+     [
+      146.5417,
+      22.025
      ],
      [
       -177.3833,
@@ -753,6 +797,52 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 13,
+    "on_track": true,
+    "utc": "1944-06-26T21:17Z",
+    "lat_raw": "21-13N",
+    "lon_raw": "145-15E",
+    "local": "1944-06-27 0717(K)",
+    "page": "rg38-74855459/p42",
+    "note": "Aircraft contact 1 (zone typed (-10)): 1 patrol plane, 12 mi., sight, elevation 3 deg; surfaced, 13.5 kn. Narrative (p30, zone H): 27 June, search for the downed aviators, 'two sight contacts were made on what were probably friendly planes. They did not close the range and we were not forced to dive'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.25,
+     21.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 13,
+    "on_track": true,
+    "utc": "1944-06-26T23:25Z",
+    "lat_raw": "21-08N",
+    "lon_raw": "144-57E",
+    "local": "1944-06-27 0925(K)",
+    "page": "rg38-74855459/p42",
+    "note": "Aircraft contact 2 (zone typed (-10)): 1 plane, type typed PBM (the last letters faint), patrol, 14 mi., sight; surfaced, 15 kn. Narrative (p30): the second of the two 'probably friendly planes' of 27 June",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.95,
+     21.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "bt",
     "ref": "BT 19",
     "patrol": 13,
@@ -776,6 +866,29 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 13,
+    "on_track": true,
+    "utc": "1944-06-27T20:51Z",
+    "lat_raw": "20-50N",
+    "lon_raw": "142-22E",
+    "local": "1944-06-28 0651(K)",
+    "page": "rg38-74855459/p42",
+    "note": "Aircraft contact 3 (zone typed (-10)): 1 patrol plane, 12 mi., sight; plane detected the boat at 10 mi., 200 deg. The latitude's second figure is faint, read 20. Narrative (p30-p31): 28 June 0653 (H) 'Sighted plane bearing due north, distance about 15 miles ... very probably one of our own search planes but his actions appeared too suspicious so THRESHER dove'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.3667,
+     20.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "bt",
     "ref": "BT 20",
     "patrol": 13,
@@ -793,6 +906,29 @@
     "coordinates": [
      141.0833,
      20.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 13,
+    "on_track": true,
+    "utc": "1944-06-28T22:39Z",
+    "lat_raw": "21-03N",
+    "lon_raw": "137-32E",
+    "local": "1944-06-29 0739(I)",
+    "page": "rg38-74855459/p42",
+    "note": "Aircraft contact 4 (zone typed (-9)): 1 patrol plane, 6 mi., sight; surfaced, 14 kn. Narrative (p31): 29 June 0651 (H) 'Sighted plane in the sun streak, range about 12 miles. Dove for one hour' (time and range differ from the table)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.5333,
+     21.05
     ]
    }
   },
@@ -1588,6 +1724,29 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 13,
+    "on_track": true,
+    "utc": "1944-07-15T22:28Z",
+    "lat_raw": "19-45.5N",
+    "lon_raw": "119-05E",
+    "local": "1944-07-16 0628(H)",
+    "page": "rg38-74855459/p43",
+    "note": "Aircraft contact 6 (zone typed (-8)): 1 patrol plane, convoy escort, SD radar, 12 mi.; surfaced, 17 kn. Narrative (p35): 0628 (H) 'Dove on SD radar contact at 12 miles, closing'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.0833,
+     19.7583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "bt",
     "ref": "BT 50",
     "patrol": 13,
@@ -1605,6 +1764,52 @@
     "coordinates": [
      119.1483,
      19.755
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 13,
+    "on_track": true,
+    "utc": "1944-07-16T01:00Z",
+    "lat_raw": "19-44N",
+    "lon_raw": "119-23.6E",
+    "local": "1944-07-16 0900(H)",
+    "page": "rg38-74855459/p43",
+    "note": "Aircraft contact 7 (zone typed (-8)): 1 plane, report from GUARDFISH; surfaced, 17 kn. The longitude's minutes are faint, read 23.6. Narrative (p35): 0900 (H) 'Dove on aircraft radar contact. While submerged heard about 80 distant depth charges'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.3933,
+     19.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 13,
+    "on_track": true,
+    "utc": "1944-07-16T01:51Z",
+    "lat_raw": "19-44N",
+    "lon_raw": "119-31.5E",
+    "local": "1944-07-16 0951(H)",
+    "page": "rg38-74855459/p43",
+    "note": "Aircraft contact 8 (zone typed (-8)): 1 patrol plane, convoy escort, high periscope, 6 mi.; at periscope depth, 3 kn. Narrative (p35): 0951 (H) 'Sighted large unindentified plane through periscope'. The narrative's 1710 (H) 'large unidentified plane over convoy' (p36) is not in the table",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.525,
+     19.7333
     ]
    }
   },
@@ -1703,23 +1908,116 @@
   {
    "type": "Feature",
    "properties": {
-    "kind": "bt",
-    "ref": "BT 51",
+    "kind": "air",
+    "ref": "Air 9",
     "patrol": 13,
     "on_track": true,
-    "utc": "1944-07-21T21:30Z",
-    "lat_raw": "22-03.4N",
-    "lon_raw": "133-32E",
-    "local": "1944-07-21 2130(Z)",
-    "page": "rg38-74855459/p60",
-    "note": "Density layers (C) 51: 150', layer - -, 0 deg (enroute MIDWAY; 1900 H 17 July set course for MIDWAY, p39)",
+    "utc": "1944-07-20T20:17Z",
+    "lat_raw": "22-10N",
+    "lon_raw": "138-26E",
+    "local": "1944-07-21 0617(K)",
+    "page": "rg38-74855459/p43",
+    "note": "Aircraft contact 9 (zone typed (-10)): 1 patrol plane, sight, 15 mi.; surfaced, 16.5 kn, enroute Midway. The longitude's third figure is faint, read 8. Narrative (p39): 21 July 0627 (H) 'Sighted a plane bearing 050 T, distance 15 miles. Dove for one-half hour'; the narrative's 22 July 0617 (H) patrol plane, 10 miles (p39), is not in the table",
     "fix": ""
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     133.5333,
+     138.4333,
+     22.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "bt",
+    "ref": "BT 51",
+    "patrol": 13,
+    "on_track": true,
+    "utc": "1944-07-20T21:30Z",
+    "lat_raw": "22-03.4N",
+    "lon_raw": "138-32E",
+    "typed": "22-03.4N 133-32E",
+    "local": "1944-07-20 2130(Z)",
+    "page": "rg38-74855459/p60",
+    "note": "Density layers (C) 51: 150', layer - -, 0 deg (enroute MIDWAY; 1900 H 17 July set course for MIDWAY, p39)",
+    "fix": "The longitude's third figure is overtyped (3 or 8, p60 zoom). As 138-32E on 20 July (the GCT date: 0730 K on 21 July, local) it sits an hour and 6 nm east of Air 9 (2017 Z, 138-26E); as typed, 133-32E on 21 July, it is 125 knots from Air 11. The table's date is taken as the local one"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.5333,
      22.0567
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 13,
+    "on_track": true,
+    "utc": "1944-07-21T01:05Z",
+    "lat_raw": "22-08.5N",
+    "lon_raw": "139-39.6E",
+    "local": "1944-07-21 1105(K)",
+    "page": "rg38-74855459/p43",
+    "note": "Aircraft contact 10 (zone typed (-10)): 1 transport plane, sight, 7.5 mi.; surfaced, 16.5 kn. Narrative (p39): 21 July 1105 (H) 'Sighted plane bearing 045 T, distance 12 miles. Dove for one-half hour'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.66,
+     22.1417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 13,
+    "on_track": true,
+    "utc": "1944-07-22T03:13Z",
+    "lat_raw": "22-02.5N",
+    "lon_raw": "146-23E",
+    "local": "1944-07-22 1313(K)",
+    "page": "rg38-74855459/p44",
+    "note": "Aircraft contact 11 (zone typed (-10)): 1 PBY, patrol, SD radar, 12 mi.; surfaced, 16.5 kn. Narrative (p39-p40): 1313 (H) 'Dove on SD contact at 12 miles that closed to 2 miles. IFF showed him to be a friendly plane' (friendly)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.3833,
+     22.0417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 13,
+    "on_track": true,
+    "utc": "1944-07-22T04:14Z",
+    "lat_raw": "22-01.5N",
+    "lon_raw": "146-32.5E",
+    "local": "1944-07-22 1414(K)",
+    "page": "rg38-74855459/p44",
+    "note": "Aircraft contact 12 (zone typed (-10)): 1 PBY, patrol, sight, 10 mi.; plane detected the boat at 8 mi., 210 deg. Narrative (p40): 1414 (H) 'Sighted a PBY to the north, range about 8 miles ... Dove and watched him through periscope' (friendly)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.5417,
+     22.025
     ]
    }
   },

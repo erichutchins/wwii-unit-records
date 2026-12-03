@@ -90,13 +90,13 @@ page's lede.
 | `clock` | The zone letter the entries' times are in when an entry gives none (Haynsworth's `I`; Neuburg's `B`). Left out when the records don't say: the page then shows their times as local, unconverted |
 | `window` | `{from: YYYY-MM-DDTHH:MMZ, to: ...}` in UTC: the span the engagement covers. Left out, it's the span of the timed entries. Entries outside it stay in the log, off the clock |
 | `against` | Whom the subjects faced, as the records name them (`[de, it]`): a list of nationalities, written only when more than two meet in one frame (Algiers, where the RAF's record book and the city's paper stand beside Battery C). Left out, it is every nationality that isn't the followed subjects' own |
-| `participants` | Who took part, each with an `id` (used by events and pages), `name`, `of` (its nationality as the record gives it: `us`, `jp`, `de`, `it`, `uk`, `fr`, ...; never a bloc), `kind` (`submarine`, `destroyer`, `convoy`, `air group`, `aircraft`, `tanker`, ...), and as it applies: `track` (a boat's patrol, `ss-385-bang/1`, or a ship, `dd-700-haynsworth`: its own record, read where it is, never copied), `convoy` (a `convoys/<id>`), `hull`, `co`, `sil` (a silhouette id; a tracked ship's comes from her `ship.yml`), `unit` (an Army unit in `army/units.csv`, `kind: army`: the pages follow it from one engagement to the next), `basis` (`reported` if not given; `inferred` when no entry names the unit itself, with the reason in `note`), `note` |
+| `participants` | Who took part, each with an `id` (used by events and pages), `name`, `of` (its nationality as the record gives it: `us`, `jp`, `de`, `it`, `uk`, `fr`, ...; never a bloc), `kind` (`submarine`, `destroyer`, `convoy`, `air group`, `aircraft`, `tanker`, ...), and as it applies: `track` (a boat's patrol, `ss-385-bang/1`, or a ship, `dd-700-haynsworth`: its own record, read where it is, never copied), `convoy` (a `convoys/<id>`), `hull`, `co`, `sil` (a silhouette id; a tracked ship's comes from her `ship.yml`), `unit` (an Army unit in `army/units.csv`, `kind: army`: the pages follow it from one engagement to the next), `context: true` (on a participant with a `track`: a ship followed for context, the rest of a task group around the subjects, drawn in her side's ink and given no colour or lane of her own), `basis` (`reported` if not given; `inferred` when no entry names the unit itself, with the reason in `note`), `note` |
 | `places` | Map labels: `name`, `lon`, `lat`, `small` |
 | `steps`, `views` | The story's steps, framed (below, "Steps") |
 | `relief`, `roads` | The map's base where the records' places sit closer than a world coastline tells: a `relief/<name>/` (or a list of them, coarse first; today's elevation, made by the kit's `build_relief.py`) and a traced road map, `roads/<name>-primary.geojson` (`relief: [algiers, algiers-town]`, `roads: oss967`) |
 | `fronts` | The traced situation maps, `fronts/<name>.geojson`, in date order (`fronts: [12ag-1945-03-07, 12ag-1945-03-09, ...]`): the army group's picture of each day, context under the records. A participant with a `unit` also brings its own placed stations from a week before the window to its end |
 
-At most three participants may have a US track (the build's `MAX_BOATS`). The boats' attacks, ship contacts and
+At most three participants may have a US track in colour (the build's `MAX_BOATS`); any number more may have one marked `context: true`. The boats' attacks, ship contacts and
 depth charges come from their own patrol folders, the Japanese records from each boat's `japanese.yml` inside the
 window, and US radio intelligence from each boat's `frupac.yml` inside the window (below: each note becomes an entry
 with `actor: FRUPAC`, `of: us`, `about` the ship it names, its `text` as `words`, the map as its source, zone I assumed
@@ -185,6 +185,35 @@ one ring. Hand-edited; the build writes
 | `basis` | `reported` (the battery's place and weapon both in its own records), `inferred` (the weapon from another record, a sister battery's or the battalion's), `assumed` (the place assumed, near the unit it defended) |
 | `source`, `ref`, `note` | The manual and its page, cited as in `events.yml`; what's assumed |
 
+## An engagement's decisions (decisions.yml)
+
+The choices the records show a ship or a command making, each set beside what the fleet's own bulletins said to do:
+one published while the war was on, one with hindsight. A list, in time order; the build writes `decisions` into
+`engagement.json`, and the engagement page draws each as a card.
+
+| Field | Meaning |
+|---|---|
+| `id` | A short key (a page's sketch for the decision is keyed by it) |
+| `at` | `YYYY-MM-DD HHMM`, on the engagement's clock: when the record shows the choice made |
+| `actor`, `title` | Who chose, in words; the choice, in a line |
+| `did` | `{words, source, ref}`: what the record says was done, in its words, cited as in `events.yml` |
+| `advice` | A list of `{as, words, ref}`: what a bulletin said, in its words; `as` is `then` (published before or during the engagement) or `later` (afterwards, with hindsight), `ref` a page of it (`cominch-p009:3-5`) |
+| `verdict`, `verdict_words` | `matched`, `differed` or `unclear`: the record beside the advice, in a line. Ours, and the page says so |
+
+## An engagement's attack (attack.yml)
+
+One air attack on a ship, reconstructed second by second from the ship's own antiaircraft action form. A mapping;
+the build checks it and writes `attack` into `engagement.json`, and `Engage.attackFit` (the kit's `site/engage.js`)
+fits a path to it on the page.
+
+| Field | Meaning |
+|---|---|
+| `ship`, `plane`, `escort` | The ship (a participant id); the plane's and its pursuers' silhouettes (`silhouettes.yml` aircraft ids) |
+| `first_shot`, `hit` | `YYYY-MM-DD HHMM`: the clock time of the first shot (placed, when the form gives none) and of the hit |
+| `recorded` | name -> `{value, source, ref}`, each from the record: `course` and `speed_kn` (the ship's), `first_shot_rel`, `first_shot_yd`, `first_shot_ft`, `last_shot_rel` (degrees relative to the bow, yards, feet), `firing_s`, `tracking_s`, `first_hits_s` (seconds), `approach_kn`, `approach_ft`, `turn` (`right` or `left`: the plane's), `swing` (`port` or `starboard`: the ship's first turn), `bomb_yd`, `cloud_ft` |
+| `assumed` | name -> `{value, basis}`: what the record doesn't give and the fit needs: `swing_rate_dps` (the ship's rate of turn), `bomb_at` (`farthest-aft`: where on the run the bomb fell), `reverse_at` (`plane-turn`: when the ship's swing reversed), `path` (`straight-turn-straight`) |
+| `note` | What the fit does and doesn't claim |
+
 ## positions.csv columns (boats/*/patrol-N/, ships/*/)
 
 One file per war patrol, or per ship: the same columns for both.
@@ -266,12 +295,19 @@ fix first.
 | Column | Meaning |
 |---|---|
 | `date`, `time`, `zone` | As typed in the narrative (zone letters as in positions.csv). Where the report gives no time, the `quote` says how it was estimated |
-| `event` | `dive` (submerged; depth not given), `surface`, `periscope` (back to periscope depth), `radar_depth`, `depth` (a depth ordered or reached), `passing` (a depth noted on the way down, not an order), `bottom` (sat on the seabed), `charges` (depth charges heard with no depth change), `quake`, `routine` (a summary like "submerged during daylight" covering several days without itemized times; the span ends at the date in the quote) |
+| `event` | `dive` (submerged; depth not given), `surface`, `periscope` (back to periscope depth), `radar_depth`, `depth` (a depth ordered or reached), `passing` (a depth noted on the way down, not an order), `bottom` (sat on the seabed), `charges` (depth charges heard with no depth change), `bombs` (bombs or depth bombs dropped by aircraft), `quake`, `routine` (a summary like "submerged during daylight" covering several days without itemized times; the span ends at the date in the quote) |
 | `depth_ft` | Depth in feet as logged |
-| `charges` | Depth charges (or, Patrol 6, bombs) counted in that entry, as the captain tallied them |
+| `charges` | Depth charges (or bombs: BANG's Patrol 6 counts them on `charges` rows, other patrols on `bombs` rows) counted in that entry, as the captain tallied them; blank where he gives no number |
 | `proximity` | How close the captain judged them ("very close", "distant", ...) |
 | `quote` | The captain's words, abridged with `...`; editorial notes in parentheses |
 | `page` | Scan file, as in positions.csv |
+
+A full depth log (BANG's) holds every dive, depth order and attack in the narrative. Other patrols may have only the
+counter-attacks: a depths.csv of `charges` and `bombs` rows alone, read from the whole narrative and checked against the
+report's anti-submarine section, with no dives (so no dive profile is drawn from it). The inventory's `antisub` says
+which pages were read; a patrol with `antisub` and no depths.csv logged none. Charges heard at a distance are entered with their
+`proximity` as written; bombs or charges the record says were not aimed at the boat (a friendly plane bombing another
+boat, a load jettisoned in a raid) are entered too, their quote opening "(Not at this boat: ...)".
 
 Where a dive gives no depth, none is written. The kit's dive profile fills those gaps with labelled assumptions
 (periscope depth, about 60 ft; each logged depth held until the next entry).
@@ -413,6 +449,71 @@ where it was bound.
 | `basis` | `reported` (the record says it), `secondary`, `inferred` |
 | `note` | The words read, and anything assumed |
 | `sil`, `sil_basis` | Her silhouette (an id in `silhouettes/silhouettes.yml`, or a kind: `cargo`, `tanker`, `escort`, `gunboat`, `destroyer`), and what the plate is to her: `own`, `class` (her class's plate lists her), `class, assumed: ...` (it doesn't name her), `representative` (a type standing for her) |
+
+## The escort command's convoy tables (convoys/*.csv)
+
+Every convoy the 1st Surface Escort Division (第一海上護衛隊, its diaries opening on 10 April 1942) ran on its trunk
+routes, month by month from its war diaries (`jacar:C08030137700` to `C08030142200`, April 1942 to March 1945). Each month's diary carries a
+statistics table (船団護衛状況統計表), route charts (each convoy a line from the day it left one port to the day it
+reached the other, with its number, escort, commodore's team and ships written over its sailing day) and, in
+1942, a 戦闘詳報 whose table (護衛実施経過概要) writes each convoy's dates. Four tables hold them, every value as
+written (kanji or Arabic numerals as on the page, `?` for an illegible character, empty for a blank cell), each row
+citing its pages in `source` (`jacar:<code> pNN`, several separated by `; `). These are the convoys as their own
+command counted them; a convoy with a page of its own is in `convoys/<id>/convoy.md`.
+
+`escort-routes.csv`: one row per route and direction per month, from the statistics table.
+
+| Field | Meaning |
+|---|---|
+| `month` | `YYYY-MM` |
+| `region`, `route`, `direction` | As written: 北区域, 西区域, 東区域; the route's header (馬公六連間); 南航 or 北航. The 其他 (other) column is route `其他` |
+| `route_en` | The route in English, ports joined by an en dash (Mako–Mutsure), as the header orders them |
+| `convoys`, `ships` | 回数 and 船舶数: convoys and ships sailing that month |
+| `max_ships`, `min_ships`, `mean_ships` | 一個船団最大隻数, 最小隻数, 平均隻数 |
+| `escorted_own`, `escorted_other`, `unescorted` | Convoys escorted by the command's own ships, by another command's, and sailed without escort (護衛兵力ヲ附セザルモノ) |
+
+`escort-months.csv`: one row per month, the totals under the table: ships and convoys escorted, convoys that met a
+submarine (and the per cent written), submarines claimed sunk, ships lost (and the per cent), the same since the
+war (or the command's operations) began (`cum_`), and `notes_ja`, the 記事 cell as written.
+
+`sailings.csv`: one row per convoy.
+
+| Field | Meaning |
+|---|---|
+| `month`, `chart` | The month and the chart's or table's title as written |
+| `route_en`, `from_port`, `to_port` | The route in English; the ports as written (六連, 馬公) |
+| `convoy` | Its number or name as written (一〇一, 583, ヒ67); right-to-left writing put in reading order, and said so in `note` |
+| `escort`, `command_team`, `ships` | As written, escorts in the order written; ナシ (none) as written |
+| `sailed`, `arrived` | `YYYY-MM-DD`. `arrived` is empty when the record does not give it |
+| `arrived_basis` | `written` (the table or chart writes the date) or `line` (read from where the convoy's line meets the port on the chart, to the day) |
+
+`marks.csv`: every attack, loss or submarine sighting the charts and tables mark, and every row of a loss table:
+`month`, `convoy`, `ship`, `event` (`torpedoed`, `sank`, `attacked`, `sub_sighted`, `mined`, `air_attack`, ...),
+`date`, `time` (Tokyo time, zone I), `position_raw` (as written), `original` (the Japanese as written),
+`translation`. A mark paired with a boat's attack is entered again in the patrol's `japanese.yml` with its
+`claims.yml` pairing; this table keeps every mark, paired or not.
+
+## The Navy's daily summary of ships attacked (convoys/attacked-ships.csv)
+
+Every ship attack in the Imperial Navy General Staff's handwritten day-by-day summary, 大東亜戦争経過概要（護衛対潜関係）
+(December 1941 – December 1943, `jacar:C16120656400` to `C16120658800`; January 1944 – February 1945,
+`jacar:C16120659200` to `C16120660500`; one part a month), and the loss tables some months add. One row per ship per
+entry, every value as written (`?` for an illegible character). The summary compiles the Combined Fleet's signals,
+so it repeats a ship's own telegrams, can date a bare entry when the loss was reported, and leaves out what never
+reached it (guides/JAPANESE-RECORDS.md, "The daily summary"): its silence is not evidence.
+
+| Field | Meaning |
+|---|---|
+| `month`, `date`, `time` | The part's month (a line filed in the next month's part keeps that part's month); the day the line is under (`YYYY-MM-DD`, or the month where the day is not read); the time as written |
+| `entry` | `daily` (a line of the day-by-day narrative) or `table` (a row of a month's table of ships sunk and damaged, or of a raid's losses). A ship can be in both: the table often completes the line's name |
+| `ship_ja`, `ship` | As written; romanized as in English references |
+| `class`, `kind`, `tons` | The requisition class (A Army, B Navy, C civil), the kind (貨 cargo, 油 tanker, 貨客, or a warship's type) and tons, as written |
+| `cargo_ja`, `cargo`, `passengers` | The cargo as written and in English; passengers (便乗者) as written |
+| `place_ja`, `place`, `lat_raw`, `lon_raw` | The place as written and in English; figures only where the page writes them |
+| `attacker` | `submarine`, `aircraft`, `mine`, `surface`, `unknown`, from the page's sign or word |
+| `result_ja`, `result` | As written; `sunk`, `heavily damaged`, `damaged`, `slightly damaged`, `beached`, `no damage`, `torpedoed`, `missing`; empty where the line gives none. Groundings, collisions and storm losses the page ticks are kept, `attacker` `unknown`, the cause in `note` |
+| `convoy` | Only where written |
+| `original`, `translation` | The line as written, abridged with `…`, and in English |
 
 ## US radio intelligence (frupac.yml)
 

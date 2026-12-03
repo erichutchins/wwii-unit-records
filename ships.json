@@ -1,5 +1,24 @@
 [
  {
+  "key": "ss-193-swordfish",
+  "alias": "swordfish",
+  "name": "SWORDFISH",
+  "hull": "SS-193",
+  "class": "Sargo",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Sargo class: her tenth war patrol, from Midway to the Izu Islands south of Tokyo in January 1944, where she sank the Imperial Navy's decoy ship Delhi Maru",
+  "max_kts": 21,
+  "dives": false,
+  "geojson": "boats/ss-193-swordfish/tracks.geojson",
+  "periods": [
+   {
+    "n": 10,
+    "name": "Tenth War Patrol",
+    "dates": "29 Dec 1943 – 17 Jan 1944"
+   }
+  ]
+ },
+ {
   "key": "ss-200-thresher",
   "alias": "thresher",
   "name": "THRESHER",
@@ -166,7 +185,7 @@
   "class": "Gato",
   "silhouette": "gato",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Gato class: her third war patrol, north-west of Truk in 1943, and her sixth, in a pack with PARCHE and HAMMERHEAD in the Luzon Strait in 1944",
+  "plain": "a fleet submarine of the Gato class: her third war patrol, between Truk, Yap and Palau in 1943, and her sixth, in a pack with PARCHE and HAMMERHEAD in the Luzon Strait in 1944",
   "max_kts": 21,
   "dives": false,
   "geojson": "boats/ss-280-steelhead/tracks.geojson",
@@ -174,7 +193,7 @@
    {
     "n": 3,
     "name": "Third War Patrol",
-    "dates": "5 Oct 1943 – 7 Oct 1943"
+    "dates": "12 Sep 1943 – 25 Nov 1943"
    },
    {
     "n": 6,
@@ -656,7 +675,7 @@
    {
     "n": 4,
     "name": "Fourth War Patrol",
-    "dates": "17 Mar 1945 – 26 Mar 1945"
+    "dates": "17 Mar 1945 – 21 Apr 1945"
    }
   ]
  },
@@ -1953,6 +1972,118 @@
   "endText": "End of the April 1945 diary"
  },
  {
+  "key": "dd-517-walker",
+  "alias": "walker",
+  "name": "Walker",
+  "hull": "DD-517",
+  "class": "Fletcher",
+  "kind": "destroyer",
+  "plain": "a destroyer of the Fletcher class in the screen of Task Group 58.3 off Okinawa, on picket station #12 on 6 April 1945; three days of her war diary",
+  "max_kts": 36.5,
+  "dives": false,
+  "silhouette": "fletcher",
+  "geojson": "ships/dd-517-walker/track.geojson",
+  "title": "USS Walker (DD-517)",
+  "intro": "Walker's war diary positions for 6-8 April 1945 (0800, 1200, 2000 each day), in Task Group 58.3. Only these days are transcribed so far. Transcribed from the ",
+  "introLink": "National Archives scans",
+  "introEnd": ". Click any point to see the page it came from.",
+  "periods": [
+   {
+    "dates": "6 – 8 Apr 1945",
+    "n": 1,
+    "name": "War diary April 1945 (6-8 April)",
+    "area": "Okinawa · east of Okinawa",
+    "co": ""
+   }
+  ],
+  "home": [
+   [
+    129.5,
+    26.8
+   ]
+  ],
+  "ports": [],
+  "places": [
+   {
+    "name": "OKINAWA",
+    "lon": 127.9,
+    "lat": 26.5
+   }
+  ],
+  "listTitle": "April 1945",
+  "daysLabel": "Days covered",
+  "pageNoun": "war diary page",
+  "docAlt": "war diary",
+  "labels": {
+   "event": "Logged event"
+  },
+  "counts": [],
+  "legend": [
+   {
+    "cls": "fix",
+    "text": "War diary position"
+   }
+  ],
+  "heading": "USS Walker (DD-517) — April 1945",
+  "endText": "End of the April 1945 diary"
+ },
+ {
+  "key": "dd-699-waldron",
+  "alias": "waldron",
+  "name": "Waldron",
+  "hull": "DD-699",
+  "class": "Allen M. Sumner",
+  "kind": "destroyer",
+  "plain": "a destroyer of the Allen M. Sumner class in the screen of Task Group 58.3 off Okinawa, who took Haynsworth's picket station on 6 April 1945; two days of her war diary",
+  "max_kts": 34.0,
+  "dives": false,
+  "silhouette": "sumner",
+  "geojson": "ships/dd-699-waldron/track.geojson",
+  "title": "USS Waldron (DD-699)",
+  "intro": "Waldron's war diary positions for 5 and 6 April 1945 (0800, 1200, 2000 each day), in Task Group 58.3. Only these days are transcribed so far. Transcribed from the ",
+  "introLink": "National Archives scans",
+  "introEnd": ". Click any point to see the page it came from.",
+  "periods": [
+   {
+    "dates": "5 – 6 Apr 1945",
+    "n": 1,
+    "name": "War diary April 1945 (5-6 April)",
+    "area": "Okinawa · east of Okinawa",
+    "co": ""
+   }
+  ],
+  "home": [
+   [
+    129.5,
+    26.8
+   ]
+  ],
+  "ports": [],
+  "places": [
+   {
+    "name": "OKINAWA",
+    "lon": 127.9,
+    "lat": 26.5
+   }
+  ],
+  "listTitle": "April 1945",
+  "daysLabel": "Days covered",
+  "pageNoun": "war diary page",
+  "docAlt": "war diary",
+  "labels": {
+   "event": "Logged event"
+  },
+  "counts": [],
+  "legend": [
+   {
+    "cls": "fix",
+    "text": "War diary position"
+   }
+  ],
+  "heading": "USS Waldron (DD-699) — April 1945",
+  "endText": "End of the April 1945 diary"
+ },
+ {
   "key": "dd-700-haynsworth",
   "alias": "haynsworth",
   "name": "Haynsworth",
@@ -2121,6 +2252,62 @@
   ],
   "heading": "USS Haynsworth (DD-700) — June 1944 to October 1945",
   "endText": "End of the October 1945 diary"
+ },
+ {
+  "key": "dd-701-john-w-weeks",
+  "alias": "john w. weeks",
+  "name": "John W. Weeks",
+  "hull": "DD-701",
+  "class": "Allen M. Sumner",
+  "kind": "destroyer",
+  "plain": "a destroyer of the Allen M. Sumner class in the screen of Task Group 58.3 off Okinawa, on picket station #2X on 6 April 1945; three days of her war diary",
+  "max_kts": 34.0,
+  "dives": false,
+  "silhouette": "sumner",
+  "geojson": "ships/dd-701-john-w-weeks/track.geojson",
+  "title": "USS John W. Weeks (DD-701)",
+  "intro": "John W. Weeks's war diary positions for 5-7 April 1945 (0800, 1200, 2000 each day), in Task Group 58.3. Only these days are transcribed so far. Transcribed from the ",
+  "introLink": "National Archives scans",
+  "introEnd": ". Click any point to see the page it came from.",
+  "periods": [
+   {
+    "dates": "5 – 7 Apr 1945",
+    "n": 1,
+    "name": "War diary April 1945 (5-7 April)",
+    "area": "Okinawa · east of Okinawa",
+    "co": ""
+   }
+  ],
+  "home": [
+   [
+    129.5,
+    26.8
+   ]
+  ],
+  "ports": [],
+  "places": [
+   {
+    "name": "OKINAWA",
+    "lon": 127.9,
+    "lat": 26.5
+   }
+  ],
+  "listTitle": "April 1945",
+  "daysLabel": "Days covered",
+  "pageNoun": "war diary page",
+  "docAlt": "war diary",
+  "labels": {
+   "event": "Logged event"
+  },
+  "counts": [],
+  "legend": [
+   {
+    "cls": "fix",
+    "text": "War diary position"
+   }
+  ],
+  "heading": "USS John W. Weeks (DD-701) — April 1945",
+  "endText": "End of the April 1945 diary"
  },
  {
   "key": "de-221-solar",

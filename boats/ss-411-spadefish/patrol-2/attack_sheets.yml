@@ -1,0 +1,133 @@
+# The attack data sheets' words, as typed. Hand-edited; the numbers are in attacks.csv.
+# Each sheet is two pages: `page` (time, position, target data, damage, own-ship data, type attack) and `table_page`
+# (one column per torpedo). attacks.csv cites `page`, the attack's row in positions.csv.
+# attacks.csv units, as typed on these sheets: courses degrees (T), speeds kts, ranges yds, depths and drafts ft;
+# interval in seconds as typed (the first torpedo's is a dash, written ---, or 0); depth_set as typed (4 ft, 6 ft);
+# power as typed (High; a dash, written ---, for the Mark 18s and for the Mark 23s of Attack 4); hit as typed.
+# Gyro angles typed in degrees and minutes are in decimal degrees, to two places (008-45 -> 008.75; 007-50 -> 007.83;
+# 000-30 -> 000.5). `offset` is the sheet's TYPE SPREAD row where it types one per torpedo (½R written 0.5R, 3¼R
+# 3.25R, 3/4R 0.75R); `spread` is divergent throughout (the sheet's word, or the type attack paragraph's).
+# The target draft is typed as a word (Loaded, Normal, Empty) or a dash, so target_draft is left empty in the CSV.
+# Where the sheet types a range (Attack 2B's target course 310-330, Attack 3's own course 038-041 and speed
+# 14.5-17.5) the CSV keeps it as typed.
+# target_line and own_ship are the sheet's lines as typed.
+
+- attack: Attack 1
+  type_attack: >-
+    Night surface radar attack, firing on SJ ranges and bearings. Visibility very poor. Night dark and overcast.
+  description: >-
+    One large AK, composite superstructure, long well decks, low stack; towed by a small unidentified vessel on a
+    base course of 270, speed 6.5 knots, headed for SHANGHAI. Three escorts, one of which was equipped with a radar
+    that gave interference on the SJ. Initial contact by radar at 17,150 yards. The night was dark and overcast.
+  sunk: 1 AK - Large - (EU).
+  determined_by: >-
+    Saw and heard four torpedo hits. Target exploded and burned fiercely for over an hour. Target pip finally
+    disappeared on radar as the glow of the burning target was extinguished.
+  target_line: Target Draft Loaded Course 270 Speed 6.5 Range 2980 (at firing)
+  own_ship: Speed 10 Course 205 Depth Surface Angle -- (at firing)
+  spread: Divergent
+  sea: (2) -- 115°
+  overhaul: Sub Base, Navy Yard, Pearl Harbor, T.H.
+  remarks: >-
+    The first torpedo fired must have run a little slow, and the second a little fast--or a combination of
+    both--as they were seen to hit the target in an interval of not more than one second.
+  page: rg38-74850233/p27
+  table_page: rg38-74850233/p28
+  note: >-
+    Tube 4's gyro is typed 010-1? with the last figure under a white blot on the scan (its tail fits a 5); the CSV
+    keeps 010-1? and the check can't compute its track. The typed tracks of tubes 3, 5 and 1 run 4-7½° below those
+    computed from own course, gyro and target course; every cell is legible, and the values stand as typed. The
+    narrative of 13-14 November has not been entered.
+- attack: Attack 2A
+  type_attack: >-
+    Night surface attack using TBT bearings and radar ranges, firing a full nest of bow torpedoes, using a divergent
+    spread, covering 150 percent of target.
+  description: >-
+    One large escort carrier, escorting a convoy of five large ships, one of which was a large tanker, others AK's,
+    with at least 5 escorts, DD's or PC's. Convoy was sighted through periscope at dusk. Identification not too good.
+    Convoy was headed across the YELLOW SEA from vicinity of KOKUZAN TO. The carrier had three objects, possibly
+    stacks, just showing above the flight deck, on the starboard quarter. There was no island. The flight deck
+    extended almost to the bow with one or two supporting members under the overhang. The open part below the flight
+    deck at the stern was short. It resembled the OTAKA class with the exception that the flight deck extended
+    further forward. When burning, a distinct deck was seen running the length of the ship below the flight deck.
+    Convoy was zigging by constant helm superimposed on a zig-zag plan, base course 255, speeds varying from 11 to
+    16 knots, changing speed about every ten minutes.
+  sunk: 1 CVE, OTAKA class best identification.
+  determined_by: >-
+    Saw and heard four hits; carrier burst in to flames, sinking by the stern. Bow was sticking out of the water,
+    burning, when last seen.
+  target_line: Target Draft Normal Course 290 Speed 13.5 Range 4110 (at firing)
+  own_ship: Speed 14 Course 175 Depth Surface Angle ---- (at firing)
+  spread: ½R, ½L, 1½L, 1½R, 3¼R, 3¼L
+  sea: (2) -- 160°
+  overhaul: Sub Base, Navy Yard, Pearl Harbor, T.H.
+  remarks: None
+  page: rg38-74850233/p29
+  table_page: rg38-74850233/p30
+  note: >-
+    The narrative (p12): 2303 "Fired 6 torpedoes at a range of 4100 yards with a 65° starboard track"; 2305 "First
+    hit in stern of carrier. Three more hits followed"; "The stern was on the bottom in 23 fathoms of water". The
+    sheet's four hits are tubes 1, 2, 3 and 6. Tube 6's typed track, 69S, is 3½° from the one computed from its gyro
+    (000-30); both are legible. The carrier was Shinyō (J01).
+- attack: Attack 2B
+  type_attack: >-
+    Night surface attack with stern tubes, using TBT bearings and radar ranges, using a divergent spread. Target was
+    zigged after firing the second torpedo.
+  description: Large tanker of convoy described in Attack No. 2A.
+  damaged: 1 Large tanker (EU).
+  determined_by: Heard explosion which timed correctly for torpedo from No. 10 tube.
+  target_line: Target Draft Empty Course 310-330 Speed 13.5 Range 2980 (at firing)
+  own_ship: Speed 7 Course 075 Depth Surface Angle ---- (at firing)
+  spread: ½R, ½L, 1½L, 1½R
+  sea: (2) ---- 160°
+  overhaul: Sub Base, Navy Yard, Pearl Harbor, T. H.
+  remarks: 1.1 knots were subtracted from torpedo speed for six foot depth setting.
+  page: rg38-74850233/p31
+  table_page: rg38-74850233/p32
+  note: >-
+    The target course is typed as a range, 310- above 330. The narrative (p12): 2304 "fired 4 torpedoes at a range of
+    2980, track 132 starboard"; 2307 "Timed hit for one of the stern torpedoes. No explosion was seen. Every one was
+    watching the CVE burn up". The 1st Surface Escort Division's November tables have no HI-81 ship damaged that
+    night (J02).
+- attack: Attack 3
+  type_attack: Night surface attack from stern tubes, using TBT bearings and radar ranges; divergent spread.
+  description: >-
+    Large escort, part of convoy described in attack No. 2A. Radar interference had been obtained from the bearing
+    of this target.
+  sunk: 1 Large Escort, probably DD (EU).
+  determined_by: >-
+    Three timed torpedo hits. Heavy smoke seen in vicinity of target. Target pip disappeared from PPI screen
+    immediately after the sound of the third hit.
+  target_line: Target Draft --- Course 350 Speed 13.5 Range 2780 (at firing)
+  own_ship: Speed 14.5 -- 17.5 Course 038 - 041 Depth Surface Angle -- (at firing)
+  spread: 0, 3/4R, 3/4L, 1½L
+  sea: (2) ----- 160°
+  overhaul: Sub Base, Navy Yard, Pearl Harbor, T. H.
+  remarks: 1.5 knots were subtracted from torpedo speed for four-foot depth setting.
+  page: rg38-74850233/p33
+  table_page: rg38-74850233/p34
+  note: >-
+    The narrative (p13): at 0004 an escort, 970 yards off, fired on her with 20mm and 40mm while a helmsman's
+    mistake slowed her to 8 knots; at 0007 she fired four stern torpedoes at "a large escort, in line with two ships
+    of the convoy, range 2800 yards", on a 100° starboard track. The division's tables list no HI-81 escort lost
+    (J02), and JANAC holds Submarine Chaser No. 156 only as probably sunk (claims.yml).
+- attack: Attack 4
+  type_attack: >-
+    Initial contact 19,000 yards; tracked by radar on the surface in to 13,000 yards; radar tracking submerged to
+    7,000 yards. Periscope attack, initial sighting 3,500 yards.
+  description: >-
+    One medium AK, composite superstructure, well decks, MFM type; proceeding alone down the coast of Korea, in the
+    fog, at a speed of 7½ knots, zig-zagging. Initial contact by SJ at 19,000 yards; sighted through periscope at
+    3500 yards. Fog and rain made identification uncertain.
+  sunk: 1 Medium AK (EU).
+  determined_by: Two torpedo hits seen through periscope. Ship disintegrated and sank in one minute after second hit.
+  target_line: Target Draft Loaded Course 160 Speed 7.5 Range 1750 (at firing)
+  own_ship: Speed 3.5 Course 241 Depth 65' Angle 1°D (at firing)
+  spread: Divergent
+  sea: 090° --- (4)
+  overhaul: Sub Base, Navy Yard, Pearl Harbor, T. H.
+  page: rg38-74850233/p35
+  table_page: rg38-74850233/p36
+  note: >-
+    The sheet types no REMARKS row. The typed tracks run 3-7½° below those computed from own course, gyro and target
+    course; every cell is legible. The narrative of 29 November has not been entered.
