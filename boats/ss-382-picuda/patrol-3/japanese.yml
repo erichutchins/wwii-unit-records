@@ -76,3 +76,73 @@
     column, read on the image at 120 dpi. No time and no position for the sinking. The tonnage is the summary's
     1,943 t to the ton (J01) and JANAC's (janac:4/p65). Aparri, on Luzon's north coast (about 18-22N 121-38E), to
     Manila runs down Luzon's north-west coast, where the summary puts the loss ("ルソン北西岸", J01)
+- id: J05
+  source: jacar:C08030141500
+  page: p52
+  ship: Tokushima Maru
+  convoy: MI-19
+  event: sank
+  date: 1944-09-16
+  time: '1335'
+  zone: I
+  lat_raw: 21-27N
+  lon_raw: 121-35E
+  original: 16日1335 N21-27 E121-35 徳島丸(沈)
+  translation: '16th 1335, N 21°27′ E 121°35′: Tokushima Maru (sunk)'
+  note: >-
+    1st Surface Escort Division war diary, September 1944, chart 別表第九 船団護衛状況 (門司ミリ間, Moji–Miri), beside
+    the line of ミ19 (MI-19), which left Moji on the 8th with 19 ships; read at 300 and 600 dpi. The chart has her
+    sunk where the Navy's summary (J02) has her heavily damaged (大破) and puts the sinking at 1335, not 1615; the
+    next mark (J06) is the summary's other ship
+- id: J06
+  source: jacar:C08030141500
+  page: p52
+  ship: No. 2 Ogura Maru
+  convoy: MI-19
+  event: sank
+  date: 1944-09-16
+  time: '1516'
+  zone: I
+  lat_raw: 21-42N
+  lon_raw: 121-14E
+  original: 1?日1516 N21-42 E121-14 第二小倉丸(沈)
+  translation: '1?th 1516, N 21°42′ E 121°14′: No. 2 Ogura Maru (sunk)'
+  note: >-
+    Same chart (J05), the line under it. The day's second figure is written like an E, unlike the 6 of J05 above
+    it; read 16 because the two notes share the one mark on the 16th's line, and because the summary (J02) has her
+    sunk on the 16th. Not PICUDA's: REDFISH (not transcribed in the kit) attacked at 1415 H (1515 I) that day,
+    "damaging a tanker with two hits" as PICUDA's report quotes her, one minute from this time
+- id: J07
+  source: jacar:C08030141500
+  page: p50
+  ship: Awaji Maru
+  convoy: MATA-27A
+  event: sank
+  date: 1944-09-21
+  time: '0705'
+  zone: I
+  lat_raw: 18-4?N
+  lon_raw: 120-50E
+  original: 21日0705 N18-4? E120-50 淡路(沈没)
+  translation: '21st 0705, N 18°4?′ E 120°50′: Awaji (sunk)'
+  note: >-
+    1st Surface Escort Division war diary, September 1944, chart 別表第七 船団護衛状況 (菲北航路, Philippines north
+    route), on the line of マタ27 (MATA-27; the bottom row writes マタ27A and マタ27B), Takao to Manila. Read at 300 and
+    600 dpi; the latitude's last figure is lost under the convoy's line. Written 淡路 without 丸; the summary (J03)
+    writes 淡路丸. Gives the first of J03's span, 0700 to 0830, its own minute and place
+- id: J08
+  source: jacar:C08030141500
+  page: p50
+  ship: Mizuho Maru
+  convoy: MATA-27A
+  event: sank
+  date: 1944-09-21
+  time: '0835'
+  zone: I
+  lat_raw: 18-37N
+  original: 21日0835 N18-37 E12?-41 瑞穂(沈没)
+  translation: '21st 0835, N 18°37′ E 12?°41′: Mizuho (sunk)'
+  note: >-
+    Same chart (J07), the line under it. The longitude's third figure is not clear (it could be taken for 4);
+    120-41E fits the convoy's line and the summary's Luzon Strait, so `lon_raw` is left empty rather than guessed.
+    Written 瑞穂 without 丸 (the summary, J03, writes 瑞穂丸). The other end of J03's span
