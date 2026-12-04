@@ -1,0 +1,18 @@
+{
+  "upload_type": "dataset",
+  "title": "WWII unit records",
+  "creators": [
+    {"name": "Hutchins, Eric"}
+  ],
+  "contributors": [
+    {"name": "Claude (Anthropic)", "type": "Other"}
+  ],
+  "description": "<p>Where ships and units of the Second World War were, day by day, and what they did, transcribed from the records they kept at the time: US submarine war patrol reports, ships' war diaries and action reports, Army morning reports and unit histories, Navy muster rolls, and Twelfth Army Group's daily situation maps; with the Imperial Japanese Navy's war diaries and escort reports (in the original and in translation) and German corps, army and naval staff records of the same days beside them where those have been found.</p><p>Every row cites its source, to the page where there is one. CSV and YAML; the fields are in SCHEMA.md and every source in SOURCES.yml. Claude (Anthropic's AI model) read the scans and made the transcriptions and translations under the rules in the README, with one researcher directing and reviewing; no row has had a second, independent reading.</p><p>The original records are not covered by this dataset's licence: SOURCES.yml gives each one's own terms.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["World War II", "military history", "naval history", "submarines", "war patrol reports", "war diaries", "morning reports", "Imperial Japanese Navy", "situation maps", "historical GIS", "transcription", "genealogy"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/erichutchins/wwii-research-kit", "relation": "isSupplementedBy", "resource_type": "software"},
+    {"identifier": "https://erichutchins.github.io/wwii-research-kit/site/catalogue/", "relation": "isDocumentedBy", "resource_type": "other"}
+  ]
+}
