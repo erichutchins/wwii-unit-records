@@ -1653,6 +1653,18 @@ ams-italy-100k:
   match: '^ams-italy-100k/\d+$'
   used_for: army/places.csv (Pimpinelli, Vandria, La Starza Piana, Madonna delle Macchie and Rio Matrice, read off sheet 160 Cassino; Penturi, Ponte Orefice and Rongolisi, sheet 171 Gaeta; Campo Moro and Montaperto, sheet 129 Santa Fiora; Poggio Sant'Anna, sheet 136 Tuscania)
 
+igm-25k:
+  title: "Carta d'Italia 1:25,000 (IGM), the raster sheets served by the Geoportale Nazionale"
+  by: Istituto Geografico Militare; served by the Ministero dell'Ambiente e della Sicurezza Energetica (Geoportale Nazionale), WMS layers CB.IGM25000.32 and CB.IGM25000.33
+  kind: reference
+  of: it
+  held: Geoportale Nazionale, WMS http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/raster/IGM_25000.map
+  url: https://gn.mase.gov.it/
+  cite: igm-25k, with the place's coordinates (the WMS serves the sheets as one seamless layer, so a reading is cited by where it is)
+  match: '^igm-25k$'
+  used_for: >-
+    army/places.csv (Penturi, Frocetta, San Biagio (Esperia) and Pindone, the 67th CA (AA)'s Battery E in May 1944: farm and locality names the 1:100,000 sheets leave out)
+
 ams-algeria-200k:
   title: "Algeria 1:200,000 (G.S.G.S. 4180; A.M.S. P541), sheets 16 Sétif (2nd edition, War Office 1942) and 27 Batna (2nd GSGS edition 1942, AMS printing 1947)"
   by: War Office, Geographical Section, General Staff; Army Map Service, U.S. Army. Copied from French maps (1927, 1930) with revision from intelligence reports of 1941
