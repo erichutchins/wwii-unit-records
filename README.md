@@ -1,5 +1,6 @@
 # WWII unit records
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24837327.svg)](https://doi.org/10.5281/zenodo.24837327)
 [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC%20BY%204.0-lightgrey)](LICENSE)
 [![Made with Claude](https://img.shields.io/badge/made%20with-Claude-D97757)](https://claude.com/claude-code)
 [![The pages](https://img.shields.io/badge/see%20it-on%20the%20site-2b6cb0)](https://erichutchins.github.io/wwii-research-kit/site/)
@@ -170,7 +171,14 @@ repository's own files: the P.108B silhouette is adapted from a CC BY-SA 3.0 dra
 
 To cite the dataset, give its title, address and the version you used. [`CITATION.cff`](CITATION.cff) holds the
 same (GitHub's *Cite this repository*), and [`.zenodo.json`](.zenodo.json) describes the dataset for Zenodo, which
-archives each tagged release with its own DOI:
+archives each tagged release with its own DOI. For a release:
+
+> Eric Hutchins, with Claude (Anthropic), *WWII unit records* (dataset), version v2026.12, Zenodo,
+> https://doi.org/10.5281/zenodo.24837328. CC BY 4.0.
+
+The DOI [10.5281/zenodo.24837327](https://doi.org/10.5281/zenodo.24837327) stands for every version and resolves to the
+latest; cite the version's own DOI when the values matter. For a later commit than the last release, give the
+repository and the commit or the date read instead:
 
 > Eric Hutchins, with Claude (Anthropic), *WWII unit records* (dataset), https://github.com/erichutchins/wwii-unit-records, commit `<hash>`
 > or the date read. CC BY 4.0.
