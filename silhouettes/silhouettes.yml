@@ -966,6 +966,22 @@ ships:
       - ["box", 281.5, 285.2, 16.6, 15.5]   # bow fitting
     detail: { lines: "M171.5,-20.2L185,-20.2M171.5,-18.5L185,-18.5M199.5,-20.2L210.5,-20.2M199.5,-18.5L210.5,-18.5" }
     crop: {scan: "gbooks:Epii9ppEzeYC/p128", box: [1101, 206, 1708, 210], mirrored: false, px_per_ft: 5.483}  # found 24 Nov 2026 on the PDF at 400 dpi, for the detail
+  type-viic:
+    name: "Type VIIC U-boat"
+    length: 221
+    plate: "ONI 31SS (Rev. 1), Submarine Sighting Guide (Office of Naval Intelligence, April 1955), p. 5, no. 48, German \"TYPE VII-C\" CLASS, 221'. The plate prints the length alone; its profile shows the boat with the snorkel lowered and the conning tower of 1943-45 (the bridge with two Wintergarten platforms stepped down aft). A postwar plate: no wartime US line plate of the Type VIIC was found (ONI 220-M, 1942, has photographs and a painting only). Read by hand on the plate at 400 dpi, turned 0.53 deg to level the waterline, and scaled to the printed length (6.64 px per ft); the railings of the two platforms drawn solid"
+    sources: ["oni-31ss"]
+    # read by hand on the plate, part by part, each edge straight where the plate rules it
+    parts:
+      - ["poly", [[0.0, 0.0], [0.3, 1.8], [2.7, 3.0], [11.0, 3.6], [23.0, 4.5], [35.1, 5.3], [47.2, 5.7], [65.2, 5.9], [83.3, 5.9], [89.3, 6.0], [125.5, 6.9], [131.5, 7.1], [149.6, 7.7], [185.7, 7.8], [212.9, 7.7], [218.9, 8.0], [220.4, 7.2], [220.7, 5.1], [218.9, 2.7], [216.8, 0.0]]]   # hull: the stern's taper, the deck rising forward, the raked stem
+      - ["poly", [[88.6, 5.9], [89.6, 9.0], [124.1, 9.0], [124.1, 6.9]]]   # conning tower fairing, lower
+      - ["poly", [[89.6, 9.0], [88.0, 12.7], [102.3, 12.7], [102.3, 9.0]]]   # lower Wintergarten and its railing
+      - ["box", 102.3, 124.1, 12.7, 9.0]   # tower fairing, upper
+      - ["poly", [[102.3, 12.7], [100.6, 17.5], [112.1, 17.5], [112.1, 12.7]]]   # upper Wintergarten and its railing
+      - ["box", 112.1, 124.1, 18.4, 12.7]   # the bridge
+      - ["box", 124.1, 125.5, 18.0, 16.9]   # the bridge's forward lip
+    detail: { lines: "M88.6,-10.8L102.3,-10.8M91.6,-9L91.6,-12.7M95,-9L95,-12.7M98.7,-9L98.7,-12.7M101.5,-15.1L112.1,-15.1M104.2,-12.7L104.2,-17.5M107.4,-12.7L107.4,-17.5M109.8,-12.7L109.8,-17.5" }
+    crop: {scan: "r2:wwii-cache/Spec VA52.A92 ONI 31SS Rev.1.pdf.pdf/p7", box: [2217, 2428, 1520, 173], mirrored: false, px_per_ft: 6.638}  # the PDF at 400 dpi; turned 0.53 deg about the stern's waterline before reading
   fletcher:
     name: "FLETCHER class DD"
     length: 376
