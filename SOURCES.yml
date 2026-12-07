@@ -1628,6 +1628,28 @@ gsgs-tunisia-50k:
     on 16 Nov 2026; placed by its purple grid, the six sheets fit their grid crossings to 6-18 m. The collection's
     index lists 93 sheets of the series.
 
+ams-france-100k:
+  title: "France 1:100,000 (G.S.G.S. 4249), Second edition - AMS 2, printed 1947"
+  by: Geographical Section, General Staff (War Office), drawn at the Ordnance Survey 1942, reduced from G.S.G.S. 4250; roads classified from the 1:200,000 Michelin maps (last revised 1938 and 1939); revised from survey photographs of August and September 1942; printed by the Army Map Service, U.S. Army, which added the UTM grid in 1947; Lambert Zone I grid (1 km lines)
+  kind: reference
+  of: uk
+  held: University of Texas Libraries, Perry-Castañeda Library Map Collection (scans)
+  url: https://maps.lib.utexas.edu/maps/ams/france_100k/
+  rights: public domain (a U.S. government printing of a wartime War Office map)
+  cite: ams-france-100k/<sheet>, e.g. ams-france-100k/6E (Cherbourg-Valognes)
+  match: '^ams-france-100k/\d+[A-Z]$'
+  used_for: >-
+    the book's atlas (book/atlas/sheets/gsgs4249.yml; the la-haye-du-puits extent's wartime check on its roads, sheets
+    6E Cherbourg-Valognes and 6F St-Lô-Vire)
+  note: >-
+    The sheets print two grids: the 1 km Lambert Zone I grid in thin black lines, numbered in magenta, and the 10 km
+    UTM grid (International spheroid, zone 30) in magenta. Their corners, printed in degrees from Greenwich, fall on
+    the Lambert Zone I grid as tools/grid_ref.py has it (false origin 600 km E, 200 km N) within the labels' kilometre.
+    Placed by the black grid, the two sheets fit their crossings to 19 and 38 m; their drawing then sits 110 to 150 m
+    north of today's roads, a shift measured against OpenStreetMap and kept with each sheet (offset_m). The
+    collection's index lists the series' sheets for all of France; there is no 5E, so the Cotentin's west coast north
+    of Lessay is not covered here.
+
 gsgs-italy-card:
   title: "Glossary and Reference Card for G.S.G.S. Maps of Italy (O.R. 1376)"
   by: War Office, March 1943
