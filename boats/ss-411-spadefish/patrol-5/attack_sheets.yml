@@ -1,0 +1,190 @@
+# The attack data sheets' words, as typed. Hand-edited; the numbers are in attacks.csv.
+# Each sheet is two pages: `page` (time, position, target and own-ship data, type attack) and `table_page`
+# (one column per torpedo). attacks.csv cites `page`, the attack's row in positions.csv.
+# attacks.csv units, as typed on these sheets: courses degrees (T), speeds kts, ranges yds, depths and drafts ft;
+# interval in seconds since the torpedo before (typed 10"); "TYPE SPREAD" is an aim per torpedo, so it is `offset`.
+# The sheets' TORPEDO RUN line (yards) is quoted in `torpedo_detail`.
+
+- attack: Attack 1
+  description: >-
+    Target was a small freighter or trawler lying to outside breakwater at OTARU HARBOR. Target was stopped showing
+    sidelights and a white light fore and aft. Contact and approach were made by SJ radar. Visibility about 2,000
+    yards.
+  sunk_or_damaged: None
+  target_line: Target Draft 6' Course Stopped Speed 0 Range 1650 (at firing)
+  own_ship: Speed 10 Course 120 Depth Surface Angle -- (at firing)
+  type_attack: This was a night surface SJ radar approach, using TBT bearings just before firing.
+  torpedo_detail: >-
+    MARK TORPEDO 14-3A, serials 26634, 25908; MARK EXPLODER 6-5, serials 27805, 24939; ACTUATION SET Contact;
+    MARK WARHEAD 16-1, serials 12294, 13522; EXPLOSIVE TPX 2; TORPEDO RUN 1620, 1650. TRACK ANGLE left blank
+  sea: 0 - 1
+  overhaul: USS PROTEUS
+  remarks: >-
+    Both torpedoes were fired to hit. They were not seen to run but it is assumed they ran under due to shallow
+    draft of target.
+  page: rg38-74850387/p28
+  table_page: rg38-74850387/p29
+- attack: Attack 2
+  description: >-
+    Target was medium AK, MFM, similar to SINYO MARU, page 207, ONI 208 J (Revised), heavily loaded. Contact was
+    made by SJ radar as target left OTARU HARBOR. Later an end around was made. Target was on straight course and
+    unescorted. Visibility was 5,000 yards.
+  sunk: One medium AK (SINYO MARU type), EU.
+  determined_by: Three hits were seen and timed; target disappeared one minute later.
+  target_line: Target Draft 20' Course 290 Speed 9.8 Range 1350 (at firing)
+  own_ship: Speed 10 Course 190 Depth Surface Angle --- (at firing)
+  type_attack: This was a night surface SJ radar approach, using TBT bearings just before firing.
+  torpedo_detail: >-
+    MARK TORPEDO 23, 14-3A, 23, serials 62029, 26589, 65336; MARK EXPLODER 6-5, serials 25832, 25964, 26034;
+    ACTUATION SET and ACTUAL Contact; MARK WARHEAD 16-1, serials 14131, 12990, 12230; EXPLOSIVE TOX 2, TPX 2,
+    TPX 2; TORPEDO RUN 1300, 1270, 1230; TORPEDO RUN TIME 51", 49", 47"
+  page: rg38-74850387/p30
+  table_page: rg38-74850387/p31
+  note: >-
+    The date is typed 10 June with a mark through the 0. The first torpedo's spread is typed "-". Gyro 2½L is 2.5L in attacks.csv. "TOX 2" for the first
+    torpedo's explosive is as typed.
+- attack: Attack 3
+  description: >-
+    Target was medium AK, MFM, similar to the ASAMA MARU, page 225, ONI 208J (Revised). Contact was made by SJ
+    radar. Target was on straight course, and unescorted. Visibility was 5,000 yards.
+  sunk: One medium AK (ASAMA MARU type) EU.
+  determined_by: Two hits were seen and timed. Target stood on end and sank in less than two minutes.
+  target_line: Target Draft 20' Course 110 Speed 7.5 Range 2,000 (at firing)
+  own_ship: Speed 10 Course 200 Depth Surface Angle -- (at firing)
+  type_attack: This was a night surface SJ radar approach using TBT bearings just before firing.
+  torpedo_detail: >-
+    MARK TORPEDO 14-3A, 23, 14-3A, serials 40720, 63175, 39777; MARK EXPLODER 6-5, serials 24964, 14383, 25154;
+    ACTUATION SET Contact; ACTUAL Contact, --, Contact; MARK WARHEAD 16-1, serials 13298, 14180, 13?44; EXPLOSIVE
+    TPX 2; TORPEDO RUN 2180, 2140, 2090; TORPEDO RUN TIME 1'22", --, 1'16"
+  sea: 0----1
+  page: rg38-74850387/p32
+  table_page: rg38-74850387/p33
+  note: >-
+    Gyro 5¼L is 5.25L and the spreads 1¼R, 1¼L are 1.25R, 1.25L in attacks.csv.
+- attack: Attack 4
+  description: >-
+    Target was medium AK, MFM, similar to the ASAMA MARU page 225, ONI 208 J (Revised). Contact was made by SJ
+    radar. Target was on a straight course, and unescorted. Visibility was 8,000 yards.
+  sunk: One medium AK (ASAMA MARU Type ) EU.
+  determined_by: Two hits were seen and timed. Target was seen to break up and sink in one minute.
+  target_line: Target Draft 20' Course 240 Speed 6.5 Range 1,990 (at firing)
+  own_ship: Speed 3 Course 300 Depth 66½' Angle ½D-½D-½U (at firing)
+  type_attack: >-
+    Target was picked up and tracked by SJ radar. At twilight dove to periscope depth, range 6,900 yards. Came to
+    45' for radar range at 3,600 yards. Completed approach using periscope bearings only.
+  torpedo_detail: >-
+    MARK TORPEDO 23, 14-3A, 23, serials 65300, 40375, 62624; MARK EXPLODER 6-5, serials 17331, 26820, 25736;
+    ACTUATION SET Contact; ACTUAL Contact, ---, Contact; MARK WARHEAD 16-1, serials 19473, 19488, 16497;
+    EXPLOSIVE TPX 2; TORPEDO RUN 2400, 2430, 2470; TORPEDO RUN TIME 1'33", --, 1'35"
+  sea: 0---1
+  page: rg38-74850387/p34
+  table_page: rg38-74850387/p35
+  note: >-
+    The third gyro is typed 7°10'L (7-10L in attacks.csv); own depth 66½' is 66.5; spreads 1¼R, 1¼L are 1.25R,
+    1.25L.
+- attack: Attack 5
+  description: >-
+    Target was an unidentified radar equipped anti-submarine vessel. Target was picked up and attacked by SJ radar.
+    He was not sighted; visibility 1,000 yards.
+  sunk_or_damaged: None
+  target_line: Target Draft 6' Course 350 Speed 9 Range 2000--1600 (at firing)
+  own_ship: Speed 12 Course 170 Depth Surface Angle --- (at firing)
+  type_attack: >-
+    This was a down-the-throat shot with three torpedoes fired to hit. Attack was made on the surface using SJ
+    radar ranges and bearings.
+  torpedo_detail: >-
+    MARK TORPEDO 14-3A, 23, 14-3A, serials 26596, 50354, 39959; MARK EXPLODER 6-5, serials 25970, 16967, 12238;
+    ACTUATION SET Contact; ACTUAL --- (all three); MARK WARHEAD 16-1, serials 12508, 13505, 20843; EXPLOSIVE TPX
+    2; TORPEDO RUN 1650, 1570, 1480
+  sea: 1---2
+  page: rg38-74850387/p36
+  table_page: rg38-74850387/p37
+  note: >-
+    The range is typed 2000--1600; attacks.csv gives 2000. The gyros are typed 0°15'R, 1°10'L, 2°20'L (0-15R, 1-10L,
+    2-20L). The tracks are typed 0, a down-the-throat shot; the narrative (p12) then has the target open fire and
+    18 depth charges (depths.csv).
+- attack: Attack 6
+  description: >-
+    One, unidentified, estimated large AK. Picked up at 20,000 yards, and attacked with SJ radar ranges and
+    bearings. Target was on straight course, and unescorted.
+  sunk: One UN (Estimated large AK).
+  determined_by: >-
+    Saw one, and timed two torpedo hits. Target slowed to stop and disappeared from radar screen 18 minutes after
+    being hit. Range when target sank 5,000 yards.
+  target_line: Target Draft 20' Course 240 Speed 10.5 Range 1,300 (at firing)
+  own_ship: Speed 10 Course 175 Depth Surface Angle ---- (at firing)
+  type_attack: >-
+    This was a night surface approach using SJ radar ranges and bearings. Remained in vicinity until target
+    disappeared. After being hit, target gradually slowed to a stop while circling out of control, then abruptly
+    disappeared.
+  torpedo_detail: >-
+    MARK TORPEDO 14-3A, 23, serials 63518, 65544; MARK EXPLODER 6-5, serials 27056, 27820; ACTUATION SET and ACTUAL
+    Contact; MARK WARHEAD 16-1, serials 16592, 17753; EXPLOSIVE TPX 2; TORPEDO RUN 1450, 1400; TORPEDO RUN TIME
+    57", 58"
+  sea: 0---1
+  page: rg38-74850387/p38
+  table_page: rg38-74850387/p39
+  note: >-
+    The gyros are typed 7°50'R and 9°30'R (7-50R, 9-30R). The spreads are faint, read ½R and ½L (0.5R, 0.5L).
+- attack: Attack 7
+  description: >-
+    One large AK, KAMOI MARU type (FC), page 211, ONI 208 J (Revised). Target was picked up by periscope while
+    patrolling submerged. He was anchored just outside MAOKA breakwater.
+  sunk: One large AK (KAMOI MARU type) EC.
+  determined_by: Saw and timed two torpedo hits. Saw ship roll over and sink.
+  target_line: Target Draft 24' Course 200 Speed 0 Range 2000 (at firing)
+  own_ship: Speed 2 Course 280 Depth 66' Angle 0° (at firing)
+  type_attack: >-
+    This was a periscope attack on a large AK anchored or lying to. Fired both torpedoes to hit, spread by periscope
+    point of aim.
+  torpedo_detail: >-
+    MARK TORPEDO 14-3A, serials 25841, 26534; MARK EXPLODER 6-5, serials 28026, 14175; ACTUATION SET and ACTUAL
+    Contact; MARK WARHEAD 16-1, serials 13328, 14593; EXPLOSIVE TPX 2; TORPEDO RUN 1950, 2150; TORPEDO RUN TIME
+    1'7", 1'11"
+  sea: 0---1
+  page: rg38-74850387/p40
+  table_page: rg38-74850387/p41
+  note: >-
+    The second torpedo's firing interval is typed 3'10" (190 seconds in attacks.csv); its gyro 3°05'L (3-05L). The
+    target lay at anchor; its course, 200, is its heading. Tubes 8 and 9 are stern tubes and the gyros are typed
+    from the stern, so a track computed as if from the bow comes out 174° off (106P against the typed 80S).
+- attack: Attack 8
+  description: >-
+    Target was medium engines aft AK. Target was hugging the coast, in company with one small AK and one escort.
+    Contact was made by SJ radar. Visibility, 4,000 yards.
+  sunk: One medium AK (EU).
+  determined_by: >-
+    One hit was seen and timed. Target was seen to sink, and disappeared from radar screen four minutes after being
+    hit.
+  target_line: Target Draft 20' Course 032 Speed 8.5 Range 2,150 (at firing)
+  own_ship: Speed 12 Course 100 Depth Surface Angle --- (at firing)
+  type_attack: This was a night surface attack using SJ radar ranges and TBT bearings.
+  torpedo_detail: >-
+    MARK TORPEDO 23, 14-3A, serials 41377, 26602; MARK EXPLODER 6-5, serials 32916, 25962; ACTUATION SET Contact;
+    ACTUAL Contact, ---; MARK WARHEAD 16-1, serials 14090, 17750; EXPLOSIVE TPX 2; TORPEDO RUN 2350, 2400; TORPEDO
+    RUN TIME 1'30", ---
+  sea: "2"
+  overhaul: USS PROTEUS
+  page: rg38-74850387/p42
+  table_page: rg38-74850387/p43
+  note: >-
+    The gyros are typed 3°40'L and 4°40'L (3-40L, 4-40L); the spreads ½R and ½L (0.5R, 0.5L).
+- attack: Attack 9
+  description: >-
+    Target was small coastal MFM freighter, in ballast. He was unescorted, changing course so as to hug the coast.
+    Contact was made at 8,000 yards, while patrolling submerged.
+  sunk_or_damaged: None
+  target_line: Target Draft 5' Course 160 Speed 7 Range 1450 (at firing)
+  own_ship: Speed 4 Course 250 Depth 65½' Angle 1½R -½R (at firing)
+  type_attack: This was a daylight submerged attack. Torpedoes were fired separately, each one to hit.
+  torpedo_detail: >-
+    MARK TORPEDO 14-3A, serials 26568, 24130; MARK EXPLODER 6-5, serials 14364, 26941; ACTUATION SET Contact;
+    ACTUAL --- (both); MARK WARHEAD 16-1, serials 16741, 14655; EXPLOSIVE TPX 2; TORPEDO RUN 1400, 1800
+  sea: 0---1
+  page: rg38-74850387/p44
+  table_page: rg38-74850387/p45
+  note: >-
+    The second torpedo was fired separately, 1'58" after the first (118 seconds in attacks.csv), at the same target
+    data as typed; its gyro is typed 18°40'R (18-40R). The angle is typed "1½R -½R", a list, not a dive angle. The
+    "*" before "Ships Sunk" has no footnote on the page. Tubes 9 and 10 are stern tubes, their gyros typed from
+    the stern (a track computed as if from the bow comes out 174° off).
