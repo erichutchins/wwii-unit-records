@@ -1,0 +1,52 @@
+# The Japanese record of this patrol's attacks, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# J01: Attack 3, the four ships at anchor in Fukura harbour on the Noto peninsula, 12 June 1945, in the Grand Escort
+# Command's war-lessons bulletin No. 49 of that day (海護総戦訓速報第四九号), in the 12 June 1945 telegram file
+# (電報綴, jacar:C19010103000, its part C19010103200, 7 pp., typed and faint). Zone I, as SKATE's report.
+# J02: Attack 1, the submarine I-122, from combinedfleet.com's record of her movements (secondary; it cites a
+# Japanese observation post's report without its archive reference).
+# Not found: I-122 (伊号第百二十二潜水艦, 伊一二二, 伊122) and Yozan, Kenjo and Zuiko Maru by name in JACAR's June
+# 1945 records; HATTENZAN MARU (Attack 4, named by survivors; not in JANAC). Searched and read (9 Dec 2026): the
+# Maizuru Naval Guard Unit's June 1945 diary (jacar:C08030488100 p02, the enemy submarines' appearances after the
+# 10th, nothing named); the 7th Fleet's June diary (C08030022200 p03).
+# Resume: Maizuru Naval District's own June 1945 diary or telegram log (Noto lay in its waters); the 6th Fleet's
+# (submarines') June 1945 records for I-122; the second ship's name in J01.
+- id: J01
+  source: jacar:C19010103200
+  page: p02
+  ship: Yōzan Maru, ?? Maru, Zuikō Maru, Kankyō Maru
+  event: sank
+  date: 1945-06-12
+  time: '0910'
+  zone: I
+  original: >-
+    海護総戦訓速報第四九号 陽山丸??丸瑞興丸及咸鏡丸ハ能登半島富来港ニ碇泊中十二日〇九一〇ヨリ一〇〇〇ノ間ニ敵潜ノ砲雷撃ヲ受ケ咸鏡丸以外ハ全部沈没スルニ至レリ
+    右以外ノ状況尚不明ナルモ敵潜日本海ニ出現シ現状ニ鑑ミ船舶ハソノ行動ノ時機ヲ失セズ成ルベク護衛部隊ニ連絡シテソノ保護ヲ受ク …
+  translation: >-
+    Grand Escort Command war-lessons bulletin No. 49. Yōzan Maru, ?? Maru, Zuikō Maru and Kankyō Maru, while at
+    anchor in Fukura harbour on the Noto peninsula, came under an enemy submarine's gun and torpedo attack between
+    0910 and 1000 on the 12th, and all but Kankyō Maru were sunk. Other details are not yet known, but enemy
+    submarines have appeared in the Sea of Japan, and in view of the present situation ships are to lose no time in
+    their movements and as far as possible keep in touch with the escort forces and take their protection …
+  note: >-
+    Dated 12 June 1945, Grand Escort Command (海上護衛総司令部), a copy of a telegram (電報写). The second ship's name
+    is two characters lost in a fold of the page; JANAC's third ship, KENJO MARU, is presumably it. The rest of the
+    bulletin (not transcribed) asks ships to guard against surprise. Fukura (富来) harbour is at about 37-08N
+    136-43E. "Gun and torpedo attack" (砲雷撃): SKATE fired torpedoes only
+- id: J02
+  source: combinedfleet:I-122
+  ship: I-122
+  event: sank
+  date: 1945-06-10
+  time: '1144'
+  zone: I
+  lat_raw: 37-29N
+  lon_raw: 137-25E
+  translation: >-
+    At 1144, LtCdr Lynch fires four torpedoes at 800 yards. Two hit amidships and sink I-122 with all hands 6 miles
+    SE of Rokugo Misaki lighthouse at 37-29N, 137-25E … An IJN observation post at Rokugo lighthouse witnesses the
+    sinking, but attributes it to an onboard explosion of torpedoes. By 1510, an Aichi M6A1 "Seiran" floatplane from
+    the 631st NAG arrives from Anamizu base and flies over the site in an attempt to locate any survivors
+  note: >-
+    Secondary source: the time and position are SKATE's own (the attack sheet's 1144 I, 37-29N 137-25E), so this is
+    no second witness to them. What it adds from the Japanese side is the observation post's report and the search
+    plane; neither is cited to an archive. She had left Maizuru at 1145 on 9 June for training in Nanao Bay
