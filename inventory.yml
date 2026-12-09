@@ -80,6 +80,10 @@ boats:
     folder: boats/ss-304-seahorse
     patrols:
       5: { status: mapped, nara: [74845019], first_fix: 1944-06-03, last_fix: 1944-07-19, files: [positions, depths, japanese, claims, attacks], antisub: "aircraft contacts p20-p24 (table), A/S section p37, narrative p03-p18", note: "position tables, attack sheets and narrative fixes; depth log: charges and bombs only. Japanese side for 4 July from the 2nd China Expeditionary Fleet diary" }
+  SS-305:   # SKATE, Balao class
+    folder: boats/ss-305-skate
+    patrols:
+      7: { status: mapped, nara: [74849083, 101747346], first_fix: 1945-05-12, last_fix: 1945-07-03, files: [positions, depths], antisub: "aircraft contacts p22 (prose; the narrative's sightings, p05-p16), narrative p04-p19", note: "Seventh War Patrol, Pearl Harbor 11 May by Guam (28 May) to Midway 30 June and Pearl Harbor 4 July 1945: Operation Barney, the Sea of Japan off the NOTO PENINSULA and TOYAMA WAN, with TUNNY and BONEFISH. Entered: the narrative's noon positions (p04-p19; 5 June and 24 June 'See separate report'), ship contacts 1-36 (p21-p22, three 'Russian AK'), the attack sheets' positions (torpedo attacks 1-5, p23-p33) and the two depth charges after Attack 3. Attack 1 sank a submarine the sheet calls I-121 class; Attack 4 sank HATTENZAN MARU, named by her survivors (p12). Not yet: the attack sheets' torpedo tables (attacks.csv), claims and the Japanese record. 101747346 is the war diaries' copy" }
   SS-308:   # APOGON, Balao class
     folder: boats/ss-308-apogon
     patrols:
