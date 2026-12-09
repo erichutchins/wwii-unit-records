@@ -217,6 +217,10 @@
       20.0883
      ],
      [
+      122.2917,
+      19.4833
+     ],
+     [
       122.4,
       19.275
      ],
@@ -1581,6 +1585,29 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "narrative",
+    "ref": "A/S detection 1",
+    "patrol": 13,
+    "on_track": true,
+    "utc": "1944-07-11T18:03Z",
+    "lat_raw": "19-29N",
+    "lon_raw": "122-17.5E",
+    "local": "1944-07-12 0203(H)",
+    "page": "rg38-74855459/p54",
+    "note": "The boat's position on the form Detection of Submarine by A/S Surface Craft, incident serial no. 1, typed 0203(-8): on the surface, 15-19 kn, various courses; sighted by a DD (1300 tons) on escort duty at 6300 yards, bearing 140 T, which 'turned toward and gave chase'; the boat 'turned away and increased speed'; no attack, no echo ranging observed. 'Detection occurred during attempted attack by submarine on an escorted convoy (night surface attack)'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.2917,
+     19.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "bt",
     "ref": "BT 46",
     "patrol": 13,
@@ -1833,6 +1860,29 @@
     "coordinates": [
      119.8,
      19.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "A/S attack form",
+    "patrol": 13,
+    "on_track": false,
+    "utc": "1944-07-16T15:29Z",
+    "lat_raw": "19-44N",
+    "lon_raw": "119-46E",
+    "local": "1944-07-16 2329(H)",
+    "page": "rg38-74855459/p55",
+    "note": "The boat's position on the form Random Depth Charge Attack by Surface Craft: began 2329(-8) 16 July, ended 0300(-8) 17 July; 1 escort, 1300 tons, minimum range 2000 yards bearing 160 T; total D/C's dropped '25 (approx)'; no echo ranging observed. Remarks: 'Of the original two (2) escorts for a four (4) ship convoy, one (1) was sunk on the first attack, other escort probably sunk on second attack'",
+    "fix": "the form's position is about 49 nautical miles north of Attack 1's (18-55N 119-44E, p45) at the same minute; it is near Ship 7's 1600 position (19-45N 119-48E), so perhaps the convoy's sighting position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7667,
+     19.7333
     ]
    }
   },
