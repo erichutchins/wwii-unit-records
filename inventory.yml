@@ -116,6 +116,13 @@ boats:
     folder: boats/ss-395-redfish
     patrols:
       2: { status: mapped, nara: [74837267, 74837338], first_fix: 1944-10-26, last_fix: 1945-01-02, files: [positions, depths, japanese, claims, attacks], antisub: "aircraft contacts p41-p42 (table), A/S section p65, narrative p03-p37 and 74837338 p02, p09-p10", note: "position tables, attack sheets and narrative fixes; depth log: charges and bombs only" }
+  SS-401:   # SEA DOG, Balao class
+    folder: boats/ss-401-sea-dog
+    patrols:
+      1: { status: available, nara: [74844099, 78686320], note: "Sep - Nov 1944 (78686320 is the war diaries' copy)" }
+      2: { status: available, nara: [74844150, 139890510], note: "Nov 1944 - Feb 1945 (139890510 is the war diaries' copy)" }
+      3: { status: available, nara: [74844182, 633435642], note: "Mar - Apr 1945 (633435642 is the war diaries' copy)" }
+      4: { status: mapped, nara: [74844230, 101755014], first_fix: 1945-05-27, last_fix: 1945-06-21, files: [positions], antisub: "aircraft contacts p17 (prose; the narrative's sightings, p05-p12), A/S section p25, narrative p04-p13: no depth charges or bombs logged", note: "Fourth War Patrol, Guam 27 May to Pearl Harbor 5 July 1945 by Midway: Operation Barney, the Sea of Japan, leading Task Group 17.21 (Hydeman's Hepcats) with SPADEFISH and CREVALLE. The narrative omits 30 May - 8 June and 22-30 June ('See separate secret report'). Entered: the narrative's noon positions (p04-p12), ship contacts 1-31 (p15-p16), the attack sheets' positions (torpedo attacks 1-7, p18-p24), the density layers' dive positions (p32) and the APR log (p34). Not yet: the attack sheets' torpedo tables (attacks.csv), claims and the Japanese record. 101755014 is the war diaries' copy" }
   SS-403:   # ATULE, Balao class
     folder: boats/ss-403-atule
     patrols:
