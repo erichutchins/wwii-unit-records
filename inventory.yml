@@ -19,6 +19,12 @@
 # Keys follow the hull numbers, as in other patrol datasets (SS-385 patrol 1 = SS-385-P01).
 
 boats:
+  SS-191:   # SCULPIN, Sargo class
+    folder: boats/ss-191-sculpin
+    note: "Patrol folders from nara.py find: 74843438 (Dec 1941 - Feb 1942, patrols 1 and 2), 74843486 (Mar-Jul 1942), 74843556 (Sep-Oct 1942), 74843610 (Nov 1942 - Jul 1943), 74843681 (Jul-Sep 1943)"
+    patrols:
+      1: { status: available, nara: [74843438], note: "First War Patrol, Manila 8 December 1941 by the San Bernardino Strait (pp. 02-19 of 74843438); the narrative names places, not positions. Not done" }
+      2: { status: mapped, nara: [74843438], first_fix: 1942-01-30, last_fix: 1942-02-28, files: [positions, depths, claims], antisub: "aircraft contacts p31 (table), A/S measures p36, narrative p22-p28", note: "Second War Patrol, Surabaya 30 Jan - Exmouth Gulf 28 Feb 1942: the approaches to Kendari (Staring Bay, Wowoni, the Greyhound Strait) and Lembeh Strait, then by the Banda Sea and east of Timor to Western Australia (pp. 20-47 of 74843438: narrative p22-p28, ship contacts p30, aircraft p31, torpedo firing data p32-p35, track sketches p39-p47 not read). The narrative types one position (20 Feb); entered are the ports, the ship contact table (15, zone -7½, longitudes without a hemisphere letter), the aircraft table (1), six torpedo attacks placed at their targets' table positions, and every depth charge. No attack data sheets: attacks.csv not written. JANAC credits nothing this patrol (claims.yml)" }
   SS-193:   # SWORDFISH, Sargo class
     folder: boats/ss-193-swordfish
     patrols:

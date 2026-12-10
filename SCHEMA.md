@@ -242,7 +242,7 @@ usually no position), `air` and `attack` (an air contact or an attack logged the
 
 **Zone letters.** The letter is as typed; the hours are the Navy's *zone description*, the number added to local time
 to give Greenwich Civil Time, so zone K is "−10" and local time is GCT + 10. In use in these files: Z (0, GCT); east
-of Greenwich A (−1), G (−7), H (−8), I (−9, Tokyo time), K (−10), L (−11), M (−12); west of it N (+1), O (+2), P (+3),
+of Greenwich A (−1), G (−7), GH (−7½), H (−8), I (−9, Tokyo time), K (−10), L (−11), M (−12); west of it N (+1), O (+2), P (+3),
 Q (+4), R (+5), S (+6), T (+7), U (+8), V (+9), W (+10), X (+11), Y (+12); and the half-hour zones written with two
 letters: IK (−9½), KL (−10½), LM (−11½), TU (+7½), UV (+8½), VW (+9½, Hawaii war time), WX (+10½), XY (+11½). Where a
 record types a number and no letter, the letter is written from the number and the ship's README says so.
