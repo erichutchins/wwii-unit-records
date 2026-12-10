@@ -1,5 +1,24 @@
 [
  {
+  "key": "ss-191-sculpin",
+  "alias": "sculpin",
+  "name": "SCULPIN",
+  "hull": "SS-191",
+  "class": "Sargo",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Sargo class: her second war patrol, from Surabaya in January 1942 to the approaches to Kendari in Celebes as the Japanese took the Netherlands East Indies, then to Exmouth Gulf in Western Australia",
+  "max_kts": 21,
+  "dives": false,
+  "geojson": "boats/ss-191-sculpin/tracks.geojson",
+  "periods": [
+   {
+    "n": 2,
+    "name": "Second War Patrol",
+    "dates": "30 Jan 1942 – 28 Feb 1942"
+   }
+  ]
+ },
+ {
   "key": "ss-193-swordfish",
   "alias": "swordfish",
   "name": "SWORDFISH",
@@ -34,6 +53,45 @@
     "n": 13,
     "name": "Thirteenth War Patrol",
     "dates": "14 Jun 1944 – 27 Jul 1944"
+   }
+  ]
+ },
+ {
+  "key": "ss-211-gudgeon",
+  "alias": "gudgeon",
+  "name": "GUDGEON",
+  "hull": "SS-211",
+  "class": "Tambor",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Tambor class: her eighth war patrol, from Fremantle in April 1943 through the Makassar Strait to Panay, where she landed a special mission and sank the transport Kamakura Maru, then home to Pearl Harbor",
+  "max_kts": 21,
+  "dives": false,
+  "geojson": "boats/ss-211-gudgeon/tracks.geojson",
+  "periods": [
+   {
+    "n": 8,
+    "name": "Eighth War Patrol",
+    "dates": "15 Apr 1943 – 25 May 1943"
+   }
+  ]
+ },
+ {
+  "key": "ss-213-greenling",
+  "alias": "greenling",
+  "name": "GREENLING",
+  "hull": "SS-213",
+  "class": "Gato",
+  "silhouette": "gato",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Gato class, on her second war patrol off Truk and Kavieng, where she sank Brazil Maru on 5 August 1942",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-213-greenling/tracks.geojson",
+  "periods": [
+   {
+    "n": 2,
+    "name": "Second War Patrol",
+    "dates": "10 Jul 1942 – 1 Sep 1942"
    }
   ]
  },
@@ -186,6 +244,26 @@
   ]
  },
  {
+  "key": "ss-238-wahoo",
+  "alias": "wahoo",
+  "name": "WAHOO",
+  "hull": "SS-238",
+  "class": "Gato",
+  "silhouette": "gato",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Gato class, on her sixth war patrol in the Sea of Japan, August 1943, where ten torpedoes in nine attacks failed and she was recalled",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-238-wahoo/tracks.geojson",
+  "periods": [
+   {
+    "n": 6,
+    "name": "Sixth War Patrol",
+    "dates": "2 Aug 1943 – 29 Aug 1943"
+   }
+  ]
+ },
+ {
   "key": "ss-259-jack",
   "alias": "jack",
   "name": "JACK",
@@ -321,6 +399,46 @@
   ]
  },
  {
+  "key": "ss-305-skate",
+  "alias": "skate",
+  "name": "SKATE",
+  "hull": "SS-305",
+  "class": "Balao",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Balao class, on her seventh war patrol, in the Sea of Japan with TUNNY and BONEFISH in Operation Barney",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-305-skate/tracks.geojson",
+  "periods": [
+   {
+    "n": 7,
+    "name": "Seventh War Patrol",
+    "dates": "12 May 1945 – 3 Jul 1945"
+   }
+  ]
+ },
+ {
+  "key": "ss-306-tang",
+  "alias": "tang",
+  "name": "TANG",
+  "hull": "SS-306",
+  "class": "Balao",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Balao class, on her second war patrol west of Palau and as lifeguard for the carrier strikes on Truk, 30 April - 1 May 1944",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-306-tang/tracks.geojson",
+  "periods": [
+   {
+    "n": 2,
+    "name": "Second War Patrol",
+    "dates": "16 Mar 1944 – 9 May 1944"
+   }
+  ]
+ },
+ {
   "key": "ss-307-tilefish",
   "alias": "tilefish",
   "name": "TILEFISH",
@@ -341,7 +459,7 @@
    {
     "n": 6,
     "name": "Sixth War Patrol",
-    "dates": "2 Aug 1945 – 17 Aug 1945"
+    "dates": "2 Aug 1945 – 7 Sep 1945"
    }
   ]
  },
@@ -713,6 +831,26 @@
   ]
  },
  {
+  "key": "ss-401-sea-dog",
+  "alias": "sea dog",
+  "name": "SEA DOG",
+  "hull": "SS-401",
+  "class": "Balao",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Balao class, on her fourth war patrol, leading the Sea of Japan group with SPADEFISH and CREVALLE in Operation Barney",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-401-sea-dog/tracks.geojson",
+  "periods": [
+   {
+    "n": 4,
+    "name": "Fourth War Patrol",
+    "dates": "27 May 1945 – 21 Jun 1945"
+   }
+  ]
+ },
+ {
   "key": "ss-403-atule",
   "alias": "atule",
   "name": "ATULE",
@@ -754,6 +892,11 @@
     "n": 4,
     "name": "Fourth War Patrol",
     "dates": "17 Mar 1945 – 21 Apr 1945"
+   },
+   {
+    "n": 5,
+    "name": "Fifth War Patrol",
+    "dates": "27 May 1945 – 4 Jul 1945"
    }
   ]
  },

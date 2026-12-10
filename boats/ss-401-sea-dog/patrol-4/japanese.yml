@@ -1,0 +1,53 @@
+# The Japanese record of this patrol's attacks, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# The Naval General Staff First Section's daily situation summaries (情況判断資料, jacar:C16120646800), whose day pages
+# carry a line for each loss reported: ship, place and often the day, no time or position. J01 and J02 (Attacks 1-3,
+# off Sado, 9 June) are in the 10 June page, whose lines give their own days (the 7th, 9th and 10th); J03 (Attack 7)
+# is in the 19 June page, and its line gives no day, so its date is the page's.
+# Not found: Kofuku, Shinsen and Koan Maru (Attacks 4-6, 11, 12 and 15 June, off Oga and Akita): the summaries of
+# 11-20 June (C16120654600, C16120655000) and 21-25 June (C16120655200) were read page by page, and name none of them.
+# Also searched and read (9 Dec 2026): the names on JACAR, May-August 1945 (guesses at the kanji: 興福丸, 神仙丸, 弘安丸;
+# no hits); the Naval General Staff's reference telegram file, June 1945 (参考電綴 2/3, jacar:C19010049400), part 8
+# (C19010050300) in full and parts 7 and 9 (C19010050200, C19010050400) through most of their pages (policy, air
+# raids and Kyushu, nothing on these ships); the Maizuru Naval Guard Unit's and the Ominato Defence Unit's June 1945
+# diaries (C08030488100, C08030453400); the Maizuru Defence Unit's battle reports of May-July 1945 (C08030445800:
+# minesweeping and air defence in Wakasa Bay).
+# Resume: Maizuru Naval District's and Ominato Guard District's June 1945 telegram logs, if on JACAR.
+- id: J01
+  source: jacar:C16120654400
+  page: p06
+  ship: Sagawa Maru
+  event: sank
+  date: 1945-06-09
+  zone: I
+  original: 三、米潜日本海侵入艦船被害続出 … 九日 佐川丸 佐渡島
+  translation: "3. US submarines enter the Sea of Japan; losses of ships one after another … 9th: Sagawa Maru, Sado Island"
+  note: >-
+    10 June page, item 3, a list of six: the 7th, Azusa Maru, Cheju Strait; the 9th, a cargo ship, Yeongil Bay; the
+    9th, Sagawa Maru, Sado; the 9th, Shōyō Maru, Sado (J02); the 10th, I-122, north-east of the Noto peninsula (SKATE
+    Patrol 7 J03); the 10th, a cargo ship, south-east of Chongjin. No time or position
+- id: J02
+  source: jacar:C16120654400
+  page: p06
+  ship: Shōyō Maru
+  event: sank
+  date: 1945-06-09
+  zone: I
+  original: 九日 昭陽丸 佐渡島
+  translation: "9th: Shōyō Maru, Sado Island"
+  note: Same list as J01. JANAC's SHOYO MARU, cargo, 2,211 tons; SEA DOG took her for a 10,500-ton tanker
+- id: J03
+  source: jacar:C16120655000
+  page: p07
+  ship: Kōkai Maru
+  event: sank
+  date: 1945-06-19
+  zone: I
+  original: 三、博愛丸（境港）神山丸（富山）第三神栄丸（小樽）紅海丸（小樽）被雷撃沈没
+  translation: >-
+    3. Hakuai Maru (Sakaiminato), Kamiyama Maru (Toyama), Shin'ei Maru No. 3 (Otaru) and Kōkai Maru (Otaru)
+    torpedoed and sunk
+  note: >-
+    19 June page, item 3. The place in brackets after each ship is a port (her home port or the nearest one; the
+    line does not say). The first character of 紅海丸 is faint; read as 紅 (Kō), which with JANAC's KOKAI MARU (19 June,
+    43-12N 140-19E, about 25 nm west of Otaru) gives the reading. The other three are not this patrol's; JANAC is not
+    yet checked for them

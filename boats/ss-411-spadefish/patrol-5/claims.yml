@@ -1,0 +1,33 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# J01, Ominato's report of one ship sunk near Kamui Misaki at 0230 I on 10 June at 43-23N 140-39E, could be Attack 2
+# (0152 I, 43-21.0N 140-40.9E: the place, 2 nm off) or Attack 3 (0235 I, 43-23.5N 140-32.7E: the minute, 5 nm off);
+# JANAC credits SPADEFISH with a ship for each, and with a third for Attack 4 (0310 I), which the telegram, sent at
+# 1208 that day, does not mention. Both pairings are `possible`.
+# JANAC's other credits to SPADEFISH, not yet paired with a Japanese record:
+# - Attack 4 (0310 I, 10 June, 43-23.1N 140-28.1E; a medium AK claimed sunk): JINTSU MARU, passenger-cargo, 994
+#   tons, 10 June 1945, 43-28N 140-28E (janac:4/p91; appendix janac:6/p45).
+# - Attack 7 (0726 I, 14 June, 47-03N 142-01E, off Sakhalin): SEIZAN MARU, passenger-cargo, 2,018 tons, 14 June 1945,
+#   47-03N 142-01E (janac:4/p92; appendix janac:6/p45).
+# - Attack 8 (0141 I, 17 June, 42-38N 139-49E): EIJO MARU, cargo, 2,274 tons, 17 June 1945, 42-38N 139-49E
+#   (janac:4/p92; appendix janac:6/p45).
+# No credit: Attack 1 (Otaru breakwater), Attack 5 (the A/S vessel), Attack 6 (13 June, a large AK claimed sunk),
+# Attack 9, and the gun attacks. J02 (Kunashiri's claimed kill, 11 June) is the escorts' side and pairs with no
+# attack (japanese.yml's header).
+- attack: Attack 2
+  record: J01
+  relation: possible
+  note: >-
+    Three bow torpedoes at a heavily loaded medium freighter, 0152 I at 43-21.0N 140-40.9E; the telegram's position
+    is 2 nm away, its time 38 minutes later. JANAC's place for Daigen Maru No. 2 is the telegram's within 2 nm
+  janac:
+    - {ship: DAIGEN MARU NO 2, date: 1945-06-10, type: Passenger-Cargo, tons: "1,999", lat_raw: 43-21N,
+       lon_raw: 140-40E, agent: SPADEFISH, probable: false, ref: janac:4/p91, appendix: janac:6/p45}
+- attack: Attack 3
+  record: J01
+  relation: possible
+  note: >-
+    Three bow torpedoes at a medium freighter rounding Shakotan Misaki for Otaru, 0235 I at 43-23.5N 140-32.7E; the
+    telegram's 0230 is five minutes off, its position 5 nm east
+  janac:
+    - {ship: UNKAI MARU NO 8, date: 1945-06-10, type: Passenger-Cargo, tons: "1,293", lat_raw: 43-23N,
+       lon_raw: 140-32E, agent: SPADEFISH, probable: false, ref: janac:4/p91, appendix: janac:6/p45}

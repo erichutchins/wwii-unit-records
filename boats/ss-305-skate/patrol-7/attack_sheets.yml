@@ -1,0 +1,128 @@
+# The attack data sheets' words, as typed. Hand-edited; the numbers are in attacks.csv.
+# Each sheet is two pages (or three): `page` (time, position, target and own-ship data, type attack) and `table_page`
+# (one column per torpedo). attacks.csv cites `page`, the attack's row in positions.csv.
+# attacks.csv units, as typed on these sheets: courses degrees (T), speeds kts, ranges yds, depths and drafts ft;
+# angles typed in degrees and minutes are written 038-30 for the gyro, and a track's 30' as .5; tracks are typed
+# without a side; the torpedo's typed speed is `power`; "Type Spread" is an aim per torpedo, so it is `offset`
+# (MOT, 100'Aft); the firing interval as typed, in seconds.
+
+- attack: Attack 1
+  description: >-
+    Periscope sight contact. Single submarine. Visibility 15,000 yards. Looked like I-152 but smaller.
+  sunk: One (1) Submarine, 1,142 / 1,470 tons, I-121 class.
+  damaged: None.
+  determined_by: >-
+    Heard torpedo hit. Periscope observation immediately afterward revealed a dead center hit with a column of
+    smoke and debris. Heard additional breaking noises and air escaping. Depth of water 95 fathoms. Saw oil slick.
+  target_line: "Target Draft: 15' - 16' Course: 122° Speed: 15 knots Range: 800 yards."
+  own_ship: "Speed: 3 knots Course: 006° Depth: 64' Angle: 0°"
+  type_attack: >-
+    Submerged periscope attack. Sea glassy calm; did not use ST radar as target was too low for early ranges and
+    ST periscope too big for close in use.
+  torpedo_detail: >-
+    Mark Torpedo 18-2, serials 99653, 99914, 100185, 100071; Mark Exploder 8-7, serials 16136, 16303, 16361,
+    16546; Actuation Set 5½, 5½, 5½, 6, "All Contact"; Actuation Actual Contact, Miss, Miss, Miss; Mark Warhead
+    18-2, serials 5520, 6099, 4421, 5196; Explosive TPX
+  sea: "0"
+  overhaul: Submarine Base, P.T., T.H.
+  remarks: >-
+    All torpedo runs hot straight and normal. Misses due to disintegration of target after first hit. Tubes
+    functioned normally. Length of run: 850 yards Duration: 48 seconds Temperature Electrolyte: 64° F. Injection:
+    61° F. Two explosions heard five minutes after firing, believed to be end of run explosions.
+  page: rg38-74849083/p23
+  table_page: rg38-74849083/p24
+  note: >-
+    The target's draft is typed 15' - 16' (15-16 in attacks.csv). The second torpedo's track is typed 107° 30'
+    (107.5). The firing interval is typed 10 Sec for every torpedo, the first included. The torpedo table gives
+    two hits, the actuation line one Contact and three Miss; kept as typed.
+- attack: Attack 2
+  description: Single ship, approximately 4,000 tons. Pereiscope sighting.
+  sunk: None.
+  damaged: None.
+  determined_by: No damage.
+  target_line: "Target Draft: 12' Course: 018° Speed: 9 knots Range: 3,400 yards"
+  own_ship: "Speed: 3 knots Course 060 Depth 65' Angle 0°"
+  type_attack: Submerged periscope attack. Fired at extreme range.
+  torpedo_detail: >-
+    Mark Torpedo 18-2, serials 100106, 10038, 100139, 100263; Mark Exploder 8-7, serials 8149, 16326, 16544,
+    16349; Actuation Set 6 lbs., 5½ lbs., 6 lbs., 6 lbs.; Actuation Actual Miss (all four); Mark Warhead 18-2,
+    serials 5529, 6029, 5797, 6157; Explosive TPX
+  spread: MOT, 150 Ft. L., 150 Ft. R., MOT
+  sea: Calm
+  overhaul: Submarine Base, P.H., T.H.
+  remarks: >-
+    Temperature Electrolyte: 62° F. Injection 61° F. Torpedoes tracked hot straight and normal by sound. Tubes
+    functioned normally. No end of run explosions heard. Torpedoes fired toward beach.
+  page: rg38-74849083/p25
+  table_page: rg38-74849083/p26
+  note: >-
+    The second and third torpedoes' aims, 150 Ft. L. and 150 Ft. R., are across the target, not along it, so they
+    are left out of attacks.csv's offset and kept in `spread`. "Pereiscope" is as typed.
+- attack: Attack 3
+  description: Four (4) ships in anchorage.
+  sunk: >-
+    One (1), AK - (EU), 4,000 tons; One (1), AO - (EU), 1,000 tons; One (1), AK - (EU), 1,000 tons
+  damaged_or_probably_sunk: One (1), AK - (EU), 4,000 tons
+  determined_by: Saw three ships sink. Saw torpedo explosion at stern of fourth ship.
+  target_line: "Target Draft: 6 to 14' Course: 0 Speed: 0 Range: 2600 yards"
+  own_ship: "Speed: 1½ knots Course: 030° & 185° Depth: 65' Angle: 0°"
+  type_attack: Submerged periscope attack, in 12 fathoms of water in anchorage.
+  torpedo_detail: >-
+    Mark Torpedo 18-2 (all nine), serials 55819, 99972, 99695, 99330, 100062, 9972, 99995, 99740, 100110; Mark
+    Exploder 8-5, 8-5, 8-7, 8-7, 8-7, 8-7, 8-5, 8-5, 8-7, serials 8030, 8106, 16253, 16583, 16255, 16790, 8438,
+    8097, 16257; Actuation Set 5, 6, 5½, 5½, 6, 5½, 6, 5½, 5½ lbs.; Actuation Actual Contact (tubes 1-5, 7, 8, 10),
+    None (tube 6); Mark Warhead 18-2, serials 5596, 5878, 5476, 5889, 5607, 6093, 4365, 6053, 6124; Explosive TPX
+  spread: Periscope
+  sea: Choppy
+  overhaul: Submarine Base, P.H., T.H.
+  remarks: "Length of Run: 2600 yards Duration run: 2 min. 30 sec. Temperature Electrolyte: 62° F. Injection: 59° F."
+  page: rg38-74849083/p27
+  table_page: rg38-74849083/p28
+  note: >-
+    The torpedo table runs over two pages, tubes 1-5 on p28 and tubes 6, 7, 8 and 10 on p29. Own course is typed
+    "030° & 185°": attacks.csv gives 030 to the forward tubes (1-6, fired 0912) and 185 to the after tubes (7, 8,
+    10, fired 0920 by the narrative, p10), whose firing interval starts again at 0. The targets were anchored
+    (course and speed typed 0), so the tracks cannot be checked against a course; the draft, typed "6 to 14'",
+    is left blank in attacks.csv. Tube 6's serial is typed 9972 (tube 2's is 99972). Nine torpedoes, eight typed
+    Hit, against four ships.
+- attack: Attack 4
+  description: Single ship. Sighted its smoke. Small AK.
+  sunk: One (1) AK, 1,180 tons, HATTENZAN MARU
+  damaged_or_probably_sunk: None
+  determined_by: Saw Ship Sink.
+  target_line: "Target Draft: 6' Course: 242° Speed: 10 knots Range: 1000 yards"
+  own_ship: "Speed: 2½ knots Course: 340° Depth: 65' Angle: 0°"
+  type_attack: End around on surface in daylight followed by submerged periscope attack.
+  torpedo_detail: >-
+    Mark Torpedo 18-2, serials 100144, 100131; Mark Exploder 8-5, 8-7, serials 9778, 16359; Actuation Set 5½
+    lbs. (both); Actuation Actual Contact, ---; Mark Warhead 18-2, serials 2838, 5505; Explosive TPX
+  spread: 50' L, 50' R
+  sea: Calm
+  overhaul: Submarine Base, P.H., T.H.
+  remarks: >-
+    Run length: 1000 yards Run duration: 60 Secs. Temperature Electrolyte: 67° F. Temperature Injection: 60° F.
+  page: rg38-74849083/p30
+  table_page: rg38-74849083/p31
+  note: >-
+    The firing interval is typed once, "21 Secs.", under the first torpedo; attacks.csv gives it to the second as
+    the gap since the first (the narrative, p11, has two torpedoes fired, one hit). The aims, 50' L and 50' R, are
+    across the target and kept in `spread`.
+- attack: Attack 5
+  description: One (1) AO, 1,000 tons, (EU)
+  sunk: None.
+  damaged_or_probably_sunk: None.
+  determined_by: None.
+  target_line: "Target Draft: 5' Course: 267° Speed: 8.5 knots Range: 2090 yards"
+  own_ship: "Speed: 2½ knots Course: 160° Depth: 60' Angle: 0°"
+  type_attack: Daylight periscope. Close to the beach.
+  torpedo_detail: >-
+    Mark Torpedo 18-2, serial 100134; Mark Exploder 8-7, serial 16142; Actuation Set 6 lbs.; Actuation Actual
+    None; Mark Warhead 18-2, serial 60152; Explosive TPX; Firing Interval and Type Spread typed as rules
+  sea: Force 1
+  overhaul: Submarine Base, P.H., T.H.
+  remarks: "Reason for miss small target and light draft. Temperature Electrolyte: 67° F. Temperature Injection: 62° F."
+  page: rg38-74849083/p32
+  table_page: rg38-74849083/p33
+  note: >-
+    The sheet tables one torpedo, the Mark 18-2 from tube 8. The narrative (p13) fired two at this target: one Mk.
+    28 at 1150 ('See seperate report') and 'our last Mk. 18 torpedo' at 1153; the Mark 28 is not on the sheet.

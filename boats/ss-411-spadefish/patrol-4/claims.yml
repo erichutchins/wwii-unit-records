@@ -1,7 +1,9 @@
 # Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
-# Attack 1 is paired with Dōryō Maru's own report (jacar:C08050050600). Attacks 2A-5 (two schooners, an AK claimed
-# damaged off the Korean coast, two anti-submarine vessels) and the gun attack on a junk are not paired with a
-# Japanese record.
+# Attack 1 is paired with Dōryō Maru's own report (jacar:C08050050600). Attack 4B (the AK hit aft off the Korean coast,
+# 8 April) is paired with the Naval General Staff's daily summary of a ship torpedoed and sunk off Incheon that night
+# (J07); JANAC credits SPADEFISH with LEE TUNG at the attack sheet's position. Attacks 2A-2D (two schooners), 3 and 4A
+# (misses at the same AK), 5 (two anti-submarine vessels) and the gun attack on a junk are not paired with a Japanese
+# record.
 - attack: Attack 1
   record: J02
   relation: hit
@@ -23,3 +25,16 @@
   note: >-
     She broke in two and sank in 25-30 seconds (J03). SPADEFISH heard her screws stop and "several minutes of loud
     breaking-up noises" (rg38-74850330/p06); the sheet claims her sunk. The two records agree that she sank
+- attack: Attack 4B
+  record: J07
+  relation: hit
+  note: >-
+    Four stern torpedoes at 2123 I on 8 April, the last seen to hit aft and the target "trying to beach herself";
+    the sheet claims her damaged. The summary has one ship torpedoed and sunk off Incheon at 2230 the same night,
+    67 minutes later, no position or name. JANAC lists LEE TUNG, cargo, 1,853 tons, sunk by a US submarine on 9
+    April at 37-21N 125-08E, the sheet's position to the minute, and the appendix credits SPADEFISH; its date is a
+    day later than both the sheet and the summary
+  janac:
+    - {ship: LEE TUNG, date: 1945-04-09, type: Cargo, tons: "1,853", lat_raw: 37-21N, lon_raw: 125-08E,
+       agent: SPADEFISH, probable: false, ref: janac:4/p86, appendix: janac:6/p45,
+       note: "JANAC's position is the attack sheet's, to the minute; its date is the 9th"}

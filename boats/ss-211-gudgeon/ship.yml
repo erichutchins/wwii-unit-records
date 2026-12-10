@@ -1,0 +1,14 @@
+# USS GUDGEON (SS-211). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: GUDGEON
+hull: SS-211
+class: Tambor        # the report doesn't name her class; the hull numbers SS-198 to SS-203 and SS-206 to SS-211 (Tambor class), as boats/ss-200-thresher
+# no silhouette yet: silhouettes/silhouettes.yml has no Tambor profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Tambor class: her eighth war patrol, from Fremantle in April 1943 through the Makassar Strait to Panay, where she landed a special mission and sank the transport Kamakura Maru, then home to Pearl Harbor"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 20-21 kn (Tambor class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 8, name: Eighth War Patrol, dates: 15 Apr 1943 – 25 May 1943 }
