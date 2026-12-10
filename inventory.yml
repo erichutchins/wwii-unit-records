@@ -34,6 +34,12 @@ boats:
     folder: boats/ss-200-thresher
     patrols:
       13: { status: mapped, nara: [74855459], first_fix: 1944-06-14, last_fix: 1944-07-27, files: [positions, depths, japanese, claims, attacks], antisub: "aircraft contacts p42-p44 (table), A/S section p53, forms p54-p55, narrative p29-p40", note: "Thirteenth War Patrol, Pearl Harbor 14 June to Midway 27 July 1944 (folder pp. 28-67; pp. 01-27 are the Twelfth, not transcribed). The density-layer table (GCT) is the position table; ship contacts and attacks 1-3 (16-17 July, zone H); aircraft contacts (p42-p44) entered; the two anti-submarine forms (p54: detected by an escort 0203 H 12 July; p55: the depth-charge attack 16-17 July, '25 (approx)') entered as positions and in depths.csv. GUARDFISH's pack" }
+  SS-211:   # GUDGEON, Tambor class
+    folder: boats/ss-211-gudgeon
+    note: "Patrol folders from nara.py find: 74819779 (Nov 1941 - Jun 1942), 74819842 (Jul-Sep 1942), 74819871 (Oct-Dec 1942), 74819980 (Mar-May 1943, patrols 7 and 8), 74820051 (3 pp., Mar-May 1943), 74820055 (Sep-Oct 1943), 74820100 (Oct-Dec 1943)"
+    patrols:
+      7: { status: available, nara: [74819980], note: "Seventh War Patrol, to Fremantle 6 April 1943 (pp. 02-34 of 74819980). Not done" }
+      8: { status: mapped, nara: [74819980], first_fix: 1943-04-15, last_fix: 1943-05-25, files: [positions, depths, claims], antisub: "aircraft table p61 (the narrative's aircraft entered), A/S measures p64, narrative p37-p54", note: "Eighth War Patrol, Fremantle 15 April by Exmouth Gulf, the Lombok and Makassar Straits and the Sibutu Passage to Panay (special mission, Pucio Point), Iloilo, Dumaguete and San Bernardino Strait, then Pearl Harbor 25 May 1943 (pp. 35-70 of 74819980). Entered: every noon and event position the narrative types (zone H to 12 May, then I, K, L, M, Y, X, W; the date line crossed on 22 May, two rows dated 22 May), the ships-sighted table (20, p56-p60; its locations are the narrative's own positions), six torpedo attacks, two gun attacks, aircraft from the narrative, every depth charge and bomb. Attack sheets (p62-p63) not read: attacks.csv not written. JANAC credits Kamakura Maru (Attack 3) and Sumatra Maru (Attack 6, reported as a miss); no Japanese record entered" }
   SS-213:   # GREENLING, Gato class
     folder: boats/ss-213-greenling
     note: "Patrol folders from nara.py find: 74817833 (Apr-Jun 1942), 74817868 (Jul-Nov 1942, patrols 2 and 3)"
