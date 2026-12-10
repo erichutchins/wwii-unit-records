@@ -66,6 +66,11 @@ boats:
     folder: boats/ss-267-pompon
     patrols:
       7: { status: mapped, nara: [74834293], first_fix: 1945-01-05, last_fix: 1945-02-12, files: [positions, depths, japanese, claims], antisub: "aircraft contacts p46 (table), A/S section p47, narrative p35-p44", note: "position tables, attack sheets and narrative fixes; depth log: charges and bombs only" }
+  SS-238:   # WAHOO, Gato class
+    folder: boats/ss-238-wahoo
+    note: "Patrol folders from nara.py find: 74859023 (Aug 1942 - Feb 1943), 74859085 (Feb - May 1943), 74859138 (Aug 1943, patrol 6)"
+    patrols:
+      6: { status: mapped, nara: [74859138], first_fix: 1943-08-02, last_fix: 1943-08-29, files: [positions], antisub: "aircraft contacts p14 (None), narrative p03-p12 (no depth charges or bombs logged)", note: "2 - 29 Aug 1943, Pearl Harbor and Midway to the Sea of Japan through Etorofu and La Perouse Straits, recalled after nine torpedo attacks (ten torpedoes) without a hit that exploded. Entered: the ship contact table (17, p13-p14, GCT), the nine torpedo attack report forms and three gun attack forms (p15-p27, GCT), with the narrative's own account (zone I, local K after the strait) in each note, and the ports. The narrative types no positions. attacks.csv not written (the forms give one torpedo's data in the narrative only). Endorsements p32-p36" }
   SS-280:   # STEELHEAD, Gato class
     folder: boats/ss-280-steelhead
     patrols:
