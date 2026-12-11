@@ -1,0 +1,1312 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 4,
+    "start": "1943-10-28T04:00Z",
+    "end": "1943-12-16T09:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      161.3833,
+      19.2167
+     ],
+     [
+      156.5667,
+      16.7667
+     ],
+     [
+      145.35,
+      7.5833
+     ],
+     [
+      132.1733,
+      9.4917
+     ],
+     [
+      132.15,
+      9.5167
+     ],
+     [
+      134.3333,
+      7.5833
+     ],
+     [
+      134.3167,
+      7.6667
+     ],
+     [
+      132.6833,
+      7.35
+     ],
+     [
+      134.5667,
+      7.1667
+     ],
+     [
+      134.5733,
+      7.1633
+     ],
+     [
+      134.5733,
+      7.1633
+     ],
+     [
+      136.4,
+      4.6333
+     ],
+     [
+      136.9667,
+      3.6
+     ],
+     [
+      136.9367,
+      3.575
+     ],
+     [
+      136.4467,
+      3.88
+     ],
+     [
+      136.3167,
+      4.0167
+     ],
+     [
+      135.9333,
+      5.15
+     ],
+     [
+      134.7,
+      6.9333
+     ],
+     [
+      134.6333,
+      6.9333
+     ],
+     [
+      134.6333,
+      6.9333
+     ],
+     [
+      131.4667,
+      6.4833
+     ],
+     [
+      131.4667,
+      6.48
+     ],
+     [
+      131.5167,
+      6.4833
+     ],
+     [
+      131.5333,
+      6.4783
+     ],
+     [
+      128.1167,
+      3.8833
+     ],
+     [
+      126.5,
+      0.0167
+     ],
+     [
+      130.8333,
+      -12.4667
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-10-28T04:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-10-27 1600(Y)",
+    "page": "rg38-74856251/p03",
+    "note": "\"Departed Submarine Base, Midway, enroute area.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-01T04:48Z",
+    "lat_raw": "19-13N",
+    "lon_raw": "161-23E",
+    "local": "1943-11-01 1548(L)",
+    "page": "rg38-74856251/p31",
+    "note": "Aircraft contacts (the submarine's position): radar contact 14 miles, not sighted",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     161.3833,
+     19.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-02T06:30Z",
+    "lat_raw": "16-46N",
+    "lon_raw": "156-34E",
+    "local": "1943-11-02 1630(K)",
+    "page": "rg38-74856251/p31",
+    "note": "Aircraft contacts (the submarine's position): radar contact 18 miles, not sighted (the narrative: 16-46.2N 156-34.4E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.5667,
+     16.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-06T00:36Z",
+    "lat_raw": "7-35N",
+    "lon_raw": "145-21E",
+    "local": "1943-11-06 1036(K)",
+    "page": "rg38-74856251/p31",
+    "note": "Aircraft contacts (the submarine's position): Kawanishi 97, 110, sighted by lookout 8 mi. (the narrative: 1037, 7-35.6N)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.35,
+     7.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-06T21:21Z",
+    "lat_raw": "11-45N",
+    "lon_raw": "146-20E",
+    "local": "1943-11-07 0721(K)",
+    "page": "rg38-74856251/p26",
+    "note": "Enemy vessels sighted: Mogami Cruiser & Shigure DD, 090 22; \"Unable to close.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.3333,
+     11.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Air 4 (narrative)",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-12T01:18Z",
+    "lat_raw": "9-29.5N",
+    "lon_raw": "132-10.4E",
+    "local": "1943-11-12 1018(I)",
+    "page": "rg38-74856251/p05",
+    "note": "\"Airplane radar contact. Not sighted. Submerged. Lat. 9-29.5N Long. 132-10.4E.\" (the table: 9-30N 132-10E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.1733,
+     9.4917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-12T01:18Z",
+    "lat_raw": "9-30N",
+    "lon_raw": "132-10E",
+    "local": "1943-11-12 1018(I)",
+    "page": "rg38-74856251/p31",
+    "note": "Aircraft contacts (the submarine's position): radar contact 7 miles, not sighted",
+    "fix": "kept off the track in favour of the narrative's position for the same contact"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.1667,
+     9.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-12T01:40Z",
+    "lat_raw": "9-31N",
+    "lon_raw": "132-9E",
+    "local": "1943-11-12 1040(I)",
+    "page": "rg38-74856251/p31",
+    "note": "Aircraft contacts (the submarine's position): same plane, radar 6 miles while surfacing",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.15,
+     9.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-14T22:55Z",
+    "lat_raw": "7-43N",
+    "lon_raw": "134-20E",
+    "local": "1943-11-15 0755(I)",
+    "page": "rg38-74856251/p26",
+    "note": "Enemy vessels sighted: Trawler - two high mast and stack; \"Patrolling off Toagel Mlungui. Intermittent smoker\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3333,
+     7.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-15T04:16Z",
+    "lat_raw": "7-35N",
+    "lon_raw": "134-25E",
+    "local": "1943-11-15 1316(I)",
+    "page": "rg38-74856251/p26",
+    "note": "Enemy vessels sighted: Similar to PC boat; \"Patrolling off Toagel Mlungui\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.4167,
+     7.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-15T23:45Z",
+    "lat_raw": "7-32N",
+    "lon_raw": "134-22E",
+    "local": "1943-11-16 0845(I)",
+    "page": "rg38-74856251/p26",
+    "note": "Enemy vessels sighted: Similar to Gosei Maru (1900 tons); \"Patrolling off Toagel Mlungui. Very deceiving.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3667,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-16T03:15Z",
+    "lat_raw": "7-33N",
+    "lon_raw": "134-30E",
+    "local": "1943-11-16 1215(I)",
+    "page": "rg38-74856251/p26",
+    "note": "Enemy vessels sighted: Asashio DD, 180 20; \"Entering Toagel Mlungui\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5,
+     7.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-16T21:13Z",
+    "lat_raw": "7-43N",
+    "lon_raw": "134-35E",
+    "local": "1943-11-17 0613(I)",
+    "page": "rg38-74856251/p26",
+    "note": "Enemy vessels sighted: Same as 4; \"Leaving Aiwokako Passage. May be Q ship.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5833,
+     7.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-16T22:20Z",
+    "lat_raw": "7-33N",
+    "lon_raw": "134-28E",
+    "local": "1943-11-17 0720(I)",
+    "page": "rg38-74856251/p26",
+    "note": "Enemy vessels sighted: Hospital Ship, 270; \"Not identified\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.4667,
+     7.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-16T22:20Z",
+    "lat_raw": "7-33N",
+    "lon_raw": "134-28E",
+    "local": "1943-11-17 0720(I)",
+    "page": "rg38-74856251/p26",
+    "note": "Enemy vessels sighted: Convoy -- Tanker (10000 tons), four Freighters (7000, 7000, 5000, 5000 tons), Chidori torpedo boat, 1950 ton Tanker escort, Trawler & PC boat; 105 11; \"Entering Palau\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.4667,
+     7.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-16T23:04Z",
+    "lat_raw": "7-35N",
+    "lon_raw": "134-20E",
+    "local": "1943-11-17 0804(I)",
+    "page": "rg38-74856251/p31",
+    "note": "Aircraft contacts (the submarine's position): Float type Zero, 800 ft., air coverage for convoy",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3333,
+     7.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-17T02:26Z",
+    "lat_raw": "7-33N",
+    "lon_raw": "134-28E",
+    "local": "1943-11-17 1126(I)",
+    "page": "rg38-74856251/p27",
+    "note": "Enemy vessels sighted: Convoy -- Tankers Kyokuto Maru, Omurosan Maru, Freighters Cuba Maru, Husimi Maru, Asashio DD escort; 020 10",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.4667,
+     7.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-17T04:20Z",
+    "lat_raw": "7-40N",
+    "lon_raw": "134-19E",
+    "local": "1943-11-17 1320(I)",
+    "page": "rg38-74856251/p31",
+    "note": "Aircraft contacts (the submarine's position): do, 500 ft., air coverage for convoy",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3167,
+     7.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-17T05:35Z",
+    "lat_raw": "7-43N",
+    "lon_raw": "134-18E",
+    "local": "1943-11-17 1435(I)",
+    "page": "rg38-74856251/p27",
+    "note": "Enemy vessels sighted: Convoy -- Freighter (Yamazato Maru), Submarine Tender (Taigei Class), Chidori Torpedo Boat; 190 9",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3,
+     7.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-17T07:30Z",
+    "lat_raw": "7-35N",
+    "lon_raw": "134-20E",
+    "local": "1943-11-17 1630(I)",
+    "page": "rg38-74856251/p28",
+    "note": "Enemy vessels sighted: Freighter, 315 10; \"Similar Kinisima Maru\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3333,
+     7.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-17T23:15Z",
+    "lat_raw": "7-21N",
+    "lon_raw": "132-41E",
+    "local": "1943-11-18 0815(I)",
+    "page": "rg38-74856251/p31",
+    "note": "Aircraft contacts (the submarine's position): radar contact 10 miles, not sighted",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.6833,
+     7.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-21T22:40Z",
+    "lat_raw": "7-07N",
+    "lon_raw": "134-38E",
+    "local": "1943-11-22 0740(I)",
+    "page": "rg38-74856251/p28",
+    "note": "Enemy vessels sighted: Convoy -- Freighters similar Badoeng Maru and Kiso Maru, Escorts (Minesweep AM-1 Class, PC type); 315 10",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6333,
+     7.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Attack 1 (narrative)",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-21T23:38Z",
+    "lat_raw": "07-10N",
+    "lon_raw": "134-34E",
+    "local": "1943-11-22 0838(I)",
+    "page": "rg38-74856251/p12",
+    "note": "\"Fired three torpedoes at Badoeng Maru. Three hits ... Lat. 07-10N Long. 134-34E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5667,
+     7.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-21T23:38Z",
+    "lat_raw": "07-09.8N",
+    "lon_raw": "134-34.4E",
+    "local": "1943-11-21 2338(Z)",
+    "page": "rg38-74856251/p33",
+    "note": "Summary of submarine attacks (time GCT): 3 Mk 14-3A, 3 hits, AK, 700 yds, stern, 110S; the narrative fires at 0838(I) on 22 November (p12): the table's GCT date is a day late",
+    "fix": "GCT date a day late against the narrative"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5733,
+     7.1633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-21T23:42Z",
+    "lat_raw": "07-09.8N",
+    "lon_raw": "134-34.4E",
+    "local": "1943-11-21 2342(Z)",
+    "page": "rg38-74856251/p33",
+    "note": "Summary of submarine attacks (time GCT): 3 Mk 14-3A, 2 hits, AK, 1100 yds, bow, 95P; the narrative: 0842(I) on 22 November (p12)",
+    "fix": "GCT date a day late against the narrative"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5733,
+     7.1633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-22T10:30Z",
+    "lat_raw": "7-15N",
+    "lon_raw": "134-58E",
+    "local": "1943-11-22 1930(I)",
+    "page": "rg38-74856251/p28",
+    "note": "Enemy vessels sighted: Patrols; \"Two patrols searching for us after attack\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.9667,
+     7.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Air 9 (narrative)",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-23T14:28Z",
+    "lat_raw": "4-38N",
+    "lon_raw": "136-24E",
+    "local": "1943-11-23 2328(I)",
+    "page": "rg38-74856251/p14",
+    "note": "\"Airplane flew overhead and dropped flare ahead. Submerged ... Lat. 4-38N Long. 136-24E.\" (the table's time and date are smudged)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.4,
+     4.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-23T14:28Z",
+    "lat_raw": "4-38N",
+    "lon_raw": "136-24E",
+    "local": "1943-11-23 2328(I)",
+    "page": "rg38-74856251/p31",
+    "note": "Aircraft contacts (the submarine's position): plane dropped flare ahead, not sighted (date typed 11-?3-43)",
+    "fix": "time and date smudged; 2328 and 23 November as the narrative (p14); kept off the track in favour of the narrative row"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.4,
+     4.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-24T11:45Z",
+    "lat_raw": "3-36N",
+    "lon_raw": "136-58E",
+    "local": "1943-11-24 2045(I)",
+    "page": "rg38-74856251/p31",
+    "note": "Aircraft contacts (the submarine's position): radar contact 22 miles, not sighted",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9667,
+     3.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Air 11 (narrative)",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-24T16:15Z",
+    "lat_raw": "03-34.5N",
+    "lon_raw": "136-56.2E",
+    "local": "1943-11-25 0115(I)",
+    "page": "rg38-74856251/p14",
+    "note": "\"SD radar; Contact #11, 8 miles, submerged. Lat. 03-34.5N Long. 136-56.2E.\" (the table: 3-27N 136-56E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9367,
+     3.575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-24T16:15Z",
+    "lat_raw": "3-27N",
+    "lon_raw": "136-56E",
+    "local": "1943-11-25 0115(I)",
+    "page": "rg38-74856251/p31",
+    "note": "Aircraft contacts (the submarine's position): radar contact 8 miles, not sighted",
+    "fix": "kept off the track in favour of the narrative's position for the same contact"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9333,
+     3.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-24T17:23Z",
+    "lat_raw": "3-18N",
+    "lon_raw": "136-50E",
+    "local": "1943-11-25 0223(I)",
+    "page": "rg38-74856251/p28",
+    "note": "Enemy vessels sighted: Convoy -- Freighters similar Akita Maru, Nagano Maru, Seiwa Maru, Two Escorts (One PC, One Trawler); 315 10",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8333,
+     3.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Air 12 (narrative)",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-24T20:47Z",
+    "lat_raw": "3-52.8N",
+    "lon_raw": "136-26.8E",
+    "local": "1943-11-25 0547(I)",
+    "page": "rg38-74856251/p15",
+    "note": "\"SD radar contact. Plane not sighted. Contact No. 12. Submerged. Lat. 3-52.8N Long. 136-26.8E.\" (the table: 4-00N 136-17E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.4467,
+     3.88
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-11-24T20:47Z",
+    "lat_raw": "4-00N",
+    "lon_raw": "136-17E",
+    "local": "1943-11-25 0547(I)",
+    "page": "rg38-74856251/p32",
+    "note": "Aircraft contacts (the submarine's position): radar contact 14 miles, not sighted",
+    "fix": "kept off the track in favour of the narrative's position for the same contact"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.2833,
+     4.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-24T21:38Z",
+    "lat_raw": "4-01N",
+    "lon_raw": "136-19E",
+    "local": "1943-11-25 0638(I)",
+    "page": "rg38-74856251/p32",
+    "note": "Aircraft contacts (the submarine's position): radar contact 14 miles, possibly seen",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3167,
+     4.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-25T06:33Z",
+    "lat_raw": "05-09.0N",
+    "lon_raw": "135-56.0E",
+    "local": "1943-11-25 0633(Z)",
+    "page": "rg38-74856251/p33",
+    "note": "Summary of submarine attacks (time GCT): 3 Mk 14-3A, 0 hits, AK, 900 yds, stern, 135S; the narrative: 1532(I) on 25 November (p15)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.9333,
+     5.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Attack 4 (narrative)",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-26T00:31Z",
+    "lat_raw": "06-56N",
+    "lon_raw": "134-42E",
+    "local": "1943-11-26 0931(I)",
+    "page": "rg38-74856251/p16",
+    "note": "\"Fired three bow torpedoes at Nagano Maru ... Lat. 06-56N Long. 134-42E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.7,
+     6.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-26T00:31Z",
+    "lat_raw": "06-56N",
+    "lon_raw": "134-38E",
+    "local": "1943-11-26 0031(Z)",
+    "page": "rg38-74856251/p33",
+    "note": "Summary of submarine attacks (time GCT): 3 Mk 14-3A, 2 hits, AK, 1150 yds, bow, 108S; the narrative: 0931(I) at 06-56N 134-42E (p16)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6333,
+     6.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-11-26T00:35Z",
+    "lat_raw": "06-56N",
+    "lon_raw": "134-38E",
+    "local": "1943-11-26 0035(Z)",
+    "page": "rg38-74856251/p34",
+    "note": "Summary of submarine attacks (time GCT): 3 Mk 14-3A (second stuck in the tube), 2 hits, AK, 750 yds, bow, 90P; the narrative: 0935(I) (p16)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6333,
+     6.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-12-03T08:30Z",
+    "lat_raw": "6-04N",
+    "lon_raw": "131-23E",
+    "local": "1943-12-03 1730(I)",
+    "page": "rg38-74856251/p28",
+    "note": "Enemy vessels sighted: Convoy -- Freighter (Akagi Maru Class), two Tankers (abt 10000 tons), Escorts (1-Chidori, 1 unidentified); 105 14",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.3833,
+     6.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Attack 6 (narrative)",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-12-03T10:47Z",
+    "lat_raw": "06-29N",
+    "lon_raw": "131-28E",
+    "local": "1943-12-03 1947(I)",
+    "page": "rg38-74856251/p19",
+    "note": "\"Fired three bow tubes up stern, one hit set target afire aft ... Lat. 06-29N Long. 131-28E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.4667,
+     6.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-12-03T10:47Z",
+    "lat_raw": "06-28.8N",
+    "lon_raw": "131-28E",
+    "local": "1943-12-03 1047(Z)",
+    "page": "rg38-74856251/p34",
+    "note": "Summary of submarine attacks (time GCT): 3 Mk 14-3A, 1 hit, AK, 520 yds, bow; the narrative: 1947(I) at 06-29N 131-28E (p19)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.4667,
+     6.48
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6(a)",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-12-03T12:02Z",
+    "lat_raw": "06-29N",
+    "lon_raw": "131-31E",
+    "local": "1943-12-03 1202(Z)",
+    "page": "rg38-74856251/p34",
+    "note": "Summary of submarine attacks (time GCT): 1 Mk 14-3A, missed, 2150 yds, 70S; the narrative: 2101(I) (p20)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.5167,
+     6.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6(b)",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-12-03T12:20Z",
+    "lat_raw": "06-28.7N",
+    "lon_raw": "131-32E",
+    "local": "1943-12-03 1220(Z)",
+    "page": "rg38-74856251/p34",
+    "note": "Summary of submarine attacks (time GCT): 3 Mk 14-3A, 2 hits, 1450 yds, 125S; the narrative: 2120(I) (p20)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.5333,
+     6.4783
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-12-04T21:30Z",
+    "lat_raw": "3-53N",
+    "lon_raw": "128-07E",
+    "local": "1943-12-05 0630(I)",
+    "page": "rg38-74856251/p32",
+    "note": "Aircraft contacts (the submarine's position): Pontoon Biplane, 330, 500 ft, sighted by lookout",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.1167,
+     3.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-12-05T09:45Z",
+    "lat_raw": "3-35N",
+    "lon_raw": "127-35E",
+    "local": "1943-12-05 1845(I)",
+    "page": "rg38-74856251/p29",
+    "note": "Enemy vessels sighted: Patrols; \"Four patrol vessels\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.5833,
+     3.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-12-05T23:59Z",
+    "lat_raw": "0-01N",
+    "lon_raw": "126-30E",
+    "local": "1943-12-06 0859(I)",
+    "page": "rg38-74856251/p32",
+    "note": "Aircraft contacts (the submarine's position): radar contact two planes 20 miles, not sighted (year typed 4?)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.5,
+     0.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-12-06T16:25Z",
+    "lat_raw": "3-16S",
+    "lon_raw": "127-20E",
+    "local": "1943-12-07 0125(I)",
+    "page": "rg38-74856251/p29",
+    "note": "Enemy vessels sighted: Patrol; \"One small patrol vessel\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.3333,
+     -3.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Darwin",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-12-09T17:38Z",
+    "lat_raw": "12-28S",
+    "lon_raw": "130-50E",
+    "typed": " ",
+    "local": "1943-12-10 0238(I)",
+    "page": "rg38-74856251/p22",
+    "note": "\"Departed Darwin for Fremantle.\" (typed 0238 after the 0824 arrival; the hour cannot be told; port position)",
+    "fix": "port position, not typed; the departure time as typed precedes the arrival"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.8333,
+     -12.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Darwin",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-12-09T23:24Z",
+    "lat_raw": "12-28S",
+    "lon_raw": "130-50E",
+    "typed": " ",
+    "local": "1943-12-10 0824(I)",
+    "page": "rg38-74856251/p22",
+    "note": "\"Arrived Darwin. 5800 gallons fuel remaining.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.8333,
+     -12.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fremantle",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-12-16T09:00Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "typed": " ",
+    "local": "1943-12-16 1800(I)",
+    "page": "rg38-74856251/p22",
+    "note": "\"Arrived Fremantle.\" (time typed I; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}
