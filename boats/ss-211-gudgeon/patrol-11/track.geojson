@@ -1,0 +1,828 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 11,
+    "start": "1944-01-16T22:35Z",
+    "end": "1944-03-02T03:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      141.2,
+      29.2333
+     ],
+     [
+      141.0667,
+      29.3083
+     ],
+     [
+      138.1167,
+      28.8333
+     ],
+     [
+      138.1167,
+      28.825
+     ],
+     [
+      121.25,
+      27.6333
+     ],
+     [
+      121.25,
+      27.6333
+     ],
+     [
+      123.3833,
+      28.0167
+     ],
+     [
+      140.9333,
+      24.3333
+     ],
+     [
+      141.6333,
+      24.65
+     ],
+     [
+      141.6667,
+      24.7
+     ],
+     [
+      144.8,
+      25.4333
+     ],
+     [
+      144.9667,
+      25.5833
+     ],
+     [
+      145.5667,
+      25.65
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl Harbor",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-16T22:35Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-01-16 1305(VW)",
+    "page": "rg38-74820143/p04",
+    "note": "\"Underway enroute MIDWAY and eleventh war patrol in company with JACK, PC 570 escorting.\" (zone typed 9 1/2; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-21T20:08Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-01-21 0808(Y)",
+    "page": "rg38-74820143/p04",
+    "note": "\"January 20 to 21, 1944 ... 0807 (12) Sighted MIDWAY. Not permitted to enter because of inclement weather ... 0808 (12) Departed MIDWAY for area.\" (zone typed 12; the day is the heading's second; port position)",
+    "fix": "port position, not typed; day assumed the 21st"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-01-31T08:16Z",
+    "lat_raw": "29-23N",
+    "lon_raw": "144-24E",
+    "local": "1944-01-31 1816(K)",
+    "page": "rg38-74820143/p19",
+    "note": "Ship contacts: SS, 1,000, SD; \"Sighted periscope on starboard quarter, turned tail toward and evaded at four engine speed.\" (zone typed with the time: -10 or -9)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.4,
+     29.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-31T23:47Z",
+    "lat_raw": "29-14N",
+    "lon_raw": "141-12E",
+    "local": "1944-02-01 0947(K)",
+    "page": "rg38-74820143/p21",
+    "note": "Aircraft contacts: TONY, 5,000 ft, 180, SD; \"Twin float single wing monoplane.\" (narrative p05 0948 (-10): \"Received four depth bombs - no damage.\"); zone not typed, the ship table's for the day",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.2,
+     29.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-01T01:10Z",
+    "lat_raw": "29-18.5N",
+    "lon_raw": "141-04E",
+    "local": "1944-02-01 1110(K)",
+    "page": "rg38-74820143/p19",
+    "note": "Ship contacts: PC, 12,000, patrolling, SD; \"Sub-chaser type ... about 200 feet long.\" (zone typed with the time: -10 or -9)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.0667,
+     29.3083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-01T01:32Z",
+    "lat_raw": "29-18.5N",
+    "lon_raw": "141-04E",
+    "local": "1944-02-01 1132(K)",
+    "page": "rg38-74820143/p21",
+    "note": "Aircraft contacts: TONY, 200 ft, 345, P; \"Twin float single wing monoplane.\"; zone not typed, the ship table's for the day",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.0667,
+     29.3083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-01T22:53Z",
+    "lat_raw": "28-49.5N",
+    "lon_raw": "138-07E",
+    "local": "1944-02-02 0753(I)",
+    "page": "rg38-74820143/p19",
+    "note": "Ship contacts: Task Force, 25,000, northerly 4 knots, SD (narrative p05: an auxiliary aircraft carrier, apparently damaged, three destroyers and a fourth escort) (zone typed with the time: -10 or -9)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.1167,
+     28.825
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-02T01:42Z",
+    "lat_raw": "28-50N",
+    "lon_raw": "138-07E",
+    "local": "1944-02-02 1042(I)",
+    "page": "rg38-74820143/p22",
+    "note": "Torpedo Attack No. 1, 1042-1043: \"1,400 ton destroyer HATSUHARU class.\" Sunk: none. Four torpedoes (tubes 6, 4, 2, 1) at an escort of the damaged carrier; zone not typed on the sheet, the ship table's (-9) for the day",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.1167,
+     28.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-02T01:53Z",
+    "lat_raw": "30-02N",
+    "lon_raw": "138-00E",
+    "local": "1944-02-02 1053(I)",
+    "page": "rg38-74820143/p21",
+    "note": "Aircraft contacts: JAKE, 500 ft, circling, SD; \"Twin float monoplane.\"; zone not typed, the ship table's for the day",
+    "fix": "72 nm north of Attack 1 eleven minutes later, during the attack; not resolved"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.0,
+     30.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-02T04:18Z",
+    "lat_raw": "28-52N",
+    "lon_raw": "138-06E",
+    "local": "1944-02-02 1318(I)",
+    "page": "rg38-74820143/p19",
+    "note": "Ship contacts: SS, 8,000, 325 15 knots, P (pencilled: \"Saury\") (zone typed with the time: -10 or -9)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.1,
+     28.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-02T08:18Z",
+    "lat_raw": "28-49.5N",
+    "lon_raw": "138-07E",
+    "local": "1944-02-02 1718(I)",
+    "page": "rg38-74820143/p25",
+    "note": "Torpedo Attack No. 2, 1718-1719 (tubes 7-10); zone not typed on the sheet, the ship table's (-9) for the day",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.1167,
+     28.825
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-04T07:13Z",
+    "lat_raw": "28-00N",
+    "lon_raw": "132-22E",
+    "local": "1944-02-04 1613(I)",
+    "page": "rg38-74820143/p19",
+    "note": "Ship contacts: SS, 2,500, SD (zone typed with the time: -10 or -9)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.3667,
+     28.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-04T07:42Z",
+    "lat_raw": "28-11N",
+    "lon_raw": "132-19E",
+    "local": "1944-02-04 1642(I)",
+    "page": "rg38-74820143/p19",
+    "note": "Ship contacts: 35,000, southerly, SD (zone typed with the time: -10 or -9)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.3167,
+     28.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-06T10:46Z",
+    "lat_raw": "27-28.5N",
+    "lon_raw": "128-45.5E",
+    "local": "1944-02-06 1946(I)",
+    "page": "rg38-74820143/p19",
+    "note": "Ship contacts: PC's, 15,000, patrolling, R SN (zone typed with the time: -10 or -9)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.7583,
+     27.475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-07T09:26Z",
+    "lat_raw": "27-43N",
+    "lon_raw": "127-07E",
+    "local": "1944-02-07 1826(I)",
+    "page": "rg38-74820143/p19",
+    "note": "Ship contacts: Hosp., 21,000, 035 12 knots, R (zone typed with the time: -10 or -9)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.1167,
+     27.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-11T12:07Z",
+    "lat_raw": "27-38N",
+    "lon_raw": "121-15E",
+    "local": "1944-02-11 2107(I)",
+    "page": "rg38-74820143/p19",
+    "note": "Ship contacts: Convoy, 21,300, 210 11 knots, R (Attacks 3 and 4) (zone typed with the time: -10 or -9)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.25,
+     27.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-11T13:25Z",
+    "lat_raw": "27-38N",
+    "lon_raw": "121-15E",
+    "local": "1944-02-11 2225(I)",
+    "page": "rg38-74820143/p27",
+    "note": "Torpedo Attack No. 3, 2225-2226: \"Large single stack transport\" (tubes 6-1); zone not typed on the sheet, the ship table's (-9) for the day",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.25,
+     27.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-11T14:27Z",
+    "lat_raw": "27-38N",
+    "lon_raw": "121-15E",
+    "local": "1944-02-11 2327(I)",
+    "page": "rg38-74820143/p29",
+    "note": "Torpedo Attack No. 4, 2327: \"Large transport, engine amidship, one ...\" (tubes 8-10); zone not typed on the sheet, the ship table's (-9) for the day",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.25,
+     27.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-13T02:57Z",
+    "lat_raw": "28-53N",
+    "lon_raw": "122-16E",
+    "local": "1944-02-13 1157(I)",
+    "page": "rg38-74820143/p19",
+    "note": "Ship contacts: Traw., 4,000, 210, P (zone typed with the time: -10 or -9)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.2667,
+     28.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-17T07:30Z",
+    "lat_raw": "28-01N",
+    "lon_raw": "123-23E",
+    "local": "1944-02-17 1630(I)",
+    "page": "rg38-74820143/p19",
+    "note": "Ship contacts: Sampan, 7,000, varied, P (Gun Attack 1) (zone typed with the time: -10 or -9)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.3833,
+     28.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 1",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-17T07:59Z",
+    "lat_raw": "28-01N",
+    "lon_raw": "123-23E",
+    "local": "1944-02-17 1659(I)",
+    "page": "rg38-74820143/p31",
+    "note": "Gun Attack No. 1: \"Sunk: One wooden diesel sampan 40-60 tons.\" (zone not typed; the ship table's -9)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.3833,
+     28.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-21T22:55Z",
+    "lat_raw": "24-20N",
+    "lon_raw": "140-56E",
+    "local": "1944-02-22 0855(K)",
+    "page": "rg38-74820143/p21",
+    "note": "Aircraft contacts: SD; \"Biplane, dived to escape detection.\"; zone not typed, the ship table's for the day",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.9333,
+     24.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-22T01:04Z",
+    "lat_raw": "25-37N",
+    "lon_raw": "141-32E",
+    "local": "1944-02-22 1104(K)",
+    "page": "rg38-74820143/p21",
+    "note": "Aircraft contacts: R; \"Dived to escape detection.\"; zone not typed, the ship table's for the day",
+    "fix": "25-37N lies 77 nm north of the 0855 and 1230 contacts; probably 24-37N, not resolved"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.5333,
+     25.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-22T02:22Z",
+    "lat_raw": "24-39N",
+    "lon_raw": "141-38E",
+    "local": "1944-02-22 1222(K)",
+    "page": "rg38-74820143/p19",
+    "note": "Ship contacts: Hosp., 22,000, 170 15 knots, R (zone typed with the time: -10 or -9)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6333,
+     24.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-22T02:30Z",
+    "lat_raw": "24-39N",
+    "lon_raw": "141-38E",
+    "local": "1944-02-22 1230(K)",
+    "page": "rg38-74820143/p21",
+    "note": "Aircraft contacts: 9 mi., R; \"Dived, range closing fast.\"; zone not typed, the ship table's for the day",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6333,
+     24.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-22T03:03Z",
+    "lat_raw": "24-42N",
+    "lon_raw": "141-40E",
+    "local": "1944-02-22 1303(K)",
+    "page": "rg38-74820143/p21",
+    "note": "Aircraft contacts: 8 mi., 1,500 ft, 275, P; \"Two, single winged land planes.\"; zone not typed, the ship table's for the day",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6667,
+     24.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-02-22T22:30Z",
+    "lat_raw": "25-24.5N",
+    "lon_raw": "144-26E",
+    "local": "1944-02-23 0830(K)",
+    "page": "rg38-74820143/p19",
+    "note": "Ship contacts: SS, 30,000, P (zone typed with the time: -10 or -9)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.4333,
+     25.4083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-23T00:00Z",
+    "lat_raw": "25-26N",
+    "lon_raw": "144-48E",
+    "local": "1944-02-23 1000(K)",
+    "page": "rg38-74820143/p21",
+    "note": "Aircraft contacts: 9 mi., R; \"Dived when range was seven miles.\"; zone not typed, the ship table's for the day",
+    "fix": "last digit of the time illegible; 1000 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.8,
+     25.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-23T02:10Z",
+    "lat_raw": "25-35N",
+    "lon_raw": "144-58E",
+    "typed": "25-35N 1?4-58E",
+    "local": "1944-02-23 1210(K)",
+    "page": "rg38-74820143/p21",
+    "note": "Aircraft contacts: 21 mi., R; \"Dived when range was 13 miles. Last radar indication showed two planes at 10 and 12 miles.\"; zone not typed, the ship table's for the day",
+    "fix": "time and longitude faint; read 1210, 144-58E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.9667,
+     25.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-23T05:50Z",
+    "lat_raw": "25-39N",
+    "lon_raw": "145-34E",
+    "local": "1944-02-23 1550(K)",
+    "page": "rg38-74820143/p21",
+    "note": "Aircraft contacts: 19 mi., R; \"Indication faded at 17 miles, did not dive.\"; zone not typed, the ship table's for the day",
+    "fix": "last digit of the time illegible; 1550 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5667,
+     25.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-03-01T22:23Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-03-01 1023(Y)",
+    "page": "rg38-74820143/p17",
+    "note": "\"Moored to dock at MIDWAY. Received fuel, water, and provisions.\" (zone typed 12; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-03-02T03:30Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-03-01 1530(Y)",
+    "page": "rg38-74820143/p17",
+    "note": "\"Underway enroute Pearl Harbor.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  }
+ ]
+}
