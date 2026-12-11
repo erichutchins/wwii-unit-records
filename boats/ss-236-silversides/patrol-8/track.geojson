@@ -1,0 +1,951 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 8,
+    "start": "1943-12-04T23:35Z",
+    "end": "1944-01-16T03:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      147.8833,
+      11.1167
+     ],
+     [
+      134.3667,
+      7.6667
+     ],
+     [
+      134.3833,
+      7.4
+     ],
+     [
+      134.3333,
+      7.3333
+     ],
+     [
+      134.4833,
+      7.6167
+     ],
+     [
+      134.25,
+      6.9167
+     ],
+     [
+      134.0,
+      8.1167
+     ],
+     [
+      133.9833,
+      8.1167
+     ],
+     [
+      134.0667,
+      8.05
+     ],
+     [
+      134.0,
+      8.0333
+     ],
+     [
+      133.85,
+      8.0
+     ],
+     [
+      133.85,
+      8.0
+     ],
+     [
+      133.85,
+      8.15
+     ],
+     [
+      133.9167,
+      6.1667
+     ],
+     [
+      134.3333,
+      6.0833
+     ],
+     [
+      135.1333,
+      11.25
+     ],
+     [
+      -177.3667,
+      28.2
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-04T23:35Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1943-12-04 1405(VW)",
+    "page": "rg38-74848422/p188",
+    "note": "\"1405 VW Departed Submarine Base, Pearl Harbor, T.H. in accordance with CTF 17 OpOrd. 285-43 of 3 Dec. 1943 to conduct offensive patrol in AREA TEN (SOUTHEAST).\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-08T20:53Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-12-08 0853(Y)",
+    "page": "rg38-74848422/p188",
+    "note": "\"0853 (Y) Moored alongside USS BUSHNELL at MIDWAY.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-17T23:40Z",
+    "lat_raw": "11-07N",
+    "lon_raw": "147-53E",
+    "local": "1943-12-18 0940(K)",
+    "page": "rg38-74848422/p204",
+    "note": "Aircraft contacts (date typed \"Dec.18\"): Unknown, 13 miles, Unknown, R; \"Did not see plane. Plane did not see us, remained on surface.\" (day typed over, 13 or 18)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.8833,
+     11.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-21T06:05Z",
+    "lat_raw": "06-40N",
+    "lon_raw": "135-42E",
+    "local": "1943-12-21 1505(I)",
+    "page": "rg38-74848422/p203",
+    "note": "Ship contacts (date typed \"Dec.21\"): Small Trawler, 10 miles, 350 T 8 kts, SD - P; \"Possibly a patrol boat.\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.7,
+     6.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-21T12:45Z",
+    "lat_raw": "06-42N",
+    "lon_raw": "135-00E",
+    "local": "1943-12-21 2145(I)",
+    "page": "rg38-74848422/p203",
+    "note": "Ship contacts (date typed \"Dec.21\"): Pat.Boat or Sampan, 4 miles, 000 T 8 kts, R; \"Not sighted\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.0,
+     6.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-22T01:55Z",
+    "lat_raw": "7-19N",
+    "lon_raw": "133-55E",
+    "local": "1943-12-22 1055(I)",
+    "page": "rg38-74848422/p203",
+    "note": "Ship contacts (date typed \"Dec.22\"): 2 Sampans, 3 miles, Var., P; \"Probably fishing.\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.9167,
+     7.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-22T18:00Z",
+    "lat_raw": "7-43N",
+    "lon_raw": "134-10E",
+    "local": "1943-12-23 0300(I)",
+    "page": "rg38-74848422/p203",
+    "note": "Ship contacts (date typed \"Dec.23\"): Pat.Boat, 7 miles, 240 T 3 kts, R; \"Patrolling off TOAGEL MLUNGUI\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.1667,
+     7.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-22T21:13Z",
+    "lat_raw": "7-48N",
+    "lon_raw": "134-18E",
+    "local": "1943-12-23 0613(I)",
+    "page": "rg38-74848422/p203",
+    "note": "Ship contacts (date typed \"Dec.23\"): AH, 8 miles, 155 T 8 kts, P; \"Probably RYUKO MARU\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3,
+     7.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-22T23:12Z",
+    "lat_raw": "7-37N",
+    "lon_raw": "134-25E",
+    "local": "1943-12-23 0812(I)",
+    "page": "rg38-74848422/p203",
+    "note": "Ship contacts (date typed \"Dec.23\"): DD, 6 miles, Var. 20 kts, P; \"FUBUKI CLASS\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.4167,
+     7.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-22T23:56Z",
+    "lat_raw": "7-33N",
+    "lon_raw": "134-25E",
+    "local": "1943-12-23 0856(I)",
+    "page": "rg38-74848422/p203",
+    "note": "Ship contacts (date typed \"Dec.23\"): 4-6 AK, 10 miles, Var., P; \"Only smoke and masts seen.\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.4167,
+     7.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-23T00:12Z",
+    "lat_raw": "7-40N",
+    "lon_raw": "134-22E",
+    "local": "1943-12-23 0912(I)",
+    "page": "rg38-74848422/p204",
+    "note": "Aircraft contacts (date typed \"Dec.23\"): RUFE, 4 miles, Var., P; \"Air coverage for convoy.\"",
+    "fix": "zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3667,
+     7.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-23T02:48Z",
+    "lat_raw": "7-24N",
+    "lon_raw": "134-23E",
+    "local": "1943-12-23 1148(I)",
+    "page": "rg38-74848422/p205",
+    "note": "Aircraft contacts (date typed \"Dec.23\"): Unknown Seaplane, 15 miles, Southerly course, P; \"Probably a RUFE.\" (latitude's second digit faint)",
+    "fix": "zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3833,
+     7.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-24T23:38Z",
+    "lat_raw": "7-33N",
+    "lon_raw": "134-27E",
+    "local": "1943-12-25 0838(I)",
+    "page": "rg38-74848422/p203",
+    "note": "Ship contacts (date typed \"Dec.25\"): AH, 6 miles, 240 T 10 kts, P; \"Probably RYUKO MARU\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.45,
+     7.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-25T00:19Z",
+    "lat_raw": "7-33N",
+    "lon_raw": "134-27E",
+    "local": "1943-12-25 0919(I)",
+    "page": "rg38-74848422/p204",
+    "note": "Ship contacts (date typed \"Dec.25\"): AK, 7 miles, Var. 10 kts, P; \"About 5000 tons empty.\" (latitude's last digit faint)",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.45,
+     7.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-25T03:48Z",
+    "lat_raw": "7-39N",
+    "lon_raw": "134-23E",
+    "local": "1943-12-25 1248(I)",
+    "page": "rg38-74848422/p204",
+    "note": "Ship contacts (date typed \"Dec.25\"): AK, 5 miles, Var. 10 kts, P; \"Engine aft 1500 ton type, probably loaded with bauxite\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3833,
+     7.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-26T01:24Z",
+    "lat_raw": "7-31N",
+    "lon_raw": "134-25E",
+    "local": "1943-12-26 1024(I)",
+    "page": "rg38-74848422/p204",
+    "note": "Ship contacts (date typed \"Dec.26\"): AH, 7 miles, 060 T 11 kts, P; \"Probably RYUKO MARU\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.4167,
+     7.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-26T02:50Z",
+    "lat_raw": "7-20N",
+    "lon_raw": "134-20E",
+    "local": "1943-12-26 1150(I)",
+    "page": "rg38-74848422/p205",
+    "note": "Aircraft contacts (date typed \"Dec.26\"): RUFE, 15 miles, Various, P; \"Landed in MALAKAL HARBOR.\"",
+    "fix": "zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3333,
+     7.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-26T05:32Z",
+    "lat_raw": "7-37N",
+    "lon_raw": "134-29E",
+    "local": "1943-12-26 1432(I)",
+    "page": "rg38-74848422/p205",
+    "note": "Torpedo attack form, time typed (-9): \"Target was 5,000 ton freighter, similar to BOSTON MARU ... proceeding from pier to MALAKAL HARBOR, PALAU via AIWOKAKO pass and TOAGEL MLUNGUI pass\"; four torpedoes, three exploded on the reef; none sunk",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.4833,
+     7.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-26T23:25Z",
+    "lat_raw": "6-52N",
+    "lon_raw": "134-10E",
+    "local": "1943-12-27 0825(I)",
+    "page": "rg38-74848422/p204",
+    "note": "Ship contacts (date typed \"Dec.27\"): 4 AK, 6 miles, 030 T 9 kts, P; \"Passed close to ANGAUR IS. headed for MALAKAL PASS.\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.1667,
+     6.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-27T00:30Z",
+    "lat_raw": "6-55N",
+    "lon_raw": "134-15E",
+    "local": "1943-12-27 0930(I)",
+    "page": "rg38-74848422/p205",
+    "note": "Aircraft contacts (date typed \"Dec. 27\"): DAVE, 6 miles, Various, P; \"Air cover for convoy.\"",
+    "fix": "zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.25,
+     6.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-28T16:58Z",
+    "lat_raw": "8-07N",
+    "lon_raw": "134-00E",
+    "local": "1943-12-29 0158(I)",
+    "page": "rg38-74848422/p206",
+    "note": "Torpedo attack form, time typed (-9): \"Convoy of 5 AK, 1 AO, and 3 escorts. Convoy had just started to scatter.\"; probably damaged one AK or escort",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.0,
+     8.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-28T17:03Z",
+    "lat_raw": "8-07N",
+    "lon_raw": "133-59E",
+    "local": "1943-12-29 0203(I)",
+    "page": "rg38-74848422/p207",
+    "note": "Torpedo attack form, time typed (-9): \"Same convoy as attack # 2\"; two stern tubes; probably damaged one AK or escort",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.9833,
+     8.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-28T17:46Z",
+    "lat_raw": "8-03N",
+    "lon_raw": "134-04E",
+    "local": "1943-12-29 0246(I)",
+    "page": "rg38-74848422/p208",
+    "note": "Torpedo attack form, time typed (-9): Sank \"One tanker ... estimated at 7000 tons\" (the time's last digit overtyped)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.0667,
+     8.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-28T18:03Z",
+    "lat_raw": "8-02N",
+    "lon_raw": "134-00E",
+    "local": "1943-12-29 0303(I)",
+    "page": "rg38-74848422/p209",
+    "note": "Torpedo attack form, time typed (-9): \"Possibly one AK or escort\" damaged",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.0,
+     8.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-28T18:56Z",
+    "lat_raw": "8-00N",
+    "lon_raw": "133-51E",
+    "local": "1943-12-29 0356(I)",
+    "page": "rg38-74848422/p210",
+    "note": "Torpedo attack form, time typed (-9): \"Same target as fired at in attack # 5\"; sank \"One freighter\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.85,
+     8.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-28T19:24Z",
+    "lat_raw": "8-00N",
+    "lon_raw": "133-51E",
+    "local": "1943-12-29 0424(I)",
+    "page": "rg38-74848422/p211",
+    "note": "Torpedo attack form, time typed (-9): \"This was same target as attack # 6\"; two misses, the target sank from Attack 6's hits",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.85,
+     8.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 8",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-28T20:03Z",
+    "lat_raw": "8-09N",
+    "lon_raw": "133-51E",
+    "local": "1943-12-29 0503(I)",
+    "page": "rg38-74848422/p212",
+    "note": "Torpedo attack form, time typed (-9): Sank \"One passenger - freighter ... estimated at 6,000 tons\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.85,
+     8.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-29T00:25Z",
+    "lat_raw": "7-58N",
+    "lon_raw": "134-00E",
+    "local": "1943-12-29 0925(I)",
+    "page": "rg38-74848422/p204",
+    "note": "Ship contacts (date typed \"Dec.29\"): DD, 6 miles, Var. 20 kts, P; \"FUBUKI CLASS.\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.0,
+     7.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-12-29T01:43Z",
+    "lat_raw": "7-58N",
+    "lon_raw": "134-03E",
+    "local": "1943-12-29 1043(I)",
+    "page": "rg38-74848422/p204",
+    "note": "Ship contacts (date typed \"Dec.29\"): DD, 6 miles, Var. 20 kts, P; \"FUBUKI CLASS.\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.05,
+     7.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-29T20:20Z",
+    "lat_raw": "6-10N",
+    "lon_raw": "133-55E",
+    "typed": "6-10N 133-55",
+    "local": "1943-12-30 0520(I)",
+    "page": "rg38-74848422/p205",
+    "note": "Aircraft contacts (date typed \"Dec.30\"): Unknown, 7 miles, Unknown, R(SJ); \"Not sighted due to clouds.\" (no E typed)",
+    "fix": "hemisphere not typed; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.9167,
+     6.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-12-29T22:00Z",
+    "lat_raw": "6-05N",
+    "lon_raw": "134-20E",
+    "local": "1943-12-30 0700(I)",
+    "page": "rg38-74848422/p205",
+    "note": "Aircraft contacts (date typed \"Dec.30\"): Unknown, 7 miles, Unknown, R(SJ); \"Not sighted due to clouds.\"",
+    "fix": "zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3333,
+     6.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-01-02T03:51Z",
+    "lat_raw": "3-30N",
+    "lon_raw": "133-12E",
+    "local": "1944-01-02 1251(I)",
+    "page": "rg38-74848422/p204",
+    "note": "Ship contacts (date typed \"Jan.2\"): SS, 1200 yds, Var. 3 kts, SD; \"Sighted impulse bubble and tracks of 3 torpedoes fired at us.\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.2,
+     3.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-01-04T02:25Z",
+    "lat_raw": "11-02N",
+    "lon_raw": "133-00E",
+    "local": "1944-01-04 1125(I)",
+    "page": "rg38-74848422/p204",
+    "note": "Ship contacts (date typed \"Jan.4\"): 2 AO 1 escort, 15 miles, 070 T 10 kts, R(DAY); \"Attack # 9, tracked for 1400 miles.\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.0,
+     11.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 9",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-01-04T17:57Z",
+    "lat_raw": "11-15N",
+    "lon_raw": "135-08E",
+    "typed": "11-15N 135-08",
+    "local": "1944-01-05 0257(I)",
+    "page": "rg38-74848422/p213",
+    "note": "Torpedo attack form, time typed (-9): \"a large tanker in a convoy composed of two tankers and one escort\"; four stern tubes; none sunk (no E typed)",
+    "fix": "hemisphere not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.1333,
+     11.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 18",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-01-05T06:12Z",
+    "lat_raw": "11-08N",
+    "lon_raw": "137-08E",
+    "local": "1944-01-05 1512(I)",
+    "page": "rg38-74848422/p204",
+    "note": "Ship contacts (date typed \"Jan.5\"): DD, 10 miles, 350 T 20 kts, SD; \"Additional escort for above contact.\"",
+    "fix": "ship-contact positions are the target's; zone not typed in the table; I (-9) as the attack forms of the same days, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.1333,
+     11.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 19",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-01-08T00:55Z",
+    "lat_raw": "12-25N",
+    "lon_raw": "147-00E",
+    "local": "1944-01-08 1055(K)",
+    "page": "rg38-74848422/p204",
+    "note": "Ship contacts (date typed \"Jan.8\"): 2 large ships, 14 miles, 135 T ?, R(DAY); \"Two large ships moving at high speed toward TRUK\" (zone not typed; K assumed, as the narrative of 10 January)",
+    "fix": "ship-contact positions are the target's; zone not typed; K assumed, as the narrative of 10 January"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.0,
+     12.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-01-16T03:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-01-15 1500(Y)",
+    "page": "rg38-74848422/p202",
+    "note": "\"1500 (Y) Arrived MIDWAY.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  }
+ ]
+}
