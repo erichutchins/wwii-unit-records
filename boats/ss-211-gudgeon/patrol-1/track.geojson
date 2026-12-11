@@ -1,0 +1,214 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1941-12-11T18:30Z",
+    "end": "1942-01-26T21:07Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      135.2667,
+      31.7833
+     ],
+     [
+      132.1667,
+      31.7417
+     ],
+     [
+      131.8667,
+      32.1833
+     ],
+     [
+      132.075,
+      32.45
+     ],
+     [
+      132.2639,
+      31.9333
+     ],
+     [
+      178.5833,
+      28.4
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1941-12-11T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1941-12-11 0900(VW)",
+    "page": "rg38-74819779/p06",
+    "note": "'this vessel departed for war patrol from Pearl Harbor, T. H., at 0900 on 11 Dec. 1941.' (no zone typed; port position)",
+    "fix": "port position, not typed; zone VW assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1.1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1941-12-31T00:45Z",
+    "lat_raw": "31-47N",
+    "lon_raw": "135-16E",
+    "typed": "31\u00b0 - 47' - 00\" N 135\u00b0 - 16' - 00\" E",
+    "local": "1941-12-31 0945(I)",
+    "page": "rg38-74819779/p07",
+    "note": "Table of results 1.1: 'Sighted mast tops bearing about 350\u00b0 T (own course 224\u00b0 T). Began approach; but after 25 minute chase could not get closer than 14,000 yards ... Ship was large freighter.' (zone (-9); the place is the boat's)",
+    "fix": "degree, minute and second marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.2667,
+     31.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1.3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-02T08:45Z",
+    "lat_raw": "31-44-30N",
+    "lon_raw": "132-10E",
+    "typed": "31\u00b0 - 44' - 30\" N 132\u00b0 - 10' E.",
+    "local": "1942-01-02 1745(I)",
+    "page": "rg38-74819779/p08",
+    "note": "Table of results 1.3: 'In south central part of area. Sighted small freighter about 7,000 yards on starboard beam ... Freighter passed out of sight in rain squall.'",
+    "fix": "degree, minute and second marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.1667,
+     31.7417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-04T05:45Z",
+    "lat_raw": "32-11N",
+    "lon_raw": "131-52E",
+    "typed": "32\u00b0 - 11' - 00\" N 131\u00b0 - 52' - 00\" E.",
+    "local": "1942-01-04 1445(I)",
+    "page": "rg38-74819779/p08",
+    "note": "Table of results 1.4: 'In West central part of area. Sighted masts and stack ... Fired two torpedoes with spread, but missed ... Estimated 1500 ton coastal freighter.' (time of sighting)",
+    "fix": "degree, minute and second marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.8667,
+     32.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1.5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-09T07:45Z",
+    "lat_raw": "32-27N",
+    "lon_raw": "132-04-30E",
+    "typed": "32\u00b0 - 27' - 00\" N 132\u00b0 - 04' - 30\" E.",
+    "local": "1942-01-09 1645(I)",
+    "page": "rg38-74819779/p08",
+    "note": "Table of results 1.5: 'In Northwestern part of the area. Sighted masts ... Large freighter headed Southwest. Chased him, but could not get within 5,000 yards.' (zone typed (-9), the 9 overtyped)",
+    "fix": "degree, minute and second marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.075,
+     32.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-09T15:15Z",
+    "lat_raw": "31-56N",
+    "lon_raw": "132-15-50E",
+    "typed": "31\u00b0 - 56' - 00\" N 132\u00b0 - 15' - 50\" E.",
+    "local": "1942-01-10 0015(I)",
+    "page": "rg38-74819779/p08",
+    "note": "Table of results 1.6 (9-10 January, 2350-0020): 'Center of Area. Sighted darkened freighter of about 5,000 tons ... At about 0015 fired three torpedoes, 100\u00b0 track, estimated range 2,500 yards. The commanding officer believes that at least one torpedo hit' (no JANAC credit, janac:6/p19)",
+    "fix": "degree, minute and second marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.2639,
+     31.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-26T21:07Z",
+    "lat_raw": "28-24N",
+    "lon_raw": "178-35E",
+    "typed": "28\u00b0 24' N 178\u00b0 35' E.",
+    "local": "1942-01-27 0907(M)",
+    "page": "rg38-74819779/p09",
+    "note": "Table of results 1.7: 'saw a submarine, range about 5,000 yards, running fast and on the surface ... At 0907, fired three torpedoes; at estimated range of 1,800 yards ... periscope observation showed that submarine had disappeared and commanding officer considered it sunk.' (zone (-12); JANAC, janac:6/p19: I 173, submarine, 1,785 tons, 27 Jan 1942, 28-24N 178-35E)",
+    "fix": "degree, minute and second marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     178.5833,
+     28.4
+    ]
+   }
+  }
+ ]
+}
