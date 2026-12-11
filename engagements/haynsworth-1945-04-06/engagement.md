@@ -263,6 +263,21 @@ are placed from the war history's sketch to about 15 miles, in their hours (1130
 [[cite:jacar:C13120384700 p13]]. Where a chart gives no times, a plane is taken to move at an assumed 150 knots from
 its recorded take-off, and the chart doesn't say whether the 252nd's legs are the plan or the flight.
 
+The two carrier groups flew about 850 sorties between them that day, every launch listed in `launches.csv` from the
+carriers' own war diaries and action reports. TG 58.3 flew about 450: strikes and sweeps on the Kikai, Tokuno and
+Amami airfields the attackers staged through, searches to 300 miles towards Kyushu, and its combat air patrols. TG 58.1
+flew about 400, all of them fighter patrols over Okinawa, over the group and over the destroyer pickets: "No bombing
+missions were scheduled" ([Hornet war diary, p. 3](https://catalog.archives.gov/id/140006155?objectPage=3)).
+Bennington's diary gives her day as "Takeoffs: 144 Landings: 139"
+([Bennington war diary, p. 6](https://catalog.archives.gov/id/633421783?objectPage=8)), and Belleau Wood's table of
+sorties has 55 combat air patrol sorties for the 6th and nothing else
+([Belleau Wood report, encl. C, p. 2](https://catalog.archives.gov/id/139990848?objectPage=27)). The counts are
+launches, so a pilot who flew twice is counted twice. Some carriers' figures are not exact: Bunker Hill's air records
+were lost in the fire of 11 May and two of her flights are worked out from her report's table of sorties; six of
+Essex's 133 sorties have no surviving action report; Hornet's diary gives her patrols without times or night fighters;
+Bataan's report gives her morning strike three ways, so her day lies between 36 and 41. The Japanese side sent 96
+sorties against the carrier force that day, out of about 384 in the general attack [[cite:jacar:C16120652200]].
+
 ## The wounded, and the dead
 
 Of the twenty-seven wounded, eleven went across to South Dakota for treatment on the 6th, and three more "who were
