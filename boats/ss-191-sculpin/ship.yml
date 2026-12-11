@@ -1,0 +1,14 @@
+# USS SCULPIN (SS-191). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: SCULPIN
+hull: SS-191
+class: Sargo         # the report doesn't name her class; the hull numbers SS-188 to SS-199 (Sargo class), as boats/ss-193-swordfish
+# no silhouette yet: silhouettes/silhouettes.yml has no Sargo profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Sargo class: her second war patrol, from Surabaya in January 1942 to the approaches to Kendari in Celebes as the Japanese took the Netherlands East Indies, then to Exmouth Gulf in Western Australia"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Sargo class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 2, name: Second War Patrol, dates: 30 Jan 1942 – 28 Feb 1942 }

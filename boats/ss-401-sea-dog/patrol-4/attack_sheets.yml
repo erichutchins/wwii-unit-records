@@ -1,0 +1,158 @@
+# The attack data sheets' words, as typed. Hand-edited; the numbers are in attacks.csv.
+# Each sheet is one page (the data and the torpedo table together): `page` and `table_page` are the same.
+# attacks.csv units, as typed on these sheets: courses degrees (T), speeds kts, ranges yds, depths and drafts ft;
+# gyro as typed in degrees and minutes (020-20); interval in seconds since the torpedo before; the sheet's
+# "SPREAD" is an aim offset per torpedo (0, ½R, ½L), so it is `offset` (½ written .5).
+
+- attack: Attack 1
+  description: >-
+    One small AK, similar to Hozan Maru class, page 151, ONI 208-J, of about 2,500 tons. First contacted by QB,
+    then by periscope, at dusk.
+  sunk: One, described above.
+  determined_by: Saw ship sink.
+  target_line: TARGET DRAFT 15 feet COURSE 205T SPEED 8¼ RANGE 700 yd
+  own_ship: SPEED 2.5 COURSE 116T DEPTH 59 ANGLE 0
+  torpedo_detail: >-
+    MK TORPEDO 14-3A, serial 39761; MK EXPLODER 6-5, serial 26361; actuation set and actual Contact electric;
+    MK WARHEAD 16-1, serial 13314; EXPLOSIVE TPX-2
+  sea: "1"
+  overhaul: U.S.S. APOLLO (AS 25)
+  type_attack: Submerged periscope attack at dusk, using ST radar ranges.
+  remarks: See narrative.
+  page: rg38-74844230/p18
+  table_page: rg38-74844230/p18
+  note: >-
+    The target's speed is typed 8¼ (8.25 in attacks.csv).
+- attack: Attack 2
+  description: Tanker of about 10,500 tons, similar to Nissyu Maru (page 273, ONI 208-J).
+  sunk: None
+  damaged: One tanker, as described above (later sunk on attack #3).
+  determined_by: Saw one hit near after end of target, and much flame in that vicinity for a few minutes.
+  target_line: TARGET DRAFT 25 ft COURSE 040 SPEED 9 kt RANGE (AT FIRING) 2,600
+  own_ship: SPEED 9.3 COURSE 150 DEPTH Surface ANGLE 0
+  torpedo_detail: >-
+    MK TORPEDO 14-3A, serials 22437, 64089, 63648; MK EXPLODER 6-5, serials 26839, 26692, 27079; actuation set
+    Contact electric (all three), actual Contact electric (the first only); MK WARHEAD 16-1, serials 16589, 16480,
+    14084; EXPLOSIVE TPX-2
+  footnote: "*Probable surface run. (the second torpedo's ERRATIC)"
+  sea: State 1
+  overhaul: U.S.S. APOLLO (AS 25)
+  type_attack: >-
+    Target was first contacted upon surfacing, giving a saturation pip at 10,000 yards. Made surface SJ attack;
+    used TBT bearings during latter part.
+  remarks: >-
+    See narrative. Target succeeded in quelling flames, turned to course 240T at 5 knots, and was sunk in the next
+    attack.
+  page: rg38-74844230/p19
+  table_page: rg38-74844230/p19
+- attack: Attack 3
+  position: LAT 38-11N LONG 38-45E
+  description: Same as attack No. 2.
+  sunk: One large tanker as described under Attack No. 2.
+  determined_by: >-
+    Saw torpedo hit, foremast topple, bow break off and sink, and pip of stern section disappear at 6,000 yards.
+  target_line: TARGET DRAFT 25 ft COURSE 240 SPEED 5 kt RANGE (AT FIRING) 2,000
+  own_ship: SPEED 8.3,5.2 COURSE 150, 166 DEPTH Surface ANGLE 0
+  torpedo_detail: >-
+    MK TORPEDO 14-3A, serials 26408, 39972; MK EXPLODER 6-5, serials 17337, 26267; actuation set Contact electric
+    (both), actual Contact electric (the second only); MK WARHEAD 16-1, serials 3587, 16565; EXPLOSIVE TPX-2
+  sea: State 1
+  overhaul: U.S.S. APOLLO (AS 25)
+  type_attack: Surface radar approach, using TBT bearings, on tanker previously damaged in Attack No. 2.
+  remarks: (First torpedo hooked right 25 degrees, then ran straight). See narrative.
+  page: rg38-74844230/p20
+  table_page: rg38-74844230/p20
+  note: >-
+    The own-ship line types two speeds and two courses, one for each torpedo fired 2 min 12 sec apart (the interval
+    typed "2 min, 12 sec", 132 in attacks.csv); attacks.csv gives the first to the first torpedo and the second to
+    the second (the second torpedo's typed track, 114S, follows from 166 and its gyro). The longitude is typed
+    38-45E (positions.csv has the fix).
+- attack: Attack 4
+  description: >-
+    One medium AK, 4,000 tons, similar to Osaka Maru (page 132, ONI 208-J). Sighted by periscope when submerged,
+    could not close, made surface end-around, followed by submerged attack.
+  sunk: One AK, as described above.
+  determined_by: Saw ship sink.
+  target_line: TARGET DRAFT 15 ft COURSE 010 SPEED 8½ RANGE (AT FIRING) 1,280
+  own_ship: SPEED 1.8 COURSE 120 DEPTH 60 ft ANGLE 3/4° down
+  torpedo_detail: >-
+    MK TORPEDO 14-3A, serial 41869; MK EXPLODER 6-5, serial 27125; actuation set and actual Contact electric;
+    MK WARHEAD 16-1, serial 20900; EXPLOSIVE TPX-2
+  sea: 0-1
+  overhaul: U.S.S. APOLLO (AS 25)
+  type_attack: Submerged periscope attack using ST ranges, following surface end-around.
+  remarks: See narrative.
+  page: rg38-74844230/p21
+  table_page: rg38-74844230/p21
+  note: >-
+    The typed track, 80P, does not follow from own course 120, gyro 006 and target course 010 (64P); the target's
+    course has a stray mark before it on the scan (read 010), and a course of 026 would give 80P. Kept as typed.
+- attack: Attack 5
+  description: >-
+    One medium engines-aft AK or AO, in an unescorted group of two AK's and two engines-aft AK's or AO's. Ship sunk
+    was about 6,000 tons, 420 feet long, plumb bow, counter stern, 2 stick masts with booms, large superstructure
+    and stack aft.
+  sunk: One engines-aft AK or AO, described above and in narrative.
+  determined_by: Saw ship sink.
+  target_line: TARGET DRAFT 20 ft COURSE 015 SPEED 7.5 RANGE (AT FIRING) 3,200
+  own_ship: SPEED 2.5 COURSE 069 DEPTH 65 ft ANGLE ½° down
+  torpedo_detail: >-
+    MK TORPEDO 14-3A, serials 22155, 26796, 23300; MK EXPLODER 6-5, serials 18277, 8814, 37224; actuation set
+    Contact electric (all three), actual Contact electric (the first only); MK WARHEAD 16-1, serials 3144, 14358,
+    17899; EXPLOSIVE TPX-2
+  sea: 0-1
+  overhaul: U.S.S. APOLLO (AS 25)
+  type_attack: >-
+    Submerged periscope attack. Initial contact was by periscope, while submerged, on leading ship in left column
+    of a loose two-column formation of four ships. Could not close the ship first sighted but got the ship astern
+    of him.
+  remarks: See narrative.
+  page: rg38-74844230/p22
+  table_page: rg38-74844230/p22
+- attack: Attack 6
+  description: One small AK, of about 2,500 tons, similar to Hozan Maru class, page 151, ONI 208-J.
+  sunk: One AK, as described above.
+  determined_by: Saw ship sink.
+  target_line: TARGET DRAFT 15 ft COURSE 150T SPEED 8-3/4 kt RANGE (AT FIRING) 1,180
+  own_ship: SPEED 2.0 COURSE 249-45 DEPTH 59½ ft ANGLE 1° down
+  torpedo_detail: >-
+    MK TORPEDO 14-3A, serial 26308; MK EXPLODER 6-5, serial 37235; actuation set and actual Contact electric;
+    MK WARHEAD 16-1, serial 13472; EXPLOSIVE TPX-2
+  sea: 0-1
+  overhaul: U.S.S. APOLLO (AS 25)
+  type_attack: Submerged periscope attack following periscope sighting while submerged.
+  remarks: See narrative.
+  page: rg38-74844230/p23
+  table_page: rg38-74844230/p23
+  note: >-
+    Own course is typed 249-45, read as 249° 45' as the gyro angles on these sheets are typed (020-20); the target's
+    speed 8-3/4 is 8.75 and own depth 59½ is 59.5 in attacks.csv.
+- attack: Attack 7
+  description: >-
+    Two medium AK's, MKFM, raised 1-2-3, raised forecastle and poop, moderately high and long superstructure
+    amidships. Length about 400 feet.
+  sunk: One medium AK, as described above.
+  determined_by: >-
+    Saw torpedo hit; when ship was last seen her stern was completely under, superstructure amidships was barely
+    visible.
+  target_line: >-
+    TARGET DRAFT 20 ft COURSE 330 SPEED 9 kt RANGE (AT FIRING) 640 yards / 20 ft 180 9 kt 860 yards
+  own_ship: SPEED 2 kt COURSE 064 DEPTH 59 ft ANGLE ½° down / 3 kt 064 59 ft ½° down
+  torpedo_detail: >-
+    MK TORPEDO 14-3A, serials 23345, 26345, 26492, 64391, 39279; MK EXPLODER 6-4, 6-4, 6-4, 6-5, 6-5, serials
+    18742, 18681, 6918, 25796, 17333; actuation set Contact precussion (the first three), Contact electric (the last
+    two), actual Contact precussion (the first only); MK WARHEAD 16-1, serials 12511, 20851, 17059, 14190, 14428;
+    EXPLOSIVE TPX-2
+  sea: Force 1
+  overhaul: U.S.S. APOLLO (AS 25)
+  type_attack: Submerged periscope attack on the leading two of three medium AK's.
+  remarks: >-
+    The second AK may possibly have been damaged; she was partially obscured by smoke when last seen and one
+    torpedo explosion times as a possible hit; damage is not claimed on this small evidence, however.
+  page: rg38-74844230/p24
+  table_page: rg38-74844230/p24
+  note: >-
+    The sheet types two lines of target and own-ship data, one for each target. attacks.csv gives the first line
+    (course 330, 640 yards, own speed 2) to tubes 1-2 and the second (course 180, 860 yards, own speed 3) to tubes
+    3-5, as their typed tracks follow (064 + gyro against 330 for 94P and 96P, against 180 for 116S-136S).
+    "precussion" is as typed.

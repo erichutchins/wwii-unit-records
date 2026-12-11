@@ -1,0 +1,181 @@
+# FINBACK's second patrol report (1942) has no torpedo attack data sheets and no summary of attacks: each attack is
+# written here from the narrative (rg38-74814512, pp. 24-30), whose words are `narrative`, and attacks.csv holds the
+# few numbers the narrative gives (tube, track, range, depth setting, the target's speed, hit or miss). Hand-edited.
+# The narrative numbers only "Attacks # 1&2" (14 October, p24) and "Attack #6" (21 October, p29). Attacks 3, 4, 5 and
+# 7 are numbered here to fit them: 18 October is one target (Attack 3), the night of 20-21 October two (Attack 4, the
+# leading ship; Attack 5, the second ship), and 25 October follows Attack 6 (Attack 7).
+# Times are the narrative's, zone H (-8). Where a salvo's own time isn't typed, its rows carry the attack's time and
+# the entry says so. hit is the narrative's account of each torpedo, not a table's: `basis` says where it came from.
+# The track check (tools/check_attacks.py) can't be run on these rows: the narrative types no own course or gyro
+# (except Attack 6's "zero gyro angle"), and a target course only for Attack 5.
+# The endorsements: ComSubDiv 42 (24 November 1942, pp. 47-48) says nothing on the claims; ComSubPac (2 December 1942,
+# pp. 19-20) credits sunk "1 Freighter - 7,000 tons", "1 Freighter - 7,000 tons", "1 Sampan - 100 tons" and damaged
+# "1 Freighter - 7,951 tons", "1 Freighter - 5,800 tons", and finds "insufficient evidence to support the claim of
+# sinking of the 5,339 ton freighter on the 14th of October"; ComSubPac's revision of 31 January 1946 (p49) adds two
+# ships sunk on 14 October from "Reliable intelligence, subsequently received": the TEISON MARU of 7,000 tons and the
+# BENGAL MARU of 4,000 tons (names faint, read with the zoom), and types the sampan as 500 tons.
+
+- attack: Attack 1
+  type_of_target: >-
+    Converted naval auxiliary carrying the convoy Commodore, similar to the Kitano Maru 7951 tons, #224 of
+    "Recognition of Japanese Merchantmen"
+  description: >-
+    Convoy consisting of a patrol vessel (Trawler-type) followed in column by four steamers, distance 10,000 yards,
+    angle on bow 80 starboard, and speed of nine knots. (Contact no. 7)
+  torpedoes: two
+  hits: "1"
+  location: 25-22N 121-15E (Ship 7, the convoy at 1410 H, p36)
+  page: rg38-74814512/p24
+  narrative: >-
+    1410(H) Sighted convoy ... The last and largest vessel in column apparently was a converted naval auxiliary
+    carrying the convoy Commodore. She was painted war color and carried numerous boats and liferafts ... When range
+    was closed to about 2,000 yards and started to open, it was decided to fire. Shortly prior to firing, the
+    auxiliary ranged ahead and to starboard of the next ship in column presenting an overlapping target. With the
+    targets on a 115 starboard track, at 1507(H) (Attacks # 1&2) fired two torpedoes at the auxiliary, followed by
+    two at the next ship ... Two explosions followed at times which indicated that the 1st and 4th torpedoes had hit.
+    On raising periscope to observe the results, depth control was lost due to swallowing the "Bubbles" ... Went to
+    180 feet ... 1518(H) patrol vessel dropped a pattern of seven depth charges and then retired. At 1530(H) heard
+    distant explosion believed to be on one of ships hit. At 1546(H) came to periscope depth. Observed two steamers
+    and patrol boat continuing to southward, range 7,000 yards. The smaller vessel fired at was missing. The
+    auxiliary was sighted at a range of 3,000 yards, well-down by the bow, with about four feet clear of water.
+    There were liferafts in the water, she was lowering her lifeboats, and the crew was abandoning ship.
+  basis: >-
+    Narrative pp. 24-25. The track, 115 starboard, is typed once for the four torpedoes. The tubes, the range at
+    firing (about 2,000 yards before it "started to open") and the target's speed are not typed for the firing; the
+    convoy's speed is nine knots in the narrative and 8 kts in the contact table (p36). hit: the "1st" torpedo, the
+    first of the two at the auxiliary.
+  note: >-
+    The contact table (p36) describes the convoy as "1 ptr. vessel (Traw. Type) 3 steamers (4500 to 5500T.) 1 Nvl.
+    Aux. 8000T." and remarks "Smaller steamer hit was loaded. Auxiliary higher out of water similar to passenger
+    vessel". ComSubPac (p19) credited the 7,951-ton passenger-freighter with damage only, "probable that the 7,951 ton
+    passenger sank", and thought her "hit twice"; the 1946 revision (p49) credits TEISON MARU sunk.
+
+- attack: Attack 2
+  type_of_target: >-
+    The next ship in column, similar to Koyada Maru, 5,339 tons, #105 of "Recognition of Japanese Merchantmen"
+  torpedoes: two
+  hits: "1"
+  location: 25-22N 121-15E (Ship 7, the convoy at 1410 H, p36)
+  page: rg38-74814512/p24
+  narrative: >-
+    1507(H) (Attacks # 1&2) fired two torpedoes at the auxiliary, followed by two at the next ship. The other vessel
+    was similar to Koyada Maru, 5,339 tons, #105 of "Recognition of Japanese Merchantmen". Two explosions followed at
+    times which indicated that the 1st and 4th torpedoes had hit ... 1546(H) ... The smaller vessel fired at was
+    missing.
+  basis: Narrative pp. 24-25, as Attack 1. hit is the "4th" torpedo, the second at this ship.
+  note: >-
+    ComSubPac (2 December 1942, p19): "There is insufficient evidence to support the claim of sinking of the 5,339 ton
+    freighter on the 14th of October. A more likely possibility is that the 7,951 ton passenger-freighter was hit
+    twice, and the smaller ship was able to escape beyond the range of visibility in the 39 minutes between firing and
+    first observation." The 1946 revision (p49) credits a second ship sunk this day, BENGAL MARU, 4,000 tons.
+
+- attack: Attack 3
+  type_of_target: Steamer, similar to Seattle Maru (Contact no. 11; the contact table has "Seattle Maru5800")
+  description: >-
+    Sighted steamer bearing 095 T, course 180, distant 12,000 yards ... target changed course to right and began
+    zig-zagging on base course of 270 T, heading for Kirun.
+  torpedoes: four, two salvos
+  hits: "2"
+  location: 25-17N 122-01E (Ship 11, the target at 1008 H, p36)
+  page: rg38-74814512/p26
+  narrative: >-
+    Decided to use stern tubes when target zigged at ship at range of 3,000 yards. At 1110(H) fired tubes #9 and #10
+    at target, at estimated range of 1,100 yards (should have been 2,000 yards) and track of 110 starboard. Both
+    torpedoes missed astern. Increased speed on TDC to 13.5 knots, when soundman got first speed count checked setup,
+    and fired #7 and #8 on track of 115 starboard and actual range 2300 yards. Result - two hits. Target appeared to
+    settle slowly and take a starboard list. He continued to open range giving off heavy black smoke. At a range of
+    5,000 yards he made several 360 turns indicating temporary loss of rudder control. When last seen the target had
+    righted the list and was pulling away, smoking heavily. It is believed that this vessel made KIRUN.
+  basis: >-
+    Narrative pp. 26-27. The second salvo's time isn't typed; its rows carry 1110. target_speed 13.5 is the speed set
+    on the TDC for the second salvo.
+  note: >-
+    One target, two salvos: the narrative doesn't number this attack. ComSubPac's endorsement (p20) credits damage
+    to "1 Freighter - 5,800 tons", the tonnage of the contact table's "Seattle Maru5800".
+
+- attack: Attack 4
+  type_of_target: >-
+    Leading ship of three freighters leaving KIRUN, all identified as similar to Lyons Maru (Contact no. 17; the
+    contact table has "3 freighters 7000T")
+  torpedoes: three, single shots
+  hits: "1"
+  location: >-
+    Not typed. The Japanese distress message heard on surfacing (radio reception, p42), "2026 D 2426", is read in
+    the report as giving FINBACK's position; JANAC places the two ships sunk this night at 24-26N 120-26E
+  page: rg38-74814512/p28
+  narrative: >-
+    2315(H) sighted the three freighters at range of 8,000 yards, bearing 035 T, and angle on bow 0. As we were
+    between the moon and the target, dived to conduct submerged approach. At 2340(H) fired #5 tube at leading ship
+    with track of 100 port, range 500 yards and depth setting of 15 feet. Got an influence hit aft. As it was desired
+    to get a hit on two ships as soon as possible, shifted set-up on TDC to second ship and fired #6 tube ... As the
+    second ship was manouvering to avoid, shifted back to finish off leading ship who did not seem to be sinking.
+    Fired #3 tube on 110 track and range of 1,400 yards and depth setting of 15 feet. Watched track of torpedo
+    disappear under target and fail to explode. Fired #4 tube on 160 track, range 1,800 yards and depth setting of
+    15 feet. Watched track of torpedo disappear under target and fail to explode. At this time saw that the third
+    ship was clearing out to the northward under a cloud of smoke ... (p29) Surfaced and proceeded on four engines on
+    course of 270 T, parallel to damaged ship, who was smoking heavily. As he began to drop aft of our beam and in
+    line with the moon, he was observed by the Commanding Officer, OOD, and Quartermaster to sink stern first. The DQ
+    receiver had been set on the distress frequency on surfacing. The position sent out was identical with our
+    estimate of their probable 2330 position.
+  basis: >-
+    Narrative pp. 28-29. Tubes 3 and 4 were fired after tube 6 and before 2359; their time isn't typed and their rows
+    carry 2340. Their tracks are typed without a side ("110", "160").
+  note: >-
+    The radio reception paragraph (p42) quotes the distress message, "2026 D 2426 AAA 210 130 210 130 210 130 ...",
+    and says "the numerals 2026 and 2426 gave our position. These were received on the bearing of the third vessel
+    which got away."
+
+- attack: Attack 5
+  type_of_target: Second of the three freighters similar to Lyons Maru (Contact no. 17)
+  torpedoes: three
+  hits: "2"
+  location: Not typed; see Attack 4
+  page: rg38-74814512/p28
+  narrative: >-
+    shifted set-up on TDC to second ship and fired #6 tube on track of 80 port (steamer was changing course) range
+    1,400 yards, and depth setting of 15 feet. The torpedo ran in the tube for about five seconds and then missed
+    astern. (See "Remarks" for details) ... the second ship was apparently thoroughly confused. He was on course
+    270, angle on the port bow 90 and range of 2,500 yards. At 2359(H) swung ship for straight bow shot and fired #1
+    and #2 on 110 port track, range 2,500 yards, and a reduced depth setting of 10 feet. Result - two hits. This last
+    torpedo was fired on 20 October and hit on 21 October. This ship sank in twelve minutes, while we reloaded
+    forward.
+  basis: >-
+    Narrative pp. 28-29. Tube 6 was fired at about 2340, between tubes 5 and 3 (Attack 4); its row carries the attack's
+    2359. target_course 270 is typed for the target just before 2359.
+  note: The narrative refers tube 6's run in the tube to its "Remarks", not transcribed here.
+
+- attack: Attack 6
+  type_of_target: >-
+    Steamer, similar to Hokuroko Maru, sketch no. 55 of "Recognition of Japanese Merchantmen" (Contact no. 18; the
+    contact table has "Steamer about 8400T")
+  torpedoes: three
+  hits: "0"
+  location: 24-50N 119-40E (Ship 18, the target at 1400 H, p37)
+  spread: The torpedoes were spread by using the following points of aim; Bow, MOT and Stern.
+  page: rg38-74814512/p29
+  narrative: >-
+    1400(H) Surfaced to patrol down China coast. Sighted smoke and masts of steamer dead ahead in the sun ... Dived
+    and commenced approach. The first angle on the bow was 70 port, but it soon became evident he was on the base
+    course of 040 T, and zig-zagging ... At 1446(H) (Attack #6.) fired tubes #1, #2, and #5, on track of 90 port,
+    range of 2500 yards, and zero gyro angle. All torpedoes missed astern ... (p30) The target was observed to fire
+    his stern gun wildly with a 30 error in deflection. Because of target's high speed, did not give chase.
+  basis: Narrative pp. 29-30. Which point of aim each tube took isn't typed.
+  note: >-
+    The narrative puts the misses down to inaccurate range estimates, inaccurate estimates of large angles on the bow
+    due to the ship's camouflage, speed underestimated by about three knots, and too small a spread.
+
+- attack: Attack 7
+  type_of_target: >-
+    Camouflaged passenger-freighter of 8,400 tons, headed for Tankan (Contact no. 19; the contact table has "Steamer
+    about 8400T ... In ballast - not zig-zagging")
+  torpedoes: three
+  hits: "0"
+  location: 22-21N 120-00E (Ship 19, the target at 0650 H, p37)
+  page: rg38-74814512/p30
+  narrative: >-
+    At 0650(H) sighted camouflaged passenger-freighter of 8,400 tons (Contact no. 19), bearing 250 T., headed for
+    Tankan. At 0715(H) fired tubes #7, #8, and #9, at range of 1500 yards and 107 port track. All torpedoes missed.
+    It is believed that a depth setting of 10 feet was too deep, as all torpedoes looked good and two should have hit.
+    At 0720(H) Heard three loud explosions. Source unknown. Between 0735(H) and 0744(H) heard twenty-one distant depth
+    charges.
+  basis: Narrative p30. depth_set 10' is the narrative's "a depth setting of 10 feet was too deep".

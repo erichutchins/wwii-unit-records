@@ -738,6 +738,38 @@ sosho:
   match: '^sosho:(\d{3})$'
   used_for: reference/jgrid/anchors.csv
 
+ito-2018:
+  title: 日本海軍暗号の敗北：D暗号はいかに破られたか (The Defeat of the Japanese Navy's Codes)
+  short: Itō
+  by: 伊藤秀美 (Itō Hidemi)
+  kind: secondary
+  of: jp
+  held: 紫峰出版, 2018 (ISBN 9784907625399; Google Books XHhsDwAAQBAJ, preview)
+  url: https://books.google.com/books?id=XHhsDwAAQBAJ
+  rights: In copyright; cite the page, don't copy the figures
+  cite: ito-2018/p<page>      # e.g. ito-2018/p21 (fig. 1.6, the 兵要地点図 used at Leyte)
+  match: '^ito-2018/p(\d+)$'
+  link: https://books.google.com/books?id=XHhsDwAAQBAJ&pg=PA{1}
+  used_for: reference/jgrid/key.yml (the kana sequence, the large blocks), guides/JAPANESE-GRID.md
+  note: >-
+    §1.1.2.7 (pp. 20-22, notes pp. 71-73) explains the ship position code (第5地点表示法) on the 兵要地点図, and fig.
+    1.6 redraws the chart used at Leyte from 戦史叢書 vol. 56, 付図第二, with its 45 coordinate kana on both edges.
+    Appendix I.1 (pp. 829-830) prints the eleven 地点表示法 of 機密聯合艦隊命令作第1号 (1941).
+
+jm-118:
+  title: "Japanese Monograph No. 118: Operational History of Naval Communications, December 1941-August 1945"
+  short: JM 118
+  by: Military History Section, Headquarters, Army Forces Far East (translated from the Japanese 海軍作戦通信史)
+  kind: secondary
+  of: jp
+  held: Office of the Chief of Military History; HyperWar scans (ibiblio), two PDF parts
+  url: https://www.ibiblio.org/hyperwar/Japan/Monos/
+  rights: Public domain
+  cite: jm-118/p<page>      # the monograph's printed page, e.g. jm-118/p245 (Chart 50-a, Place Indication System)
+  match: '^jm-118/p(\d+)$'
+  used_for: guides/JAPANESE-GRID.md
+  note: Part 2's Chart 50-a/b (pp. 245-246) is the English of the eleven place indication systems (CHI-HE 1-11).
+
 nlbsg:
   title: NewspaperSG, the National Library Board of Singapore's digitised newspapers (the Syonan Shimbun, 1942–45)
   kind: press
@@ -936,7 +968,8 @@ combinedfleet:
   cite: combinedfleet:<page name>
   match: '^combinedfleet:(\S+)$'
   link: http://www.combinedfleet.com/{1}.htm
-  used_for: boats/ss-385-bang/patrol-N/japanese.yml; secondary, compiled from Japanese and US records
+  used_for: boats/ss-385-bang/patrol-N/japanese.yml; engagements/awa-maru-1945-04-01 (Awa_t, her voyage under safe
+    conduct); secondary, compiled from Japanese and US records
 
 irons:
   title: "Phalanx Against the Divine Wind: Protecting the Fast Carrier Task Force During World War 2"
@@ -1449,6 +1482,9 @@ wikipedia:
     unit articles cite their own sources: the Kampfgeschwader articles de Zeng, Stankey and Creek, Bomber Units of the
     Luftwaffe 1933-1945 (2007-2008), with pages; No. 255 Squadron's the squadron's record book (TNA AIR 27/1518); the
     USAAF squadrons' station lists Maurer's Combat Squadrons of the Air Force. Those are what to read to replace it.
+    engagements/awa-maru-1945-04-01 cites MV_Awa_Maru for the number aboard and the survivor, from the National
+    Security Agency's history of 1981 that the article cites; Dingman's Ghost of War (1997) is what to read to replace
+    it.
 
 wikipedia-coordinates:
   title: Wikipedia, article coordinates for a place
@@ -1614,7 +1650,7 @@ ams-italy-50k:
   cite: ams-italy-50k/<sheet>, e.g. ams-italy-50k/172-II (Caserta)
   match: '^ams-italy-50k/\d+-[IV]+$'
   used_for: >-
-    army/places.csv (La Fagianeria, read off sheet 172-II Caserta); the book's atlas (book/atlas/sheets/gsgs4229.yml;
+    army/places.csv (La Fagianeria, read off sheet 172-II Caserta; Lucenteforte, Venafro and Baraccone, sheet 161-III Venafro); the book's atlas (book/atlas/sheets/gsgs4229.yml;
     the palermo extent's period map, sheets 249-I to IV, 250-III, 258-I, placed by their blue South Italy Zone grid,
     the grid Battery C, 62nd CA's July 1943 references use: "419445 Sheet 249-II NE")
 
@@ -1639,6 +1675,28 @@ gsgs-tunisia-50k:
     on 16 Nov 2026; placed by its purple grid, the six sheets fit their grid crossings to 6-18 m. The collection's
     index lists 93 sheets of the series.
 
+ams-france-100k:
+  title: "France 1:100,000 (G.S.G.S. 4249), Second edition - AMS 2, printed 1947"
+  by: Geographical Section, General Staff (War Office), drawn at the Ordnance Survey 1942, reduced from G.S.G.S. 4250; roads classified from the 1:200,000 Michelin maps (last revised 1938 and 1939); revised from survey photographs of August and September 1942; printed by the Army Map Service, U.S. Army, which added the UTM grid in 1947; Lambert Zone I grid (1 km lines)
+  kind: reference
+  of: uk
+  held: University of Texas Libraries, Perry-Castañeda Library Map Collection (scans)
+  url: https://maps.lib.utexas.edu/maps/ams/france_100k/
+  rights: public domain (a U.S. government printing of a wartime War Office map)
+  cite: ams-france-100k/<sheet>, e.g. ams-france-100k/6E (Cherbourg-Valognes)
+  match: '^ams-france-100k/\d+[A-Z]$'
+  used_for: >-
+    the book's atlas (book/atlas/sheets/gsgs4249.yml; the la-haye-du-puits extent's wartime check on its roads, sheets
+    6E Cherbourg-Valognes and 6F St-Lô-Vire)
+  note: >-
+    The sheets print two grids: the 1 km Lambert Zone I grid in thin black lines, numbered in magenta, and the 10 km
+    UTM grid (International spheroid, zone 30) in magenta. Their corners, printed in degrees from Greenwich, fall on
+    the Lambert Zone I grid as tools/grid_ref.py has it (false origin 600 km E, 200 km N) within the labels' kilometre.
+    Placed by the black grid, the two sheets fit their crossings to 19 and 38 m; their drawing then sits 110 to 150 m
+    north of today's roads, a shift measured against OpenStreetMap and kept with each sheet (offset_m). The
+    collection's index lists the series' sheets for all of France; there is no 5E, so the Cotentin's west coast north
+    of Lessay is not covered here.
+
 gsgs-italy-card:
   title: "Glossary and Reference Card for G.S.G.S. Maps of Italy (O.R. 1376)"
   by: War Office, March 1943
@@ -1662,7 +1720,19 @@ ams-italy-100k:
   rights: public domain (a U.S. government work)
   cite: ams-italy-100k/<sheet>, e.g. ams-italy-100k/160 (Cassino)
   match: '^ams-italy-100k/\d+$'
-  used_for: army/places.csv (Pimpinelli, read off sheet 160 Cassino; Campo Moro, sheet 129 Santa Fiora)
+  used_for: army/places.csv (Pimpinelli, Vandria, La Starza Piana, Madonna delle Macchie and Rio Matrice, read off sheet 160 Cassino; Penturi, Ponte Orefice and Rongolisi, sheet 171 Gaeta; Campo Moro and Montaperto, sheet 129 Santa Fiora; Poggio Sant'Anna, sheet 136 Tuscania)
+
+igm-25k:
+  title: "Carta d'Italia 1:25,000 (IGM), the raster sheets served by the Geoportale Nazionale"
+  by: Istituto Geografico Militare; served by the Ministero dell'Ambiente e della Sicurezza Energetica (Geoportale Nazionale), WMS layers CB.IGM25000.32 and CB.IGM25000.33
+  kind: reference
+  of: it
+  held: Geoportale Nazionale, WMS http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/raster/IGM_25000.map
+  url: https://gn.mase.gov.it/
+  cite: igm-25k, with the place's coordinates (the WMS serves the sheets as one seamless layer, so a reading is cited by where it is)
+  match: '^igm-25k$'
+  used_for: >-
+    army/places.csv (Penturi, Frocetta, San Biagio (Esperia) and Pindone, the 67th CA (AA)'s Battery E in May 1944: farm and locality names the 1:100,000 sheets leave out)
 
 ams-algeria-200k:
   title: "Algeria 1:200,000 (G.S.G.S. 4180; A.M.S. P541), sheets 16 Sétif (2nd edition, War Office 1942) and 27 Batna (2nd GSGS edition 1942, AMS printing 1947)"

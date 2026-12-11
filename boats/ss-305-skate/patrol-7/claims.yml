@@ -1,0 +1,40 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# Attack 3 is the anchorage at Fukura: four ships at anchor, three sunk and the fourth hit, on both sides; SKATE fired
+# at 0912 I, inside the bulletin's 0910-1000; the daily summary (J04) names the three sunk. Attack 1 is I-122, lost
+# north-east of the Noto peninsula on the 10th in the daily summary (J03) and in combinedfleet's record (J02).
+# JANAC's credits to SKATE are all paired here. Not credited: Attack 2 (11 June), Attack 4 (13 June; the ship the
+# survivors named HATTENZAN MARU is not in JANAC's list) and Attack 5 (15 June).
+- attack: Attack 1
+  record: J02
+  relation: hit
+  note: >-
+    Four torpedoes at 800 yards, two hits; the secondary source gives SKATE's own time and place, and adds a Japanese
+    observation post that saw the sinking and took it for an explosion aboard
+  janac:
+    - &i122 {ship: I 122, date: 1945-06-10, type: Submarine, tons: "1,142", lat_raw: 37-29N, lon_raw: 137-25E,
+       agent: SKATE, probable: false, ref: janac:3/p25, appendix: janac:6/p44}
+- attack: Attack 1
+  record: J03
+  relation: hit
+  note: The day and the place agree (1144 I, 10 June, 37-29N 137-25E, north-east of the Noto peninsula)
+  janac: [*i122]
+- attack: Attack 3
+  record: J01
+  relation: hit
+  note: >-
+    Nine torpedoes at four ships at anchor, 0912 I, 37-07.5N 136-42E, in Fukura harbour; "saw three ships sink, saw
+    torpedo explosion at stern of fourth ship". The bulletin has the same four ships at anchor there, attacked between
+    0910 and 1000, all but Kankyō Maru sunk. JANAC lists three ships, all at 37-07N 136-42E, the sheet's place
+  janac:
+    - &yozan {ship: YOZAN MARU, date: 1945-06-12, type: Cargo, tons: "1,227", lat_raw: 37-07N, lon_raw: 136-42E,
+       agent: SKATE, probable: false, ref: janac:4/p91, appendix: janac:6/p44}
+    - &kenjo {ship: KENJO MARU, date: 1945-06-12, type: Cargo, tons: "3,142", lat_raw: 37-07N, lon_raw: 136-42E,
+       agent: SKATE, probable: false, ref: janac:4/p92, appendix: janac:6/p44,
+       note: "the bulletin's second ship, whose name is lost in a fold; named in the daily summary (J04)"}
+    - &zuiko {ship: ZUIKO MARU, date: 1945-06-12, type: Cargo, tons: "887", lat_raw: 37-07N, lon_raw: 136-42E,
+       agent: SKATE, probable: false, ref: janac:4/p92, appendix: janac:6/p44}
+- attack: Attack 3
+  record: J04
+  relation: hit
+  note: The daily summary names the three ships SKATE saw sink, in Fukura Bay on the 12th
+  janac: [*yozan, *kenjo, *zuiko]

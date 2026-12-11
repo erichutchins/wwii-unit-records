@@ -4,7 +4,7 @@
 # attacks.csv units, as typed: courses degrees (T), speeds kts, ranges yds, depths and drafts ft; the firing interval
 # typed "---" for the first torpedo and "8 sec." after, written 8s; a figure too faded to read is ?. Type spread is
 # typed per torpedo in degrees ((L 1 1/2), (0), (2 L)), so attacks.csv's offset holds it, ½ written .5.
-# Attacks 3 and 4 (17 and 27 January) are on p49-p52 and not yet transcribed.
+# Attack 3 is on p49-p50; attack 4 is two sheets, 4A (bow tubes, p51-p52) and 4B (stern tubes, p53-p54).
 
 - attack: Attack 1
   time: "0037 I"
@@ -82,3 +82,110 @@
     in JANAC, a converted gunboat), steering 172 at about 8 knots with Subchaser No. 50 on her beam (japanese.yml
     J02); she was torpedoed once on the port bow at 0020 I and sank at 0340 I, three hours after the sheet's "about
     0040". The internal explosions heard to 0040 are not in her report
+
+- attack: Attack 3
+  time: "1900 I"
+  date: January 17, 1944
+  position: "Lat. 33-06N Long. 138-48E"
+  description: Probably 1 CV 4 DDs. Radar Contact 15000 yds.
+  sunk: None.
+  target_line: "Target Draft 25' Course 250° Speed 18 1/2 Range 500 to 2500 (Used 2500)"
+  own_ship: "Speed 3 Course 065° Depth 64' Angle 2° Down."
+  type_attack: >-
+    Radar. Target not seen except very dimly thru binoculars as we dived. Fired at largest pip visible at firing
+    instant. Nothing visible thru periscope; rain squalls in background, and dark night. May have fired at a DD, in
+    which case torpedoes were set too deep. For full particulars see Narrative.
+  tubes: "5, 6, 7, 8"
+  track: Mean Track Angle 150° Port
+  gyro: "213, 214, 216, 217"
+  hits: Miss, Miss, Miss, Miss
+  actuation_actual: Miss, Miss, Miss, Miss
+  spread: "Total of 6° divergent spread. Set on Mk I TDC. (L 1) (R 1) (R 3) (L 3)"
+  sea: Moderate
+  overhaul: Submarine Base, Midway.
+  remarks: Target not seen. Approach and attack by radar.
+  page: rg38-74853187/p49
+  table_page: rg38-74853187/p50
+  note: >-
+    The ship contacts table (p42) has the contact, "Probably CV & 4 DDs.", at 1840 I at 33-09N 138-50E, course 235,
+    18 1/2 knots; the sheet types course 250. The heading is "Ship's Sunk or Damaged None."
+
+- attack: Attack 4A
+  time: "2346 I"
+  date: January 27, 1944
+  position: "Lat. 33-31N Long. 139-36E"
+  description: >-
+    One AK, 9310 tons similar Kinka Maru class, one escort about 6,000 yards ahead of target echo ranging, one escort
+    about 2000 yards astern or on starboard quarter of target. Contact initially made on leading escort by sound; on
+    target and other escort by radar.
+  sunk: None.
+  determined_by: None.
+  target_line: "Target Draft 30' Course - Swinging right ?st about 200° Speed 12 Kts. Range 1600"
+  own_ship: "Speed 14 Course 065 Depth Surface Angle 0"
+  type_attack: >-
+    Night surface. Contact was made by sound on an escort type vessel echo ranging. This vessel was tracked on
+    southerly courses at eight knots. Expecting bigger and better targets would be following, ran to the north along
+    reverse track of escort. At range of 14,000 yards, made radar contact. Tracked target, determined base course
+    about 150, speed 12. We were on his starboard hand, so proceeded to close track. Night was dark, no moon, rainy.
+    Two efforts to attack were thwarted by zigs away. On third attempt gained firing position for 1500 yard run, 70
+    starboard track. Just before we fired, target apparently sighted us and turned radically toward us. This
+    information did not get to the TDC. Bridge loudspeaker system was not in commission and telephone communications
+    were unsatisfactory. Torpedoes were fired with wrong target course and all missed ahead. (See attack 4B)
+  tubes: "1, 2, 3, 4"
+  track: Mean Track Angle 70° Stbd (see remarks)
+  gyro: "329, 335, 338, 328"
+  hits: Miss, Miss, Miss, Miss
+  actuation_actual: Miss, Miss, Miss, Miss
+  spread: "Total 6° divergent, set on Mk I TDC. (L 1) (R 1) (R 3) (L 3)"
+  sea: Moderate whitecaps.
+  overhaul: Submarine Base, Midway.
+  remarks: >-
+    Torpedoes were fired at speed of 13 - 14 knots. Fire control set-up was in error because of target zig. It is
+    not known whether or not torpedoes ran hot straight and normal, because sound heads were rigged in. Track Angle
+    is for problem as set on TDC.
+  page: rg38-74853187/p51
+  table_page: rg38-74853187/p52
+  note: >-
+    The target's course is typed as words, partly faded ("Swinging right ...st about 200°"), so attacks.csv leaves
+    target_course blank and the track cannot be recomputed. Erratic is typed "Unknown" for all four. The time's last
+    figure is faint, read 2346, two minutes before 4B's 2348.
+
+- attack: Attack 4B
+  time: "2348 I"
+  date: January 27, 1944
+  position: "Lat. 33-31N Long. 139-36E"
+  description: Same as Attack 4A.
+  sunk: 1 AK, 9310 tons, similar Kinka Maru class.
+  determined_by: >-
+    Three hits were heard. The first hit was seen in his middle. A big sheet of flame went up from the hits, and a
+    very heavy explosion came simultaneously which shook us badly. One minute after the torpedo explosion, another
+    tremendous explosion was heard and felt, followed by a third in thirty more seconds. One minute after the
+    torpedoes hit, could no longer see the target in glasses. Radar was sweeping continuously, giving ranges and
+    bearings on both escorts and the target. Target pip began getting smaller, and at range of 4,000 yards
+    disappeared. The escorts were later lost at 5,000 and 9,200 yards 10 and 16 minutes later respectively. Consider
+    that target definitely sank at 2354.
+  target_line: "Target Draft 30' Course 228 Speed 12 (15 actual) Range 1100"
+  own_ship: "Speed 13 Course 120 Depth Surface Angle 0°"
+  type_attack: >-
+    (Continued from Attack 4A) During firing phase of attack 4A, the target detected us and zigged towards us,
+    changing angle on the bow from 60 Stbd. to about 30 Port. Swung right with full rudder, to open track. Using quick
+    set-up on TDC and bearings from after bridge TBT, fired the stern tubes. Believe that while turning target
+    actually increased speed to about 15 knots (TDC indicated it) This change did not get into the TDC dial. The
+    second torpedo went out on generated bearing, and it is believed that this accounts for its miss. New bearings
+    were introduced for the third and fourth shots, which hit.
+  tubes: "5, 6, 7, 8"
+  track: Mean Track Angle 100° Port.
+  gyro: "191, 191, 189, 183"
+  hits: Hit, Miss, Hit, Hit
+  actuation_actual: Contact, Miss, Contact, Contact
+  spread: "Total 6° divergent on Mk I TDC (L 1) (R 1) (R 3) (L 3)"
+  sea: Moderate - Whitecaps
+  overhaul: Submarine Base, Midway.
+  remarks: Note that 3 torpedoes set to depth 7' made normal runs and hit.
+  page: rg38-74853187/p53
+  table_page: rg38-74853187/p54
+  note: >-
+    The determined-by lines say three hits but name the first and the third and fourth shots; the table types tubes
+    5, 7 and 8 as hits and 6 as the miss. The narrative (p39) has the target pip gone from the radar at 2354 I at
+    4000 yards, "a large modern freighter", and "He looked just like the Kinka Maru class, 9310 tons". The ship
+    contacts table (p43) has the AK as contact 35 at 2254 I and the escorts as 34, 36 and 37.

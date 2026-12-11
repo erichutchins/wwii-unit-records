@@ -1,0 +1,227 @@
+# The torpedo attack reports' words, as typed (section (H) ATTACK DATA, enclosure (A)). Hand-edited; the numbers are
+# in attacks.csv. Each attack is a "TORPEDO ATTACK REPORT" page (`page`: time, position, target and own-ship data, type
+# attack) and a table, one column per torpedo (`table_page`); Attacks 1 and 2 have a page of remarks after it.
+# attacks.csv units as typed: courses degrees (T), speeds kts, ranges yds (the table's range for each torpedo), depths
+# and drafts ft; interval is the table's "Firing Interval", seconds since the torpedo before ("13 Sec." -> 13; a
+# dash stays "--"); depth_set as typed ("6'", "6", "6 feet", "6 foot"). Every time is zone I (-9: nine hours ahead
+# of GMT), typed "(I)". The table's "Type Spread" is an aim for each torpedo, so it is attacks.csv's `offset`
+# ("170 ft. ahead MOT" -> 170'ahead; "astern" -> aft), and `spread` there is blank; the words are `spread` here.
+# A filled-in "0" (the typewriter's o and 0 print solid on these pages) is read as 0: Attack 3's own course 22● (220),
+# Attack 6's own course 1●0 (180) and target course 10● (100), Attack 4's first firing interval ●; check_attacks.py
+# recomputes Attack 6's four tracks from 180 and 100 to within 0.1°.
+# The table's serial numbers, exploders and warheads are `torpedo_detail`. The war diaries' copy of the report
+# (rg38-101750725, pp. 22-36) is the same typing.
+
+- attack: Attack 1
+  heading: TORPEDO ATTACK REPORT. U.S.S. TINOSA(SS283) Torpedo Attack No. 1 Patrol No. ELEVEN.
+  time: 1503(I)
+  date: 6-9-45
+  position: Latitude 37°-32'N Longitude 129°-10.3
+  description: Heavily loaded type SCL. Computed stack height 56 feet. Estimated length 310 feet. (EC).
+  sunk: One SCL, loaded displacement 2300 tons.
+  damaged: None.
+  determined_by: Saw torpedo hit amidships. Watched target's bow and stern fold up together and sink.
+  target_line: "Target Draft: 19' Course: 335 Speed: 6 knots Range: 1700 yards."
+  own_ship: "Speed: 3 knots Course: 240 Depth: 64 feet Angle: 1/2° Dive."
+  type_attack: Submerged daylight attack at periscope depth, using ST radar.
+  spread: MOT; 170 ft. ahead MOT; 170 ft. astern MOT.
+  torpedo_detail: >-
+    Mark 23 torpedoes, serials 63261, 26896, 62854; exploders Mk 6-5, serials 26220, 26698, 26743; actuation set
+    Contact, actual None, None, Contact; warheads Mk 16-1, serials 20844 (blotted), 13958, 3269; Torpex. Ranges 1800
+    yds; torpedo runs 1750, 1650, 1650; target bearing 223.5 (T). Miss due to: Target Speed Error; Target Speed Error;
+    HIT.
+  sea: "2"
+  overhaul: USS PROTEUS
+  remarks: >-
+    ST radar was used several times for ranges. Maximum range by ST was 8200 yards. ... Used constant bearing method
+    of firing, points of aim were MOT, quarter length ahead of target, and quarter length astern. Target slowed from
+    10 knots, just prior to firing, as he approached port. Range could not be closed more because of necessity to
+    run around shoal spot in harbor in making approach. Fathometer reading ten fathoms during most of approach. Time
+    of torpedo run - 1m 05s.
+  page: rg38-74856558/p23
+  table_page: rg38-74856558/p24
+  note: >-
+    The position's longitude has no hemisphere letter (positions.csv fixes it to E). The narrative (p09) has 1503
+    "Torpedo Attack No. 1, sank one SCL Type D (modified) heavily loaded"; the sheet's range (1700) and the table's
+    (1800) differ, and attacks.csv has the table's. The table's "Power" is typed "--" for all three.
+
+- attack: Attack 2
+  heading: TORPEDO ATTACK REPORT. U.S.S. TINOSA(SS283) Torpedo Attack No. 2 Patrol No. ELEVEN.
+  time: 2043(I)
+  date: 6/10/45
+  position: "Latitude: 29-08.2N Longitude: 129-43.2E."
+  description: Medium AK, 4,000 tons (EU).
+  sunk: Unknown.
+  damaged_or_probably_sunk: Possible Damaged or Sunk.
+  determined_by: >-
+    One definite hit, low order explosion or Dud. Target disappeared from ST radar screen while at periscope depth,
+    range 9400 yards. Eight minutes later, when fully surfaced, could not locate target with SJ radar operating
+    properly.
+  target_line: "Target Draft. 15' Course: 285 Speed: 8.0 Range: 1600 yards."
+  own_ship: "Speed: 3 Course: 240 Depth: 56' Angle: 1/2° Dive."
+  type_attack: Submerged, twilight, periscope attack using ST radar.
+  spread: MOT; 200 ft. left.; 200 ft. Right; MOT.
+  torpedo_detail: >-
+    Stern tubes 7, 8, 9, 10; Mark 14-3A, serials 64141, 40281, 26135, 24317; exploders Mk 6-4, 6-4, 6-5, 6-4,
+    serials 11546, 3528, 25407, 11534; actuation set Impact, actual None (all four); warheads Mk 16-1, serials 19471,
+    19501, 18276, 5876; Torpex. Ranges 1700, 1700, 1700, 2500; runs 1500, 1500, 1500, 2400; target bearing 040° (T)
+    for the first three, 028° (T) for the fourth. Hit or Miss: Hit(Dud), Miss, Miss, Miss. Miss due to: Dud;
+    Erractic Run.; Spread.; Target Maneuvers.
+  sea: "2"
+  overhaul: "1. USS HOLLAND; 2. USS PROTEUS: 3. USS PROTEUS: 4. USS HOLLAND."
+  remarks: >-
+    This target was tracked after SJ radar contact at 62,000 yards until moment of firing, a period of 5 hours and
+    16 minutes, during which target's course and speed checked exactly on 285°(T), 8 knots. ... A torpedo run of
+    about 800 yards was intended, but 1500 yards occurred through inability to make out angle in evening twilight.
+    ... The constant bearing method of firing was used with torpedoes aimed at MOT, bow, stern, and MOT. At time of
+    run 63 second for first torpedo, all hands distinctly heard thud of a dud hit or low order explosion. About same
+    time heard whine of a circular run, believed to be second torpedo, pass close to conning tower. ... At time of 69
+    seconds run on third torpedo, several men reported sound as of another dud hit or low order explosion. ... The
+    fourth torpedo was fired at MOT when it was believed that the first three were not producing the desired
+    results. ... it is believed target maneuvers caused this torpedo to miss. Upon returning to periscope depth, ST
+    radar obtained a range of 9100 yards, believed to be on the target. This was 42 minutes after firing. ... Eight
+    minutes later when fully surfaced, SJ radar was all clear, and target could not be located. It is felt that
+    target was damaged and perhaps sank. It is hoped that information from other sources, perhaps from BOWFIN, who
+    was not too far distant, will determine the results of this attack.
+  remarks_page: rg38-74856558/p28
+  page: rg38-74856558/p26
+  table_page: rg38-74856558/p27
+  note: >-
+    The latitude is typed 29-08.2N here and on the war diaries' copy (rg38-101750725/p25); positions.csv corrects it
+    to 39-08.2N (the target was tracked from 38-28N on 285° at 8 knots; 29° is in the East China Sea). The second and
+    third torpedoes' aims, typed "200 ft. left." and "200 ft. Right", are not along the target in the form
+    attacks.csv's offset takes, so its cells are blank; the remarks call them the bow and stern. The remarks' 9100
+    yards and the sheet's 9400 differ. The sheet's range (1600) and the table's (1700, 2500) differ; attacks.csv has
+    the table's. The narrative (p10) has 2040 three stern tubes on a 75-85° port track at 1500 yards, then a fourth.
+
+- attack: Attack 3
+  heading: TORPEDO ATTACK REPORT. U.S.S. TINOSA (SS283) Torpedo Attack No. 3. Patrol No. ELEVEN.
+  time: 0602(I)
+  date: 6/18/45
+  position: "Latitude: 28°-23.5'N Longitude: 128°-36'"
+  description: >-
+    Target appeared as an indistinct blob at 11,000 yards in morning twilight. Apparently had good length and a
+    large superstructure, or high freeboard. Not sighted again because of fog. Classed as unidentified.
+  sunk: None.
+  damaged_or_probably_sunk: None.
+  determined_by: None.
+  draft: Estimated very shallow.
+  own_ship: "Speed: 3 knots Course: 220°(T) Depth: 17 feet Angle 1° Dive."
+  type_attack: Surface radar attack in fog. Target not seen.
+  spread: MOT; 3° R; 3° L
+  torpedo_detail: >-
+    Bow tubes 4, 5, 6; Mark 23, 14-3A, 14-3A, serials 26848, 39984 (the 3 overtyped), 40701; exploders Mk 6-5, serials
+    14134, 25336, 25137; actuation set Impact, actual None; warheads Mk 16-1, serials 14626, 3969 (the second digit
+    faint), 19455; Torpex. Ranges 700 yards; runs 500 yards; target bearing 205°(T).
+  sea: "2"
+  overhaul: USS PROTEUS
+  remarks: >-
+    Miss due to: Torpedo depth set too deep. In view of excellent data, and firing position, it is be-believed these
+    torpedoes must have underrun a very shall(ow) draft target.
+  page: rg38-74856558/p29
+  table_page: rg38-74856558/p30
+  note: >-
+    No target course or speed is typed, so check_attacks.py can't compute the tracks. The third torpedo's time is
+    typed 0602-97(I), kept as typed (0603-37 if the seconds are meant). The latitude is typed 28° here and on the
+    copy (rg38-101750725/p28); positions.csv corrects it to 38-23.5N. The longitude's last character is at the page
+    edge. The first digits of the time and of the own course are filled in. The narrative (p14) has three torpedoes
+    set 6 feet, a 600-yard run on a 60° starboard track, no hits, and three explosions at 2 minutes 20 seconds
+    (3500 yards), "hit rocks".
+
+- attack: Attack 4
+  heading: TORPEDO ATTACK REPORT. U.S.S. TINOSA(SS283) Torpedo Attack No. 4 Patrol No. ELEVEN.
+  time: 0635(I)
+  date: 6/18/45
+  position: "Latitude 38°-25.3'N Longitude: 128°-34'E"
+  description: >-
+    Target appeared as an indistinct blob at 11,000 yards in morning twilight. Apparently had good length and a
+    large superstructure, or high freeboard. Not sighted again because of fog. Classed as unidentified.
+  sunk: None.
+  damaged_or_probably_sunk: None.
+  determined_by: None.
+  draft: Estimated very shallow.
+  own_ship: "Speed: 5 1/2 knots Course 250 Depth: 17' Angle: 1° Dive."
+  type_attack: Surface radar attack in fog. Target not seen.
+  spread: 1.5° L; 1.5° R
+  torpedo_detail: >-
+    Bow tubes 1, 2; Mark 14-3A, serials 63614, 26782; exploders Mk 6-5, serials 17308 (a digit filled in), 26723;
+    actuation set Impact, actual None; warheads Mk 16-1, serials 1334, 3524; Torpex. Range 900 yards; runs 800, 700
+    yards; target bearing 255°(T).
+  sea: "2"
+  overhaul: USS Proteus
+  remarks: >-
+    Miss Due to: Torpedo Depth set to deep. In view of excellent data and firing position, it is believed these
+    torpedoes must have underrun a very shallow draft target.
+  page: rg38-74856558/p31
+  table_page: rg38-74856558/p32
+  note: >-
+    No target course or speed is typed. The first torpedo's firing interval is a filled-in character (read 0) and its
+    spread's letter is blotted (read L, opposite the second's R). The narrative (p14) has two torpedoes set 4 feet
+    on a 100° starboard track, 700-yard run, no hits.
+
+- attack: Attack 5
+  heading: TORPEDO ATTACK REPORT. U.S.S. TINOSA(SS283) Torpedo Attack No. 5 Patrol No. Eleven.
+  time: 0713(I)
+  date: 6/20/45.
+  position: "Latitude: 35°-39'N. Longitude: 130°-29'E."
+  description: Fox Tare Charlie similar to MAREI MARU, 4557 gross tons,(EC).
+  sunk: One FTC, similar MAREI MARU, 4557 Tons(EC).
+  damaged_or_probably_sunk: None.
+  determined_by: Watched target sink.
+  draft: 15 Feet.
+  own_ship: "Speed: 2 Course: 030 Depth: 66 feet Angle: 1o Dive."
+  type_attack: >-
+    Submerged periscope attack using constant bearing method of firing. Ping range of 800 yards just before firing.
+    Spread by periscope.
+  spread: MOT; 150 feet ahead; 150 feet astern
+  torpedo_detail: >-
+    Bow tubes 1, 2, 3; Mark 14-3A, serials 63501, 63525, 26027; exploders Mk 6-4, 6-4, 6-5, serials 11535, 8831,
+    26674; actuation set Impact, actual Impact (all three); warheads Mk 16-1, serials --, --, 20945; Torpex. Ranges
+    850, 700, 600 yards; runs 750, 600, 500 yards; target bearing 005°(T), 010°(T), 010°(T).
+  sea: "2"
+  overhaul: USS Holland; USS Holland; USS Proteus.
+  remarks: >-
+    Very satisfactory. Explosions heard 25 seconds after firing #1, 22 secs after firing #2, and 20 seconds after
+    firing #3.
+  page: rg38-74856558/p33
+  table_page: rg38-74856558/p34
+  note: >-
+    No target course or speed is typed on the sheet; the narrative (p15) has the target on 120° T at 7 knots at
+    0407, and the ship contacts table (p21, Ship 19) C-120 S-7, which attacks.csv leaves out (not the sheet's). The
+    narrative (p15) has 0712 three hits from three fired, 65-75° starboard track, run 750-500 yards; the target, deck
+    cargo lumber, sank in about 35 seconds, about 20 survivors at 0715. The name is typed MAREI MARU here; the
+    narrative's typing is faint (M?REI M?RU).
+
+- attack: Attack 6
+  heading: TORPEDO ATTACK REPORT. U.S.S. TINOSA(SS283) Torpedo Attack No. 6. Patrol No. ELEVEN.
+  time: 1929(I)
+  date: 6/20/45
+  position: "Latitude: 36°-04'N Longitude: 130°-26'E."
+  description: Fox Taro Charlie, similar to HOKUAN MARU, 3712 gross tons(EC).
+  sunk: Fox Taro Charlie, similar to HOKUAN MARU, 3712 gross tons(EC).
+  damaged_or_probably_sunk: None.
+  determined_by: Watched Target sink.
+  target_line: "Target Draft: 15' Course: 100 Speed: 7.5 knots Range: 1400 yard"
+  own_ship: "Speed: 3 knots. Course: 180 Depth: 65' Angle 1° Dive."
+  type_attack: >-
+    Submerged periscope attack. Used constant bearing method of firing. Spread by periscope. Attempted ping range but
+    QC would not key.
+  spread: 50' forward MOT; 50' Aft MOT; 200' ahead MOT; 200 Ft. Aft. MOT
+  torpedo_detail: >-
+    Bow tubes 2, 3, 4, 5; Mark 23, 14-3A, 14-3A, 14-3A, serials 65471, 40726, 26742, 63691; exploders Mk 6-5, 6-4,
+    6-5, 6-5, serials 25619, 2478, 25606, 11506; actuation set Impact, actual Impact, Impact, None, None; warheads Mk
+    16-1, serials 15521, --, 19528, 11966; Torpex. Range 1400 yds; runs 1200 yds; target bearing 175°, 177°, 179°,
+    180° (T).
+  sea: "2"
+  overhaul: USS Proteus; USS Holland; USS Proteus; Uss Proteus.
+  remarks: First explosion heard 47 seconds after firing tube #2; second explosion heard 12 seconds later.
+  page: rg38-74856558/p35
+  table_page: rg38-74856558/p36
+  note: >-
+    The target course's last digit and the own course's middle digit are filled in (read 100 and 180; the contact
+    table, Ship 20, has C-100, and the tracks recompute exactly). The narrative (p16) has 1924 four bow tubes, run
+    1200 yards, 100-109° port track, two hits, sunk in about 50 seconds; an orange flame 800 feet high (aviation
+    gas); at 1928 a close explosion like an aircraft bomb. The narrative's 1924 is five minutes before the table's
+    1928-1929.
+
+# Gun Attack 1 has no torpedo rows: its words are in positions.csv (Gun Attack 1, p37) and claims.yml.

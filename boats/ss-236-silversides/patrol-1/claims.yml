@@ -1,0 +1,65 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# Unpaired: Attack 1 (the gun action with a picket trawler on 10 May, 600 miles off Japan) and Attack 2 (the periscope
+# of 13 May, claimed as a submarine sunk) have no Japanese record found, and JANAC lists no Japanese submarine lost
+# then (janac:3/p2); Attacks 5 and 7 (21 and 26 May) missed and have no entry. japanese.yml's header says what was
+# searched. J02 and J03 (the air and surface attacks on a submarine after Attacks 3 and 4) are the hunt, not a
+# loss, and are left unpaired.
+- attack: Attack 3
+  record: J01
+  relation: hit
+  note: >-
+    SILVERSIDES fired three torpedoes at 1723 I at a medium freighter rounding Shionomisaki and claimed two hits and
+    the ship blown up; the Kii Defence Unit has two ships attacked at 1717 and 1745 at 33-28N 135-34E, a minute of
+    longitude from her contacts table, without damage stated. She claimed this one sunk (COMSUBPAC p01: a 5,477-ton
+    supply ship; squadron p20: 5,477-ton freighter sunk). JANAC credits her with one Unknown Maru, 4,000 tons
+    estimated, sunk on 17 May; its list prints 33-23N 135-33E, its appendix 33-28N 135-33E. テイムス丸 reads as
+    Thames Maru (inferred from the katakana); JANAC has a Thames Maru of 5,871 tons sunk on 25 July 1943 by
+    POMPON, a later loss, not this attack. The second name (シシリ??丸) is not read whole and is not looked up
+  janac:
+    - &unknown {ship: Unknown Maru, date: 1942-05-17, type: Cargo, tons: "4,000e", lat_raw: 33-23N, lon_raw: 135-33E,
+       agent: SILVERSIDES, probable: false, ref: janac:4/p31, appendix: janac:6/p43,
+       note: "the appendix prints the position 33-28N, 135-33E"}
+    - &thames {ship: Thames Maru, date: 1943-07-25, type: Cargo, tons: "5,871", lat_raw: 2-40N, lon_raw: 148-26E,
+       agent: POMPON, probable: false, ref: janac:4/p43, appendix: janac:6/p32,
+       note: "a later loss, not this attack; the same ship as J01's テイムス丸 only if the name is read rightly (inferred)"}
+- attack: Attack 4
+  record: J01
+  relation: hit
+  note: >-
+    Two torpedoes at 1740 I "at maximum range" at a large freighter astern of the first, two hits claimed; she went
+    deep before seeing them. J01's second time, 1745, is five minutes after. Claimed as an 8,800-ton supply ship sunk
+    (COMSUBPAC p01) or "damaged and probably sunk" (squadron p20). JANAC credits one ship for the day, the Unknown
+    Maru shared with Attack 3
+  janac: [*unknown, *thames]
+- attack: Attack 6
+  record: J04
+  relation: hit
+  note: >-
+    Two torpedoes at 1143 I (table; Part VIII 1144) at a naval auxiliary south of Ichiezaki: "First blew bow off,
+    second hit under bridge", last seen going down at 45°. The Kii Defence Unit's entry, 1145 I, three miles south of
+    Ichiezaki: Asahisan Maru torpedoed, her forward part cut off, grounded on the coast. Claimed as a 9,600-ton naval
+    auxiliary sunk (p01, p20); JANAC lists no loss for 22 May 1942 off the Kii coast (janac:4/p31). Its Asahisan Maru
+    was sunk by Army aircraft in July 1944, a later loss, if she is this ship
+  janac:
+    - {ship: Asahisan Maru, date: 1944-07-24, type: Passenger-Cargo, tons: "4,550", lat_raw: 1-10N, lon_raw: 127-54E,
+       agent: Army Aircraft, probable: false, ref: janac:4/p63,
+       note: "a later loss, not this attack; the same ship as J04's 朝日山丸 by the name alone (inferred)"}
+- attack: Attack 8
+  record: J06
+  relation: hit
+  note: >-
+    Two torpedoes at a tanker, one hit, at 1450 I by her table and narrative and 1514 by her Part VIII; the Kii
+    Defence Unit has Miyazaki Maru torpedoed at 1515 I, 9.2 nm west of Shionomisaki, and four escorts' depth-charge
+    attack "judged sunk" (the submarine). Claimed as a 10,100-ton tanker damaged (p01), "damaged and probably sunk"
+    (p20); JANAC lists no loss for 3 June 1942 off the Kii coast (janac:4/p32). Its Miyazaki Maru, a passenger-cargo
+    ship, was sunk by TAUTOG in May 1944, a later loss, if she is this ship; the entry does not call her a tanker
+  janac:
+    - {ship: Miyazaki Maru, date: 1944-05-08, type: Passenger-Cargo, tons: "3,944", lat_raw: 41-49N, lon_raw: 141-12E,
+       agent: TAUTOG, probable: false, ref: janac:4/p59, appendix: janac:6/p49,
+       note: "a later loss, not this attack; the same ship as J06's 宮崎丸 by the name alone (inferred). The appendix prints the year 12944"}
+- attack: Attack 8
+  record: J05
+  relation: miss
+  note: >-
+    A torpedo track logged at 1500 I at 33-27N 135-33E, a minute from her contacts table's position for the tanker;
+    of her two torpedoes one missed. The entry's one word is read with doubt

@@ -1,5 +1,24 @@
 [
  {
+  "key": "ss-191-sculpin",
+  "alias": "sculpin",
+  "name": "SCULPIN",
+  "hull": "SS-191",
+  "class": "Sargo",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Sargo class: her second war patrol, from Surabaya in January 1942 to the approaches to Kendari in Celebes as the Japanese took the Netherlands East Indies, then to Exmouth Gulf in Western Australia",
+  "max_kts": 21,
+  "dives": false,
+  "geojson": "boats/ss-191-sculpin/tracks.geojson",
+  "periods": [
+   {
+    "n": 2,
+    "name": "Second War Patrol",
+    "dates": "30 Jan 1942 – 28 Feb 1942"
+   }
+  ]
+ },
+ {
   "key": "ss-193-swordfish",
   "alias": "swordfish",
   "name": "SWORDFISH",
@@ -14,7 +33,7 @@
    {
     "n": 10,
     "name": "Tenth War Patrol",
-    "dates": "29 Dec 1943 – 17 Jan 1944"
+    "dates": "29 Dec 1943 – 7 Feb 1944"
    }
   ]
  },
@@ -34,6 +53,45 @@
     "n": 13,
     "name": "Thirteenth War Patrol",
     "dates": "14 Jun 1944 – 27 Jul 1944"
+   }
+  ]
+ },
+ {
+  "key": "ss-211-gudgeon",
+  "alias": "gudgeon",
+  "name": "GUDGEON",
+  "hull": "SS-211",
+  "class": "Tambor",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Tambor class: her eighth war patrol, from Fremantle in April 1943 through the Makassar Strait to Panay, where she landed a special mission and sank the transport Kamakura Maru, then home to Pearl Harbor",
+  "max_kts": 21,
+  "dives": false,
+  "geojson": "boats/ss-211-gudgeon/tracks.geojson",
+  "periods": [
+   {
+    "n": 8,
+    "name": "Eighth War Patrol",
+    "dates": "15 Apr 1943 – 25 May 1943"
+   }
+  ]
+ },
+ {
+  "key": "ss-213-greenling",
+  "alias": "greenling",
+  "name": "GREENLING",
+  "hull": "SS-213",
+  "class": "Gato",
+  "silhouette": "gato",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Gato class, on her second war patrol off Truk and Kavieng, where she sank Brazil Maru on 5 August 1942",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-213-greenling/tracks.geojson",
+  "periods": [
+   {
+    "n": 2,
+    "name": "Second War Patrol",
+    "dates": "10 Jul 1942 – 1 Sep 1942"
    }
   ]
  },
@@ -65,11 +123,16 @@
   "class": "Gato",
   "silhouette": "gato",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Gato class: her eighth war patrol, in a coordinated attack group with PIRANHA and THRESHER in the Luzon Strait and South China Sea, June-July 1944",
+  "plain": "a fleet submarine of the Gato class: her first war patrol, off northeast Honshu and Hokkaido, August-September 1942, and her eighth, in a coordinated attack group with PIRANHA and THRESHER in the Luzon Strait and South China Sea, June-July 1944",
   "max_kts": 20.5,
   "dives": false,
   "geojson": "boats/ss-217-guardfish/tracks.geojson",
   "periods": [
+   {
+    "n": 1,
+    "name": "First War Patrol",
+    "dates": "6 Aug 1942 – 15 Sep 1942"
+   },
    {
     "n": 8,
     "name": "Eighth War Patrol",
@@ -98,6 +161,26 @@
   ]
  },
  {
+  "key": "ss-230-finback",
+  "alias": "finback",
+  "name": "FINBACK",
+  "hull": "SS-230",
+  "class": "Gato",
+  "silhouette": "gato",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Gato class: her second war patrol, off northern Formosa and in the Formosa Strait, October-November 1942",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-230-finback/tracks.geojson",
+  "periods": [
+   {
+    "n": 2,
+    "name": "Second War Patrol",
+    "dates": "23 Sep 1942 – 20 Nov 1942"
+   }
+  ]
+ },
+ {
   "key": "ss-235-shad",
   "alias": "shad",
   "name": "SHAD",
@@ -114,6 +197,69 @@
     "n": 8,
     "name": "Eighth War Patrol",
     "dates": "26 Oct 1944 – 5 Jan 1945"
+   }
+  ]
+ },
+ {
+  "key": "ss-236-silversides",
+  "alias": "silversides",
+  "name": "SILVERSIDES",
+  "hull": "SS-236",
+  "class": "Gato",
+  "silhouette": "gato",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Gato class: her first war patrol, off the Kii Suido and the south coast of Honshu, May-June 1942",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-236-silversides/tracks.geojson",
+  "periods": [
+   {
+    "n": 1,
+    "name": "First War Patrol",
+    "dates": "30 Apr 1942 – 21 Jun 1942",
+    "area": "Kii Suido and the south coast of Honshu"
+   }
+  ]
+ },
+ {
+  "key": "ss-237-trigger",
+  "alias": "trigger",
+  "name": "TRIGGER",
+  "hull": "SS-237",
+  "class": "Gato",
+  "silhouette": "gato",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Gato class: her sixth war patrol, from Pearl Harbor by Johnston Island to the East China Sea north of Formosa, September 1943, where she attacked two convoys and fired all her torpedoes",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-237-trigger/tracks.geojson",
+  "periods": [
+   {
+    "n": 6,
+    "name": "Sixth War Patrol",
+    "dates": "1 Sep 1943 – 30 Sep 1943",
+    "area": "East China Sea north of Formosa",
+    "co": "Lt. Cdr. R. E. Dornin"
+   }
+  ]
+ },
+ {
+  "key": "ss-238-wahoo",
+  "alias": "wahoo",
+  "name": "WAHOO",
+  "hull": "SS-238",
+  "class": "Gato",
+  "silhouette": "gato",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Gato class, on her sixth war patrol in the Sea of Japan, August 1943, where ten torpedoes in nine attacks failed and she was recalled",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-238-wahoo/tracks.geojson",
+  "periods": [
+   {
+    "n": 6,
+    "name": "Sixth War Patrol",
+    "dates": "2 Aug 1943 – 29 Aug 1943"
    }
   ]
  },
@@ -210,7 +356,7 @@
   "class": "Gato",
   "silhouette": "gato",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Gato class: her third war patrol, alone off Truk in 1943, and her sixth, in a pack with BANG and PARCHE in the Luzon Strait",
+  "plain": "a fleet submarine of the Gato class: her third war patrol, alone off Truk in 1943, her sixth, in a pack with BANG and PARCHE in the Luzon Strait, and her eleventh, into the Sea of Japan in June 1945",
   "max_kts": 20.5,
   "dives": false,
   "geojson": "boats/ss-283-tinosa/tracks.geojson",
@@ -224,6 +370,11 @@
     "n": 6,
     "name": "Sixth War Patrol",
     "dates": "30 Mar 1944 – 15 May 1944"
+   },
+   {
+    "n": 11,
+    "name": "Eleventh War Patrol",
+    "dates": "29 May 1945 – 4 Jul 1945"
    }
   ]
  },
@@ -248,6 +399,46 @@
   ]
  },
  {
+  "key": "ss-305-skate",
+  "alias": "skate",
+  "name": "SKATE",
+  "hull": "SS-305",
+  "class": "Balao",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Balao class, on her seventh war patrol, in the Sea of Japan with TUNNY and BONEFISH in Operation Barney",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-305-skate/tracks.geojson",
+  "periods": [
+   {
+    "n": 7,
+    "name": "Seventh War Patrol",
+    "dates": "12 May 1945 – 3 Jul 1945"
+   }
+  ]
+ },
+ {
+  "key": "ss-306-tang",
+  "alias": "tang",
+  "name": "TANG",
+  "hull": "SS-306",
+  "class": "Balao",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Balao class, on her second war patrol west of Palau and as lifeguard for the carrier strikes on Truk, 30 April - 1 May 1944",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-306-tang/tracks.geojson",
+  "periods": [
+   {
+    "n": 2,
+    "name": "Second War Patrol",
+    "dates": "16 Mar 1944 – 9 May 1944"
+   }
+  ]
+ },
+ {
   "key": "ss-307-tilefish",
   "alias": "tilefish",
   "name": "TILEFISH",
@@ -268,7 +459,7 @@
    {
     "n": 6,
     "name": "Sixth War Patrol",
-    "dates": "2 Aug 1945 – 17 Aug 1945"
+    "dates": "2 Aug 1945 – 7 Sep 1945"
    }
   ]
  },
@@ -562,7 +753,7 @@
   "class": "Balao",
   "silhouette": "balao",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Balao class, on her second war patrol, leading a pack with PICUDA and BARB",
+  "plain": "a fleet submarine of the Balao class, on her second and fourth war patrols, leading a coordinated attack group on each",
   "max_kts": 20.5,
   "dives": false,
   "geojson": "boats/ss-393-queenfish/tracks.geojson",
@@ -571,6 +762,11 @@
     "n": 2,
     "name": "Second War Patrol",
     "dates": "4 Nov 1944 – 28 Nov 1944"
+   },
+   {
+    "n": 4,
+    "name": "Fourth War Patrol",
+    "dates": "24 Feb 1945 – 14 Apr 1945"
    }
   ]
  },
@@ -635,6 +831,26 @@
   ]
  },
  {
+  "key": "ss-401-sea-dog",
+  "alias": "sea dog",
+  "name": "SEA DOG",
+  "hull": "SS-401",
+  "class": "Balao",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Balao class, on her fourth war patrol, leading the Sea of Japan group with SPADEFISH and CREVALLE in Operation Barney",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-401-sea-dog/tracks.geojson",
+  "periods": [
+   {
+    "n": 4,
+    "name": "Fourth War Patrol",
+    "dates": "27 May 1945 – 21 Jun 1945"
+   }
+  ]
+ },
+ {
   "key": "ss-403-atule",
   "alias": "atule",
   "name": "ATULE",
@@ -676,6 +892,11 @@
     "n": 4,
     "name": "Fourth War Patrol",
     "dates": "17 Mar 1945 – 21 Apr 1945"
+   },
+   {
+    "n": 5,
+    "name": "Fifth War Patrol",
+    "dates": "27 May 1945 – 4 Jul 1945"
    }
   ]
  },
@@ -1196,7 +1417,7 @@
   "introEnd": ". Click any point to see the page it came from.",
   "periods": [
    {
-    "dates": "6 – 6 Apr 1945",
+    "dates": "6 – 29 Apr 1945",
     "n": 1,
     "name": "War diary April 1945 (6 April only)",
     "area": "Okinawa · east of Okinawa",
@@ -1308,7 +1529,7 @@
   "introEnd": ". Click any point to see the page it came from.",
   "periods": [
    {
-    "dates": "6 – 6 Apr 1945",
+    "dates": "6 – 21 Apr 1945",
     "n": 1,
     "name": "War diary April 1945 (6 April only)",
     "area": "Okinawa · east of Okinawa",
@@ -1420,7 +1641,7 @@
   "introEnd": ". Click any point to see the page it came from.",
   "periods": [
    {
-    "dates": "6 – 6 Apr 1945",
+    "dates": "6 – 29 Apr 1945",
     "n": 1,
     "name": "War diary April 1945 (6 April only)",
     "area": "Okinawa · east of Okinawa",
@@ -1644,7 +1865,7 @@
   "introEnd": ". Click any point to see the page it came from.",
   "periods": [
    {
-    "dates": "6 – 6 Apr 1945",
+    "dates": "6 – 29 Apr 1945",
     "n": 1,
     "name": "War diary April 1945 (6 April only)",
     "area": "Okinawa · east of Okinawa",

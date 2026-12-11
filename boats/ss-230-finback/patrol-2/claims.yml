@@ -1,0 +1,27 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# Attacks 4 and 5 (20-21 October), which JANAC credits with Yamafuji Maru and Africa Maru, have no Japanese record found
+# yet (japanese.yml says where it was looked for), so they have no pairing here; JANAC's entries are, as printed:
+# YAMAFUJI MARU, Cargo, 5,359, 24-26N 120-26E, and AFRICA MARU, Cargo, 9,475, 24-26N 120-26E, 20 October 1942, United
+# States Submarine (janac:4/p34), both under FINBACK in the appendix (janac:6/p12).
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    FINBACK fired two at the convoy's largest ship, an auxiliary "similar to the Kitano Maru 7951 tons", at 1507 H
+    and heard the first torpedo hit (p24); at 1546 H the auxiliary was well down by the bow and being abandoned (p25).
+    The 1st Surface Escort Unit's loss table has Teison Maru of convoy 174, escorted by Sagi, torpedoed at 1610 I (1510
+    H), 13 nm from the convoy's position in FINBACK's contact table, flooding and sinking on the 17th. ComSubPac at
+    first credited only damage (p19); the revision of 31 January 1946 (p49) credits TEISON MARU sunk
+  janac:
+    - {ship: TEISON MARU, date: 1942-10-14, type: Transport, tons: "7,007", lat_raw: 25-22N, lon_raw: 121-15E,
+       agent: FINBACK, probable: false, ref: janac:4/p34, appendix: janac:6/p12}
+- attack: Attack 2
+  record: J01
+  relation: no_loss
+  note: >-
+    FINBACK's two torpedoes at the next ship, "similar to Koyada Maru, 5,339 tons", heard as the fourth torpedo's hit
+    (p24), and claimed sunk: "The smaller vessel fired at was missing" at 1546 H (p25). The escort unit's loss table for
+    October has one ship from convoy 174, Teison Maru (J01), and no second ship lost or damaged that day. ComSubPac
+    (2 December 1942, p19) found "insufficient evidence" for this sinking; its 1946 revision (p49) credits a BENGAL MARU
+    of 4,000 tons on 14 October, but JANAC lists Bengal Maru (5,399 tons) as sunk on 24 November 1942 at 5-27N
+    125-38E (janac:4/p56), not this day

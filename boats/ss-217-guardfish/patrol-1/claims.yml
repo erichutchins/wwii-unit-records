@@ -1,0 +1,77 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# What GUARDFISH claimed: Attack 1 no damage; Attacks 2 and 3 (gun) a trawler and a large sampan sunk; Attack 4
+# Nojima Maru (7200) sunk; Attack 5 a Lyons Maru class freighter (7000) damaged; Attack 6 Atago Maru (7540) sunk;
+# Attack 7 a freighter of about 6000 tons damaged; Attacks 8-11 four freighters sunk off Benten Bana and in Kuji
+# Wan (11,000, 9,000, 5,800 and 9,000 tons); Attack 12 two misses (narrative pp. 10-22; the contact table pp.
+# 25-31). ComSubPac credited one naval auxiliary (8,215), three ore ships (29,000), two freighters (13,340), a
+# trawler (400) and a sampan (100) sunk, and one freighter (7,000) damaged (p03).
+# Attack 6's ship is in the Ominato diary by name (J05), Attacks 8 and 9's two ships by number (J06). Attacks 4, 10
+# and 11 have JANAC credits (secondary) but no Japanese record found yet; Attack 5 has one candidate whose written
+# latitude disagrees (J02).
+- attack: Attack 4
+  record: J03
+  relation: possible
+  note: >-
+    A submerged submarine sighted near Kinkasan at 1600 I, three minutes after GUARDFISH's three torpedoes at 1657 K
+    (1557 I); the sighting is the only Japanese entry for this attack found. The ship sunk is not in the Yokosuka
+    summary for the 24th. GUARDFISH named her "HIJMS Nojima Maru", 7200 tons; JANAC (secondary) credits her with
+    Seikai Maru, 3,109 tons, at the contact table's position, not marked probable
+  janac:
+    - {ship: Seikai Maru, date: 1942-08-24, type: Passenger-Cargo, tons: "3,109", lat_raw: 38-12N, lon_raw: 141-30E,
+       agent: GUARDFISH, probable: false, ref: janac:4/p33, appendix: janac:6/p18}
+- attack: Attack 5
+  record: J02
+  relation: possible
+  note: >-
+    Teisen Maru attacked at 0505 I on the 25th, 28 minutes before GUARDFISH's first two torpedoes (0633 K, 0533 I),
+    in a position written 42-10N 142-10E, 126 nm north of the contact table's 40-04N 142-05E. The time and the
+    longitude fit; the latitude does not, unless one of the two records has 42 for 40. No damage is written, where
+    GUARDFISH claimed a hit that slowed the target from 85 to 65 r.p.m.; JANAC lists no loss for the day
+- attack: Attack 6
+  record: J05
+  relation: hit
+  note: >-
+    Teikyu Maru torpedoed and sunk 13 nm southeast of Erimo Saki, reported at 0740 I; GUARDFISH fired at 0844 K
+    (0744 I) and watched her break in two and sink at 0900 K, off the cape. She identified her as the Atago Maru
+    or similar, 7540 tons. JANAC (secondary) credits GUARDFISH with Teikyu Maru, 2,332 tons, in a position (42-08N
+    141-15E) 80 nm west of the contact table's and of the record's
+  janac:
+    - {ship: Teikyu Maru, date: 1942-09-02, type: Cargo, tons: "2,332", lat_raw: 42-08N, lon_raw: 141-15E,
+       agent: GUARDFISH, probable: false, ref: janac:4/p33, appendix: janac:6/p18}
+- attack: Attack 8
+  record: J06
+  relation: hit
+  note: >-
+    Two merchant ships torpedoed and sunk off Yagi, north of Kuji Bay, at 1645 I; GUARDFISH's Attacks 8 and 9 sank
+    two ore ships one mile off Benten Bana at 1744-1745 K (1644-1645 I). The record names neither, so which is
+    which is JANAC's (secondary): Tenyu Maru and Kaimei Maru, both at the contact table's 40-14N 141-51E, neither
+    marked probable
+  janac:
+    - &tenyu {ship: Tenyu Maru, date: 1942-09-04, type: Cargo, tons: "3,738", lat_raw: 40-14N, lon_raw: 141-51E,
+       agent: GUARDFISH, probable: false, ref: janac:4/p33, appendix: janac:6/p18}
+    - &kaimei {ship: Kaimei Maru, date: 1942-09-04, type: Cargo, tons: "5,254", lat_raw: 40-14N, lon_raw: 141-51E,
+       agent: GUARDFISH, probable: false, ref: janac:4/p33, appendix: janac:6/p18}
+- attack: Attack 9
+  record: J06
+  relation: hit
+  note: The second of the two ships in J06; see Attack 8
+  janac: [*tenyu, *kaimei]
+- attack: Attack 9
+  record: J07
+  relation: possible
+  note: >-
+    No. 3 Shin'ei Maru signalled at 1735 I that she had been torpedoed without damage at 40-14N 141-54E, 2 nm from
+    the position of Attacks 8 and 9. Attack 9 fired two torpedoes and GUARDFISH assumed one hit; a miss running on
+    past the target could have been this ship's torpedo. Attack 10 (1746 I) was fired after the signal, so it is
+    not hers
+- attack: Attack 11
+  record: J06
+  relation: no_loss
+  note: >-
+    GUARDFISH's fourth sinking of the day (1926-1942 K, 1826-1842 I) is not in the Ominato
+    summary, which records only the two ships of 1645. JANAC (secondary) credits GUARDFISH with Chita Maru, 2,276
+    tons, at the contact table's position for this attack (40-10N 141-53E); the anchored ship of Attack 10 (1846 K)
+    has neither a Japanese entry nor a JANAC credit of her own, so Chita Maru may be either attack's
+  janac:
+    - {ship: Chita Maru, date: 1942-09-04, type: Cargo, tons: "2,276", lat_raw: 40-10N, lon_raw: 141-53E,
+       agent: GUARDFISH, probable: false, ref: janac:4/p33, appendix: janac:6/p18}

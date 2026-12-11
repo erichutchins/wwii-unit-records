@@ -1,0 +1,32 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# One pairing: Gun Attack 1 with Keitō Maru in the daily summary of 13 June (J02). No Japanese record of a loss has
+# been found for the other attacks (what was searched: japanese.yml's header). The claims and JANAC's credits:
+# - Attack 1 (1503 I, 9 June 1945, 37-32N 129-10.3; one SCL, loaded displacement 2300 tons, claimed sunk): JANAC
+#   credits TINOSA, not marked probable, with WAKATAMA MARU, cargo, 2,211 tons, 9 June 1945, 37-32N 129-10E
+#   (janac:4/p91; appendix janac:6/p51).
+# - Gun Attack 1 (1340 I, 12 June 1945, 37-47N 129-10E; a sea truck, type E-2 modified, 1500 tons, claimed sunk):
+#   JANAC credits TINOSA with KEITO MARU, cargo, 880 tons, 12 June 1945, 37-47N 129-10E (janac:4/p92); the appendix
+#   prints 37-37N (janac:6/p51).
+# - Attack 2 (2043 I, 10 June 1945; a medium AK, possible damaged or sunk): no JANAC credit to TINOSA that day.
+# - Attacks 3 and 4 (18 June; no hits claimed): nothing to pair.
+# - Attack 5 (0713 I, 20 June 1945, 35-39N 130-29E; one FTC similar to MAREI MARU, 4557 tons, claimed sunk): JANAC
+#   credits TINOSA with KAISEI MARU, cargo, 884 tons, 20 June 1945, 35-39N 130-29E (janac:4/p92; appendix
+#   janac:6/p51). JANAC also lists a KAISEI MARU, cargo, 873 tons, sunk by an Army mine on 19 June at 34-22N 130-51E
+#   (janac:4/p92), another ship of the name.
+# - Attack 6 (1929 I, 20 June 1945, 36-04N 130-26E; one FTC similar to HOKUAN MARU, 3712 tons, claimed sunk): JANAC
+#   credits TINOSA with TAITO MARU, cargo, 2,726 tons, 20 June 1945, 36-04N 130-26E (janac:4/p92; appendix
+#   janac:6/p51).
+# Each of JANAC's four positions is the attack sheet's own to the minute (Keito Maru's the gun attack sheet's), so
+# JANAC took the places from TINOSA's report and is no second witness to them. The tonnages are not: JANAC's ships
+# are a third to a fifth the size TINOSA claimed for Attacks 5 and 6.
+- attack: Gun Attack 1
+  record: J02
+  relation: possible
+  note: >-
+    The name is JANAC's and the coast is the gun attack's (1340 I, 12 June, 37-47N 129-10E, off Korea's east coast);
+    the summary's day is the 13th and its cause a torpedo, where TINOSA used her gun. Possible until a record with a
+    time or a place is found
+  janac:
+    - {ship: KEITO MARU, date: 1945-06-12, type: Cargo, tons: "880", lat_raw: 37-47N, lon_raw: 129-10E,
+       agent: TINOSA, probable: false, ref: janac:4/p92, appendix: janac:6/p51,
+       note: "the appendix prints 37-37N"}

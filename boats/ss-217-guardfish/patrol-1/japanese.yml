@@ -1,0 +1,138 @@
+# The Japanese record of this patrol's attacks, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# From the Ominato Guard District's war diary, June-November 1942 (大湊警備府戦時日誌): its August part
+# (jacar:C08030504000), the day-by-day summary (五、作戦経過概要, pp. 45-58), and its September part
+# (jacar:C08030504100), the summary (pp. 59-62) and the telegram log (三、令達報告等, pp. 12-14); and the Yokosuka
+# Naval District's war diary for August 1942, its summary from the 24th (jacar:C08030321000, p1). Kinkasan lies in
+# the Yokosuka district, Erimo Saki and Kuji in Ominato's. Zone I (Tokyo time) throughout; GUARDFISH's report is in
+# zone K (an hour later: 1744 K is 1644 I).
+# Searched and not found: the Ominato summary has nothing for 19 August (Attack 1, 145-39E, far offshore) or for
+# 22 August (the trawler, Attack 2); no record of Attack 4's sinking (Seikai Maru by JANAC) is in the Yokosuka
+# summary for the 24th, whose record column gives only J03 and a torpedoing off Shioya Saki (J04, not GUARDFISH's);
+# nothing for Attacks 10 and 11 (Kuji Wan, 1846-1942 K) in the Ominato summary, which records two ships sunk off
+# Yagi at 1645 (J06) and nothing later that evening; nothing for Attack 12 (9 September). JACAR searches for the
+# ships' names (清海丸, 帝仙丸, 帝久丸, 海明丸, 知多丸, 天祐丸) in August-October 1942 find no movement record or
+# report of their own. Not yet read: the Yokosuka district's telegram log for 24 August (C08030320700,
+# C08030320800) and the rest of the Ominato telegram log for 4 September after p14.
+- id: J01
+  source: jacar:C08030504000
+  page: p56
+  event: sub_sighted
+  date: 1942-08-23
+  time: ''
+  zone: I
+  original: >-
+    商船報ニ依リ久慈沖附近ニ敵潜水艦行動ノ疑ヒアルヲ以テ津輕防備部隊、航空部隊ニ警戒ヲ嚴ニセシム
+  translation: >-
+    On a merchant ship's report that an enemy submarine may be operating off Kuji, the Tsugaru defence force and
+    the air force were ordered to keep a strict watch
+  note: >-
+    The 23rd, in the operations column. No time or position. GUARDFISH was off Todo Saki that day (39-15N, p12),
+    some 55 nm south of Kuji; she had sunk the trawler on the evening of the 22nd at 39-40N (Attack 2)
+- id: J02
+  source: jacar:C08030504000
+  page: p56
+  ship: Teisen Maru
+  event: torpedoed
+  date: 1942-08-25
+  time: '0505'
+  zone: I
+  lat_raw: 42-10N
+  lon_raw: 142-10E
+  original: >-
+    〇五〇五帝仙丸北緯四二度一〇分東經一四二度一〇分ニ於テ敵潜水艦ノ攻撃ヲ受ク　電令作第八六號ヲ以テ津輕防備部隊、航空部隊ヲシテ之ガ攻撃セシメ附近海面非常警報發令ス
+  translation: >-
+    0505 Teisen Maru was attacked by an enemy submarine in 42-10N 142-10E. By operation order No. 86 the Tsugaru
+    defence force and the air force were made to attack it, and an emergency alarm was issued for the sea nearby
+  note: >-
+    The 25th, item 2 of the operations column, running over to p57. No damage is written. The latitude is written
+    in two columns, 北緯四 / 二度一〇分, read 42-10N; that is off the Hidaka coast of Hokkaido, 126 nm north of
+    GUARDFISH's Attack 5 (40-04N 142-05E, 0633-0635 K, 0533-0535 I), 28 minutes later. The longitude agrees within
+    5 minutes; a latitude of 40-10N would put her 6 nm from Attack 5
+- id: J03
+  source: jacar:C08030321000
+  page: p1
+  ship: Kaishin Maru
+  event: sub_sighted
+  date: 1942-08-24
+  time: '1600'
+  zone: I
+  original: >-
+    海神丸一六〇〇金華山ヨリノ方位四五度距離一〇粁ニ敵潜沒潜水艦ヲ發見ス
+  translation: >-
+    Kaishin Maru at 1600 sighted an enemy submerged submarine bearing 45 degrees, 10 km, from Kinkasan
+  note: >-
+    The Yokosuka summary's record column for the 24th, item 4. The reading of 海神丸 as Kaishin Maru is ours.
+    GUARDFISH fired Attack 4 at 1657 K (1557 I) within 2 miles of Kinkasan (p12), three minutes before this time;
+    the bearing puts the sighting northeast of the island, where she had placed herself southeast of it
+- id: J04
+  source: jacar:C08030321000
+  page: p1
+  ship: Pekaraga Maru
+  event: torpedoed
+  date: 1942-08-24
+  time: ''
+  zone: I
+  original: >-
+    ペカラガ丸塩屋埼ノ六五度三五浬ニ於テ雷撃ヲ受ク
+  translation: >-
+    Pekaraga Maru was torpedoed 65 degrees, 35 nm, from Shioya Saki
+  note: >-
+    The Yokosuka summary's record column for the 24th, item 5; no time. The name is read as written in katakana.
+    Shioya Saki is about 75 nm south of Kinkasan, where GUARDFISH attacked that afternoon; this is not her attack
+    unless the place is written wrongly, and no other record of a ship sunk off Kinkasan on the 24th was found
+- id: J05
+  source: jacar:C08030504100
+  page: p59
+  ship: Teikyu Maru
+  event: sank
+  date: 1942-09-02
+  time: '0740'
+  zone: I
+  original: >-
+    〇七四〇帝久丸襟裳岬南東一三浬ニ於テ雷撃ヲ受ケ沈沒ノ報ニヨリ對潜非常警報ヲ發令シ附近海面航行船舶ハ同岬ノ五十浬圏外ヲ航行セシメ航空部隊、津輕防備部隊ヲシテ對潜警戒ヲ嚴ニセシムルト共ニ之ヲ捕捉攻擊セシム
+  translation: >-
+    0740 On the report that Teikyu Maru was torpedoed and sunk 13 nm southeast of Erimo Saki, an anti-submarine
+    emergency alarm was issued, ships in the sea nearby were made to keep outside 50 nm of the cape, and the air
+    force and the Tsugaru defence force were made to keep a strict anti-submarine watch and to catch and attack it
+  note: >-
+    The 2nd, operations column, running over to p60. GUARDFISH fired at 0844 K (0744 I) and saw her break in two
+    and sink at 0900 K (0800 I), in "the shoal water west of the cape" (p16); she took her for the Atago Maru
+    "or of similar type (7540 tons)". The record's 0740 is four minutes before the boat's first torpedoes
+- id: J06
+  source: jacar:C08030504100
+  page: p60
+  event: sank
+  date: 1942-09-04
+  time: '1645'
+  zone: I
+  original: >-
+    一六四五久慈灣北方八木沖ニテ商船二隻敵潜ノ雷擊ヲ受ケ沈沒ノ報ニヨリ津輕防備部隊並ニ航空部隊ヲシテ之ヲ捕捉攻擊セシムルト共ニ對潜非常警報ヲ發令シ附近航行船舶ヲ適宜ノ港灣ニ避退セシム
+  translation: >-
+    1645 On the report that two merchant ships were torpedoed and sunk by an enemy submarine off Yagi, north of Kuji
+    Bay, the Tsugaru defence force and the air force were made to catch and attack it, an anti-submarine emergency
+    alarm was issued, and ships nearby were sent into suitable harbours
+  note: >-
+    The 4th, item 2 of the operations column, running over to p61. The telegram log has the order itself, Ominato
+    signal No. 867 sent at 1740 (operation order No. 91, p13), in the same words. GUARDFISH's Attacks 8 and 9 were
+    at 1744 and 1745 K (1644-1645 I), the two large ore ships sunk "one mile off Benten Bana" (p18). The record
+    names neither ship
+- id: J07
+  source: jacar:C08030504100
+  page: p14
+  ship: No. 3 Shin'ei Maru
+  event: attacked_no_damage
+  date: 1942-09-04
+  time: '1735'
+  zone: I
+  lat_raw: 40-14N
+  lon_raw: 141-54E
+  original: >-
+    吾敵潜ノ雷擊ヲ受ク損害ナシ東經一四一度五四分北緯四〇度一四分
+  translation: >-
+    We were torpedoed by an enemy submarine; no damage. 141-54E, 40-14N
+  note: >-
+    A plain-language signal from 第三神榮丸 (the romanisation is ours), its time of origin 1735, the 4th, in the
+    Ominato telegram log. The position is 2 nm east of the contact table's for Attacks 8 and 9 (40-14N 141-51E,
+    p29). The signal's time is when it was sent, not when the torpedo passed; GUARDFISH's misses that afternoon are
+    Attack 9's second torpedo (1745 K, 1645 I) and Attack 7 (1246 K) farther north, and Attack 10 was fired at
+    1846 K (1746 I), eleven minutes after this signal

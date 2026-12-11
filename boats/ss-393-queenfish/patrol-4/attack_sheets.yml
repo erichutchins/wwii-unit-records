@@ -1,0 +1,70 @@
+# The attack data sheet's words, as typed. Hand-edited; the numbers are in attacks.csv.
+# The sheet is two pages: `page` (time, position, target and own-ship data, type attack) and `table_page`
+# (one column per torpedo). attacks.csv cites `page`, the attack's row in positions.csv.
+# attacks.csv units, as typed on this sheet: courses degrees (T), speeds kts, ranges yds, depths and drafts ft;
+# fractions written as decimals (96½ -> 96.5, 167½ -> 167.5). Depth set typed "3" (no unit; written 3).
+# Power typed "27.3 Kt" for every torpedo. Firing interval typed 0, 15, 27, 41: the time since the salvo's first
+# torpedo (written in `since_first`).
+# "Type Spread" is typed per torpedo as an aim off the point of aim ("3/4°L", "3/4°R", "2¼°R", "2¼°L"): written in
+# `offset` (0.75L, 0.75R, 2.25R, 2.25L); `spread` is blank.
+# The sheet types the zone with the time: "2300 (H)".
+
+- attack: Attack 1
+  heading: Torpedo Attack No. 1
+  sheet_heading: "(H) ATTACK DATA. U.S.S. QUEENFISH Torpedo Attack No. 1 Patrol No. 4"
+  time: 2300 (H)
+  date: 1 April, 1945
+  position: 25-25 N 120-07 E.
+  description: >-
+    One single ship proceeding on course 045° T, speed 16 to 18 knots. Initially detected by radar at range of
+    17,000 yards in dense fog with visibility 200 yards.
+  sunk: 12,000 ton Freighter Transport identified by survivor as AWA MARU.
+  determined_by: >-
+    Saw and heard four timed hits; radar pip disappeared in three minutes; arrived at point of sinking seven
+    minutes later to observe debris and recover one prisoner.
+  target_line: >-
+    Target draft: 30' Course: 045° T Speed: 16 kts Range: 1,540 yds (at firing)
+  own_ship: "Speed: 4 kts Course: 135° T Depth: Surface Angle: 0° (at firing)."
+  type_attack: >-
+    Night surface attack in fog with ship never sighted, using radar ranges and bearings entirely. Obtained
+    position 1000 yards off track and when range was closed to 3,600 yards, turned for stern tube shot on 90
+    starboard track, torpedo run 1,200 yards, gyro angles 180, using 1½ degree divergent spread.
+  torpedo_detail: >-
+    Tubes 7, 8, 9, 10. Mark Torpedo 18-2, serial nos. 58233, 57558, 57981, 57800. Mark Exploder 8-7, serial nos.
+    10705, 10653, 10661, 10878. Actuation set Impact; actuation actual Impact. Mark Warhead 18-2, serial nos. 4803,
+    4745, 4829, 4744. Explosive TPX. Torpedo run 1200, 1200, 1230, 1270. Duration of run 1'-15", 1'-12", 1'-16",
+    1'-19". Electrolyte temp. 63°F; injection temp. 60°F.
+  actuation_actual: Impact
+  sea: East Northeast - Condition Two
+  overhaul: Submarine Base, Pearl Harbor, T.H.
+  remarks: "-"
+  page: rg38-74835243/p23
+  table_page: rg38-74835243/p24
+  note: >-
+    The narrative (p13-p14) agrees on the time and the approach: 2200 'Made SJ contact on single ship bearing 230° T
+    at 17,000 yards range'; 'All radar contacts previously made on own and enemy ships indicated that contact should
+    be the size of a destroyer or DE and the approach was made with this identification in mind. This belief seemed
+    to be substantiated by: (1) high speed of 18 - 16 knots in fog; (2) proximity to position of SEA FOX attack nine
+    hours earlier; (3) track was on only known route used by enemy shipping along this portion of China Coast';
+    'Although sea condition was 2, decided upon three foot depth setting with small spread as setup checked
+    perfectly'; 2300 'commenced firing four torpedoes from stern tubes using radar ranges and bearings. Four hits
+    resulted at the proper time intervals with the flash of the torpedo explosions discernible although the ship
+    itself was never sighted'; 2303 'the pip on the radar screen disappearing before we could get turned around';
+    2311 stopped among survivors 'clinging to bits of wreckage'; 2329 'the survivor was hoisted bodily on board'; 2
+    April 0010 'Ceased search and recovery operations'. The type-attack line types gyro angles "180" and a "1½
+    degree divergent spread"; the table types gyros 167½ to 185 and aims of ¾° and 2¼° either side. The tracks
+    recompute within 2.5° of those typed (check_attacks.py). Ship Contact 8 (p22) types first contact 2200(H) 1 Apr.
+    at the same position as the sheet, 25-25 N 120-07 E, '1 AP - AK', 045°, 16 kts. The first endorsement (p32,
+    Commander Submarine Division 282, 18 April 1945): 'Only one torpedo attack was made and this unfortunately
+    resulted in the sinking of the cartel ship AWA MARU. The attack was conducted on the surface at night in a dense
+    fog which obscured any special lights she may have been displaying ... Torpedoes were set on three feet in order
+    to insure hitting the light draft vessel expected ... the Commanding Officer decreased his spread to cover only
+    288 feet along the track ... All four torpedoes hit and the ship sank in about three minutes leaving very few
+    survivors in the water. One survivor was rescued by QUEENFISH and it was not until this prisoner was interrogated
+    that the identity of the target was known. AWA MARU was approximately forty miles ahead of schedule.' It goes on:
+    'SEA FOX and QUEENFISH both found the scene of the sinking covered with literally thousands of bales of rubber and
+    five gallon cans of a black, granulated material. Samples of both were recovered. The granulated material has not
+    been identified. The Division Commander does not know the provisions of the cartel but this cargo appears to be a
+    mighty strange one for a cartel ship.' The second
+    endorsement (p34) recommends credit for '1 AP (AWA MARU) 12,000 tons'; the third (p35, ComSubPac, 11 May 1945)
+    credits '1 - Large AP (EC) - 12,000 tons (Attack No. 1)'.

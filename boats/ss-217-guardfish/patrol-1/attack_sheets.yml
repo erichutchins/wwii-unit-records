@@ -1,0 +1,240 @@
+# GUARDFISH's first patrol report (August-September 1942) has no torpedo attack data sheets and no summary of
+# attacks: each attack is written from the narrative (Enclosure (C), pp. 10-22) and the contact table (5. ENEMY
+# VESSELS, pp. 25-31). Hand-edited; the numbers are in attacks.csv, the words here.
+# The report does not number its attacks. The numbers here are the endorsements': Commander Submarine Squadron
+# EIGHT (p04-06) and Commander Submarine Division EIGHTY-ONE (p07-08) discuss Attacks One, Five, Six, Seven, Ten
+# and Twelve by number, and the statistical data (p32) counts 12 attacks, 2 by gunfire and 10 torpedo, 23
+# torpedoes. Taken in the narrative's order, the ten torpedo attacks fire 3, 3, 3, 4, 1, 1, 2, 1, 3 and 2
+# torpedoes (23), and the two gun attacks (the trawler on 22 August, the sampan on 23 August) are Attacks 2 and 3;
+# the endorsements' descriptions fit that order (Five: the Lyons Maru type; Seven: one torpedo at about 5000
+# yards; Ten: one torpedo at an anchored target). The gun attacks fired no torpedoes and have no entry here: they
+# are positions.csv's `gun` rows, Attack 2 (the trawler, p11-12: "Opened fire at 500 yards range"; ComSubPac
+# credits "1 Trawler - 400 tons", p03) and Attack 3 (the large sampan, p12: "Made battle surface and destroyed a
+# large sampan"; credited "One large sampan, 100 tons, sunk", p06).
+# All times are zone K (-10), as the narrative types them. The report types no attack position; positions.csv
+# places each attack at the contact table's position for the ship attacked, said so in each row's note.
+# Each torpedo's row in attacks.csv carries only what the narrative states: range, track, gyro, spread, and hit
+# or miss where it says which torpedo did what. Target course and speed are the contact table's (except Attack
+# 1, where the narrative's 240 is used; the table has 222). Own course, speed and depth, tubes, depth settings
+# and power are not typed, so tools/check_attacks.py has nothing to recompute.
+
+- attack: Attack 1
+  date: 1942-08-19
+  time: 0640 (K)
+  torpedoes: "3"
+  type_of_target: Japanese Auxiliary of about 8000 tons, with a screening destroyer
+  spread: two degree divergent
+  location: Lat. 38-26N, Long. 145-39E (the sighting at 0625, distance 5 miles)
+  damaged: none claimed
+  page: rg38-74818987/p10
+  narrative: >-
+    0638 (K) A screening destroyer ... steamed out ahead. Course of the auxiliary - 240, speed 13. 0640 (K) Fired
+    a two degree divergent spread of three torpedoes at the auxiliary, range 1300 yards, track angle 95 port. The
+    target maneuvered to avoid, changing course away. 0642 (K) Three successive explosions were heard and felt.
+    ... it is quite probable that one of the torpedoes exploded magnetically and detonated the others. The target
+    exhibited no damage and increased her speed and track angle.
+  basis: all values from the narrative, p10; the target's course and speed in the contact table (p25) are 222, 13.
+  note: >-
+    The range's last digit is faint (130?); 1300 as Commander Submarine Squadron EIGHT gives it ("Three torpedoes
+    were fired at a range of 1300 yards", p05), which also says the explosions may have been depth charges or depth
+    bombs and that no damage is to be credited. The ComSubPac endorsement (p02) calls them "probably depth charges
+    dropped by the ship under attack". The destroyer then dropped "a small pattern" at 2000 yards (0658).
+
+- attack: Attack 4
+  date: 1942-08-24
+  time: 1657 (K)
+  torpedoes: "3"
+  hits: "2"
+  type_of_target: "Freighter. Identified as Nojima Maru, 7200 tons (Sank). Naval Transport. (contact 20, p26)"
+  sunk: Nojima Maru, 7200 tons
+  location: 38-12N 141-30E (contact 20); within 2 miles of Kinkasan
+  page: rg38-74818987/p12
+  narrative: >-
+    1620K had managed to close to within 2 miles of Kinkasan when another ship was seen standing out of the
+    harbor. Made attack and at 1657K fired three torpedoes at HIJMS Nojima Maru at 1200 yards range. Two hits were
+    obtained, one under the forecastle and one amidships. The third torpedo exploded against the bluff of the
+    island. The bow of the ship was blown almost completely off and she went down vertically by the bow with her
+    screws still turning. ... she was completely under within six minutes.
+  basis: narrative p12; target course and speed from the contact table, p26 (020, 10).
+  note: >-
+    The narrative says "HIJMS" (a naval vessel); the table "Naval Transport". p13: "The vessel was evidently one
+    of a convoy, two of which had been sighted ahead of it."
+
+- attack: Attack 5
+  date: 1942-08-25
+  time: 0633 and 0635 (K)
+  torpedoes: "3"
+  type_of_target: "Freighter. Identified to be Lyons Maru Calss, 7000 tons. (Damaged) (contact 23, p26)"
+  damaged: Lyons Maru class, 7000 tons
+  spread: one degree (the first two)
+  location: 40-04N 142-05E (contact 23); "the attack had taken place 5 miles off shore"
+  page: rg38-74818987/p13
+  narrative: >-
+    0554K sighted the target 6 miles on course 210T. Attacked at 0633K and fired a one degree spread of two
+    torpedoes at 1400 yards. The second torpedo was seen to hit exactly under the ship's bridge, throwing up a
+    large plume of spray, higher than the main deck, but no explosion was heard. The first torpedo was then seen
+    to be leaping vertically out of the water about 10 feet off the freighter's bow. ... At 0635K fired another
+    torpedo on a large track angle which was seen to pass either under or very close alongside the target, and a
+    loud explosion was heard. The freighter's propeller count decreased from 85 to 65 r.p.m. and she settled
+    somewhat but did not appear to be sinking. 0654K The Commanding Officer sighted our first torpedo floating
+    vertically without its warhead 400 yards off the starboard bow of the submarine (p14).
+  basis: >-
+    narrative pp. 13-14; Hit on the second and third torpedoes as Commander Submarine Division EIGHTY-ONE
+    counts them ("Two out of the three torpedoes fired made hits", p08).
+  note: >-
+    The second torpedo's "hit" made no explosion; Commander Submarine Squadron EIGHT (p04) takes it that its air
+    flask exploded on impact and the warhead did not, and calls these the patrol's "first torpedo exploder
+    failures". The third torpedo's hit is the narrative's inference from the explosion and the propeller count.
+    The narrative also says (p13) radar then picked up "4 planes at 14 to 16 miles".
+
+- attack: Attack 6
+  date: 1942-09-02
+  time: 0844 and 0847 (K)
+  torpedoes: "4"
+  hits: "2"
+  type_of_target: "Freighter. Identified as Atago Maru, 7540 tons. (Sank) (contact 40, p28)"
+  sunk: Atago Maru or of similar type, 7540 tons
+  spread: 2 degree divergent (the first three)
+  location: 41-49N 143-04E (contact 40); "shoal water west of the cape" (Erimo Saki)
+  page: rg38-74818987/p16
+  narrative: >-
+    0844K Fired a 2 degree divergent spread of 3 torpedoes and obtained two hits, one under the bridge and one
+    under the stack. The third torpedo broached near the bow of the target, probably due to the seas which were
+    fifteen to twenty feet high. The freighter took a fifty degree list to starboard but did not appear to be
+    sinking. Therefore at 0847K fired a fourth torpedo. The track of this torpedo could not be seen through the
+    periscope and no explosion was heard, but at 0850K the crew of the freighter began to abandon ship and at
+    0900K the ship broke squarely in two just below the bridge and sank rapidly. It was identified as being the
+    Atago Maru or of similar type (7540 tons). The two life boats filled with survivors were let go unmolested.
+  basis: >-
+    narrative p16; torpedo and depth setting of the broaching torpedo from Commander Submarine Squadron
+    EIGHT (p05: "Mark 15-1, Serial No. 14936, with light warhead, set to run at 12 foot depth"), given on the
+    three torpedoes' rows as the only setting stated; target course and speed from the contact table, p28.
+  note: >-
+    Which two of the first three hit is not said beyond "one under the bridge and one under the stack"; the
+    rows give Hit to the first two and the broach to the third. The fourth torpedo's result is unknown (Commander
+    Submarine Division EIGHTY-ONE, p08: "No information is available as to what happened to the fourth torpedo").
+
+- attack: Attack 7
+  date: 1942-09-04
+  time: 1246 (K)
+  torpedoes: "1"
+  type_of_target: three freighters headed Northwest about 1/2 mile off the shore (contacts 51-53, p28-29)
+  damaged: armed merchantman of about 6000 tons
+  location: 40-28N 141-41E (contacts 51-53)
+  page: rg38-74818987/p17
+  narrative: >-
+    1117K Sighted three freighters headed Northwest and steaming along about 1/2 mile off the shore, distance 7
+    miles. Attempted to close but due to 2 knot current against us, was able to get no closer than 5000 yards to
+    the nearest one. 1246K Fired one torpedo at the two leading freighters, track angle about 120 starboard, point
+    of aim the small patch of open water showing between the stern and the bow of the outboard and inboard
+    vessels, respectively. ... No explosion was heard in the conning tower but the forward torpedo room reported a
+    concussion at three to four minutes after firing. The logical conclusion is that the torpedo ran true and
+    that a near miss exploded as it passed across the stern of the outboard vessel. ... it is claimed that she was
+    damaged.
+  basis: >-
+    narrative p17; range from "no closer than 5000 yards" and Commander Submarine Squadron EIGHT ("a range
+    of about 5000 yards", p06); target course and speed from the contact table, p28.
+  note: >-
+    Commander Submarine Squadron EIGHT (p06): "Evidence of damage inflicted appears slight, and it is believed no
+    damage should be credited." ComSubPac (p03) credits one freighter, 7,000 tons, damaged, which is Attack 5's.
+    The contact table times the three freighters at 0904K; the narrative sights them at 1117K.
+
+- attack: Attack 8
+  date: 1942-09-04
+  time: 1744 (K)
+  torpedoes: "1"
+  hits: "1"
+  shot: stern
+  type_of_target: "Freighter, flush deck, 500 feet long approximately, tonnage 11,000 - 13,000. (Sank) (contact 55, p29); a large ore ship"
+  sunk: ore ship, 11,000 tons
+  location: 40-14N 141-51E (contact 55); "The sinkings occurred one mile off Benten Bana"
+  page: rg38-74818987/p18
+  narrative: >-
+    1634K When the masts of a ship were sighted to the South. A large ore ship loomed up over the horizon followed
+    at 1655K by a second of the same type about 1500 yards astern of the leader. 1744K Fired one torpedo (astern
+    shot) at leading ship, range 500 yards. The torpedo hit with a terrific explosion in 27 seconds. ... Both
+    ships were so badly damaged that the first one sank in four and a half minutes and the second in seven and a
+    half minutes. ... the figures finally chosen as conservative estimates were 11,000 and 9,000 tons.
+  basis: narrative p18; target course and speed from the contact table, p29.
+
+- attack: Attack 9
+  date: 1942-09-04
+  time: 1745 (K)
+  torpedoes: "2"
+  hits: "1"
+  shot: stern
+  type_of_target: "Freighter, similar to (55), tonnage 9000. (Sank) (contact 56, p29)"
+  sunk: ore ship, 9,000 tons
+  spread: 2 degrees
+  location: 40-14N 141-51E (contact 56)
+  page: rg38-74818987/p18
+  narrative: >-
+    Took quick set up on second ship and at 1745K fired two stern shots, spread 2 deg at an estimated range of
+    1000 yards, and heard another terrific explosion in about 30 seconds. One hit assumed. ... About 8 men got off
+    the second ship in a boat, none off the first.
+  basis: narrative p18; target course and speed from the contact table, p29.
+  note: Which of the two torpedoes hit is not said, so hit is blank on both rows ("One hit assumed").
+
+- attack: Attack 10
+  date: 1942-09-04
+  time: 1846 (K)
+  torpedoes: "1"
+  hits: "1"
+  shot: bow
+  type_of_target: "Freighter, similar to Seattle Maru, tonnage 5800 (Sunk), Anchored (contact 57, p29)"
+  sunk: freighter resembling the Seattle Maru, 5800 tons
+  location: 40-12N 141-49E (contact 57); anchored in Kuji Wan, a couple of hundred yards off the town of Minato
+  page: rg38-74818987/p18
+  narrative: >-
+    1820K One of the freighters anchored in the harbor a couple of hundred yards off the town ... The set up was
+    beautiful with the freighter riding to anchor alongside a large power plant and with a gas storage tank just
+    off her bow. When the range closed to an estimated 6500 yards and the fathometer indicated about 25 fathoms a
+    bow tube 1846K was fired with the point of aim at the bow of the freighter. Seven minutes and twenty seven
+    seconds later the anchored vessel was struck amidships ... 1903K when all that remained above water was about
+    a hundred feet of the bow inclined upwards. It is presumed that the stern had settled in the mud. This vessel
+    was identified as resembling the Seattle Maru (5800 tons). The length of torpedo run indicated that the actual
+    range was in excess of 7500 yards instead of the 6500 yards estimated through the periscope (p19).
+  basis: narrative pp. 18-19; range as estimated at firing (the CSV's 6500); speed 0 for "Anchored".
+
+- attack: Attack 11
+  date: 1942-09-04
+  time: 1926 and 1929 (K)
+  torpedoes: "3"
+  hits: "1"
+  shot: bow (the first two)
+  type_of_target: "Freighter, similar to Alaska Maru, but much larger, tonnage 9000 - 11,000 (Sank) (contact 58, p29); another ore ship"
+  sunk: freighter of the Alaska Maru configuration, 9000 tons
+  location: 40-10N 141-53E (contact 58); "This fourth sinking of the day occurred one mile off shore"
+  page: rg38-74818987/p19
+  narrative: >-
+    1905K An approach was begun on another ore ship which appeared from the Southeast during the attack on the
+    anchored vessel. ... 1926K Fired two bow torpedoes at 1000 yard range, one minute firing interval. The second
+    torpedo struck under the bridge at 1928K with an explosion which shook the submarine and the target began
+    settling by the bow. At 1929K the Commanding Officer, being over-anxious to get this target beneath the
+    surface fired another torpedo on a large track angle. It missed. 1930K The crew of the freighter began
+    abandoning ship and at 1942K she sank beneath the water with the stern pointing to the sky. This ship had the
+    general configuration of the Alaska Maru but was a great deal bigger, an estimate of 9000 tons being accepted
+    by the several ship's officers who saw her.
+  basis: >-
+    narrative p19; the first torpedo's Miss is inferred (one hit of three, the second hitting and the third
+    missing); target course and speed from the contact table, p29.
+
+- attack: Attack 12
+  date: 1942-09-09
+  time: 1031 (K)
+  torpedoes: "2"
+  type_of_target: Northbound freighter similar in size and appearance to the ore ships of September 4th ("Freighter, 9000 tons", contact 74, p30)
+  location: 38-45N 141-50E (contact 74); on the line from Kinkasan to Todo Saki
+  page: rg38-74818987/p21
+  narrative: >-
+    1031K fired two torpedoes at an estimated range of 500 yards or less and missed both. The target apparently
+    zigged towards us while we were swinging ship to bring the bow tubes to bear for straight shots. ... both shots
+    which were fired with a 40 second interval and with gyro angles of 5 left and 10 right, respectively. The
+    commanding officer is convinced that both torpedoes ran under the target ... they had not yet reached the set
+    depth after their characteristic initial plunge and the magnetic exploders had not had time to arm before they
+    crossed the track. GUARDFISH was sighted at the instant of firing and the freighter's gun crew quickly manned
+    their forecastle gun (about 5 inch caliber).
+  basis: narrative p21; target course and speed from the contact table, p30 (186, 8).
+  note: >-
+    1056K "a heavy, sharp explosion was felt close aboard ... It is believed that we were bombed by a plane." The
+    patrol ended with one torpedo left, in a stern tube (p22).

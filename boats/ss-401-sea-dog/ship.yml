@@ -1,0 +1,14 @@
+# USS SEA DOG (SS-401). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: SEA DOG
+hull: SS-401
+class: Balao
+silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Balao class, on her fourth war patrol, leading the Sea of Japan group with SPADEFISH and CREVALLE in Operation Barney"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao) / 21 (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 4, name: Fourth War Patrol, dates: 27 May 1945 – 21 Jun 1945 }

@@ -1,0 +1,44 @@
+# How to cite this dataset. GitHub shows it as "Cite this repository"; Zenodo reads .zenodo.json beside it.
+cff-version: 1.2.0
+message: >-
+  If you use these records, cite the dataset with the version you used, and cite the original record for any value
+  you use: each row's citation resolves to the archive's own page.
+type: dataset
+title: WWII unit records
+abstract: >-
+  Where ships and units of the Second World War were, day by day, and what they did, transcribed from the records they
+  kept at the time: US submarine war patrol reports, ships' war diaries and action reports, Army morning reports and
+  unit histories, Navy muster rolls, and Twelfth Army Group's daily situation maps; with the Imperial Japanese Navy's
+  war diaries and escort reports (in the original and in translation) and German corps, army and naval staff records
+  of the same days beside them where those have been found. Every row cites its source, to the page where there is
+  one. CSV and YAML; the fields are in SCHEMA.md and every source in SOURCES.yml.
+authors:
+  - family-names: Hutchins
+    given-names: Eric
+  - name: Claude (Anthropic)
+version: v2026.12
+date-released: 2026-12-04
+doi: 10.5281/zenodo.24837328
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24837328
+    description: The v2026.12 release, archived by Zenodo
+  - type: doi
+    value: 10.5281/zenodo.24837327
+    description: Every version (resolves to the latest)
+repository-code: https://github.com/erichutchins/wwii-unit-records
+url: https://erichutchins.github.io/wwii-research-kit/site/catalogue/
+license: CC-BY-4.0
+keywords:
+  - World War II
+  - military history
+  - naval history
+  - submarines
+  - war patrol reports
+  - war diaries
+  - morning reports
+  - Imperial Japanese Navy
+  - situation maps
+  - historical GIS
+  - transcription
+  - genealogy

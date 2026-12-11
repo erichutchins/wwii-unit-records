@@ -1,0 +1,52 @@
+# The Japanese record of this patrol's attacks, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# J02 (9 Dec 2026), Keitō Maru in the Naval General Staff's daily situation summary of 13 June (C16120654600 p07), is
+# the one claimed sinking found so far; J01 speaks of the submarines' entry into the Sea of Japan. The same summaries'
+# 10 June page (C16120654400 p06; SEA DOG Patrol 4 J01) lists a cargo ship lost in Yeongil Bay (迎日湾) on the 9th,
+# about 90 nm south of Attack 1 (37-32N 129-10E): not paired. The 11-25 June pages name neither Taito nor Kaisei Maru. JANAC's credits are in claims.yml's
+# header. Searched on JACAR (3 Dec 2026):
+# - The ships JANAC names: 若玉丸 (Wakatama Maru), all dates and May-September 1945: two hits, both the Rashin Special
+#   Base Force's war diary for May 1945 (羅津方面特別根拠地隊戦時日誌, jacar:C08030283300, part C08030283600), the month
+#   before her loss; not read. No June 1945 diary of that force was found. 泰東丸, 大東丸 (Taito Maru), 海成丸, 開成丸
+#   (Kaisei Maru), 慶東丸, 啓東丸 (Keito Maru): no 1945 hits (the kanji of all three are guesses from the romanization).
+# - The commands: 鎮海警備府 (Chinkai Guard District, whose waters the east coast of Korea was) and 鎮海警備府戦時日誌,
+#   1945: nothing. 舞鶴鎮守府 and 大湊警備府, June-July 1945: gazettes, personnel orders and other units' diaries only.
+#   第一護衛艦隊 (1st Escort Fleet) and 海上護衛総司令部 (Grand Escort Command), June-July 1945: no war diary.
+# - The 7th Fleet's war diary, 10 April-30 June 1945 (第７艦隊戦時日誌, jacar:C08030021800), its June part
+#   (C08030022200, 63 pp.) fetched; read: p03 (J01), p04 (its ships), p53 (Kanmon traffic). Its enemy-situation section
+#   refers to the 1st Escort Fleet's June diary, which is not on JACAR. The rest of the part (orders and reports,
+#   pp. 23-52; the sinkings chart, p54) is handwritten and not yet read.
+# - The Naval General Staff First Section's daily situation summaries (情況判断資料, jacar:C16120646800), parts for 6-10,
+#   11-15, 16-20 and 21-25 June (C16120654400, C16120654600, C16120655000, C16120655200), all read by 9 Dec 2026. 9 June
+#   (C16120654400 p05) item 四 reports a ship sunk off the south coast of Korea (朝鮮南岸), not the east coast where Attack 1 was; 20
+#   June's war-situation column (C16120655000 p10) is blank; 21 June (C16120655200, the search snippet) has an attack
+#   on an enemy submarine off the east coast of Korea by C apparatus (東海朝鮮東岸ニ於テＣ装置ニ依リ敵潜攻撃), the day
+#   after Attacks 5 and 6.
+# Resume: the 7th Fleet's June orders and reports (C08030022200 pp. 23-52); the 11-15 June summaries; the Navy
+# Ministry's telegram files for June 1945 (電報綴, e.g. C19010103000); the kanji of the three ships' names.
+- id: J01
+  source: jacar:C08030022200
+  page: p03
+  event: status
+  date: 1945-06
+  zone: I
+  original: 一方敵潜ハ中旬初頭始メテ日本海ニ侵入我日満支輸送動脈切断ヲ企図スルニ至レリ
+  translation: >-
+    Meanwhile enemy submarines, at the beginning of the middle ten days of the month, entered the Sea of Japan for
+    the first time and set about cutting our Japan-Manchuria-China transport artery
+  note: >-
+    7th Fleet war diary, 1-30 June 1945, section 1 (経過), 1 (敵情, the enemy situation). The "middle ten days" begin
+    on the 11th; TINOSA's first attack in the Sea of Japan was on 9 June (Attack 1), and the group of nine entered
+    it through the Tsushima Strait on 6-7 June (positions.csv). No ship or attack is named
+- id: J02
+  source: jacar:C16120654600
+  page: p07
+  ship: Keitō Maru
+  event: sank
+  date: 1945-06-13
+  zone: I
+  original: 四、啓東丸朝鮮東岸、宮山丸山東半島沖被雷撃沈没
+  translation: "4. Keitō Maru off the east coast of Korea, and Miyayama Maru off the Shandong peninsula, torpedoed and sunk"
+  note: >-
+    13 June page, item 4. The day is the page's: the line gives none of its own, and the summaries list a loss on the
+    day it was reported, which can be a day or more after it. "Torpedoed" (被雷撃) where TINOSA sank her sea truck by
+    gunfire (Gun Attack 1). The kanji 啓東丸 are one of the guesses searched on 3 Dec 2026

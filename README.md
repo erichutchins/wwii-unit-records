@@ -1,18 +1,30 @@
 # WWII unit records
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24837327.svg)](https://doi.org/10.5281/zenodo.24837327)
 [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC%20BY%204.0-lightgrey)](LICENSE)
 [![Made with Claude](https://img.shields.io/badge/made%20with-Claude-D97757)](https://claude.com/claude-code)
-[![The pages](https://img.shields.io/badge/see%20it-on%20the%20site-2b6cb0)](https://erichutchins.github.io/wwii-research-kit/)
+[![The pages](https://img.shields.io/badge/see%20it-on%20the%20site-2b6cb0)](https://erichutchins.github.io/wwii-research-kit/site/)
 
 Where ships and units were in the Second World War, day by day, and what they did, transcribed from the records
-they kept at the time: <!--n:boats-->27<!--/n--> US submarines, <!--n:ships-->26<!--/n--> surface ships, <!--n:army_units-->33<!--/n--> Army units and two Seabee battalions, with the
+they kept at the time: <!--n:boats-->37<!--/n--> US submarines, <!--n:ships-->26<!--/n--> surface ships, <!--n:army_units-->33<!--/n--> Army units and two Seabee battalions, with the
 Japanese, German, British, French and Italian records of the same days beside them where those have been found.
 Every row cites its source, to the page where there is one.
 
-The pages drawn from this data are [*Charting WWII History*](https://erichutchins.github.io/wwii-research-kit/). This
+The pages drawn from this data are [*Charting WWII History*](https://erichutchins.github.io/wwii-research-kit/site/). This
 is the data half of the [WWII research kit](https://github.com/erichutchins/wwii-research-kit), where it is the
 `records/` submodule: the kit's tools fetch, check and build these files, and its pages draw them. The data stands on
 its own: CSV and YAML, no code needed. Paths below that begin `tools/`, `site/` or `guides/` are the kit's.
+
+## Finding what is here
+
+- **[The catalogue](https://erichutchins.github.io/wwii-research-kit/site/catalogue/)**: every boat, ship, unit,
+  battalion, convoy and engagement on a plain page of its own, with its dates, the records read for it and how far
+  along each is, its files to download, the archive items it cites, and how to cite it. Browse by kind, theatre,
+  year, record and archive, or search; the collections (the Japanese records in the original and in translation, the
+  traced fronts, the silhouettes) each have a page too.
+- **[*Charting WWII History*](https://erichutchins.github.io/wwii-research-kit/site/)**: the same records on maps and
+  timelines.
+- **Download it all**: *Code → Download ZIP* above, or `git clone https://github.com/erichutchins/wwii-unit-records.git`.
 
 ## Coverage
 
@@ -22,7 +34,7 @@ each is.
 
 | Subjects | Dates | Record | How complete |
 |---|---|---|---|
-| <!--n:boats-->27<!--/n--> submarines, <!--n:patrols-->39<!--/n--> war patrols | Sep 1943 – Jun 1945 | War patrol reports | USS BANG's six patrols in full (positions, dives, density layers, attack sheets); <!--n:other_boats-->26<!--/n--> other boats for one or two patrols each, positions and attack sheets |
+| <!--n:boats-->37<!--/n--> submarines, <!--n:patrols-->53<!--/n--> war patrols | Sep 1943 – Jun 1945 | War patrol reports | USS BANG's six patrols in full (positions, dives, density layers, attack sheets); <!--n:other_boats-->36<!--/n--> other boats for one or two patrols each, positions and attack sheets |
 | <!--n:ships-->26<!--/n--> surface ships | Oct 1942 – Oct 1945 | War diaries | Four ships over months (a battleship, an escort carrier, a destroyer, a destroyer escort; South Dakota's 1943 is mostly untranscribed); nineteen ships of Task Force 58 for 5 to 7 April 1945 only |
 | The Pacific submarine force | October 1944 | Its war diary | Where every boat was on 1, 15 and 31 October, and the daily log |
 | <!--n:army_units-->33<!--/n--> Army units | 1940 – 1945 | Morning reports, unit histories and journals | Changes of station only; anti-aircraft batteries and a medical detachment from North Africa to Germany, an armored division and three of its battalions, and others for shorter spans ([`army/`](army/README.md)) |
@@ -30,7 +42,7 @@ each is.
 | <!--n:convoys-->16<!--/n--> Japanese convoys | 1944 – 1945 | Movement tables, escort diaries | Each convoy a followed submarine met: route, ships, cargo |
 | The Imperial Navy's trunk convoys | Apr 1942 – Mar 1945 | The 1st Surface Escort Division's war diaries | Each month's statistics by route, every convoy on its route charts (number, escort, ships, days sailed and arrived) and every attack, loss and submarine claim marked; December 1943 in part, December 1944 not found ([`convoys/`](SCHEMA.md#the-escort-commands-convoy-tables-convoyscsv)) |
 | <!--n:other_ships-->1<!--/n--> Japanese ship | Sep 1944 – Mar 1945 | Her own war diaries and battle reports | An escort followed through the record she kept: her written positions and her log of courses, speeds and depth-charge attacks, from which her track is reckoned (`ships/jp-w-15`) |
-| <!--n:engagements-->29<!--/n--> engagements | 1943 – 1945 | Both sides' records | <!--n:engagements_pacific-->22<!--/n--> Pacific, <!--n:engagements_mediterranean-->3<!--/n--> Mediterranean, <!--n:engagements_europe-->3<!--/n--> European. The other side's record is entered for some and still to find for others; each `engagement.md` says which |
+| <!--n:engagements-->30<!--/n--> engagements | 1943 – 1945 | Both sides' records | <!--n:engagements_pacific-->23<!--/n--> Pacific, <!--n:engagements_mediterranean-->3<!--/n--> Mediterranean, <!--n:engagements_europe-->3<!--/n--> European. The other side's record is entered for some and still to find for others; each `engagement.md` says which |
 | Twelfth Army Group's front | 6 Jun 1944 – 7 Jun 1945 | Daily situation maps | The front line on <!--n:front_days-->365<!--/n--> days; the unit symbols on <!--n:symbol_days-->99<!--/n--> ([`fronts/`](fronts/README.md)) |
 
 ## Sources and citations
@@ -136,6 +148,7 @@ Hand-edited, the source of truth:
 | `silhouettes/` | Recognition silhouettes traced from the wartime plates |
 | `relief/` | Shaded relief and land masks for four map views (generated from modern elevation data) |
 | `SOURCES.yml`, `inventory.yml` | Every source; every report and how far along it is |
+| `CITATION.cff`, `.zenodo.json` | How to cite the dataset; its description for Zenodo's archive of each release |
 
 Generated by the kit's tools, never edited: every `.geojson` and `.json` (`track.geojson`, `ships.json`, `dives.json`,
 `engagement.json`, `convoys.json`, `subjects.json`, `army.json`, `seabees.json`, `operations.json`, `silhouettes.json`,
@@ -156,7 +169,16 @@ it: `SOURCES.yml` gives each one's own terms (the National Archives records are 
 Division Museum's need its credit line, the FRUPAC maps are linked and never copied). One exception among this
 repository's own files: the P.108B silhouette is adapted from a CC BY-SA 3.0 drawing and carries that licence.
 
-To cite the dataset, give its title, address and the version you used:
+To cite the dataset, give its title, address and the version you used. [`CITATION.cff`](CITATION.cff) holds the
+same (GitHub's *Cite this repository*), and [`.zenodo.json`](.zenodo.json) describes the dataset for Zenodo, which
+archives each tagged release with its own DOI. For a release:
+
+> Eric Hutchins, with Claude (Anthropic), *WWII unit records* (dataset), version v2026.12, Zenodo,
+> https://doi.org/10.5281/zenodo.24837328. CC BY 4.0.
+
+The DOI [10.5281/zenodo.24837327](https://doi.org/10.5281/zenodo.24837327) stands for every version and resolves to the
+latest; cite the version's own DOI when the values matter. For a later commit than the last release, give the
+repository and the commit or the date read instead:
 
 > Eric Hutchins, with Claude (Anthropic), *WWII unit records* (dataset), https://github.com/erichutchins/wwii-unit-records, commit `<hash>`
 > or the date read. CC BY 4.0.
