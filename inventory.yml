@@ -19,6 +19,13 @@
 # Keys follow the hull numbers, as in other patrol datasets (SS-385 patrol 1 = SS-385-P01).
 
 boats:
+  SS-188:   # SARGO, Sargo class
+    folder: boats/ss-188-sargo
+    note: "Folder 74841801 (57 pp) holds three reports: Feb-Mar 1942 ('War Patrol Number Three', p02-p15), 16 March - 7 May 1942 (its letter calls it the third, p16-p33) and 8 June - 3 August 1942 (its letter calls it the fourth, p35-p48), with endorsements to p57. They are numbered here 3, 4 and 5 in sequence. The narratives name places, not positions"
+    patrols:
+      3: { status: available, nara: [74841801], note: "pp. 02-15, 25 February - 5 March 1942, zone -8. Not done" }
+      4: { status: available, nara: [74841801], note: "pp. 16-33, 16 March - 7 May 1942, off Indochina; places in words ('60 miles east of Pulo Cecir de Mer'). Not done" }
+      5: { status: mapped, nara: [74841801], first_fix: 1942-06-08, last_fix: 1942-08-03, files: [positions, claims], note: "Fifth War Patrol (pp. 35-49; the report calls it the fourth), Fremantle 8 June 1942 by Lombok, the Makassar Strait, Sibutu and Balabac to the Anambas, the Gulf of Siam (Pulo Wai, 9 July), Miri (16 July), back by Balabac and Sibutu to the Makassar Strait (the 23 July attack off Tanjung Mangkalihat) and Lombok to Fremantle 3 August. All times zone -8 (H). The narrative (p36-p43) types one position (11 June); the rest are placed from its landmarks (assumed). Cape William, Bancoran, Sibaru and the North Natuna landfall are not placed. Entered: the ports, the passages, the two ships described (p47) and the one attack (p49: three torpedoes, all missed). No JANAC credit" }
   SS-191:   # SCULPIN, Sargo class
     folder: boats/ss-191-sculpin
     note: "Patrol folders from nara.py find: 74843438 (Dec 1941 - Feb 1942, patrols 1 and 2), 74843486 (Mar-Jul 1942), 74843556 (Sep-Oct 1942), 74843610 (Nov 1942 - Jul 1943), 74843681 (Jul-Sep 1943)"

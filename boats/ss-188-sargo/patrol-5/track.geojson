@@ -1,0 +1,427 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 5,
+    "start": "1942-06-08T08:30Z",
+    "end": "1942-08-02T18:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      115.7333,
+      -32.05
+     ],
+     [
+      114.0,
+      -20.0
+     ],
+     [
+      115.8,
+      -8.8333
+     ],
+     [
+      115.8333,
+      -8.3333
+     ],
+     [
+      119.5833,
+      5.0
+     ],
+     [
+      117.25,
+      7.6667
+     ],
+     [
+      102.8833,
+      9.9167
+     ],
+     [
+      113.9167,
+      4.45
+     ],
+     [
+      117.25,
+      7.6667
+     ],
+     [
+      119.3333,
+      5.0833
+     ],
+     [
+      119.1333,
+      0.1667
+     ],
+     [
+      115.8,
+      -8.8333
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Fremantle",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1942-06-08T08:30Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "local": "1942-06-08 1630(H)",
+    "page": "rg38-74841801/p36",
+    "note": "'Underway from Fremantle, W.A., at 1630 in accordance with Comsubssowespac Operation Order #28.' ('All times given herein are Zone -8 time.') Fremantle's standard position (placed, assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "lat. 20 long. 114 E",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1942-06-11T14:00Z",
+    "lat_raw": "20-00S",
+    "lon_raw": "114-00E",
+    "typed": "20 114 E",
+    "local": "1942-06-11 2200(H)",
+    "page": "rg38-74841801/p36",
+    "note": "'At 2200 passed through lat. 20 long. 114 E in accordance with the directive, and set course 011 for Lombok' (the hemisphere of the latitude not typed)",
+    "fix": "south latitude: off Western Australia, bound north for Lombok"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.0,
+     -20.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok Strait",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1942-06-15T16:00Z",
+    "lat_raw": "08-50S",
+    "lon_raw": "115-48E",
+    "typed": " ",
+    "local": "1942-06-16 0000(H)",
+    "page": "rg38-74841801/p36",
+    "note": "'Entered Lombok Strait about midnight.' Placed at the strait's southern entrance (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8,
+     -8.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok Strait",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1942-06-15T19:00Z",
+    "lat_raw": "08-20S",
+    "lon_raw": "115-50E",
+    "typed": " ",
+    "local": "1942-06-16 0300(H)",
+    "page": "rg38-74841801/p37",
+    "note": "'At 0300 completed passage of Lombok Strait.' Placed at the strait's northern exit (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8333,
+     -8.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Sibutu Passage",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1942-06-22T19:05Z",
+    "lat_raw": "05-00N",
+    "lon_raw": "119-35E",
+    "typed": " ",
+    "local": "1942-06-23 0305(H)",
+    "page": "rg38-74841801/p38",
+    "note": "'0200 Commenced Sibutu passage. At 0305 opposite Bongao passed a U.S. Submarine south bound, which was probably SEAWOLF.' Placed in the passage abreast Bongao (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.5833,
+     5.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Nasubata Channel",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1942-06-24T18:30Z",
+    "lat_raw": "07-40N",
+    "lon_raw": "117-15E",
+    "typed": " ",
+    "local": "1942-06-25 0230(H)",
+    "page": "rg38-74841801/p38",
+    "note": "'0230 Sighted Balabac Island and made passage via Nasubata Channel without incident.' Placed in the channel south of Balabac (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.25,
+     7.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pulo Wai",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1942-07-08T16:30Z",
+    "lat_raw": "09-55N",
+    "lon_raw": "102-53E",
+    "typed": " ",
+    "local": "1942-07-09 0030(H)",
+    "page": "rg38-74841801/p39",
+    "note": "'At 0030 sighted and identified Pulo Wai. Patrolled in vicinity'. Placed at the island (assumed)",
+    "fix": "placed at Pulo Wai, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     102.8833,
+     9.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Diplomatic ship",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1942-07-09T08:10Z",
+    "lat_raw": "09-55N",
+    "lon_raw": "102-44E",
+    "typed": " ",
+    "local": "1942-07-09 1610(H)",
+    "page": "rg38-74841801/p47",
+    "note": "'Regularly scheduled diplomatic ship enroute Bang Kok from Saigon ... about 1200 tons ... Passed 9 miles west of Pulo Wai, Gulf of Siam, on course 330. Word \"Diplomat\" painted in large white letters on hull. Not attacked.' (the narrative, p39, sights her smoke at 1525)",
+    "fix": "placed nine miles west of Pulo Wai, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     102.7333,
+     9.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Miri",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1942-07-16T11:00Z",
+    "lat_raw": "04-27N",
+    "lon_raw": "113-55E",
+    "typed": " ",
+    "local": "1942-07-16 1900(H)",
+    "page": "rg38-74841801/p40",
+    "note": "'At 1900, about five miles from the beach, water depth 17 fathoms by fathometer. There was no shipping in either the Miri or Lutang anchorages.' Placed five miles off Miri (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9167,
+     4.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Nasubata Channel",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1942-07-18T16:07Z",
+    "lat_raw": "07-40N",
+    "lon_raw": "117-15E",
+    "typed": " ",
+    "local": "1942-07-19 0007(H)",
+    "page": "rg38-74841801/p40",
+    "note": "'Completed Balabac passage via Nasabutu Channel at 0007 and set course for Bancoran Island'. Placed in the channel (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.25,
+     7.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Tanjong Unsang Light",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1942-07-20T19:14Z",
+    "lat_raw": "05-05N",
+    "lon_raw": "119-20E",
+    "typed": " ",
+    "local": "1942-07-21 0314(H)",
+    "page": "rg38-74841801/p41",
+    "note": "'Position doubtful, but finally picked up Tanjang Unsang Light at 0314.' Placed off the point (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.3333,
+     5.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small tanker",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1942-07-23T10:01Z",
+    "lat_raw": "00-10N",
+    "lon_raw": "119-08E",
+    "local": "1942-07-23 1801(H)",
+    "page": "rg38-74841801/p47",
+    "note": "'In lat 00-10 N, long 119-08 E, off Cape Mang Kelihat, Makassar Strait, a small tanker, two masts, funnel aft ... 1000 to 1200 tons, twin screw, 208 turns at 13 knots, on course 226. Attacked.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.1333,
+     0.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1942-07-23T10:43Z",
+    "lat_raw": "00-10N",
+    "lon_raw": "119-08E",
+    "local": "1942-07-23 1843(H)",
+    "page": "rg38-74841801/p49",
+    "note": "'Small tanker, 1000 ton'; three torpedoes, track 117 P, 120 P, 170 P, range 900, depth set 8; all missed ('may have missed due to fish not arming'). Narrative p41: 'Fired at 1843 in twilight, and he ran away on a westerly course'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.1333,
+     0.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok Strait",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1942-07-27T18:00Z",
+    "lat_raw": "08-50S",
+    "lon_raw": "115-48E",
+    "typed": " ",
+    "local": "1942-07-28 0200(H)",
+    "page": "rg38-74841801/p42",
+    "note": "'At 2300 commenced passage of Lombok Strait' (27 July) ... 'completed passage at 0200.' Placed at the strait's southern exit (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8,
+     -8.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Point Easy",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1942-08-02T18:30Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "local": "1942-08-03 0230(H)",
+    "page": "rg38-74841801/p43",
+    "note": "'Passed through Point Easy at 0230 and arrived at rendezvous at 0345.' Fremantle's standard position (placed, assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}
