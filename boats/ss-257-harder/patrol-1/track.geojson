@@ -1,0 +1,730 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1943-06-07T23:00Z",
+    "end": "1943-07-10T21:12Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      137.0833,
+      33.6667
+     ],
+     [
+      138.3333,
+      33.4167
+     ],
+     [
+      136.6667,
+      34.1667
+     ],
+     [
+      136.6667,
+      33.8333
+     ],
+     [
+      135.6667,
+      33.3333
+     ],
+     [
+      135.6667,
+      33.3333
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-07T23:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-06-07 1330(VW)",
+    "page": "rg38-74823232/p06",
+    "note": "\"Departed Pearl Harbor enroute to Midway in company with USS SEARAVEN and escorted by PYC CRYSTAL.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-11T19:40Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-06-11 0840(X)",
+    "page": "rg38-74823232/p06",
+    "note": "\"Arrived Midway. Received 14,750 gallons fuel oil.\" (typed (X); port position, Y would be the base's zone)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-12T03:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-06-11 1600(X)",
+    "page": "rg38-74823232/p06",
+    "note": "\"Departed Midway under air escort for assigned operating area.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-20T03:30Z",
+    "lat_raw": "33-27N",
+    "lon_raw": "137-35E",
+    "typed": "Lat. 33-27-N Long. 137-35-E",
+    "local": "1943-06-20 1330(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 70 7, \"Patrol Ship of PC type.\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.5833,
+     33.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-21T13:00Z",
+    "lat_raw": "34-05N",
+    "lon_raw": "137-15E",
+    "typed": "Lat. 34-05-N Long. 137-15-E",
+    "local": "1943-06-21 2300(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 240 10, \"Patrol Ship of PC type.\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.25,
+     34.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-21T13:30Z",
+    "lat_raw": "34-09N",
+    "lon_raw": "137-15E",
+    "typed": "Lat. 34-09-E Long. 137-15-N",
+    "local": "1943-06-21 2330(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 70 10, \"Patrol Ship of PC type.\"",
+    "fix": "ship-contact positions are the target's; the hemisphere letters typed E and N in each other's places"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.25,
+     34.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-21T14:34Z",
+    "lat_raw": "34-30N",
+    "lon_raw": "137-32E",
+    "typed": "Lat. 34-30-N Long. 137-32-E",
+    "local": "1943-06-22 0034(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 242 9, \"Convoy 2 AK and PC escort\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.5333,
+     34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-22T00:00Z",
+    "lat_raw": "33-40N",
+    "lon_raw": "137-05E",
+    "typed": "33-40 137-05",
+    "local": "1943-06-22 1000(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Planes sighted table (the submarine's position; no zone typed, K from the narrative): Float type, 160",
+    "fix": "typed without N and E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0833,
+     33.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-22T14:40Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "137-00E",
+    "typed": "Lat. 33-30-N Long. 137-00-E",
+    "local": "1943-06-23 0040(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 90 (0245: 270) 14, \"Three Patrol ships, PC type\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-22T18:18Z",
+    "lat_raw": "33-45N",
+    "lon_raw": "138-10E",
+    "typed": "Lat. 33-45-N Long. 138-10-E",
+    "local": "1943-06-23 0418(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 000 15, \"Large passenger-freighter Yawata Maru type 17,000\" (the target of the 23 June attacks; JANAC credits SAGARA MARU at this position)",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.1667,
+     33.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-23T00:05Z",
+    "lat_raw": "33-25N",
+    "lon_raw": "138-20E",
+    "typed": "33-25 138-20",
+    "local": "1943-06-23 1005(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Planes sighted table (the submarine's position; no zone typed, K from the narrative): Float type, 90 to 270",
+    "fix": "typed without N and E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.3333,
+     33.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-23T02:10Z",
+    "lat_raw": "33-26N",
+    "lon_raw": "138-21E",
+    "typed": "Lat. 33-26-N Long. 138-21-E",
+    "local": "1943-06-23 1210(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 240 15, \"Chidori torpedo boat\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.35,
+     33.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-23T20:45Z",
+    "lat_raw": "34-10N",
+    "lon_raw": "136-30E",
+    "typed": "Lat. 34-10-N Long. 136-30-E",
+    "local": "1943-06-24 0645(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 60 12, \"Convoy 3 AK and PC escort\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.5,
+     34.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-24T03:00Z",
+    "lat_raw": "34-10N",
+    "lon_raw": "136-40E",
+    "typed": "34-10 136-40",
+    "local": "1943-06-24 1300(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Planes sighted table (the submarine's position; no zone typed, K from the narrative): Float type(2), 60",
+    "fix": "typed without N and E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.6667,
+     34.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-24T08:00Z",
+    "lat_raw": "33-50N",
+    "lon_raw": "136-40E",
+    "typed": "33-50 136-40",
+    "local": "1943-06-24 1800(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Planes sighted table (the submarine's position; no zone typed, K from the narrative): Float type, 240",
+    "fix": "typed without N and E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.6667,
+     33.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-25T03:25Z",
+    "lat_raw": "33-25N",
+    "lon_raw": "135-50E",
+    "typed": "Lat. 33-25-N Long. 135-50-E",
+    "local": "1943-06-25 1325(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 280 10, \"1 AO (loaded) with air escort\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.8333,
+     33.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-25T04:00Z",
+    "lat_raw": "33-20N",
+    "lon_raw": "135-40E",
+    "typed": "33-20 135-40",
+    "local": "1943-06-25 1400(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Planes sighted table (the submarine's position; no zone typed, K from the narrative): Float type, 90",
+    "fix": "typed without N and E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.6667,
+     33.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-25T05:25Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "135-55E",
+    "typed": "Lat. 33-30-N Long. 135-55-E",
+    "local": "1943-06-25 1525(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 240 & 270 11, \"1 AK, 2 AD (light) with PC escort\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.9167,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-25T20:00Z",
+    "lat_raw": "33-20N",
+    "lon_raw": "135-40E",
+    "typed": "33-20 135-40",
+    "local": "1943-06-26 0600(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Planes sighted table (the submarine's position; no zone typed, K from the narrative): Patrol plane, 90",
+    "fix": "typed without N and E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.6667,
+     33.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-26T09:35Z",
+    "lat_raw": "33-25N",
+    "lon_raw": "135-45E",
+    "typed": "Lat. 33-25-N Long. 135-45-E",
+    "local": "1943-06-26 1935(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 270 & 90 10, \"2 Chidori torp. boats\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.75,
+     33.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-28T03:00Z",
+    "lat_raw": "34-07N",
+    "lon_raw": "137-09E",
+    "typed": "Lat. 34-07-N Long. 137-09-E",
+    "local": "1943-06-28 1300(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 240 9, \"Masts of AK hull down\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.15,
+     34.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-28T19:17Z",
+    "lat_raw": "34-28N",
+    "lon_raw": "137-40E",
+    "typed": "Lat. 34-28-N Long. 137-40-E",
+    "local": "1943-06-29 0517(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 240 & 60 6, \"Patrol ship PC type\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.6667,
+     34.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-28T22:00Z",
+    "lat_raw": "34-35N",
+    "lon_raw": "137-54E",
+    "typed": "Lat. 34-35-N Long. 137-54-E",
+    "local": "1943-06-29 0800(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 160 11, \"3 AK\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.9,
+     34.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-29T01:35Z",
+    "lat_raw": "34-37N",
+    "lon_raw": "137-45E",
+    "typed": "Lat. 34-37-N Long. 137-45-E",
+    "local": "1943-06-29 1135(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 90 0, \"Target hit on 23rd Large AK aground\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.75,
+     34.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-29T03:27Z",
+    "lat_raw": "34-33N",
+    "lon_raw": "138-10E",
+    "typed": "Lat. 34-33- N Long. 138-10-E",
+    "local": "1943-06-29 1327(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 270 10, \"1 AK\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.1667,
+     34.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-29T03:27Z",
+    "lat_raw": "34-33N",
+    "lon_raw": "137-42E",
+    "typed": "Lat. 34-33-N Long. 137-42-E",
+    "local": "1943-06-29 1327(K)",
+    "page": "rg38-74823232/p21",
+    "note": "Enemy ships sighted table (no zone typed, K from the narrative): 80 6 1/2, \"1 AK, 2 AO (heavy), air escort\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long. and trailing hyphens"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.7,
+     34.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-07-07T21:20Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-07-07 1020(X)",
+    "page": "rg38-74823232/p19",
+    "note": "\"Moored alongside USS TINOSA at Midway. Received 18,000 gallons of fuel.\" (port position); departed 1800 (X) with USS HOE",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-07-10T21:12Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-07-10 1142(VW)",
+    "page": "rg38-74823232/p19",
+    "note": "\"Moored alongside pier # 5 Submarine Base, Pearl Harbor.\" (the day from the heading \"July 8th and 10th\", assumed the 10th; port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}
