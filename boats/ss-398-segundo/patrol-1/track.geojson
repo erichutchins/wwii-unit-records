@@ -1,0 +1,1298 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1944-08-21T23:00Z",
+    "end": "1944-10-21T01:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      149.6167,
+      17.3667
+     ],
+     [
+      148.1667,
+      17.0333
+     ],
+     [
+      145.75,
+      15.2333
+     ],
+     [
+      145.75,
+      15.2333
+     ],
+     [
+      136.3833,
+      13.9333
+     ],
+     [
+      135.2833,
+      13.5
+     ],
+     [
+      131.4,
+      11.5667
+     ],
+     [
+      131.0333,
+      11.4
+     ],
+     [
+      127.3667,
+      10.4667
+     ],
+     [
+      126.9167,
+      13.5333
+     ],
+     [
+      126.9333,
+      13.85
+     ],
+     [
+      126.9,
+      13.8333
+     ],
+     [
+      125.0167,
+      23.5833
+     ],
+     [
+      121.0833,
+      21.3167
+     ],
+     [
+      121.0167,
+      21.3333
+     ],
+     [
+      120.7667,
+      21.4167
+     ],
+     [
+      120.7667,
+      21.4167
+     ],
+     [
+      120.7667,
+      21.4167
+     ],
+     [
+      120.2,
+      21.1833
+     ],
+     [
+      120.0667,
+      21.3333
+     ],
+     [
+      120.3833,
+      22.0
+     ],
+     [
+      120.3833,
+      22.0667
+     ],
+     [
+      120.3833,
+      22.0167
+     ],
+     [
+      120.3833,
+      22.0333
+     ],
+     [
+      120.45,
+      21.8333
+     ],
+     [
+      120.4,
+      21.7167
+     ],
+     [
+      120.9333,
+      19.0
+     ],
+     [
+      120.9667,
+      19.0
+     ],
+     [
+      121.0333,
+      18.9667
+     ],
+     [
+      120.9167,
+      19.0167
+     ],
+     [
+      120.9167,
+      19.0
+     ],
+     [
+      121.5,
+      19.0
+     ],
+     [
+      121.5,
+      19.0
+     ],
+     [
+      121.5,
+      19.0
+     ],
+     [
+      121.5,
+      19.0
+     ],
+     [
+      121.4167,
+      19.1333
+     ],
+     [
+      124.0333,
+      20.6833
+     ],
+     [
+      124.45,
+      20.6833
+     ],
+     [
+      138.8667,
+      21.8167
+     ],
+     [
+      140.1667,
+      21.9
+     ],
+     [
+      144.3333,
+      22.0
+     ],
+     [
+      171.3667,
+      7.1
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-21T23:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1944-08-21 1330(VW)",
+    "page": "rg38-74847624/p04",
+    "note": "\"Departed Submarine Base, Pearl Harbor, T.H., in company with U.S.S. SEAHORSE and U.S.S. WHALE as unit of coordinated attack group known as Wilkins Bears\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-01T22:48Z",
+    "lat_raw": "17-22N",
+    "lon_raw": "149-37E",
+    "local": "1944-09-02 0848(K)",
+    "page": "rg38-74847624/p28",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.6167,
+     17.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-02T04:07Z",
+    "lat_raw": "17-02N",
+    "lon_raw": "148-10E",
+    "typed": "17-02N 148-1?E",
+    "local": "1944-09-02 1407(K)",
+    "page": "rg38-74847624/p28",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": "minutes' second digit illegible; 148-10E assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.1667,
+     17.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Saipan",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-03T01:37Z",
+    "lat_raw": "15-14N",
+    "lon_raw": "145-45E",
+    "local": "1944-09-03 1137(K)",
+    "page": "rg38-74847624/p05",
+    "note": "\"Moored starboard side to U.S.S. WHALE in nest alongside U.S.S. HOLLAND, TANAPAG HARBOR, SAIPAN, M.I.\" (port position, placed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.75,
+     15.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Saipan",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-03T22:59Z",
+    "lat_raw": "15-14N",
+    "lon_raw": "145-45E",
+    "local": "1944-09-04 0859(K)",
+    "page": "rg38-74847624/p06",
+    "note": "\"Underway in company with WHALE and SEAHORSE. Own immediate errand is to deliver ComSubPac Op Plan No. 3-44 and pertinent documents to HARDHEAD at Surigao Strait.\" (port position, placed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.75,
+     15.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-05T23:54Z",
+    "lat_raw": "13-56N",
+    "lon_raw": "136-23E",
+    "local": "1944-09-06 0854(I)",
+    "page": "rg38-74847624/p28",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3833,
+     13.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-06T04:35Z",
+    "lat_raw": "13-30N",
+    "lon_raw": "135-17E",
+    "local": "1944-09-06 1335(I)",
+    "page": "rg38-74847624/p28",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.2833,
+     13.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-07T02:16Z",
+    "lat_raw": "11-34N",
+    "lon_raw": "131-24E",
+    "local": "1944-09-07 1116(I)",
+    "page": "rg38-74847624/p28",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.4,
+     11.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-07T04:25Z",
+    "lat_raw": "11-24N",
+    "lon_raw": "131-02E",
+    "local": "1944-09-07 1325(I)",
+    "page": "rg38-74847624/p28",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0333,
+     11.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-11T22:00Z",
+    "lat_raw": "10-28N",
+    "lon_raw": "127-22E",
+    "local": "1944-09-12 0700(I)",
+    "page": "rg38-74847624/p29",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes); \"Associated with\" Ship Contact 1, friendly carriers",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.3667,
+     10.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-11T22:20Z",
+    "lat_raw": "10-12N",
+    "lon_raw": "127-20E",
+    "local": "1944-09-12 0720(I)",
+    "page": "rg38-74847624/p27",
+    "note": "\"2 CV, 1 CVL, 3 CA, Many DD\", 22,000 yds, 280(T) 25 kts, radar: \"Associated with aircraft Contact No. 7. Contact made in low visibility (heavy rains). Identified as friendly when seen about 15 min. later.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.3333,
+     10.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-12T23:02Z",
+    "lat_raw": "13-32N",
+    "lon_raw": "126-55E",
+    "local": "1944-09-13 0802(I)",
+    "page": "rg38-74847624/p29",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.9167,
+     13.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-13T22:05Z",
+    "lat_raw": "13-51N",
+    "lon_raw": "126-56E",
+    "local": "1944-09-14 0705(I)",
+    "page": "rg38-74847624/p29",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.9333,
+     13.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-13T23:24Z",
+    "lat_raw": "13-50N",
+    "lon_raw": "126-54E",
+    "local": "1944-09-14 0824(I)",
+    "page": "rg38-74847624/p29",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.9,
+     13.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-25T04:54Z",
+    "lat_raw": "23-35N",
+    "lon_raw": "125-01E",
+    "local": "1944-09-25 1354(I)",
+    "page": "rg38-74847624/p29",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.0167,
+     23.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-25T21:43Z",
+    "lat_raw": "21-19N",
+    "lon_raw": "121-05E",
+    "local": "1944-09-26 0643(I)",
+    "page": "rg38-74847624/p29",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.0833,
+     21.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-26T04:59Z",
+    "lat_raw": "21-20N",
+    "lon_raw": "121-01E",
+    "typed": "21-2?N 121-01E",
+    "local": "1944-09-26 1359(I)",
+    "page": "rg38-74847624/p30",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": "minutes' second digit blotted; 21-20N assumed (21-19N at 0643, 21-25N at 1740)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.0167,
+     21.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-26T08:40Z",
+    "lat_raw": "21-25N",
+    "lon_raw": "120-46E",
+    "local": "1944-09-26 1740(I)",
+    "page": "rg38-74847624/p30",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7667,
+     21.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-26T09:26Z",
+    "lat_raw": "21-25N",
+    "lon_raw": "120-46E",
+    "local": "1944-09-26 1826(I)",
+    "page": "rg38-74847624/p30",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7667,
+     21.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-26T09:58Z",
+    "lat_raw": "21-25N",
+    "lon_raw": "120-46E",
+    "local": "1944-09-26 1858(I)",
+    "page": "rg38-74847624/p30",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7667,
+     21.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-26T11:04Z",
+    "lat_raw": "21-25N",
+    "lon_raw": "120-46E",
+    "local": "1944-09-26 2004(I)",
+    "page": "rg38-74847624/p27",
+    "note": "\"TB or PC\", 6,000 yds (est.), 055(T) 15 kts, periscope (night): \"Had small angle on bow, when sighted, mistook for sub until range had closed and ship had zigged left about 50 degrees.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7667,
+     21.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 17",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-26T16:44Z",
+    "lat_raw": "21-11N",
+    "lon_raw": "120-12E",
+    "local": "1944-09-27 0144(I)",
+    "page": "rg38-74847624/p30",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2,
+     21.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 18",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-26T21:24Z",
+    "lat_raw": "21-20N",
+    "lon_raw": "120-04E",
+    "typed": "21-2?N 120-04E",
+    "local": "1944-09-27 0624(I)",
+    "page": "rg38-74847624/p30",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": "minutes' second digit typed over; 21-20N assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.0667,
+     21.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 19",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-28T00:01Z",
+    "lat_raw": "21-10N",
+    "lon_raw": "120-23E",
+    "local": "1944-09-28 0901(I)",
+    "page": "rg38-74847624/p31",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes); 21-10N is 50 miles south of Contacts 20-23 (22-00N to 22-04N) within the hour: latitude probably mistyped, not resolved",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3833,
+     21.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 21",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-28T00:45Z",
+    "lat_raw": "22-00N",
+    "lon_raw": "120-23E",
+    "local": "1944-09-28 0945(I)",
+    "page": "rg38-74847624/p31",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3833,
+     22.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 20",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-28T01:16Z",
+    "lat_raw": "22-04N",
+    "lon_raw": "120-23E",
+    "local": "1944-09-28 0916(H)",
+    "page": "rg38-74847624/p31",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes); the table switches between zones I and H on 28 September as typed",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3833,
+     22.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 22",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-28T02:16Z",
+    "lat_raw": "22-01N",
+    "lon_raw": "120-23E",
+    "local": "1944-09-28 1016(H)",
+    "page": "rg38-74847624/p31",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes); the table switches between zones I and H on 28 September as typed",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3833,
+     22.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 23",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-28T02:21Z",
+    "lat_raw": "22-02N",
+    "lon_raw": "120-23E",
+    "local": "1944-09-28 1021(H)",
+    "page": "rg38-74847624/p31",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3833,
+     22.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 24",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-28T05:42Z",
+    "lat_raw": "21-50N",
+    "lon_raw": "120-27E",
+    "local": "1944-09-28 1342(H)",
+    "page": "rg38-74847624/p31",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.45,
+     21.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 25",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-28T10:34Z",
+    "lat_raw": "21-43N",
+    "lon_raw": "120-24E",
+    "local": "1944-09-28 1834(H)",
+    "page": "rg38-74847624/p32",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4,
+     21.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 26",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-28T14:47Z",
+    "lat_raw": "19-00N",
+    "lon_raw": "120-56E",
+    "local": "1944-09-28 2247(H)",
+    "page": "rg38-74847624/p32",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes); 160 miles south of Contact 25 four hours earlier, and the same position as Contact 27 on 4 October: date or position mistyped, not resolved",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9333,
+     19.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 27",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-03T22:05Z",
+    "lat_raw": "19-00N",
+    "lon_raw": "120-56E",
+    "local": "1944-10-04 0605(H)",
+    "page": "rg38-74847624/p32",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9333,
+     19.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 28",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-03T23:14Z",
+    "lat_raw": "19-00N",
+    "lon_raw": "120-58E",
+    "local": "1944-10-04 0714(H)",
+    "page": "rg38-74847624/p32",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9667,
+     19.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 29",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-04T00:55Z",
+    "lat_raw": "18-58N",
+    "lon_raw": "121-02E",
+    "local": "1944-10-04 0855(H)",
+    "page": "rg38-74847624/p32",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.0333,
+     18.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 30",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-04T05:04Z",
+    "lat_raw": "19-01N",
+    "lon_raw": "120-55E",
+    "local": "1944-10-04 1304(H)",
+    "page": "rg38-74847624/p32",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9167,
+     19.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 31",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-04T05:58Z",
+    "lat_raw": "19-00N",
+    "lon_raw": "120-55E",
+    "local": "1944-10-04 1358(H)",
+    "page": "rg38-74847624/p33",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9167,
+     19.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 32",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-05T01:07Z",
+    "lat_raw": "19-00N",
+    "lon_raw": "121-30E",
+    "local": "1944-10-05 0907(H)",
+    "page": "rg38-74847624/p33",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5,
+     19.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 33",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-05T01:50Z",
+    "lat_raw": "19-00N",
+    "lon_raw": "121-30E",
+    "local": "1944-10-05 0950(H)",
+    "page": "rg38-74847624/p33",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5,
+     19.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 34",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-05T02:17Z",
+    "lat_raw": "19-00N",
+    "lon_raw": "121-30E",
+    "local": "1944-10-05 1017(H)",
+    "page": "rg38-74847624/p33",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5,
+     19.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 35",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-05T05:06Z",
+    "lat_raw": "19-00N",
+    "lon_raw": "121-30E",
+    "local": "1944-10-05 1306(H)",
+    "page": "rg38-74847624/p33",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5,
+     19.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 36",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-06T01:46Z",
+    "lat_raw": "19-08N",
+    "lon_raw": "121-25E",
+    "local": "1944-10-06 0946(H)",
+    "page": "rg38-74847624/p33",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4167,
+     19.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 37",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-09T00:10Z",
+    "lat_raw": "20-41N",
+    "lon_raw": "124-02E",
+    "local": "1944-10-09 0810(H)",
+    "page": "rg38-74847624/p34",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.0333,
+     20.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 38",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-09T02:58Z",
+    "lat_raw": "20-41N",
+    "lon_raw": "124-27E",
+    "local": "1944-10-09 1058(H)",
+    "page": "rg38-74847624/p34",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.45,
+     20.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 39",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-12T00:06Z",
+    "lat_raw": "21-49N",
+    "lon_raw": "138-52E",
+    "local": "1944-10-12 0906(I)",
+    "page": "rg38-74847624/p34",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.8667,
+     21.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 40",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-12T04:40Z",
+    "lat_raw": "21-54N",
+    "lon_raw": "140-10E",
+    "local": "1944-10-12 1440(K)",
+    "page": "rg38-74847624/p34",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.1667,
+     21.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 41",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-12T23:04Z",
+    "lat_raw": "22-00N",
+    "lon_raw": "144-20E",
+    "local": "1944-10-13 0904(K)",
+    "page": "rg38-74847624/p34",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.3333,
+     22.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 42",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-10-13T02:10Z",
+    "lat_raw": "22-01N",
+    "lon_raw": "149-46E",
+    "local": "1944-10-13 1210(K)",
+    "page": "rg38-74847624/p34",
+    "note": "Aircraft contacts table (the submarine's position; typed in degrees and minutes); 149-46E is 300 miles east of Contact 41 three hours earlier at the table's 14.2 knots: longitude mistyped (144-46E?), not resolved",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.7667,
+     22.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Majuro",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-21T01:00Z",
+    "lat_raw": "7-06N",
+    "lon_raw": "171-22E",
+    "local": "1944-10-21 1200(L)",
+    "page": "rg38-74847624/p25",
+    "note": "\"Arrived Majuro.\" (port position, placed; no time typed, noon assumed; zone from the 15 October change to minus eleven)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.3667,
+     7.1
+    ]
+   }
+  }
+ ]
+}

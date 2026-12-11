@@ -1,0 +1,14 @@
+# USS HADDO (SS-255). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: HADDO
+hull: SS-255
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class; on her seventh war patrol, August to October 1944, she worked the west coast of Luzon and Mindoro with HARDER and HAKE, and was the last of the three to see HARDER"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 7, name: Seventh War Patrol, dates: 8 Aug 1944 – 3 Oct 1944 }

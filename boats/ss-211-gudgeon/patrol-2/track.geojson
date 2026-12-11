@@ -1,0 +1,778 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1942-02-25T20:00Z",
+    "end": "1942-04-15T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      169.9667,
+      28.0
+     ],
+     [
+      168.0,
+      28.4333
+     ],
+     [
+      127.3333,
+      31.0333
+     ],
+     [
+      128.2,
+      31.125
+     ],
+     [
+      127.5,
+      31.0667
+     ],
+     [
+      127.6667,
+      31.2833
+     ],
+     [
+      128.1083,
+      31.2333
+     ],
+     [
+      131.3333,
+      29.9167
+     ],
+     [
+      127.2,
+      31.8333
+     ],
+     [
+      127.175,
+      32.525
+     ],
+     [
+      127.25,
+      32.8
+     ],
+     [
+      127.55,
+      32.1667
+     ],
+     [
+      127.55,
+      33.3
+     ],
+     [
+      127.3333,
+      33.4
+     ],
+     [
+      127.5583,
+      33.8833
+     ],
+     [
+      127.9167,
+      33.8833
+     ],
+     [
+      128.3583,
+      33.7667
+     ],
+     [
+      128.7333,
+      33.7667
+     ],
+     [
+      128.7583,
+      33.7167
+     ],
+     [
+      127.3333,
+      32.4667
+     ],
+     [
+      127.2167,
+      32.0
+     ],
+     [
+      127.2167,
+      31.8167
+     ],
+     [
+      127.4667,
+      31.3
+     ],
+     [
+      127.4667,
+      32.0167
+     ],
+     [
+      129.1833,
+      30.15
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-25T20:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-02-26 0800(M)",
+    "page": "rg38-74819779/p28",
+    "note": "'Arrived N.A.S. Midway.' and 'Fueled to capacity and departed N.A.S. Midway.' the same day (no times typed; port position)",
+    "fix": "port position, not typed; time placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "plane",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-01T19:45Z",
+    "lat_raw": "28-00N",
+    "lon_raw": "169-58E",
+    "typed": "28-00-N 169\u00b0-58' E",
+    "local": "1942-03-02 0645(L)",
+    "page": "rg38-74819779/p28",
+    "note": "'In latitude 28-00-N, longitude 169\u00b0-58' E, approximately 700 miles West of Midway, sighted plane. Dove.' (zone (-11))",
+    "fix": "dash and marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.9667,
+     28.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "plane, bomb",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-02T03:00Z",
+    "lat_raw": "28-26N",
+    "lon_raw": "168-00E",
+    "typed": "28-26-N 168\u00b0-00 E",
+    "local": "1942-03-02 1400(L)",
+    "page": "rg38-74819779/p28",
+    "note": "'In latitude 28-26-N, longitude 168\u00b0-00 E, sighted another plane and dove. Plane dropped depth charge or bomb. No damage.'",
+    "fix": "dash and marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     168.0,
+     28.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "sampans",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-11T16:30Z",
+    "lat_raw": "31-02 N",
+    "lon_raw": "127-20 E",
+    "local": "1942-03-12 0130(I)",
+    "page": "rg38-74819779/p34",
+    "note": "Enemy vessels sighted (table): 1 Sampan (the positions are the boat's, as the narrative's day lines read)",
+    "fix": "sampans close aboard: the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.3333,
+     31.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "patrol plane",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-12T05:00Z",
+    "lat_raw": "31-07.5 N",
+    "lon_raw": "128-12 E",
+    "local": "1942-03-12 1400(I)",
+    "page": "rg38-74819779/p29",
+    "note": "'In latitude 31-07.5 N, longitude 128-12 E sighted 2 engine patrol plane.' (the aircraft table, p36, dates it 13 March)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.2,
+     31.125
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "sampans",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-12T13:00Z",
+    "lat_raw": "31-04 N",
+    "lon_raw": "127-30 E",
+    "local": "1942-03-12 2200(I)",
+    "page": "rg38-74819779/p34",
+    "note": "Enemy vessels sighted (table): 1 Sampan (the positions are the boat's, as the narrative's day lines read)",
+    "fix": "sampans close aboard: the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.5,
+     31.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "sampans",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-12T17:00Z",
+    "lat_raw": "31-17 N",
+    "lon_raw": "127-40 E",
+    "local": "1942-03-13 0200(I)",
+    "page": "rg38-74819779/p34",
+    "note": "Enemy vessels sighted (table): 1 Sampan (the positions are the boat's, as the narrative's day lines read)",
+    "fix": "sampans close aboard: the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6667,
+     31.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-13T07:30Z",
+    "lat_raw": "31-14 N",
+    "lon_raw": "128-06.5 E",
+    "local": "1942-03-13 1630(I)",
+    "page": "rg38-74819779/p29",
+    "note": "'In latitude 31-14 N, longitude 128-06.5 E, sighted small armed merchantman. Made approach and fired two torpedoes. Missed although one torpedo was seen to pass under ship.' (the sighting time)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.1083,
+     31.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "patrol plane (table)",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-15T05:30Z",
+    "lat_raw": "29-55 N",
+    "lon_raw": "131-20 E",
+    "local": "1942-03-15 1430(I)",
+    "page": "rg38-74819779/p36",
+    "note": "Aircraft sighted (table): 'Two engine patrol plane.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.3333,
+     29.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "sampans",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-25T10:00Z",
+    "lat_raw": "31-50 N",
+    "lon_raw": "127-12 E",
+    "typed": "31-50 S 127-12 E",
+    "local": "1942-03-25 1900(I)",
+    "page": "rg38-74819779/p35",
+    "note": "Enemy vessels sighted (table): 2 Sampans (the positions are the boat's, as the narrative's day lines read)",
+    "fix": "typed S, a slip for N (the East China Sea); sampans close aboard: the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.2,
+     31.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-25T17:00Z",
+    "lat_raw": "32-31.5 N",
+    "lon_raw": "127-10.5 E",
+    "local": "1942-03-26 0200(I)",
+    "page": "rg38-74819779/p30",
+    "note": "'In latitude 32-31.5 N, longitude 127-10.5 E, sighted darkened freighter. Made approach and fired 3 torpedoes. Two hit; freighter started down by stern and turned over.' (JANAC, janac:6/p19: UNKNOWN MARU, cargo, 4,000 tons (estimated), 26 Mar 1942, 32-31N 127-10E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.175,
+     32.525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "sampans",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-25T19:00Z",
+    "lat_raw": "32-48 N",
+    "lon_raw": "127-15 E",
+    "local": "1942-03-26 0400(I)",
+    "page": "rg38-74819779/p35",
+    "note": "Enemy vessels sighted (table): 4 Sampans (the positions are the boat's, as the narrative's day lines read)",
+    "fix": "sampans close aboard: the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.25,
+     32.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "sampans",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-26T00:00Z",
+    "lat_raw": "32-10 N",
+    "lon_raw": "127-33 E",
+    "local": "1942-03-26 0900(I)",
+    "page": "rg38-74819779/p35",
+    "note": "Enemy vessels sighted (table): 2 Sampans (the positions are the boat's, as the narrative's day lines read)",
+    "fix": "sampans close aboard: the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.55,
+     32.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "patrol vessel",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-26T03:00Z",
+    "lat_raw": "33-18 N",
+    "lon_raw": "127-33 E",
+    "local": "1942-03-26 1200(I)",
+    "page": "rg38-74819779/p30",
+    "note": "'In latitude 33-18 N, longitude 127-33 E, sighted small patrol vessel, hull down and headed away.' (the boat's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.55,
+     33.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "sampans",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-26T09:00Z",
+    "lat_raw": "33-24 N",
+    "lon_raw": "127-20 E",
+    "local": "1942-03-26 1800(I)",
+    "page": "rg38-74819779/p35",
+    "note": "Enemy vessels sighted (table): 2 Sampans (the positions are the boat's, as the narrative's day lines read)",
+    "fix": "sampans close aboard: the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.3333,
+     33.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-26T17:00Z",
+    "lat_raw": "33-53 N",
+    "lon_raw": "127-33.5 E",
+    "local": "1942-03-27 0200(I)",
+    "page": "rg38-74819779/p30",
+    "note": "'In latitude 33-53 N, longitude 127-33.5 E, sighted large cargo-passenger ship. Made approach and fired 3 torpedoes. Two hit. Saw lifeboats in water and ship sinking by bow.' (p31)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.5583,
+     33.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "sampans",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-26T18:30Z",
+    "lat_raw": "33-53 N",
+    "lon_raw": "127-55 E",
+    "local": "1942-03-27 0330(I)",
+    "page": "rg38-74819779/p35",
+    "note": "Enemy vessels sighted (table): 2 Sampans (the positions are the boat's, as the narrative's day lines read)",
+    "fix": "sampans close aboard: the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.9167,
+     33.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "freighter in fog",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-27T02:00Z",
+    "lat_raw": "33-46 N",
+    "lon_raw": "128-21.5 E",
+    "local": "1942-03-27 1100(I)",
+    "page": "rg38-74819779/p31",
+    "note": "'In latitude 33-46 N, longitude 128-21.5 E, sighted freighter in fog, made approach but could not close him.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.3583,
+     33.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "old destroyer",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-27T03:13Z",
+    "lat_raw": "33-46 N",
+    "lon_raw": "128-44 E",
+    "local": "1942-03-27 1213(I)",
+    "page": "rg38-74819779/p31",
+    "note": "'In latitude 33-46 N, longitude 128-44 E, heard fast screws on sound gear and sighted old type destroyer headed south, range about 12,000 yards'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.7333,
+     33.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "two destroyers",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-27T04:20Z",
+    "lat_raw": "33-43 N",
+    "lon_raw": "128-45.5 E",
+    "local": "1942-03-27 1320(I)",
+    "page": "rg38-74819779/p31",
+    "note": "'In latitude 33-43 N, longitude 128-45.5 E, heard fast screws on sound gear and saw two old type destroyers, range 16,000 yards hull down headed away.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.7583,
+     33.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "sampans",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-27T16:30Z",
+    "lat_raw": "32-28 N",
+    "lon_raw": "127-20 E",
+    "local": "1942-03-28 0130(I)",
+    "page": "rg38-74819779/p35",
+    "note": "Enemy vessels sighted (table): 1 Sampan (the positions are the boat's, as the narrative's day lines read)",
+    "fix": "sampans close aboard: the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.3333,
+     32.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "sampans",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-27T19:30Z",
+    "lat_raw": "32-00 N",
+    "lon_raw": "127-13 E",
+    "local": "1942-03-28 0430(I)",
+    "page": "rg38-74819779/p35",
+    "note": "Enemy vessels sighted (table): 4 Sampans (the positions are the boat's, as the narrative's day lines read)",
+    "fix": "sampans close aboard: the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.2167,
+     32.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-27T22:34Z",
+    "lat_raw": "31-49 N",
+    "lon_raw": "127-13 E",
+    "local": "1942-03-28 0734(I)",
+    "page": "rg38-74819779/p31",
+    "note": "'In latitude 31-49 N, longitude 127-13 E, sighted small armed merchantman. Identified it as same one that was contacted on March 13, 1942. Fired two torpedoes; saw second pass under ship, no explosion: fired one more but target maneuvered to avoid. Freighter commenced depth charge attack ... (Q-ship)'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.2167,
+     31.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "sampans",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-28T14:00Z",
+    "lat_raw": "31-18 N",
+    "lon_raw": "127-28 E",
+    "local": "1942-03-28 2300(I)",
+    "page": "rg38-74819779/p36",
+    "note": "Enemy vessels sighted (table): 2 Sampans (the positions are the boat's, as the narrative's day lines read)",
+    "fix": "sampans close aboard: the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4667,
+     31.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "sampans",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-28T17:00Z",
+    "lat_raw": "32-01 N",
+    "lon_raw": "127-28 E",
+    "local": "1942-03-29 0200(I)",
+    "page": "rg38-74819779/p36",
+    "note": "Enemy vessels sighted (table): 2 Sampans (the positions are the boat's, as the narrative's day lines read)",
+    "fix": "sampans close aboard: the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4667,
+     32.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "sampans",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-29T16:00Z",
+    "lat_raw": "30-09 N",
+    "lon_raw": "129-11 E",
+    "local": "1942-03-30 0100(I)",
+    "page": "rg38-74819779/p36",
+    "note": "Enemy vessels sighted (table): 1 Sampan (the positions are the boat's, as the narrative's day lines read)",
+    "fix": "sampans close aboard: the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.1833,
+     30.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-04-10T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-04-10 1200(M)",
+    "page": "rg38-74819779/p32",
+    "note": "'Fueled and departed Midway.' (no time typed; port position)",
+    "fix": "port position, not typed; time placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-04-15T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-04-15 1200(VW)",
+    "page": "rg38-74819779/p32",
+    "note": "'Made rendezvous with U.S.S. LITCHFIELD and U.S.S. POMPANO ... Arrived Pearl Harbor, T.H.' (no time typed; port position)",
+    "fix": "port position, not typed; time placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

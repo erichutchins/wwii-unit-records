@@ -1,0 +1,1225 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 9,
+    "start": "1944-03-23T23:05Z",
+    "end": "1944-05-20T22:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      163.7,
+      22.4667
+     ],
+     [
+      144.15,
+      18.2
+     ],
+     [
+      142.5167,
+      19.1
+     ],
+     [
+      140.0833,
+      19.25
+     ],
+     [
+      140.1667,
+      21.9
+     ],
+     [
+      137.5833,
+      15.4333
+     ],
+     [
+      133.05,
+      7.3833
+     ],
+     [
+      134.3,
+      7.55
+     ],
+     [
+      133.9,
+      8.65
+     ],
+     [
+      134.3,
+      7.5333
+     ],
+     [
+      133.1,
+      7.7167
+     ],
+     [
+      134.2167,
+      6.85
+     ],
+     [
+      134.2833,
+      6.8667
+     ],
+     [
+      134.3667,
+      6.85
+     ],
+     [
+      130.3333,
+      6.3833
+     ],
+     [
+      131.75,
+      6.4
+     ],
+     [
+      134.8833,
+      8.3333
+     ],
+     [
+      134.8833,
+      8.3333
+     ],
+     [
+      134.9167,
+      8.4833
+     ],
+     [
+      134.9167,
+      8.4833
+     ],
+     [
+      135.3667,
+      11.2
+     ],
+     [
+      134.8333,
+      10.8667
+     ],
+     [
+      132.8333,
+      10.3
+     ],
+     [
+      134.25,
+      11.6833
+     ],
+     [
+      139.4333,
+      11.1667
+     ],
+     [
+      144.6,
+      11.2
+     ],
+     [
+      145.2167,
+      11.1833
+     ],
+     [
+      145.5333,
+      11.1833
+     ],
+     [
+      145.5833,
+      11.1833
+     ],
+     [
+      148.2,
+      11.6833
+     ],
+     [
+      155.1667,
+      15.2167
+     ],
+     [
+      158.4167,
+      16.9667
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-23T23:05Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1944-03-23 1335(VW)",
+    "page": "rg38-74857473/p03",
+    "note": "\"Departed Pearl for 9th War Patrol, via Midway.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-28T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-03-27 1200(Y)",
+    "page": "rg38-74857473/p03",
+    "note": "\"Arrived Midway. Delayed two days awaiting new Operation Order.\" (port position; time not typed, noon assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-30T04:28Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-03-29 1628(Y)",
+    "page": "rg38-74857473/p03",
+    "note": "\"Departed Midway on 9th War Patrol.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-02T22:34Z",
+    "lat_raw": "22-28N",
+    "lon_raw": "163-42E",
+    "local": "1944-04-03 0934(L)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: R* (SD interference. Dived. No contact.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     163.7,
+     22.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-07T01:18Z",
+    "lat_raw": "18-12N",
+    "lon_raw": "144-09E",
+    "local": "1944-04-07 1118(K)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: Flying Boat; 8 mile; 310, 125 Kt; SD (Dived. No interference.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.15,
+     18.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-04-07T14:37Z",
+    "lat_raw": "19-25N",
+    "lon_raw": "142-15E",
+    "local": "1944-04-08 0037(K)",
+    "page": "rg38-74857473/p17",
+    "note": "Ship contacts table: SS; 3350 yds; 130, 5 kt; SN R. \"Believed to be friendly sub.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.25,
+     19.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-04-07T15:37Z",
+    "lat_raw": "19-12N",
+    "lon_raw": "142-15E",
+    "local": "1944-04-08 0137(K)",
+    "page": "rg38-74857473/p17",
+    "note": "Ship contacts table: Convoy; 16,000 yds; 140, 9 kt; R. \"20 Marus 25 DD or DE. Two hits in very large AO. Two other hits in one or two Marus.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.25,
+     19.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-07T17:43Z",
+    "lat_raw": "19-06N",
+    "lon_raw": "142-31E",
+    "local": "1944-04-08 0343(K)",
+    "page": "rg38-74857473/p20",
+    "note": "Torpedo attack form: Attack ONE, large loaded tanker (whale factory silhouette), 4 torpedoes forward; the narrative (p06) fires at 0339 K, hits at 0340 and 0342. Two hits in the tanker, two more believed in the far column",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.5167,
+     19.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-09T06:30Z",
+    "lat_raw": "19-15N",
+    "lon_raw": "140-05E",
+    "local": "1944-04-09 1630(K)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: R* (Interference. Did not dive. No contact.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0833,
+     19.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-09T20:10Z",
+    "lat_raw": "21-54N",
+    "lon_raw": "140-10E",
+    "local": "1944-04-10 0610(K)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: R* (Interference. Did not dive. No contact.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.1667,
+     21.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-11T04:10Z",
+    "lat_raw": "15-26N",
+    "lon_raw": "137-35E",
+    "local": "1944-04-11 1410(K)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: R* (Interference. Did not dive. No contact.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.5833,
+     15.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-04-12T07:52Z",
+    "lat_raw": "10-26N",
+    "lon_raw": "134-29E",
+    "local": "1944-04-12 1752(K)",
+    "page": "rg38-74857473/p17",
+    "note": "Ship contacts table: Sampan; 8000 yds; 340, 5 kt; SD. \"Battle surfaced, results inconclusive.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.4833,
+     10.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 1",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-04-12T08:58Z",
+    "lat_raw": "10-26N",
+    "lon_raw": "134-29E",
+    "local": "1944-04-12 1858(K)",
+    "page": "rg38-74857473/p25",
+    "note": "Gun attack form: Gun Attack ONE, a fishing sampan (Contact 3; narrative p07: \"Fired small arms and a few rounds of 4 inch ammunition at 2100 yards range\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.4833,
+     10.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-13T06:15Z",
+    "lat_raw": "7-23N",
+    "lon_raw": "133-03E",
+    "local": "1944-04-13 1615(K)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: Biplane; 6 mile; 310, 125 Kt; SD (Dived. No interference.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.05,
+     7.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-04-13T18:05Z",
+    "lat_raw": "5-57N",
+    "lon_raw": "134-09E",
+    "local": "1944-04-14 0405(K)",
+    "page": "rg38-74857473/p17",
+    "note": "Ship contacts table: SS; 6000 yds; SN R. \"U.S.S. TANG\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.15,
+     5.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-15T01:33Z",
+    "lat_raw": "7-33N",
+    "lon_raw": "134-18E",
+    "local": "1944-04-15 1133(K)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: Flying Boat; 10 mile; 270, 125 Kt; P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3,
+     7.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-15T20:45Z",
+    "lat_raw": "8-39N",
+    "lon_raw": "133-54E",
+    "local": "1944-04-16 0645(K)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: Flying Boat; 8 mile; 330, 125 Kt; SD* (Radar interference. No contact. Dived.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.9,
+     8.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-18T01:10Z",
+    "lat_raw": "7-32N",
+    "lon_raw": "134-18E",
+    "local": "1944-04-18 1110(K)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: Flying Boat; 8 mile; 270, 125 Kt; P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-18T21:23Z",
+    "lat_raw": "7-43N",
+    "lon_raw": "133-06E",
+    "local": "1944-04-19 0523(H)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: 7 mile; R (No interference. Dived. Interference was noted during preceding 1 1/2 hours, however.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.1,
+     7.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-04-18T22:25Z",
+    "lat_raw": "7-43N",
+    "lon_raw": "133-05E",
+    "local": "1944-04-19 0625(H)",
+    "page": "rg38-74857473/p17",
+    "note": "Ship contacts table: Sampan; 15,000 yds; ?; SD. \"Probably fishing.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.0833,
+     7.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-20T05:23Z",
+    "lat_raw": "6-51N",
+    "lon_raw": "134-13E",
+    "local": "1944-04-20 1323(H)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: Zero; 5 mile; P (Approaching Anguar Island for landing.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.2167,
+     6.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-20T06:58Z",
+    "lat_raw": "6-52N",
+    "lon_raw": "134-17E",
+    "local": "1944-04-20 1458(H)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: Medium Bomber; 5 mile; P (Approaching Anguar Island for landing.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.2833,
+     6.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-20T08:49Z",
+    "lat_raw": "6-51N",
+    "lon_raw": "134-22E",
+    "local": "1944-04-20 1649(H)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: Medium Bomber; 5 mile; P (Approaching Anguar Island for landing.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3667,
+     6.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-21T23:00Z",
+    "lat_raw": "6-23N",
+    "lon_raw": "130-20E",
+    "local": "1944-04-22 0700(H)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: Flying Boat; 8 mile; 145, 150 Kt; SD (Dived. No Radar contact, but interference noted.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.3333,
+     6.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-22T08:43Z",
+    "lat_raw": "6-24N",
+    "lon_raw": "131-45E",
+    "local": "1944-04-22 1643(H)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: Flying Boat; 8 mile; 270, 150 Kt; SD (Dived. No Radar contact, no interference. Interference was noted during preceding 1 1/2 hours.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.75,
+     6.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-04-26T14:55Z",
+    "lat_raw": "8-29N",
+    "lon_raw": "134-54E",
+    "local": "1944-04-26 2255(H)",
+    "page": "rg38-74857473/p17",
+    "note": "Ship contacts table: Convoy; 17,000 yds; 350, 12 kt; R. \"5 Marus 5 DD. Sank 4 freighters and one escort during the night.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.9,
+     8.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-26T16:02Z",
+    "lat_raw": "8-20N",
+    "lon_raw": "134-53E",
+    "local": "1944-04-27 0002(H)",
+    "page": "rg38-74857473/p21",
+    "note": "Torpedo attack form: Attack TWO, 6 torpedoes forward at four new type AK, four hits (narrative p10: two sunk, two damaged)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.8833,
+     8.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-26T16:06Z",
+    "lat_raw": "8-20N",
+    "lon_raw": "134-53E",
+    "local": "1944-04-27 0006(H)",
+    "page": "rg38-74857473/p22",
+    "note": "Torpedo attack form: Attack THREE, 4 Mk 18 aft at the escort and the freighters beyond; one hit (narrative p11: one AK damaged in Attack 2 sunk)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.8833,
+     8.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-26T17:57Z",
+    "lat_raw": "8-29N",
+    "lon_raw": "134-55E",
+    "local": "1944-04-27 0157(H)",
+    "page": "rg38-74857473/p23",
+    "note": "Torpedo attack form: Attack FOUR, time typed 0057; the narrative (p12) fires 6 torpedoes at 0157 H, two hits in the damaged AK (later identified as Awazisan Maru class, 9794 tons)",
+    "fix": "The narrative (p12) fires at 0157 H, between the 0140 stop and Attack 5 at 0202; the form types 0057"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.9167,
+     8.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-26T18:02Z",
+    "lat_raw": "8-29N",
+    "lon_raw": "134-55E",
+    "local": "1944-04-27 0202(H)",
+    "page": "rg38-74857473/p24",
+    "note": "Torpedo attack form: Attack FIVE, 3 torpedoes aft at three escorts, one hit (narrative p12: escort probably Wakatake class ODD, sunk)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.9167,
+     8.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-28T04:28Z",
+    "lat_raw": "11-12N",
+    "lon_raw": "135-22E",
+    "local": "1944-04-28 1228(H)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: Zero; 5 mile; 000, 200 Kt; SD (Dived.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.3667,
+     11.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 17",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-29T07:28Z",
+    "lat_raw": "10-52N",
+    "lon_raw": "134-50E",
+    "local": "1944-04-29 1528(H)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: R* (Interference. Dived.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.8333,
+     10.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 18",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-30T05:22Z",
+    "lat_raw": "10-18N",
+    "lon_raw": "132-50E",
+    "local": "1944-04-30 1322(H)",
+    "page": "rg38-74857473/p18",
+    "note": "Plane contacts table: R* (Interference. Dived.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.8333,
+     10.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 19",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-05-01T04:28Z",
+    "lat_raw": "11-41N",
+    "lon_raw": "134-15E",
+    "local": "1944-05-01 1228(H)",
+    "page": "rg38-74857473/p19",
+    "note": "Plane contacts table: R* (Interference. Dived.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.25,
+     11.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-05-01T14:03Z",
+    "lat_raw": "12-32N",
+    "lon_raw": "135-04E",
+    "local": "1944-05-01 2203(H)",
+    "page": "rg38-74857473/p17",
+    "note": "Ship contacts table: SS; 6300 yds; 240, 13 kt; R. \"U.S.S. BLACKFISH\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.0667,
+     12.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 20",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-05-05T01:25Z",
+    "lat_raw": "11-10N",
+    "lon_raw": "139-26E",
+    "local": "1944-05-05 1125(K)",
+    "page": "rg38-74857473/p19",
+    "note": "Plane contacts table: Flying Boat; 8 mile; 000, 150 Kt; SD (Dived. No interference, but interference was noted during preceding 1 1/2 hours.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.4333,
+     11.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-05-05T20:00Z",
+    "lat_raw": "11-10N",
+    "lon_raw": "142-03E",
+    "local": "1944-05-06 0600(K)",
+    "page": "rg38-74857473/p17",
+    "note": "Ship contacts table: SS; 8 miles; 045, 15 kt; SD. \"Dived, unable to close.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.05,
+     11.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 21",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-05-06T20:20Z",
+    "lat_raw": "11-12N",
+    "lon_raw": "144-36E",
+    "local": "1944-05-07 0620(K)",
+    "page": "rg38-74857473/p19",
+    "note": "Plane contacts table: Flying Boat; 8 mile; 135, 150 Kt; SD (Dived. No interference.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6,
+     11.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 22",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-05-07T01:45Z",
+    "lat_raw": "11-11N",
+    "lon_raw": "145-13E",
+    "local": "1944-05-07 1145(K)",
+    "page": "rg38-74857473/p19",
+    "note": "Plane contacts table: Large Flight B-24's; 12 mile; 135, 250 Kt; SD (Dived.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.2167,
+     11.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 23",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-05-07T03:45Z",
+    "lat_raw": "11-11N",
+    "lon_raw": "145-32E",
+    "local": "1944-05-07 1345(K)",
+    "page": "rg38-74857473/p19",
+    "note": "Plane contacts table: R* (Interference. Dived.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5333,
+     11.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 24",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-05-07T05:00Z",
+    "lat_raw": "11-11N",
+    "lon_raw": "145-35E",
+    "local": "1944-05-07 1500(K)",
+    "page": "rg38-74857473/p19",
+    "note": "Plane contacts table: R* (Interference. Did not surface.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5833,
+     11.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 25",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-05-08T02:19Z",
+    "lat_raw": "11-41N",
+    "lon_raw": "148-12E",
+    "local": "1944-05-08 1219(K)",
+    "page": "rg38-74857473/p19",
+    "note": "Plane contacts table: Medium Bomber; 8 mile; 270, 200 Kt; SD* (Dived. Interference noted.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.2,
+     11.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 26",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-05-09T23:10Z",
+    "lat_raw": "15-13N",
+    "lon_raw": "155-10E",
+    "local": "1944-05-10 1010(L)",
+    "page": "rg38-74857473/p19",
+    "note": "Plane contacts table: Flying Boat; 8 mile; 300, 150 Kt; SD (Dived.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.1667,
+     15.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 27",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-05-10T21:53Z",
+    "lat_raw": "16-58N",
+    "lon_raw": "158-25E",
+    "local": "1944-05-11 0853(L)",
+    "page": "rg38-74857473/p19",
+    "note": "Plane contacts table: Flying Boat; 12 mile; 300, 150 Kt; SD (Dived. Inspected thru periscope. Painted light grey camouflage. Dark underside of wings.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.4167,
+     16.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-05-16T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-05-15 1200(Y)",
+    "page": "rg38-74857473/p15",
+    "note": "\"May 15, West Longitude Date. Arrived Midway.\" (port position; time not typed, noon assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-05-20T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1944-05-20 1300(VW)",
+    "page": "rg38-74857473/p15",
+    "note": "\"Arrived Pearl.\" (port position; zone not typed, VW assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

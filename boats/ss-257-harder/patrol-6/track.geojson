@@ -1,0 +1,71 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 6,
+    "start": "1944-08-23T22:47Z",
+    "end": "1944-08-23T22:47Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      119.7,
+      15.7167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "HAKE Ship 3",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1944-08-23T21:54Z",
+    "lat_raw": "15-43N",
+    "lon_raw": "119-42E",
+    "typed": "15-43'N 119-42'E",
+    "local": "1944-08-24 0554(H)",
+    "page": "rg38-74822391/p21",
+    "note": "From USS HAKE's report (her Sixth War Patrol), ship contact table: 'Unident AM.', initial range 7500, course 029, speed 9, by sound, 'Entered Bay before attack.' HAKE's narrative (p09): '0554- Sighted tops of two ships bearing 183\u00b0 T and 173\u00b0 T ... Target zigged away at range 6200 yards, apparently to enter DASOL BAY while screen stayed outside ... Escort was a # 13 class # AM7-12' (the escort's position, not HARDER's; zone H from the table's first rows)",
+    "fix": "apostrophes after the minutes; the target's position, not HARDER's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7,
+     15.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "periscope seen by HAKE",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1944-08-23T22:47Z",
+    "lat_raw": "15-43N",
+    "lon_raw": "119-42E",
+    "typed": " ",
+    "local": "1944-08-24 0647(H)",
+    "page": "rg38-74822391/p09",
+    "note": "HAKE's narrative: '0647 to 0710- Sighted Harder's periscope dead ahead about 600-700 yards. Sound reported faint screws on this bearing. Came right to 180\u00b0 T. At this point the AM gave us three good strong pings so took a look at him ... Range was 2000 yards. Figured he had contacted us so started deep and rigged ship for silent running.' Earlier (0453): 'Dove for submerged patrol of area about 4 miles off Hermana Mayor Island.' The last record of HARDER",
+    "fix": "placed (assumed): HAKE types no position here; the escort's position at 0554 (HAKE ship contact 3, p21), off Dasol Bay and Hermana Mayor Island; HARDER was 600-700 yards from HAKE"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7,
+     15.7167
+    ]
+   }
+  }
+ ]
+}

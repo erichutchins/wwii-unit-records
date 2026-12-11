@@ -4,7 +4,7 @@ hull: SS-220
 class: Gato
 silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
 kind: submarine
-plain: "a fleet submarine of the Gato class, on her tenth war patrol, in a pack with QUEENFISH and PICUDA"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Gato class: her tenth war patrol in a pack with QUEENFISH and PICUDA (Nov 1944), her twelfth off Karafuto and Hokkaido with rockets, guns and a landing party (Jun-Aug 1945)"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao) / 21 (Gato); the check allows 30 nm of DR on top
 dives: false
 
@@ -12,3 +12,4 @@ map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
     - { n: 10, name: Tenth War Patrol, dates: 4 Nov 1944 – 19 Nov 1944 }
+    - { n: 12, name: Twelfth War Patrol, dates: 8 Jun 1945 – 2 Aug 1945 }

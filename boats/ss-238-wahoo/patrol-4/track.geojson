@@ -1,0 +1,1036 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 4,
+    "start": "1943-02-23T22:30Z",
+    "end": "1943-04-06T22:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      126.2667,
+      33.0167
+     ],
+     [
+      126.1833,
+      32.95
+     ],
+     [
+      125.1167,
+      34.0167
+     ],
+     [
+      123.0167,
+      37.6
+     ],
+     [
+      122.3167,
+      38.4833
+     ],
+     [
+      122.3,
+      38.45
+     ],
+     [
+      122.3,
+      38.45
+     ],
+     [
+      122.3,
+      38.45
+     ],
+     [
+      124.55,
+      38.1833
+     ],
+     [
+      124.55,
+      38.0833
+     ],
+     [
+      121.0167,
+      38.6167
+     ],
+     [
+      122.2,
+      38.55
+     ],
+     [
+      122.4167,
+      39.0167
+     ],
+     [
+      122.2667,
+      39.0
+     ],
+     [
+      123.4,
+      38.2167
+     ],
+     [
+      123.4,
+      38.2167
+     ],
+     [
+      123.4333,
+      38.1667
+     ],
+     [
+      129.6833,
+      30.4333
+     ],
+     [
+      140.25,
+      31.0833
+     ],
+     [
+      150.4167,
+      31.5
+     ],
+     [
+      -177.3667,
+      28.2167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl Harbor",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-02-23T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-02-23 1300(VW)",
+    "page": "rg38-74859085/p02",
+    "note": "'1300VW; Underway from PEARL for patrol areas via MIDWAY.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-02-27T20:30Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-02-27 0830(Y)",
+    "page": "rg38-74859085/p02",
+    "note": "'0830Y; Moored starboard side to the port side U.S.S. TARPON, at SuBase MIDWAY.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-02-28T02:30Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-02-27 1430(Y)",
+    "page": "rg38-74859085/p02",
+    "note": "'1430Y; Departed MIDWAY for patrol areas having taken on 16,000 gallons fuel oil' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Mara To",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-12T21:00Z",
+    "lat_raw": "33-01N",
+    "lon_raw": "126-16E",
+    "typed": " ",
+    "local": "1943-03-13 0600(I)",
+    "page": "rg38-74859085/p03",
+    "note": "'0600I; Dived with MARA TO Light, just off the Southwest Coast of SAISHU TO, bearing 358T. distant 6 miles'",
+    "fix": "placed (assumed): 6 miles south of Mara To light (about 33-07N 126-16E), from the bearing in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.2667,
+     33.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-13T08:04Z",
+    "lat_raw": "32-57.25N",
+    "lon_raw": "126-11E",
+    "typed": "32\u00b0 57\u00bc'N 126\u00b0 11'E",
+    "local": "1943-03-13 1704(I)",
+    "page": "rg38-74859085/p18",
+    "note": "Enemy ships sighted: 1 - 1,000 ton AK, course 040, 12 knots (Attack 1's target, 'SMOKY MARU', p03)",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.1833,
+     32.9542
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-13T08:04Z",
+    "lat_raw": "32-57N",
+    "lon_raw": "126-11E",
+    "local": "1943-03-13 1704(I)",
+    "page": "rg38-74859085/p20",
+    "note": "Summary of attacks: one torpedo, stern, 0 hits, 1,000 ton AK. 'At 1704I fired one torpedo from a stern tube at 1,000 ton ship, range 1,000 yards, 90 port track, speed 12 knots. Missed' (p03)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.1833,
+     32.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Kakyo To",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-13T21:00Z",
+    "lat_raw": "34-01N",
+    "lon_raw": "125-07E",
+    "typed": " ",
+    "local": "1943-03-14 0600(I)",
+    "page": "rg38-74859085/p04",
+    "note": "'0600I; Dived with KAKYO TO light bearing 000T. distant 3 miles'",
+    "fix": "placed (assumed): 3 miles south of Kakyo To light (about 34-04N 125-07E), from the bearing in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.1167,
+     34.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-15T05:15Z",
+    "lat_raw": "34-04.5N",
+    "lon_raw": "125-53.5E",
+    "typed": "34\u00b0 04\u00bd'N 125\u00b0 53\u00bd'E",
+    "local": "1943-03-15 1415(I)",
+    "page": "rg38-74859085/p18",
+    "note": "Enemy ships sighted: Small Patrol or Gun Boat, course 270, High ('lost him in the haze', p04)",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.8917,
+     34.075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Shantung Promontory",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-17T20:55Z",
+    "lat_raw": "37-36N",
+    "lon_raw": "123-01E",
+    "typed": " ",
+    "local": "1943-03-18 0455(H)",
+    "page": "rg38-74859085/p06",
+    "note": "'0455H; Dived with SHANTUNG PROMONTORY Light bearing 231 distant 19 miles.'",
+    "fix": "placed (assumed): 19 miles on 051 from Shantung Promontory light (about 37-24N 122-42E)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.0167,
+     37.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-18T21:15Z",
+    "lat_raw": "38-29.5N",
+    "lon_raw": "122-18.5E",
+    "typed": "38\u00b0 29\u00bd'N 122\u00b0 18\u00bd'E",
+    "local": "1943-03-19 0515(H)",
+    "page": "rg38-74859085/p18",
+    "note": "Enemy ships sighted: 1 - 4,065 Ton AK NANKA MARU, course 305, 9 knots (Attack 2)",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.3083,
+     38.4917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-18T21:15Z",
+    "lat_raw": "38-29N",
+    "lon_raw": "122-19E",
+    "local": "1943-03-19 0515(H)",
+    "page": "rg38-74859085/p20",
+    "note": "Summary of attacks: one Torpex, 1 hit, 4,065 sunk, AK NANKA MARU. '0515H; Fired one Torpex torpedo at medium sized freighter identified as NANKA MARU ... After part of ship disintegrated and the forward part sank in two minutes, and 26 seconds.' (p06; JANAC ZOGEN MARU)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.3167,
+     38.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-19T01:16Z",
+    "lat_raw": "38-27.5N",
+    "lon_raw": "122-18.25E",
+    "typed": "38\u00b0 27\u00bd'N 122\u00b0 18\u00bc'E",
+    "local": "1943-03-19 0916(H)",
+    "page": "rg38-74859085/p18",
+    "note": "Enemy ships sighted: 1 - AK or Naval Auxiliary TOTTORI MARU, 5,973 tons, course 295, 9 knots (Attacks 3A-3C)",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.3042,
+     38.4583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3A",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-19T01:16Z",
+    "lat_raw": "38-27N",
+    "lon_raw": "122-18E",
+    "local": "1943-03-19 0916(H)",
+    "page": "rg38-74859085/p20",
+    "note": "Summary of attacks: two Torpex (1 dud), 5,973 damaged or probably sunk, TOTTORI MARU. '0916H; Fired two Torpex torpedoes ... Second torpedo hit him amidship, but it was a dud.' (p06; JANAC KOWA MARU)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.3,
+     38.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3B",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-19T01:21Z",
+    "lat_raw": "38-27N",
+    "lon_raw": "122-18E",
+    "typed": "38-27 N 122-18 E",
+    "local": "1943-03-19 0921(H)",
+    "page": "rg38-74859085/p21",
+    "note": "Summary of attacks: one torpedo, 0 hits, TOTTORI MARU. '0921H; Checked the set up and fired another torpedo. The target maneuvered and avoided.' (p06)",
+    "fix": "spaces removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.3,
+     38.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3C",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-19T01:26Z",
+    "lat_raw": "38-27N",
+    "lon_raw": "122-18E",
+    "local": "1943-03-19 0926(H)",
+    "page": "rg38-74859085/p21",
+    "note": "Summary of attacks: one torpedo, 0 hits, TOTTORI MARU. '0926H; Fired fourth torpedo right up his rump. Again the target maneuvered and avoided. Target fired at periscope.' (p06)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.3,
+     38.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-20T23:00Z",
+    "lat_raw": "38-10.5N",
+    "lon_raw": "124-33E",
+    "typed": "38\u00b0 10\u00bd'N 124\u00b0 33'E",
+    "local": "1943-03-21 0700(H)",
+    "page": "rg38-74859085/p18",
+    "note": "Enemy ships sighted: 1 - AK 7,210 tons SEIWA MARU, course 000, 11 knots (Attack 4)",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.55,
+     38.175
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-20T23:00Z",
+    "lat_raw": "38-11N",
+    "lon_raw": "124-33E",
+    "local": "1943-03-21 0700(H)",
+    "page": "rg38-74859085/p21",
+    "note": "Summary of attacks: three torpedoes, 1 Torpex hit, 7,210 sunk, AK SEIWA MARU. '0700H; Fired three torpedoes at large freighter identified as SEIWA MARU ... Third torpedo hit him amidships' (p07; JANAC HOZAN MARU)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.55,
+     38.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-21T01:58Z",
+    "lat_raw": "38-04.5N",
+    "lon_raw": "124-32.5E",
+    "typed": "38\u00b0 04\u00bd'N 124\u00b0 32\u00bd'E",
+    "local": "1943-03-21 0958(H)",
+    "page": "rg38-74859085/p18",
+    "note": "Enemy ships sighted: 1 - AK 6,543 tons NITU MARU, course 357, 10 knots (Attack 5)",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.5417,
+     38.075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-21T01:58Z",
+    "lat_raw": "38-05N",
+    "lon_raw": "124-33E",
+    "local": "1943-03-21 0958(H)",
+    "page": "rg38-74859085/p22",
+    "note": "Summary of attacks: three torpedoes, 2 Torpex hits, 6,543 sunk, AK NITU MARU. '0958H; Fired a spread of three torpedoes at large freighter, indentified as NITU MARU' (p08; JANAC NITTSU MARU)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.55,
+     38.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-22T20:43Z",
+    "lat_raw": "38-37.25N",
+    "lon_raw": "121-01.25E",
+    "typed": "38\u00b0 37\u00bc'N 121\u00b0 01\u00bc'E",
+    "local": "1943-03-23 0443(H)",
+    "page": "rg38-74859085/p18",
+    "note": "Enemy ships sighted: 1 - AK 2,427 tons KATYOSAN MARU, course 138, 8 knots (Attack 6)",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.0208,
+     38.6208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-22T20:43Z",
+    "lat_raw": "38-37N",
+    "lon_raw": "121-01E",
+    "local": "1943-03-23 0443(H)",
+    "page": "rg38-74859085/p22",
+    "note": "Summary of attacks: one torpedo, 1 T.N.T. hit, 2,427 sunk, AK KATYOSAN MARU. '0443H; Fired one TNT torpedo at medium sized collier' (p09; JANAC UNKNOWN MARU)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.0167,
+     38.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-23T22:45Z",
+    "lat_raw": "38-33N",
+    "lon_raw": "122-12E",
+    "typed": "38\u00b0 - 33'N 122\u00b0 - 12'E",
+    "local": "1943-03-24 0645(H)",
+    "page": "rg38-74859085/p19",
+    "note": "Description of planes sighted: Float, SW, 2,000 ('0645H; Sighted single float type airplane', p10)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.2,
+     38.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-24T04:49Z",
+    "lat_raw": "38-47N",
+    "lon_raw": "122-16.5E",
+    "typed": "38\u00b0 47'N 122\u00b0 16\u00bd'E",
+    "local": "1943-03-24 1249(H)",
+    "page": "rg38-74859085/p18",
+    "note": "Enemy ships sighted: Freighter passed 16,000 yards ahead 4 to 5,000 tons, course 265, 10 knots",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.275,
+     38.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-24T11:49Z",
+    "lat_raw": "39-01N",
+    "lon_raw": "122-24.75E",
+    "typed": "39\u00b0 01'N 122\u00b0 24\u00be'E",
+    "local": "1943-03-24 1949(H)",
+    "page": "rg38-74859085/p18",
+    "note": "Enemy ships sighted: 1 - AO 7,499 tons SYOYO MARU, course 263, 12 knots (Attacks 7 and 8)",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.4125,
+     39.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-24T11:49Z",
+    "lat_raw": "39-01N",
+    "lon_raw": "122-25E",
+    "local": "1943-03-24 1949(H)",
+    "page": "rg38-74859085/p22",
+    "note": "Summary of attacks: 4 torpedoes (asterisk), 0 hits, AO SYOYO MARU. '1949H; Fired a spread of three torpedoes ... The first two torpedoes had premature explosions ... 1955H; Fired fourth torpedo and it missed.' (p11)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.4167,
+     39.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 8",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-24T13:22Z",
+    "lat_raw": "39-00N",
+    "lon_raw": "122-16E",
+    "local": "1943-03-24 2122(H)",
+    "page": "rg38-74859085/p23",
+    "note": "Summary of attacks: three torpedoes, 1 T.N.T. hit, 7,499 sunk, AO SYOYO MARU. '2122H; Fired a spread of three torpedoes ... Second torpedo with TNT head, hit him in the engine room. He sank in 4 minutes and 25 seconds' (p11; JANAC TAKAOSAN MARU)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.2667,
+     39.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-24T20:36Z",
+    "lat_raw": "38-12.5N",
+    "lon_raw": "123-24E",
+    "typed": "38\u00b0 12\u00bd'N 123\u00b0 24'E",
+    "local": "1943-03-25 0436(H)",
+    "page": "rg38-74859085/p19",
+    "note": "Enemy ships sighted: 1 - AK 2,556 tons SINSEI MARU, course 343, 8.5 knots (Attack 9, First Gun Attack)",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4,
+     38.2083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 9",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-24T20:36Z",
+    "lat_raw": "38-13N",
+    "lon_raw": "123-24E",
+    "local": "1943-03-25 0436(H)",
+    "page": "rg38-74859085/p23",
+    "note": "Summary of attacks: 2 torpedoes (asterisk), 0 hits, AK SINSEI MARU. '0436H; Fired a spread of two torpedoes ... First torpedo exploded prematurely ... Second torpedo exploded prematurely' (p12)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4,
+     38.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Gun Attack 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-24T20:44Z",
+    "lat_raw": "38-13N",
+    "lon_raw": "123-24E",
+    "typed": " ",
+    "local": "1943-03-25 0444(H)",
+    "page": "rg38-74859085/p12",
+    "note": "'0444H; (FIRST GUN ATTACK). Battle surfaced. First 4 inch shot hit target in after deck house at 3,800 yards range ... holed him with almost 90 rounds of 4 inch.' (SINSEI MARU, sunk; at Attack 9's position; JANAC UNKNOWN MARU, 38-13N 123-24E)",
+    "fix": "no position typed; at Attack 9's position (p23)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4,
+     38.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-24T21:10Z",
+    "lat_raw": "38-10N",
+    "lon_raw": "123-26E",
+    "typed": "38\u00b0 10'N 123\u00b0 26'E",
+    "local": "1943-03-25 0510(H)",
+    "page": "rg38-74859085/p19",
+    "note": "Enemy ships sighted: 1 - AK 1,000 tons Similar to HADACHI MARU, courses various, 13 knots (Second Gun Attack)",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4333,
+     38.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Gun Attack 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-24T21:35Z",
+    "lat_raw": "38-10N",
+    "lon_raw": "123-26E",
+    "typed": " ",
+    "local": "1943-03-25 0535(H)",
+    "page": "rg38-74859085/p12",
+    "note": "'0535H; Commenced firing on second freighter with 20mm. and 4 inch ... Repeated gun fire soon had her blazing all over and dead in the water.' (placed at ship contact 11; 0625H 'Watched freighter sink'; JANAC SATSUKI MARU, 38-10N 123-26E)",
+    "fix": "no position typed; at ship contact 11 (p19)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4333,
+     38.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 12",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-25T04:22Z",
+    "lat_raw": "38-01N",
+    "lon_raw": "123-36E",
+    "typed": "38\u00b0 01'N 123\u00b0 36'E",
+    "local": "1943-03-25 1222(H)",
+    "page": "rg38-74859085/p19",
+    "note": "Enemy ships sighted: Passenger Freighter Large, course 300/120, 10 knots ('we lost the best target we have seen this trip', p13)",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.6,
+     38.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-25T05:45Z",
+    "lat_raw": "38-27N",
+    "lon_raw": "121-02E",
+    "typed": "38\u00b0 - 27'N 121\u00b0 - 02'E",
+    "local": "1943-03-25 1345(H)",
+    "page": "rg38-74859085/p19",
+    "note": "Description of planes sighted: Large Land Bomber, W, 3,000 ('1345H; Sighted aircraft ... we cleared the area', p13)",
+    "fix": "degree and minute marks removed; 120 miles west of the 1222H ship contact (38-01N 123-36E) eighty minutes earlier: not the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.0333,
+     38.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 13",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-25T06:58Z",
+    "lat_raw": "37-55.5N",
+    "lon_raw": "123-35.5E",
+    "typed": "37\u00b0 55\u00bd'N 123\u00b0 35\u00bd'E",
+    "local": "1943-03-25 1458(H)",
+    "page": "rg38-74859085/p19",
+    "note": "Enemy ships sighted: New type DD. It was echo-ranging, course 300, 12 knots",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.5917,
+     37.925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 14",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-28T20:16Z",
+    "lat_raw": "30-25.5N",
+    "lon_raw": "129-41.5E",
+    "typed": "30\u00b0 25\u00bd'N 129\u00b0 41\u00bd'E",
+    "local": "1943-03-29 0416(H)",
+    "page": "rg38-74859085/p19",
+    "note": "Enemy ships sighted: 1 - AK 5,193 tons KIMISIMA MARU, course 080, 8.5 knots (Attack 10)",
+    "fix": "fractions and degree and minute marks written out"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.6917,
+     30.425
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 10",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-28T20:16Z",
+    "lat_raw": "30-26N",
+    "lon_raw": "129-41E",
+    "local": "1943-03-29 0416(H)",
+    "page": "rg38-74859085/p23",
+    "note": "Summary of attacks: two torpedoes, 1 Torpex hit, 5,193 sunk, AK KIMISIMA MARU. '0416H; Fired a spread of two torpedoes at fairly large freighter identified as KIMISIMA MARU' (p14; JANAC YAMABATO MARU)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.6833,
+     30.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-30T23:33Z",
+    "lat_raw": "31-05N",
+    "lon_raw": "140-15E",
+    "typed": "31\u00b0 - 05'N 140\u00b0 - 15'E",
+    "local": "1943-03-31 0833(I)",
+    "page": "rg38-74859085/p19",
+    "note": "Description of planes sighted: Large Land Bomber, S, 1,000 ('0833I; Dived on plane contact', p16)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.25,
+     31.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "sail",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-04-01T23:10Z",
+    "lat_raw": "31-30N",
+    "lon_raw": "150-25E",
+    "typed": "31\u00b0 - 30' N 150\u00b0 - 25' E",
+    "local": "1943-04-02 0910(K)",
+    "page": "rg38-74859085/p17",
+    "note": "'0910K; Sighted sail on the horizon ... Position Latitude 31\u00b0 - 30' N; Longitude 150\u00b0 - 25' E.'",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.4167,
+     31.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-04-06T22:30Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-04-06 1030(Y)",
+    "page": "rg38-74859085/p17",
+    "note": "'1030Y; Arrived U.S. Submarine BASE, MIDWAY ISLAND.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  }
+ ]
+}

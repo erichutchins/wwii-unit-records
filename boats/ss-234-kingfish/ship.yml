@@ -1,0 +1,15 @@
+# USS KINGFISH (SS-234). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: KINGFISH
+hull: SS-234
+class: Gato          # the report doesn't name her class; the hull numbers SS-212 to SS-284 (Gato class), as boats/ss-238-wahoo
+silhouette: gato
+kind: submarine
+plain: "a fleet submarine of the Gato class: her second war patrol, from Midway in November 1942 by the Bonins to the coasts of Formosa and China, where she sank two freighters, then back to Midway in January 1943"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5        # surfaced maximum, about 20.25 kn (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 9 Sep 1942 – 3 Nov 1942, area: "Pearl, Midway, Kii Suido (Ichie Saki, Shiono Misaki) and Muroto Saki to Ashizuri Saki; Midway" }
+    - { n: 2, name: Second War Patrol, dates: 26 Nov 1942 – 18 Jan 1943 }

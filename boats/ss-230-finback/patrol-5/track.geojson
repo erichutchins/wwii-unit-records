@@ -1,0 +1,674 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 5,
+    "start": "1943-05-12T19:30Z",
+    "end": "1943-06-26T04:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -179.0,
+      28.0
+     ],
+     [
+      178.5333,
+      26.8333
+     ],
+     [
+      166.9167,
+      23.25
+     ],
+     [
+      164.4667,
+      22.75
+     ],
+     [
+      134.0333,
+      8.6833
+     ],
+     [
+      133.3833,
+      8.8
+     ],
+     [
+      134.75,
+      7.1833
+     ],
+     [
+      134.3333,
+      7.6
+     ],
+     [
+      134.3,
+      7.5333
+     ],
+     [
+      134.5167,
+      9.1167
+     ],
+     [
+      134.1667,
+      11.6
+     ],
+     [
+      134.2833,
+      7.6
+     ],
+     [
+      131.1667,
+      10.0
+     ],
+     [
+      121.85,
+      -10.0
+     ],
+     [
+      118.5,
+      -13.75
+     ],
+     [
+      114.15,
+      -22.1833
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-12T19:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-05-12 1000(VW)",
+    "page": "rg38-74814615/p03",
+    "note": "\"Departed Pearl for Area Ten via Midway under escort of U.S.C.G. TANEY.\" Zone typed (VX) (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-15T19:03Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-05-15 0703(Y)",
+    "page": "rg38-74814615/p03",
+    "note": "\"Moored to dock at Midway.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-16T01:30Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-05-15 1330(Y)",
+    "page": "rg38-74814615/p03",
+    "note": "\"Departed Midway for area.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-16T08:00Z",
+    "lat_raw": "28-00N",
+    "lon_raw": "179-00W",
+    "local": "1943-05-15 2000(Y)",
+    "page": "rg38-74814615/p20",
+    "note": "Aircraft table: 8 B-24s, 5 PBYs searching for downed B-24; 070 to 250, 1,000 to 5,000 ft. \"All planes connected with Wake Island raid.\" (time assumed: \"after dark\", p03) (typed L- 8\u00b0-32'(N) -134\u00b0-00'(E))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -179.0,
+     28.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-17T01:00Z",
+    "lat_raw": "26-50N",
+    "lon_raw": "178-32E",
+    "local": "1943-05-17 1200(L)",
+    "page": "rg38-74814615/p20",
+    "note": "Aircraft table: PBY - Navy, course 070, 700 ft (time assumed) (typed L- 8\u00b0-32'(N) -134\u00b0-00'(E))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     178.5333,
+     26.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-19T08:41Z",
+    "lat_raw": "23-15N",
+    "lon_raw": "166-55E",
+    "local": "1943-05-19 1941(L)",
+    "page": "rg38-74814615/p20",
+    "note": "Aircraft table: Unknown. \"After sunset on a clear, bright moonlight night.\" (time from the narrative, p03: \"230 miles north of Wake\") (typed L- 8\u00b0-32'(N) -134\u00b0-00'(E))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.9167,
+     23.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-19T18:54Z",
+    "lat_raw": "22-45N",
+    "lon_raw": "164-28E",
+    "local": "1943-05-20 0554(L)",
+    "page": "rg38-74814615/p20",
+    "note": "Aircraft table: Unknown. \"Dived on Radar contact at 6 miles\" (time from the narrative, p03) (typed L- 8\u00b0-32'(N) -134\u00b0-00'(E))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     164.4667,
+     22.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-26T17:17Z",
+    "lat_raw": "8-41N",
+    "lon_raw": "134-02E",
+    "local": "1943-05-26 1717(Z)",
+    "page": "rg38-74814615/p21",
+    "note": "Summary of submarine attacks (1): 3 Mk XIV torpex, 2 hits, freighter, 6,000 tons sunk, range 1,800, periscope night radar. JANAC: KOCHI MARU. The summary's times are GCT: Attacks 3 and 5 are 0227 and 0232 (I) on 8 June in the narrative",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.0333,
+     8.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-28T03:00Z",
+    "lat_raw": "08-48N",
+    "lon_raw": "133-23E",
+    "local": "1943-05-28 1200(I)",
+    "page": "rg38-74814615/p20",
+    "note": "Aircraft table: Float type - observation, circling, 1,000 ft. \"Circling over patrol vessel.\" (time assumed) (typed L- 8\u00b0-32'(N) -134\u00b0-00'(E))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.3833,
+     8.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-01T20:12Z",
+    "lat_raw": "7-11N",
+    "lon_raw": "134-45E",
+    "local": "1943-06-01 2012(Z)",
+    "page": "rg38-74814615/p21",
+    "note": "Summary of submarine attacks (2): 3 Mk XIV torpex, 1 hit, fr.-pass. 7,065 tons damaged, range 1,150, periscope radar. The summary's times are GCT: Attacks 3 and 5 are 0227 and 0232 (I) on 8 June in the narrative",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.75,
+     7.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-06T00:28Z",
+    "lat_raw": "07-36N",
+    "lon_raw": "134-18E",
+    "local": "1943-06-06 0928(I)",
+    "page": "rg38-74814615/p18",
+    "note": "Enemy vessels table: Passenger - freighter - 4,000 tons; 7,000, closest 5,500, course 300, 10 kts. \"Could not close for attack.\" (0928 I, p09) (typed L- 8\u00b0-32'(N) -134\u00b0-00'(E)) (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3,
+     7.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-07T04:25Z",
+    "lat_raw": "07-32N",
+    "lon_raw": "134-20E",
+    "local": "1943-06-07 1325(I)",
+    "page": "rg38-74814615/p18",
+    "note": "Enemy vessels table: Freighter - 5,000 tons with escort; smoke, closest 8,000, course 105, 10 kts. \"Unable to close for attack\" (1325 I, p09) (typed L- 8\u00b0-32'(N) -134\u00b0-00'(E)) (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3333,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-07T05:30Z",
+    "lat_raw": "07-36N",
+    "lon_raw": "134-20E",
+    "local": "1943-06-07 1430(I)",
+    "page": "rg38-74814615/p20",
+    "note": "Aircraft table: Small landplane - type unidentified, circling, 2,000 ft. \"Circling over ship entering passage.\" (time assumed from p09: \"when escorting plane headed in our direction\") (typed L- 8\u00b0-32'(N) -134\u00b0-00'(E))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3333,
+     7.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-07T06:15Z",
+    "lat_raw": "07-36N",
+    "lon_raw": "134-20E",
+    "local": "1943-06-07 1515(I)",
+    "page": "rg38-74814615/p19",
+    "note": "Enemy vessels table: Convoy - 4 freighters with escort; 12,000, closest 800, course 320, 8 kts. \"Chased and attacked at night on the surface\" (1515 I, p09) (typed L- 8\u00b0-32'(N) -134\u00b0-00'(E)) (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3333,
+     7.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-07T06:15Z",
+    "lat_raw": "07-32N",
+    "lon_raw": "134-18E",
+    "local": "1943-06-07 1515(I)",
+    "page": "rg38-74814615/p20",
+    "note": "Aircraft table: Float type - observation, circling, 1,000 ft. \"Circling over convoy during day light.\" (time assumed from p09) (typed L- 8\u00b0-32'(N) -134\u00b0-00'(E))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-07T17:27Z",
+    "lat_raw": "9-07N",
+    "lon_raw": "134-31E",
+    "local": "1943-06-07 1727(Z)",
+    "page": "rg38-74814615/p21",
+    "note": "Summary of submarine attacks (3): 3 Mk XIV torpex, 1 hit, freighter 7,000 tons damaged, range 1,500, surface night radar. Narrative (p10): 0227 (I) 8 June, \"fired a three torpedo spread at each of two leading ships\". The summary's times are GCT: Attacks 3 and 5 are 0227 and 0232 (I) on 8 June in the narrative",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5167,
+     9.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-07T17:27Z",
+    "lat_raw": "9-07N",
+    "lon_raw": "134-31E",
+    "local": "1943-06-07 1727(Z)",
+    "page": "rg38-74814615/p21",
+    "note": "Summary of submarine attacks (4): 3 Mk XIV torpex, 2 hits, freighter 5,704 tons sunk (Yuki Maru type), range 2,300, surface night radar. Time typed with its last digit cut off (172?). JANAC: KAHOKU MARU. The summary's times are GCT: Attacks 3 and 5 are 0227 and 0232 (I) on 8 June in the narrative",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5167,
+     9.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-07T17:32Z",
+    "lat_raw": "9-07N",
+    "lon_raw": "134-31E",
+    "local": "1943-06-07 1732(Z)",
+    "page": "rg38-74814615/p22",
+    "note": "Summary of submarine attacks (5): 2 Mk XIV torpex (stern), 1 hit, freighter 5,400 tons sunk (Heian Maru class), range 1,200. Narrative (p10): 0232 (I) 8 June. The summary's times are GCT: Attacks 3 and 5 are 0227 and 0232 (I) on 8 June in the narrative",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5167,
+     9.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-08T09:47Z",
+    "lat_raw": "11-36N",
+    "lon_raw": "134-10E",
+    "local": "1943-06-08 0947(Z)",
+    "page": "rg38-74814615/p22",
+    "note": "Summary of submarine attacks (6): 3 Mk XIV TNT, 1 hit, passenger 6,370 tons damaged, range 1,200, periscope. The summary's times are GCT: Attacks 3 and 5 are 0227 and 0232 (I) on 8 June in the narrative",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.1667,
+     11.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-11T00:54Z",
+    "lat_raw": "7-36N",
+    "lon_raw": "134-17E",
+    "local": "1943-06-11 0054(Z)",
+    "page": "rg38-74814615/p22",
+    "note": "Summary of submarine attacks (7): 3 Mk XIV (1 torpex, 2 TNT), 2 hits, pass.-frtr. 6,072 tons sunk, range 800, periscope. JANAC: GENOA MARU. The summary's times are GCT: Attacks 3 and 5 are 0227 and 0232 (I) on 8 June in the narrative",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.2833,
+     7.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 8",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-15T11:28Z",
+    "lat_raw": "10-00N",
+    "lon_raw": "131-10E",
+    "local": "1943-06-15 1128(Z)",
+    "page": "rg38-74814615/p22",
+    "note": "Summary of submarine attacks (8): 3 Mk XIV (1 torpex, 2 TNT), 0 hits, freighter, range 3,500, periscope (longitude's letter cut off). The summary's times are GCT: Attacks 3 and 5 are 0227 and 0232 (I) on 8 June in the narrative",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.1667,
+     10.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-20T03:27Z",
+    "lat_raw": "10-00S",
+    "lon_raw": "121-51E",
+    "local": "1943-06-20 1127(H)",
+    "page": "rg38-74814615/p20",
+    "note": "Aircraft table: Unknown - radar contact at 7 miles. \"Dived\" (time from the narrative, p15) (typed L- 8\u00b0-32'(N) -134\u00b0-00'(E))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.85,
+     -10.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-20T23:10Z",
+    "lat_raw": "13-45S",
+    "lon_raw": "118-30E",
+    "local": "1943-06-21 0710(H)",
+    "page": "rg38-74814615/p20",
+    "note": "Aircraft table: Bomber - two engine, course 040, 3,000 ft. \"Dived - No bombs.\" (time from the narrative, p15) (typed L- 8\u00b0-32'(N) -134\u00b0-00'(E))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.5,
+     -13.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Exmouth Gulf",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-23T05:01Z",
+    "lat_raw": "22-11S",
+    "lon_raw": "114-09E",
+    "local": "1943-06-23 1301(H)",
+    "page": "rg38-74814615/p16",
+    "note": "\"moored along side tanker\" at the oil barge in Exmouth Gulf (\"Approximate location - Lat - 22\u00b0-11' (S) Long. - 114\u00b0-09' (E)\", p15)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.15,
+     -22.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fremantle",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-26T04:00Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "local": "1943-06-26 1200(H)",
+    "page": "rg38-74814615/p16",
+    "note": "\"Arrived Fremantle.\" (time assumed; port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}

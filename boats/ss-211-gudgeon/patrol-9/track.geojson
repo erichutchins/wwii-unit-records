@@ -1,0 +1,1119 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 9,
+    "start": "1943-09-01T21:10Z",
+    "end": "1943-10-07T00:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -169.5167,
+      16.7333
+     ],
+     [
+      -169.5167,
+      16.7333
+     ],
+     [
+      145.75,
+      14.9667
+     ],
+     [
+      145.7167,
+      14.9
+     ],
+     [
+      144.6083,
+      13.4833
+     ],
+     [
+      144.6083,
+      13.4833
+     ],
+     [
+      144.65,
+      13.55
+     ],
+     [
+      145.0333,
+      13.85
+     ],
+     [
+      145.0333,
+      13.85
+     ],
+     [
+      145.0333,
+      16.9167
+     ],
+     [
+      145.6,
+      15.3167
+     ],
+     [
+      145.4833,
+      15.3333
+     ],
+     [
+      145.55,
+      15.3833
+     ],
+     [
+      145.55,
+      15.4
+     ],
+     [
+      145.5667,
+      15.4167
+     ],
+     [
+      145.8,
+      15.5
+     ],
+     [
+      145.6333,
+      15.3667
+     ],
+     [
+      145.6667,
+      15.2
+     ],
+     [
+      145.6333,
+      15.3583
+     ],
+     [
+      145.8667,
+      15.6167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-01T21:10Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-09-01 1140(VW)",
+    "page": "rg38-74820055/p02",
+    "note": "\"Joined TRIGGER and ALLEN off entrance buoys and set course for JOHNSTON ISLAND, speed 17.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Johnston",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-03T21:50Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "local": "1943-09-03 1050(X)",
+    "page": "rg38-74820055/p03",
+    "note": "\"Moored JOHNSTON. Delivered mail. Received provisions, fuel, and water.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Johnston",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-04T05:10Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "local": "1943-09-03 1810(X)",
+    "page": "rg38-74820055/p03",
+    "note": "\"Underway from JOHNSTON under air screen\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-13T02:57Z",
+    "lat_raw": "14-58N",
+    "lon_raw": "145-45E",
+    "local": "1943-09-13 1357(L)",
+    "page": "rg38-74820055/p18",
+    "note": "Aircraft contacts table: NELL; 5 miles; 1000 ft; 205; P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.75,
+     14.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-13T04:22Z",
+    "lat_raw": "14-54N",
+    "lon_raw": "145-43E",
+    "local": "1943-09-13 1522(L)",
+    "page": "rg38-74820055/p18",
+    "note": "Aircraft contacts table: NELL; 6 miles; 1000 ft; 200; P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.7167,
+     14.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-13T21:05Z",
+    "lat_raw": "15-13N",
+    "lon_raw": "144-28E",
+    "local": "1943-09-14 0805(L)",
+    "page": "rg38-74820055/p15",
+    "note": "Ship contacts table: PC; 10000; 7 knots 300; P. \"Two small trawlers.\" (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.4667,
+     15.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-15T16:28Z",
+    "lat_raw": "13-44N",
+    "lon_raw": "144-50E",
+    "local": "1943-09-16 0328(L)",
+    "page": "rg38-74820055/p15",
+    "note": "Ship contacts table: PC; 11000; 7 knots 090; SN (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.8333,
+     13.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-15T19:05Z",
+    "lat_raw": "13-30N",
+    "lon_raw": "144-35E",
+    "local": "1943-09-16 0605(L)",
+    "page": "rg38-74820055/p15",
+    "note": "Ship contacts table: PC; 10000; 145; P. \"Converted yacht about 110' long\" (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.5833,
+     13.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-16T01:13Z",
+    "lat_raw": "13-29N",
+    "lon_raw": "144-36.5E",
+    "local": "1943-09-16 1213(L)",
+    "page": "rg38-74820055/p25",
+    "note": "Torpedo attack report form, attack no. 2",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6083,
+     13.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-16T02:51Z",
+    "lat_raw": "13-29N",
+    "lon_raw": "144-36.5E",
+    "local": "1943-09-16 1351(L)",
+    "page": "rg38-74820055/p27",
+    "note": "Torpedo attack report form, attack no. 3: \"Same as attack #1\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6083,
+     13.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-16T06:23Z",
+    "lat_raw": "13-33N",
+    "lon_raw": "144-39E",
+    "local": "1943-09-16 1723(L)",
+    "page": "rg38-74820055/p18",
+    "note": "Aircraft contacts table: ZEKE; 2.5 miles; 1500 ft; 045; P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.65,
+     13.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-16T14:37Z",
+    "lat_raw": "13-10N",
+    "lon_raw": "144-25E",
+    "local": "1943-09-17 0137(L)",
+    "page": "rg38-74820055/p15",
+    "note": "Ship contacts table: PC; 10000; 200; SN. \"Believed the same as #6.\" (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.4167,
+     13.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-16T18:35Z",
+    "lat_raw": "13-51N",
+    "lon_raw": "145-02E",
+    "local": "1943-09-17 0535(L)",
+    "page": "rg38-74820055/p15",
+    "note": "Ship contacts table: PC; 15000; SD. \"Three island ... About 600-700 tons.\" (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0333,
+     13.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-16T19:05Z",
+    "lat_raw": "13-51N",
+    "lon_raw": "145-02E",
+    "local": "1943-09-17 0605(L)",
+    "page": "rg38-74820055/p15",
+    "note": "Ship contacts table: PC; 12000; SD (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0333,
+     13.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun attack 1",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-16T19:36Z",
+    "lat_raw": "13-51N",
+    "lon_raw": "145-02E",
+    "local": "1943-09-17 0636(L)",
+    "page": "rg38-74820055/p22",
+    "note": "Gun attack report form, attack no. 1: \"Damaged: Patrol vessel of about 600 tons, 200 feet long\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0333,
+     13.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-17T06:04Z",
+    "lat_raw": "13-51N",
+    "lon_raw": "145-02E",
+    "local": "1943-09-17 1704(L)",
+    "page": "rg38-74820055/p18",
+    "note": "Aircraft contacts table: DEVINE WIND; 8 miles; 1000 ft; 160; R",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0333,
+     13.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-18T00:45Z",
+    "lat_raw": "13-33N",
+    "lon_raw": "143-33E",
+    "local": "1943-09-18 1145(L)",
+    "page": "rg38-74820055/p15",
+    "note": "Ship contacts table: SCH; 10000; P (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.55,
+     13.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-18T08:20Z",
+    "lat_raw": "13-40N",
+    "lon_raw": "143-30E",
+    "local": "1943-09-18 1920(L)",
+    "page": "rg38-74820055/p15",
+    "note": "Ship contacts table: PC; SN (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.5,
+     13.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-19T03:12Z",
+    "lat_raw": "16-55N",
+    "lon_raw": "145-02E",
+    "local": "1943-09-19 1412(L)",
+    "page": "rg38-74820055/p18",
+    "note": "Aircraft contacts table: NELL; 5 miles; 1000 ft; 155; SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0333,
+     16.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-19T22:23Z",
+    "lat_raw": "18-35N",
+    "lon_raw": "145-30E",
+    "local": "1943-09-20 0923(L)",
+    "page": "rg38-74820055/p15",
+    "note": "Ship contacts table: Convoy; 12000; 5 knots 170; P (latitude as typed) (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5,
+     18.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-20T17:20Z",
+    "lat_raw": "16-18N",
+    "lon_raw": "145-30E",
+    "local": "1943-09-21 0420(L)",
+    "page": "rg38-74820055/p15",
+    "note": "Ship contacts table: Convoy; 10000; 5 knots 180; SN (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5,
+     16.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-21T21:30Z",
+    "lat_raw": "15-19N",
+    "lon_raw": "145-36E",
+    "local": "1943-09-22 0830(L)",
+    "page": "rg38-74820055/p18",
+    "note": "Aircraft contacts table: AICHI A1; 2.5 miles; 1000 ft; 020; P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6,
+     15.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 12",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-21T22:49Z",
+    "lat_raw": "15-15N",
+    "lon_raw": "145-39E",
+    "local": "1943-09-22 0949(L)",
+    "page": "rg38-74820055/p15",
+    "note": "Ship contacts table: PC; 10000; P (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.65,
+     15.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-22T01:18Z",
+    "lat_raw": "15-20N",
+    "lon_raw": "145-29E",
+    "local": "1943-09-22 1218(L)",
+    "page": "rg38-74820055/p18",
+    "note": "Aircraft contacts table: HIRO; 5 miles; 1500 ft; P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.4833,
+     15.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-22T01:40Z",
+    "lat_raw": "15-23N",
+    "lon_raw": "145-33E",
+    "local": "1943-09-22 1240(L)",
+    "page": "rg38-74820055/p18",
+    "note": "Aircraft contacts table: HIRO; 4 miles; 1000 ft; P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.55,
+     15.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-22T02:15Z",
+    "lat_raw": "15-24N",
+    "lon_raw": "145-33E",
+    "local": "1943-09-22 1315(L)",
+    "page": "rg38-74820055/p18",
+    "note": "Aircraft contacts table: HIRO; 6 miles; 1000 ft; P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.55,
+     15.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-22T04:23Z",
+    "lat_raw": "15-25N",
+    "lon_raw": "145-34E",
+    "local": "1943-09-22 1523(L)",
+    "page": "rg38-74820055/p18",
+    "note": "Aircraft contacts table: HIRO; 5 miles; 1500 ft; P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5667,
+     15.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-22T08:25Z",
+    "lat_raw": "15-30N",
+    "lon_raw": "145-48E",
+    "local": "1943-09-22 1925(L)",
+    "page": "rg38-74820055/p18",
+    "note": "Aircraft contacts table: 4.5 miles; R",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.8,
+     15.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 13",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-22T16:00Z",
+    "lat_raw": "15-24N",
+    "lon_raw": "145-41E",
+    "local": "1943-09-23 0300(L)",
+    "page": "rg38-74820055/p16",
+    "note": "Ship contacts table: PC; 10000; SN (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6833,
+     15.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-22T19:20Z",
+    "lat_raw": "15-22N",
+    "lon_raw": "145-38E",
+    "local": "1943-09-23 0620(L)",
+    "page": "rg38-74820055/p18",
+    "note": "Aircraft contacts table: AICHI A1; P. Contacts 14 onward typed \"All contacts off west coast of SAIPAN and TENIAN\", no positions",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6333,
+     15.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 14",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-22T20:23Z",
+    "lat_raw": "15-13N",
+    "lon_raw": "145-40E",
+    "local": "1943-09-23 0723(L)",
+    "page": "rg38-74820055/p16",
+    "note": "Ship contacts table: PC; 10000; 040; P (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6667,
+     15.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 15",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-22T20:48Z",
+    "lat_raw": "15-12N",
+    "lon_raw": "145-40E",
+    "local": "1943-09-23 0748(L)",
+    "page": "rg38-74820055/p16",
+    "note": "Ship contacts table: PC; 10000; 040; P (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6667,
+     15.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 16",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-24T07:03Z",
+    "lat_raw": "15-13N",
+    "lon_raw": "145-41E",
+    "local": "1943-09-24 1803(L)",
+    "page": "rg38-74820055/p16",
+    "note": "Ship contacts table: AK; 12000; 070; P (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6833,
+     15.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 17",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-24T19:30Z",
+    "lat_raw": "15-16N",
+    "lon_raw": "145-35E",
+    "local": "1943-09-25 0630(L)",
+    "page": "rg38-74820055/p16",
+    "note": "Ship contacts table: DD; 8000; 17 knots 134; P (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5833,
+     15.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 18",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-25T10:45Z",
+    "lat_raw": "15-30N",
+    "lon_raw": "145-30E",
+    "local": "1943-09-25 2145(L)",
+    "page": "rg38-74820055/p16",
+    "note": "Ship contacts table: DD; 1500; 10 knots 200; SN (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5,
+     15.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 19",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-27T00:20Z",
+    "lat_raw": "15-14N",
+    "lon_raw": "145-37E",
+    "local": "1943-09-27 1120(L)",
+    "page": "rg38-74820055/p16",
+    "note": "Ship contacts table: DD; 11000; 15 knots 290; P (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6167,
+     15.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 20",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-27T07:15Z",
+    "lat_raw": "15-12N",
+    "lon_raw": "145-40E",
+    "local": "1943-09-27 1815(L)",
+    "page": "rg38-74820055/p16",
+    "note": "Ship contacts table: AK; 12000; 270; P (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6667,
+     15.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-27T08:12Z",
+    "lat_raw": "15-12N",
+    "lon_raw": "145-40E",
+    "local": "1943-09-27 1912(L)",
+    "page": "rg38-74820055/p29",
+    "note": "Torpedo attack report form, attack no. 4",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6667,
+     15.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 21",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-28T02:35Z",
+    "lat_raw": "15-21.5N",
+    "lon_raw": "145-38E",
+    "local": "1943-09-28 1335(L)",
+    "page": "rg38-74820055/p16",
+    "note": "Ship contacts table: Convoy; 12000; 9 knots 220; P (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6333,
+     15.3583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-28T04:19Z",
+    "lat_raw": "15-21.5N",
+    "lon_raw": "145-38E",
+    "local": "1943-09-28 1519(L)",
+    "page": "rg38-74820055/p31",
+    "note": "Torpedo attack report form, attack no. 5: \"First sighted plane on horizon. Later sighted ...\" JANAC: TAIAN MARU",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6333,
+     15.3583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 22",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-28T18:34Z",
+    "lat_raw": "15-27N",
+    "lon_raw": "145-52E",
+    "local": "1943-09-29 0534(L)",
+    "page": "rg38-74820055/p16",
+    "note": "Ship contacts table: PC; 4000; 7 knots 120; P (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.8667,
+     15.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 23",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-09-28T22:30Z",
+    "lat_raw": "15-37.5N",
+    "lon_raw": "145-52E",
+    "local": "1943-09-29 0930(L)",
+    "page": "rg38-74820055/p16",
+    "note": "Ship contacts table: Convoy; 8800; 7.5 knots 340; P (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.8667,
+     15.625
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-09-28T22:50Z",
+    "lat_raw": "15-37N",
+    "lon_raw": "145-52E",
+    "local": "1943-09-29 0950(L)",
+    "page": "rg38-74820055/p33",
+    "note": "Torpedo attack report form, attack no. 6",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.8667,
+     15.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-10-07T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-10-06 1200(Y)",
+    "page": "rg38-74820055/p14",
+    "note": "\"Returned MIDWAY from 9th War Patrol.\" (time assumed; port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  }
+ ]
+}

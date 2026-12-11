@@ -1,0 +1,1263 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1942-10-01T04:10Z",
+    "end": "1942-11-28T20:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      168.15,
+      26.2167
+     ],
+     [
+      153.8333,
+      28.5
+     ],
+     [
+      126.7083,
+      26.775
+     ],
+     [
+      126.4667,
+      26.4
+     ],
+     [
+      122.7,
+      27.05
+     ],
+     [
+      122.7,
+      27.05
+     ],
+     [
+      123.4333,
+      27.5833
+     ],
+     [
+      121.4167,
+      26.3
+     ],
+     [
+      126.2167,
+      26.95
+     ],
+     [
+      129.5333,
+      26.4
+     ],
+     [
+      168.6833,
+      27.0
+     ],
+     [
+      168.8833,
+      27.0
+     ],
+     [
+      -177.8667,
+      28.1833
+     ],
+     [
+      -177.7667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -168.1333,
+      23.5
+     ],
+     [
+      -163.0833,
+      22.1167
+     ],
+     [
+      -161.3833,
+      21.75
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-01T04:10Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-09-30 1610(Y)",
+    "page": "rg38-74818987/p40",
+    "note": "'Departed Midway under escort.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-03T20:48Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-10-03 0848(Y)",
+    "page": "rg38-74818987/p40",
+    "note": "'Moored alongside FULTON.' (back for the radar, pitometer log and TDC; the date is typed October 3 twice, before and after the date change; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-04T04:57Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-10-03 1657(Y)",
+    "page": "rg38-74818987/p40",
+    "note": "'Stood out of harbor under escort.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-07T01:53Z",
+    "lat_raw": "26-13N",
+    "lon_raw": "168-09E",
+    "typed": "26-13N 1?8-09E",
+    "local": "1942-10-07 1253(L)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 1: Not sighted. Picked up on Radar, distant 8 miles",
+    "fix": "second degree digit overtyped: 168 (the narrative has GUARDFISH inside the 500-mile circle from Wake, p40-p41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     168.15,
+     26.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-09T23:10Z",
+    "lat_raw": "28-30N",
+    "lon_raw": "153-50E",
+    "local": "1942-10-10 0910(K)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 2: Not sighted. Picked up on Radar, distant 9 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.8333,
+     28.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-18T01:00Z",
+    "lat_raw": "27-18N",
+    "lon_raw": "128-28E",
+    "local": "1942-10-18 1000(I)",
+    "page": "rg38-74818987/p53",
+    "note": "Enemy vessels (table), contact 1: Sampan",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.4667,
+     27.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-18T09:55Z",
+    "lat_raw": "27-36N",
+    "lon_raw": "127-42E",
+    "local": "1942-10-18 1855(I)",
+    "page": "rg38-74818987/p53",
+    "note": "Enemy vessels (table), contact 2: Light (small boat)",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.7,
+     27.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-18T20:30Z",
+    "lat_raw": "27-32N",
+    "lon_raw": "127-24E",
+    "local": "1942-10-19 0530(I)",
+    "page": "rg38-74818987/p53",
+    "note": "Enemy vessels (table), contact 3: Freighter, similar to Dakar Maru, 7200 tons (Damaged) (#379), 245, 8",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4,
+     27.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-19T00:20Z",
+    "lat_raw": "26-46.5N",
+    "lon_raw": "126-42.5E",
+    "local": "1942-10-19 0920(I)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 3: Single plane, Patrol, similar in appearance to Kawanishi 97, Various, 500 ft.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.7083,
+     26.775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1A",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-19T01:25Z",
+    "lat_raw": "27-32N",
+    "lon_raw": "127-24E",
+    "local": "1942-10-19 1025(I)",
+    "page": "rg38-74818987/p42",
+    "note": "'fired a two-degree divergent spread of four straight bow shots at 1600 yards range ... No explosions were obtained' at a freighter 'similar to Daker Maru (photograph #379)' (0819: 'Kume Shima bearing 170 distance 30 miles'); placed at ship contact 3 (p53)",
+    "fix": "placed (assumed): ship contact 3's position (the 0530 sighting, p53); about 60 miles from aircraft contact 3 an hour before the attack (26-46.5N 126-42.5E, p55) and from Kume Shima (0819 bearing 170, 30 miles): off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4,
+     27.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1B",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-19T01:29Z",
+    "lat_raw": "27-32N",
+    "lon_raw": "127-24E",
+    "local": "1942-10-19 1029(I)",
+    "page": "rg38-74818987/p42",
+    "note": "'Re-checked the set-up and fired the two remaining bow tubes at 2000 yards range ... The last torpedo exploded with a bright orange flash at the stern of the target' (contact table: '(Damaged)'); placed at ship contact 3",
+    "fix": "placed (assumed): ship contact 3's position (the 0530 sighting, p53); about 60 miles from aircraft contact 3 an hour before the attack (26-46.5N 126-42.5E, p55) and from Kume Shima (0819 bearing 170, 30 miles): off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4,
+     27.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-19T04:08Z",
+    "lat_raw": "26-24N",
+    "lon_raw": "126-28E",
+    "local": "1942-10-19 1308(I)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 4: Two planes, Bombers, type unknown, 090, 1000 ft",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.4667,
+     26.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-21T00:10Z",
+    "lat_raw": "27-03N",
+    "lon_raw": "122-42E",
+    "local": "1942-10-21 0910(I)",
+    "page": "rg38-74818987/p53",
+    "note": "Enemy vessels (table), contact 4: Freighter, Passenger, similar to Anyo Maru, (#218), painted gray, 046, 8 1/2",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.7,
+     27.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-21T00:10Z",
+    "lat_raw": "27-03N",
+    "lon_raw": "122-42E",
+    "local": "1942-10-21 0910(I)",
+    "page": "rg38-74818987/p53",
+    "note": "Enemy vessels (table), contact 5: Freighter, similar to Kotoku Maru, #(174), 6700 tons (Sunk), 046, 8 1/2",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.7,
+     27.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-21T00:10Z",
+    "lat_raw": "27-03N",
+    "lon_raw": "122-42E",
+    "local": "1942-10-21 0910(I)",
+    "page": "rg38-74818987/p53",
+    "note": "Enemy vessels (table), contact 6: Tanker, similar to Eijo Maru, (#396), 8700 tons (Sunk), 046, 8 1/2, Loaded",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.7,
+     27.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-21T00:10Z",
+    "lat_raw": "27-03N",
+    "lon_raw": "122-42E",
+    "local": "1942-10-21 0910(I)",
+    "page": "rg38-74818987/p53",
+    "note": "Enemy vessels (table), contact 7: Tanker, painted dazzle color, black and gray, not identified, 046, 8 1/2, Loaded",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.7,
+     27.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-21T00:10Z",
+    "lat_raw": "27-03N",
+    "lon_raw": "122-42E",
+    "local": "1942-10-21 0910(I)",
+    "page": "rg38-74818987/p53",
+    "note": "Enemy vessels (table), contact 8: Three Freighters, not identified, 046, 8 1/2",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.7,
+     27.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2A",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-21T04:57Z",
+    "lat_raw": "27-03N",
+    "lon_raw": "122-42E",
+    "local": "1942-10-21 1357(I)",
+    "page": "rg38-74818987/p45",
+    "note": "'Fired four torpedoes (natural spread) at the leading four ships ... 1400 I Two of the torpedoes struck one of these ships, a freighter identified as similar to the Kotoku Maru (photograph #174 - 6700 tons) which sank within a few minutes' (placed at ship contacts 4-8, the convoy's 0910 position; JANAC, janac:6/p18: MICHIHO MARU, cargo, 6,363 tons, 21 Oct 1942, 27-03N 122-42E)",
+    "fix": "placed (assumed): the convoy's position at the 0910 sighting (ship contacts 4-8, p53), which JANAC repeats"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.7,
+     27.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2B",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-21T05:17Z",
+    "lat_raw": "27-03N",
+    "lon_raw": "122-42E",
+    "local": "1942-10-21 1417(I)",
+    "page": "rg38-74818987/p45",
+    "note": "'Fired a spread of three torpedoes at 1000 yards range on an 80 degree track. One hit ... The vessel was closely identified as the Eiyo Maru (photograph #396 - 8700 tons). She was fully laden.' (JANAC, janac:6/p18: an UNKNOWN MARU, cargo, about 4,000 tons, 21 Oct 1942)",
+    "fix": "placed (assumed): the convoy's position at the 0910 sighting, p53"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.7,
+     27.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-21T07:45Z",
+    "lat_raw": "27-35N",
+    "lon_raw": "123-26E",
+    "local": "1942-10-21 1645(I)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 5: Two planes, Bombers, type unknown, 060, 1000 ft.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4333,
+     27.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-24T18:41Z",
+    "lat_raw": "27-10N",
+    "lon_raw": "122-50E",
+    "local": "1942-10-25 0241(H)",
+    "page": "rg38-74818987/p53",
+    "note": "Enemy vessels (table), contact 9: Sampan (Darkened)",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.8333,
+     27.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-25T22:50Z",
+    "lat_raw": "26-18N",
+    "lon_raw": "121-25E",
+    "local": "1942-10-26 0650(H)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 6: Jap Navy biplane, similar in appearance to Kawanishi 94, 045, 800 ft.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4167,
+     26.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-27T22:05Z",
+    "lat_raw": "27-08N",
+    "lon_raw": "122-16E",
+    "local": "1942-10-28 0605(H)",
+    "page": "rg38-74818987/p53",
+    "note": "Enemy vessels (table), contact 10: Fishing boat",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.2667,
+     27.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-28T23:17Z",
+    "lat_raw": "27-34N",
+    "lon_raw": "122-00E",
+    "local": "1942-10-29 0717(H)",
+    "page": "rg38-74818987/p53",
+    "note": "Enemy vessels (table), contact 11: Power Boat, 180, 10",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.0,
+     27.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-29T00:25Z",
+    "lat_raw": "27-26N",
+    "lon_raw": "122-04E",
+    "local": "1942-10-29 0825(H)",
+    "page": "rg38-74818987/p53",
+    "note": "Enemy vessels (table), contact 12: Two Trawlers, 180, 6",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.0667,
+     27.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-31T01:11Z",
+    "lat_raw": "27-04N",
+    "lon_raw": "124-17E",
+    "local": "1942-10-31 0911(H)",
+    "page": "rg38-74818987/p54",
+    "note": "Enemy vessels (table), contact 13: Sampan",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.2833,
+     27.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-31T21:36Z",
+    "lat_raw": "26-57N",
+    "lon_raw": "126-13E",
+    "local": "1942-11-01 0536(H)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 7: Patrol Plane, similar in appearance to Kawanishi 97, 270, 500 ft.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.2167,
+     26.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-11-02T05:06Z",
+    "lat_raw": "27-57N",
+    "lon_raw": "128-05E",
+    "local": "1942-11-02 1306(H)",
+    "page": "rg38-74818987/p54",
+    "note": "Enemy vessels (table), contact 14: Patrol Vessel, 210, 6",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.0833,
+     27.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-11-03T08:06Z",
+    "lat_raw": "28-16N",
+    "lon_raw": "128-32E",
+    "local": "1942-11-03 1706(I)",
+    "page": "rg38-74818987/p54",
+    "note": "Enemy vessels (table), contact 15: Fishing boat, 290, 8",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.5333,
+     28.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-11-03T22:30Z",
+    "lat_raw": "28-29N",
+    "lon_raw": "129-05E",
+    "local": "1942-11-04 0730(I)",
+    "page": "rg38-74818987/p54",
+    "note": "Enemy vessels (table), contact 16: Trawler, 270, 8",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0833,
+     28.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-11-04T00:25Z",
+    "lat_raw": "28-23N",
+    "lon_raw": "128-58E",
+    "local": "1942-11-04 0925(I)",
+    "page": "rg38-74818987/p54",
+    "note": "Enemy vessels (table), contact 17: Fishing boat",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.9667,
+     28.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 18",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-11-04T03:53Z",
+    "lat_raw": "28-15N",
+    "lon_raw": "129-05E",
+    "local": "1942-11-04 1253(I)",
+    "page": "rg38-74818987/p54",
+    "note": "Enemy vessels (table), contact 18: Fishing boat",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0833,
+     28.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 19",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-11-04T12:25Z",
+    "lat_raw": "28-31N",
+    "lon_raw": "129-06E",
+    "local": "1942-11-04 2125(I)",
+    "page": "rg38-74818987/p54",
+    "note": "Enemy vessels (table), contact 19: Fishing boat (Darkened)",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.1,
+     28.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 20",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-11-04T21:26Z",
+    "lat_raw": "28-40N",
+    "lon_raw": "129-30E",
+    "local": "1942-11-05 0626(I)",
+    "page": "rg38-74818987/p54",
+    "note": "Enemy vessels (table), contact 20: Fishing boat",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5,
+     28.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 21",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-11-04T23:00Z",
+    "lat_raw": "28-37N",
+    "lon_raw": "129-31E",
+    "local": "1942-11-05 0800(I)",
+    "page": "rg38-74818987/p54",
+    "note": "Enemy vessels (table), contact 21: Fishing boat",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5167,
+     28.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 22",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-11-05T01:35Z",
+    "lat_raw": "28-27N",
+    "lon_raw": "129-30E",
+    "local": "1942-11-05 1035(I)",
+    "page": "rg38-74818987/p54",
+    "note": "Enemy vessels (table), contact 22: Fishing boat",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5,
+     28.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 23",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-11-05T02:40Z",
+    "lat_raw": "28-27N",
+    "lon_raw": "129-30E",
+    "local": "1942-11-05 1140(I)",
+    "page": "rg38-74818987/p54",
+    "note": "Enemy vessels (table), contact 23: Fishing boat",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5,
+     28.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-05T02:52Z",
+    "lat_raw": "26-24N",
+    "lon_raw": "129-32E",
+    "local": "1942-11-05 1152(I)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 8: Large Army bomber 97, 040, 1000 ft.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5333,
+     26.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 24",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-11-08T23:40Z",
+    "lat_raw": "28-56N",
+    "lon_raw": "129-15E",
+    "local": "1942-11-09 0840(I)",
+    "page": "rg38-74818987/p54",
+    "note": "Enemy vessels (table), contact 24: Freighter, 4 stick masts, 230, 9",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.25,
+     28.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 25",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-11-10T01:38Z",
+    "lat_raw": "28-59N",
+    "lon_raw": "130-00E",
+    "typed": "28-59N 1?0-00E",
+    "local": "1942-11-10 1038(I)",
+    "page": "rg38-74818987/p54",
+    "note": "Enemy vessels (table), contact 25: Sailing vessel",
+    "fix": "second degree digit faint: 130 from contacts 20-24 (129-15E to 129-31E); the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0,
+     28.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-20T22:22Z",
+    "lat_raw": "27-00N",
+    "lon_raw": "168-41E",
+    "local": "1942-11-21 0922(L)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 9: Not sighted. Picked up on radar, distant 7 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     168.6833,
+     27.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-21T00:36Z",
+    "lat_raw": "27-00N",
+    "lon_raw": "168-53E",
+    "local": "1942-11-21 1136(L)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 10: Not sighted. Picked up on radar, distant 7-8 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     168.8833,
+     27.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-23T19:03Z",
+    "lat_raw": "28-11N",
+    "lon_raw": "177-52W",
+    "local": "1942-11-23 0703(Y)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 11: Three Torpedo Bombers, 120, 1000 ft.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.8667,
+     28.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-23T19:50Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-46W",
+    "local": "1942-11-23 0750(Y)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 12: Two Torpedo Bombers (Escort), 325, 1000 ft.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.7667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-23T21:05Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-11-23 0905(Y)",
+    "page": "rg38-74818987/p50",
+    "note": "'Moored to KINGFISH alongside pier at Midway. Fueled for trip to Pearl.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-24T19:11Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-11-24 0711(Y)",
+    "page": "rg38-74818987/p50",
+    "note": "'Cleared Midway lagoon under escort of two planes and PC502.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-26T22:07Z",
+    "lat_raw": "23-30N",
+    "lon_raw": "168-08W",
+    "local": "1942-11-26 1107(X)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 13: PBY, 105, 1000 ft.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -168.1333,
+     23.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-27T18:46Z",
+    "lat_raw": "22-07N",
+    "lon_raw": "163-05W",
+    "local": "1942-11-27 0746(X)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 14: PBY, 285, 500 ft.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -163.0833,
+     22.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-28T02:17Z",
+    "lat_raw": "21-45N",
+    "lon_raw": "161-23W",
+    "local": "1942-11-27 1617(W)",
+    "page": "rg38-74818987/p55",
+    "note": "Aircraft sighted (table), contact 15: PBY, 500 ft.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -161.3833,
+     21.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-28T20:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-11-28 1000(W)",
+    "page": "rg38-74818987/p50",
+    "note": "'Entered Pearl.' (zone W as typed; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

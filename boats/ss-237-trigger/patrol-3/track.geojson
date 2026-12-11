@@ -1,0 +1,628 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1942-12-03T18:30Z",
+    "end": "1943-01-23T00:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      139.8167,
+      34.8667
+     ],
+     [
+      140.6333,
+      34.4833
+     ],
+     [
+      140.2,
+      35.0333
+     ],
+     [
+      140.4167,
+      34.3667
+     ],
+     [
+      -177.3667,
+      28.2167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl Harbor",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-12-03T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-12-03 0900(VW)",
+    "page": "rg38-74857231/p02",
+    "note": "'Departed Pearl Harbor escorted by USS LITCHFIELD.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-12-07T22:08Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-12-07 1108(X)",
+    "page": "rg38-74857231/p02",
+    "note": "'Arrived Midway. Topped off fuel, fresh water, etc.' (typed zone X; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-12-08T03:16Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-12-07 1516(Y)",
+    "page": "rg38-74857231/p02",
+    "note": "'Underway from Midway.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-15T18:10Z",
+    "lat_raw": "35-05N",
+    "lon_raw": "147-48E",
+    "local": "1942-12-16 0410(K)",
+    "page": "rg38-74857231/p14",
+    "note": "Vessels sighted: Freighter, station patrol: 'Possibly an aircraft warning ship. Pictures taken.' (1st Contact, p03)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.8,
+     35.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-17T19:58Z",
+    "lat_raw": "35-33N",
+    "lon_raw": "140-57E",
+    "local": "1942-12-18 0558(K)",
+    "page": "rg38-74857231/p14",
+    "note": "Vessels sighted: Freighter, north, about 10: 'Mission reconnaissance preparatory to laying mines.' (2nd Contact, south of Inubo Saki, p03)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.95,
+     35.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-19T05:10Z",
+    "lat_raw": "35-38N",
+    "lon_raw": "140-55E",
+    "typed": "35-38N 150-55E",
+    "local": "1942-12-19 1510(K)",
+    "page": "rg38-74857231/p14",
+    "note": "Vessels sighted: Freighter, north, about 10 (3rd Contact; the narrative types Long. 140-55 E, p03)",
+    "fix": "the table types 150-55E; the narrative types Long. 140-55 E (p03)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.9167,
+     35.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-19T18:30Z",
+    "lat_raw": "35-42N",
+    "lon_raw": "140-58E",
+    "local": "1942-12-20 0430(K)",
+    "page": "rg38-74857231/p14",
+    "note": "Vessels sighted: Freighter, south, about 10 (4th Contact; the narrative types 0430(K), p04)",
+    "fix": "the table's third digit is illegible; the narrative types 0430(K) (p04)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.9667,
+     35.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-20T13:18Z",
+    "lat_raw": "35-45N",
+    "lon_raw": "140-55E",
+    "local": "1942-12-20 2318(K)",
+    "page": "rg38-74857231/p14",
+    "note": "Vessels sighted: Freighter, north, 15: '8400 ton freighter sunk by mines.' (5th Contact, 1st Attack, p04)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.9167,
+     35.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1 (mines)",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-20T13:32Z",
+    "lat_raw": "35-45 N",
+    "lon_raw": "140-55 E",
+    "local": "1942-12-20 2332(K)",
+    "page": "rg38-74857231/p04",
+    "note": "'(5th Contact)(1st Attack) Lat. 35-45 N. Long. 140-55 E. 8400 ton freighter - Sunk by Mines ... 2332(K) A bit over five minutes after the freighter passed our stern, there was a violent explosion.' (the contact's position; mines laid 2220-2318(K))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.9167,
+     35.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-12-22T03:33Z",
+    "lat_raw": "34-52 N",
+    "lon_raw": "139-49 E",
+    "local": "1942-12-22 1333(K)",
+    "page": "rg38-74857231/p05",
+    "note": "'(6th Contact)(2nd Attack) Lat. 34-52 N. Long. 139-49 E. 5000 ton freighter - sunk ... 1333(K) Fired a spread of 3 torpedoes on 90 track ... One torpedo hit was made just forward of the bridge ... 1342(K) Fired one stern shot at 2500 yards track 100 port ... The torpedo hit.' (p05-p06; JANAC TEIFUKU MARU)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8167,
+     34.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-22T03:36Z",
+    "lat_raw": "34-52N",
+    "lon_raw": "139-49E",
+    "local": "1942-12-22 1336(K)",
+    "page": "rg38-74857231/p14",
+    "note": "Vessels sighted: Freighter, outbound by Nojima, 9: '5000 ton freighter sunk by torpedoes.' (6th Contact, 2nd Attack, typed 1336(K) in the narrative, p05)",
+    "fix": "the table's third digit is illegible; the narrative types 1336(K) (p05)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8167,
+     34.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-22T11:02Z",
+    "lat_raw": "34-41N",
+    "lon_raw": "139-47E",
+    "local": "1942-12-22 2102(K)",
+    "page": "rg38-74857231/p14",
+    "note": "Vessels sighted: A/S Vessel, chased us, maximum 19 knots: 'Successfully outran patrol vessel in the full moon' (7th Contact, p06)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7833,
+     34.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-26T07:45Z",
+    "lat_raw": "35-45N",
+    "lon_raw": "140-55E",
+    "local": "1942-12-26 1745(K)",
+    "page": "rg38-74857231/p14",
+    "note": "Vessels sighted: Freighter, south, about 10: 'Leading ship of four sunk or damaged by mines, others scattered. Probably a 5000 ton freighter.' (8th Contact, 3rd Attack, typed 1745(K) in the narrative, p07)",
+    "fix": "the table's third digit is illegible; the narrative types 1745(K) (p07)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.9167,
+     35.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3 (mines)",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-26T07:45Z",
+    "lat_raw": "35-45 N",
+    "lon_raw": "140-55 E",
+    "local": "1942-12-26 1745(K)",
+    "page": "rg38-74857231/p07",
+    "note": "'(8th Contact)(3rd Attack) Lat. 35-45 N. Long. 140-55 E. 5000 ton freighter -- Damaged or sunk by mines.' (the contact's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.9167,
+     35.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-30T12:20Z",
+    "lat_raw": "33-33N",
+    "lon_raw": "139-49E",
+    "local": "1942-12-30 2220(K)",
+    "page": "rg38-74857231/p14",
+    "note": "Vessels sighted: Unknown, north: 'Probably a large ship. In the extremely poor visibility SD radar and one visual glimpse was all.' (9th Contact, typed 2220(K), p08)",
+    "fix": "the table's third digit is illegible; the narrative types 2220(K) (p08)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8167,
+     33.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-31T07:20Z",
+    "lat_raw": "34-29N",
+    "lon_raw": "140-38E",
+    "local": "1942-12-31 1720(K)",
+    "page": "rg38-74857231/p14",
+    "note": "Vessels sighted: Seaplane tender-freighter, 120, 15: '8500 ton seaplane tender or freighter with cargo of planes sunk by torpedoes.' (10th Contact, 4th Attack, p08)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.6333,
+     34.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-12-31T07:30Z",
+    "lat_raw": "34-29 N",
+    "lon_raw": "140-38 E",
+    "local": "1942-12-31 1730(K)",
+    "page": "rg38-74857231/p08",
+    "note": "'(10th Contact)(4th Attack) Lat. 34-29 N. Long. 140-38 E. 8500 ton freighter - Sunk ... 1730(K) Fired 3 bow torpedoes at 700 yard range, 2 hits.' (no JANAC credit)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.6333,
+     34.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-31T07:52Z",
+    "lat_raw": "34-29N",
+    "lon_raw": "140-38E",
+    "local": "1942-12-31 1752(K)",
+    "page": "rg38-74857231/p14",
+    "note": "Vessels sighted: Destroyer, position 'Ditto': 'Escort Vessel for the above ship.' (p09)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.6333,
+     34.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 12",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-06T07:22Z",
+    "lat_raw": "35-34N",
+    "lon_raw": "140-43E",
+    "local": "1943-01-06 1722(K)",
+    "page": "rg38-74857231/p14",
+    "note": "Vessels sighted: Several freighters, south: 'Close in on the 10 fathom curve.' (11th Contact, Kujikuri Hama, p10)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.7167,
+     35.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 13",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-07T04:28Z",
+    "lat_raw": "34-50N",
+    "lon_raw": "139-51E",
+    "local": "1943-01-07 1428(K)",
+    "page": "rg38-74857231/p14",
+    "note": "Vessels sighted: Freighter, up the coast from Nojima Saki (12th Contact, p10)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.85,
+     34.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 14",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-10T03:13Z",
+    "lat_raw": "35-02N",
+    "lon_raw": "140-12E",
+    "local": "1943-01-10 1313(K)",
+    "page": "rg38-74857231/p15",
+    "note": "Vessels sighted: Destroyer, down the coast toward Nojima Saki, 12: 'Minekaze class destroyer sunk by torpedoes.' (13th Contact, 5th Attack, typed 1313(K), p11)",
+    "fix": "the table's second digit is illegible; the narrative types 1313(K) (p11)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2,
+     35.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-10T03:21Z",
+    "lat_raw": "35-02 N",
+    "lon_raw": "140-12 E",
+    "local": "1943-01-10 1321(K)",
+    "page": "rg38-74857231/p11",
+    "note": "'(13th Contact)(5th Attack) Lat. 35-02 N. Long. 140-12 E. Minekaze Class Destroyer - Sunk ... 1321(K) Fired speed spread of 3 torpedoes at a range of 1500 yards 90 port track. Two hits' (1350(K) 'The destroyer sank', p12; JANAC OKIKAZE)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2,
+     35.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-14T06:20Z",
+    "lat_raw": "34-22N",
+    "lon_raw": "140-25E",
+    "typed": " ",
+    "local": "1943-01-14 1620(K)",
+    "page": "rg38-74857231/p16",
+    "note": "Planes sighted: Patrol plane, 'About 45 miles SE of Nojima Saki', westerly, 4000 ft: 'Ordinary 2 engine Navy Patrol plane.'",
+    "fix": "placed (assumed): 45 miles SE of Nojima Saki (34-54N 139-53E), in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4167,
+     34.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 15",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-15T06:41Z",
+    "lat_raw": "34-43N",
+    "lon_raw": "139-59E",
+    "local": "1943-01-15 1641(K)",
+    "page": "rg38-74857231/p15",
+    "note": "Vessels sighted: Destroyer or patrol vessel, north, about 10: 'Merely the masts sighted.' (14th Contact, p12)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9833,
+     34.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-23T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-01-22 1200(Y)",
+    "page": "rg38-74857231/p12",
+    "note": "'Arrived MIDWAY for refit.' (no time typed; time assumed noon; port position)",
+    "fix": "port position, not typed; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  }
+ ]
+}

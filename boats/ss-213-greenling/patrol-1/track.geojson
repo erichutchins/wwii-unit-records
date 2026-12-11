@@ -1,0 +1,604 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1942-04-20T19:35Z",
+    "end": "1942-06-16T22:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -163.5833,
+      19.9167
+     ],
+     [
+      169.8333,
+      13.3667
+     ],
+     [
+      162.5833,
+      11.5
+     ],
+     [
+      156.7667,
+      10.25
+     ],
+     [
+      156.05,
+      9.5333
+     ],
+     [
+      155.9833,
+      9.35
+     ],
+     [
+      155.25,
+      8.9667
+     ],
+     [
+      155.2667,
+      8.8833
+     ],
+     [
+      155.0,
+      9.0167
+     ],
+     [
+      150.8333,
+      8.6667
+     ],
+     [
+      150.9333,
+      8.7333
+     ],
+     [
+      150.8167,
+      7.8833
+     ],
+     [
+      153.3833,
+      7.25
+     ],
+     [
+      152.3,
+      7.5
+     ],
+     [
+      154.8333,
+      10.0
+     ],
+     [
+      168.8,
+      20.7167
+     ],
+     [
+      -160.9667,
+      21.3
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-04-20T19:35Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-04-20 0905(WX)",
+    "page": "rg38-74817833/p03",
+    "note": "Departed Pearl Harbor (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-04-21T23:55Z",
+    "lat_raw": "19-55N",
+    "lon_raw": "163-35W",
+    "typed": "19-55N 163-35",
+    "local": "1942-04-21 1325(WX)",
+    "page": "rg38-74817833/p19",
+    "note": "Aircraft table No. 1: PBY (longitude typed without a hemisphere)",
+    "fix": "West: a day out of Pearl Harbor"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -163.5833,
+     19.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-04-27T01:20Z",
+    "lat_raw": "13-22N",
+    "lon_raw": "169-50E",
+    "typed": "13-22N 169-50W",
+    "local": "1942-04-27 1320(M)",
+    "page": "rg38-74817833/p19",
+    "note": "Aircraft table No. 2",
+    "fix": "East: zone M and two days short of Eniwetok; W a slip"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.8333,
+     13.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Eniwetok",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-04-28T18:09Z",
+    "lat_raw": "11-30N",
+    "lon_raw": "162-35E",
+    "local": "1942-04-29 0609(M)",
+    "page": "rg38-74817833/p03",
+    "note": "\"submerged 16 miles east of Eniwetok\" (placed from the words: assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     162.5833,
+     11.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-04-30T05:17Z",
+    "lat_raw": "10-23N",
+    "lon_raw": "156-50E",
+    "local": "1942-04-30 1717(M)",
+    "page": "rg38-74817833/p17",
+    "note": "Vessels table: 7100 T SADO MARU class, course 116 T, 9-17 kts (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.8333,
+     10.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-04-30T05:17Z",
+    "lat_raw": "10-15N",
+    "lon_raw": "156-46E",
+    "local": "1942-04-30 1717(M)",
+    "page": "rg38-74817833/p04",
+    "note": "Attacked an armed merchantman of the SADO MARU class, 4 torpedoes, all missed: \"in Lat. 10-15 N, 156-46 E\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.7667,
+     10.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-04-30T11:00Z",
+    "lat_raw": "09-32N",
+    "lon_raw": "156-03E",
+    "local": "1942-04-30 2300(M)",
+    "page": "rg38-74817833/p04",
+    "note": "Second attack on the same ship",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.05,
+     9.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun attack",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-04-30T11:45Z",
+    "lat_raw": "09-21N",
+    "lon_raw": "155-59E",
+    "local": "1942-04-30 2345(M)",
+    "page": "rg38-74817833/p04",
+    "note": "Gun attack",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.9833,
+     9.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-04-30T17:47Z",
+    "lat_raw": "08-58N",
+    "lon_raw": "155-15E",
+    "local": "1942-05-01 0547(M)",
+    "page": "rg38-74817833/p04",
+    "note": "Fourth attack",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.25,
+     8.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-04-30T17:51Z",
+    "lat_raw": "08-53N",
+    "lon_raw": "155-16E",
+    "local": "1942-05-01 0551(M)",
+    "page": "rg38-74817833/p19",
+    "note": "Aircraft table No. 3 (radar)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.2667,
+     8.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Area",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-04-30T22:00Z",
+    "lat_raw": "9-01N",
+    "lon_raw": "155-00E",
+    "typed": "9-01N 155-00W",
+    "local": "1942-05-01 1000(M)",
+    "page": "rg38-74817833/p04",
+    "note": "Entered the area: \"Lat. 9-01 N, Long 155-00 W\"",
+    "fix": "East: W a slip; the boat was at 155-15E four hours before"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.0,
+     9.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-05-03T19:05Z",
+    "lat_raw": "8-40N",
+    "lon_raw": "150-50E",
+    "local": "1942-05-04 0605(L)",
+    "page": "rg38-74817833/p17",
+    "note": "Vessels table: small fishing vessel",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8333,
+     8.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fix",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-05-03T19:07Z",
+    "lat_raw": "8-40N",
+    "lon_raw": "150-50E",
+    "local": "1942-05-04 0607(L)",
+    "page": "rg38-74817833/p05",
+    "note": "Narrative position",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8333,
+     8.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-05-04T07:25Z",
+    "lat_raw": "8-40N",
+    "lon_raw": "150-54E",
+    "local": "1942-05-04 1825(L)",
+    "page": "rg38-74817833/p17",
+    "note": "Vessels table: 5800 T TACOMA MARU class, course 135 T, 8.5 kts (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.9,
+     8.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-05-04T07:25Z",
+    "lat_raw": "8-44N",
+    "lon_raw": "150-56E",
+    "local": "1942-05-04 1825(L)",
+    "page": "rg38-74817833/p05",
+    "note": "Sank the TACOMA MARU type ship (JANAC: KINJOSAN MARU)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.9333,
+     8.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fix",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-05-04T17:49Z",
+    "lat_raw": "7-53N",
+    "lon_raw": "150-49E",
+    "local": "1942-05-05 0449(L)",
+    "page": "rg38-74817833/p06",
+    "note": "Narrative position",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8167,
+     7.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Area",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-05-10T01:00Z",
+    "lat_raw": "7-15N",
+    "lon_raw": "153-23E",
+    "local": "1942-05-10 1200(L)",
+    "page": "rg38-74817833/p07",
+    "note": "New area \"near\" 7-15 N 153-23 E (time assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.3833,
+     7.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Truk",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-05-18T20:33Z",
+    "lat_raw": "7-30N",
+    "lon_raw": "152-18E",
+    "local": "1942-05-19 0633(K)",
+    "page": "rg38-74817833/p09",
+    "note": "Depth charges \"18 miles due east of Northeast Pass, Truk\" (placed from the words: assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.3,
+     7.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Area",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-03T22:00Z",
+    "lat_raw": "10-00N",
+    "lon_raw": "154-50E",
+    "local": "1942-06-04 0800(K)",
+    "page": "rg38-74817833/p12",
+    "note": "Departed the area",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.8333,
+     10.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Wake",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-07T05:00Z",
+    "lat_raw": "20-43N",
+    "lon_raw": "168-48E",
+    "local": "1942-06-07 1600(L)",
+    "page": "rg38-74817833/p12",
+    "note": "\"150 miles bearing 055 from Wake\" (placed from the words: assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     168.8,
+     20.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-15T22:30Z",
+    "lat_raw": "21-18N",
+    "lon_raw": "160-58W",
+    "local": "1942-06-15 1200(WX)",
+    "page": "rg38-74817833/p19",
+    "note": "PBYs \"160 miles W of Barber's Point\" (placed from the words: assumed; time assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -160.9667,
+     21.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-16T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-06-16 1200(WX)",
+    "page": "rg38-74817833/p14",
+    "note": "Arrived Pearl Harbor after the rendezvous with LITCHFIELD (time assumed; port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

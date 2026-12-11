@@ -1,0 +1,858 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 7,
+    "start": "1943-10-23T03:00Z",
+    "end": "1943-12-08T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      142.9833,
+      30.1833
+     ],
+     [
+      135.8167,
+      29.65
+     ],
+     [
+      134.5167,
+      29.5833
+     ],
+     [
+      134.6167,
+      29.2
+     ],
+     [
+      134.7167,
+      28.9167
+     ],
+     [
+      134.8333,
+      28.8167
+     ],
+     [
+      129.6167,
+      29.1333
+     ],
+     [
+      129.6167,
+      29.1333
+     ],
+     [
+      129.75,
+      29.0333
+     ],
+     [
+      132.4167,
+      29.0667
+     ],
+     [
+      125.1,
+      32.95
+     ],
+     [
+      125.1,
+      32.95
+     ],
+     [
+      123.0167,
+      36.1833
+     ],
+     [
+      123.0167,
+      36.2
+     ],
+     [
+      124.5,
+      38.2
+     ],
+     [
+      125.5167,
+      36.6667
+     ],
+     [
+      141.5167,
+      30.2333
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-23T03:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-10-22 1500(Y)",
+    "page": "rg38-74857416/p03",
+    "note": "\"Departed Midway on 7th War Patrol.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-29T23:00Z",
+    "lat_raw": "30-11N",
+    "lon_raw": "142-59E",
+    "local": "1943-10-29 2300(Z)",
+    "page": "rg38-74857416/p15",
+    "note": "Aircraft contacts table: Biplane; 6 miles; 270, 150 K; SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.9833,
+     30.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-31T22:35Z",
+    "lat_raw": "29-39N",
+    "lon_raw": "135-49E",
+    "local": "1943-10-31 2235(Z)",
+    "page": "rg38-74857416/p15",
+    "note": "Aircraft contacts table: Unidentified; 8-10 miles; 180, 250 K; SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.8167,
+     29.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-01T11:25Z",
+    "lat_raw": "29-35N",
+    "lon_raw": "134-31E",
+    "local": "1943-11-01 1125(Z)",
+    "page": "rg38-74857416/p14",
+    "note": "Ship contacts table: Convoy, 12 or more ships; 10,000 yards; 160, 8 knots (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5167,
+     29.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "First contact",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-01T11:25Z",
+    "lat_raw": "29-35N",
+    "lon_raw": "134-31E",
+    "local": "1943-11-01 2025(I)",
+    "page": "rg38-74857416/p03",
+    "note": "\"FIRST CONTACT - LARGE ESCORTED CONVOY. Lat. 29-35 N. Long. 134-31 E.\" Radar contact, several ships, range 10,000 yards",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5167,
+     29.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-01T13:17Z",
+    "lat_raw": "29-12N",
+    "lon_raw": "134-37E",
+    "local": "1943-11-01 2217(I)",
+    "page": "rg38-74857416/p04",
+    "note": "\"FIRST ATTACK #1 FREIGHTER, 7000 TONS (CLASS UNKNOWN) SUNK. #2 FREIGHTER, 7000 TONS (CLASS UNKNOWN) PROBABLY SUNK. Lat. 29-12 N. Long. 134-37 E.\" Fired three torpedoes forward, range 1400 yards",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6167,
+     29.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-01T17:03Z",
+    "lat_raw": "28-55N",
+    "lon_raw": "134-43E",
+    "local": "1943-11-02 0203(I)",
+    "page": "rg38-74857416/p05",
+    "note": "\"SECOND ATTACK FREIGHTER, MEDIUM 3 ISLAND TYPE, 7000 TONS, DAMAGED Lat. 28-55 N. Long. 134-43 E.\" Fired three torpedoes forward, one hit",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.7167,
+     28.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-01T17:16Z",
+    "lat_raw": "28-55N",
+    "lon_raw": "134-43E",
+    "local": "1943-11-02 0216(I)",
+    "page": "rg38-74857416/p05",
+    "note": "\"THIRD ATTACK SAME TARGET, SUNK.\" Fired three torpedoes forward, range 1700 yards; two hits (at the second attack's position: assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.7167,
+     28.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-01T18:21Z",
+    "lat_raw": "28-49N",
+    "lon_raw": "134-50E",
+    "local": "1943-11-02 0321(I)",
+    "page": "rg38-74857416/p06",
+    "note": "\"FOURTH ATTACK TANKER, 8000 TONS (CLASS UNKNOWN) SUNK Lat. 28-49 N. Long. 134-50 E.\" Three hits",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.8333,
+     28.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-02T20:40Z",
+    "lat_raw": "29-24N",
+    "lon_raw": "132-57E",
+    "local": "1943-11-02 2040(Z)",
+    "page": "rg38-74857416/p14",
+    "note": "Ship contacts table: 2 DD; 15,000 yards; 130, 15 knots (narrative p07: 0540 I November 3) (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.95,
+     29.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-04T22:08Z",
+    "lat_raw": "29-08N",
+    "lon_raw": "129-37E",
+    "local": "1943-11-04 2208(Z)",
+    "page": "rg38-74857416/p14",
+    "note": "Ship contacts table: Convoy 3 AK, 1 DD, air coverage; 15,000 yards; 035, 11 knots (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.6167,
+     29.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-04T22:30Z",
+    "lat_raw": "29-08N",
+    "lon_raw": "129-37E",
+    "local": "1943-11-04 2230(Z)",
+    "page": "rg38-74857416/p15",
+    "note": "Aircraft contacts table: 2 land planes; 4 miles; various, 035, 125 K; P (the convoy's air coverage, Contact 3)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.6167,
+     29.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-04T23:14Z",
+    "lat_raw": "29-08N",
+    "lon_raw": "129-37E",
+    "local": "1943-11-05 0814(I)",
+    "page": "rg38-74857416/p07",
+    "note": "\"FIFTH ATTACK TWO MEDIUM 3 ISLAND FREIGHTERS, MISSED Lat. 29-08 N. Long. 129-37 E.\" Fired three bow torpedoes at the second freighter (0814) and the last bow torpedo at the third (0815, p08)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.6167,
+     29.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-05T05:00Z",
+    "lat_raw": "29-02N",
+    "lon_raw": "129-45E",
+    "local": "1943-11-05 0500(Z)",
+    "page": "rg38-74857416/p15",
+    "note": "Aircraft contacts table: 1 land plane; 4 miles; 000 T, 150 K; P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.75,
+     29.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-05T21:36Z",
+    "lat_raw": "29-04N",
+    "lon_raw": "132-25E",
+    "local": "1943-11-05 2136(Z)",
+    "page": "rg38-74857416/p15",
+    "note": "Aircraft contacts table: 2 land planes; 6 miles; 000 T, 180 K; SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.4167,
+     29.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-06T03:06Z",
+    "lat_raw": "29-20N",
+    "lon_raw": "130-38E",
+    "local": "1943-11-06 0306(Z)",
+    "page": "rg38-74857416/p14",
+    "note": "Ship contacts table: SS (submerged); 1,500 yards; unknown (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.6333,
+     29.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-12T18:00Z",
+    "lat_raw": "33-05N",
+    "lon_raw": "125-13E",
+    "local": "1943-11-12 1800(Z)",
+    "page": "rg38-74857416/p14",
+    "note": "Ship contacts table: Convoy 11 or more ships; 20,000 yards; 230, 8 knots (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.2167,
+     33.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-12T20:55Z",
+    "lat_raw": "32-57N",
+    "lon_raw": "125-06E",
+    "local": "1943-11-13 0555(I)",
+    "page": "rg38-74857416/p09",
+    "note": "\"SIXTH ATTACK 10,000 TON TRANSPORT, SUNK Lat. 32-57 N. Long. 125-06 E.\" Fired four torpedoes aft, range 800 yards; two hits (p10)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.1,
+     32.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-12T23:40Z",
+    "lat_raw": "32-57N",
+    "lon_raw": "125-06E",
+    "local": "1943-11-12 2340(Z)",
+    "page": "rg38-74857416/p15",
+    "note": "Aircraft contacts table: Seaplane; 10 mile; various; P (the position typed for Attack 6)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.1,
+     32.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-16T00:00Z",
+    "lat_raw": "32-55N",
+    "lon_raw": "126-22E",
+    "local": "1943-11-16 0000(Z)",
+    "page": "rg38-74857416/p14",
+    "note": "Ship contacts table: Total of 7 PC boats, possibly some repeats; 5,000 yards; various (0000 Z to 1500 Z) (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.3667,
+     32.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-18T23:01Z",
+    "lat_raw": "36-11N",
+    "lon_raw": "123-01E",
+    "local": "1943-11-18 2301(Z)",
+    "page": "rg38-74857416/p15",
+    "note": "Aircraft contacts table: Unknown; 2 miles; unknown; R",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.0167,
+     36.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-19T00:34Z",
+    "lat_raw": "36-12N",
+    "lon_raw": "123-01E",
+    "local": "1943-11-19 0034(Z)",
+    "page": "rg38-74857416/p15",
+    "note": "Aircraft contacts table: Seaplane; 2 miles; 090 T, 150 K; SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.0167,
+     36.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-20T02:45Z",
+    "lat_raw": "38-12N",
+    "lon_raw": "124-30E",
+    "local": "1943-11-20 0245(Z)",
+    "page": "rg38-74857416/p14",
+    "note": "Ship contacts table: Smoke. Unidentified ship; 10,000 yards; 140, 8 knots (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.5,
+     38.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-20T03:39Z",
+    "lat_raw": "38-12N",
+    "lon_raw": "124-30E",
+    "local": "1943-11-20 0339(Z)",
+    "page": "rg38-74857416/p15",
+    "note": "Aircraft contacts table: Seaplane; 4 miles; 090 T, 150 K; SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.5,
+     38.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-20T05:30Z",
+    "lat_raw": "38-10N",
+    "lon_raw": "124-28E",
+    "local": "1943-11-20 0530(Z)",
+    "page": "rg38-74857416/p14",
+    "note": "Ship contacts table: Patrol boat; 7,000 yards; various (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.4667,
+     38.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-21T03:39Z",
+    "lat_raw": "36-55N",
+    "lon_raw": "125-35E",
+    "local": "1943-11-21 0339(Z)",
+    "page": "rg38-74857416/p14",
+    "note": "Ship contacts table: Small coastal steamer; 10,000 yards; 130, 8 knots (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.5833,
+     36.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-21T08:07Z",
+    "lat_raw": "36-52N",
+    "lon_raw": "125-47E",
+    "local": "1943-11-21 0807(Z)",
+    "page": "rg38-74857416/p14",
+    "note": "Ship contacts table: Patrol boat (converted yacht); 5,000 yards; 130, 8 knots (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.7833,
+     36.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-21T12:30Z",
+    "lat_raw": "36-37N",
+    "lon_raw": "125-31E",
+    "local": "1943-11-21 1230(Z)",
+    "page": "rg38-74857416/p14",
+    "note": "Ship contacts table: 5000 ton AK; 6,500 yards; 300, 7 knots (Attack 7) (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.5167,
+     36.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-21T13:37Z",
+    "lat_raw": "36-40N",
+    "lon_raw": "125-31E",
+    "local": "1943-11-21 2237(I)",
+    "page": "rg38-74857416/p12",
+    "note": "\"ELEVENTH CONTACT SEVENTH ATTACK 5000 TON FREIGHTER, SUNK Lat. 36-40 N. Long. 125-31 E.\" Fired four torpedoes aft, range 1000 yards; two hits",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.5167,
+     36.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 12",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-21T18:22Z",
+    "lat_raw": "35-49N",
+    "lon_raw": "124-49E",
+    "local": "1943-11-21 1822(Z)",
+    "page": "rg38-74857416/p14",
+    "note": "Ship contacts table: Unknown; 6,000 yards; 350, 8 knots (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.8167,
+     35.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-26T23:41Z",
+    "lat_raw": "30-14N",
+    "lon_raw": "141-31E",
+    "local": "1943-11-26 2341(Z)",
+    "page": "rg38-74857416/p15",
+    "note": "Aircraft contacts table: Unknown; 8 miles; unknown; R",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.5167,
+     30.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-12-04T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-12-03 1200(Y)",
+    "page": "rg38-74857416/p13",
+    "note": "\"Arrived Midway.\" (time assumed; port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-12-08T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-12-08 1200(VW)",
+    "page": "rg38-74857416/p13",
+    "note": "\"Arrived Pearl.\" (time assumed; port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

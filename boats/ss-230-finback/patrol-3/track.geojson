@@ -1,0 +1,769 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1942-12-16T18:38Z",
+    "end": "1943-02-06T21:49Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -164.0333,
+      24.6667
+     ],
+     [
+      -164.8667,
+      24.6333
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      131.4833,
+      30.8833
+     ],
+     [
+      131.4667,
+      30.8333
+     ],
+     [
+      132.3,
+      30.2167
+     ],
+     [
+      131.7,
+      31.2
+     ],
+     [
+      132.4167,
+      31.3167
+     ],
+     [
+      131.6333,
+      31.1667
+     ],
+     [
+      132.4167,
+      30.55
+     ],
+     [
+      131.4167,
+      30.6667
+     ],
+     [
+      132.5667,
+      31.3833
+     ],
+     [
+      -177.3667,
+      28.2167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-12-16T18:38Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-12-16 0908(VW)",
+    "page": "rg38-74814563/p03",
+    "note": "\"Underway escorted by LITCHFIELD\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-12-17T19:20Z",
+    "lat_raw": "24-40N",
+    "lon_raw": "164-02W",
+    "local": "1942-12-17 0920(W)",
+    "page": "rg38-74814563/p16",
+    "note": "Aircraft table: B-24, course 290, 1000 ft. Approached and challenged",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -164.0333,
+     24.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-12-17T22:37Z",
+    "lat_raw": "24-38N",
+    "lon_raw": "164-52W",
+    "local": "1942-12-17 1237(W)",
+    "page": "rg38-74814563/p16",
+    "note": "Aircraft table: PBY, course 100, 1000 ft",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -164.8667,
+     24.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-12-20T21:27Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-12-20 0927(Y)",
+    "page": "rg38-74814563/p03",
+    "note": "\"Moored to Pier at Midway.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-12-21T00:30Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-12-20 1230(Y)",
+    "page": "rg38-74814563/p03",
+    "note": "\"Underway to take station for operations with Task Force 17, as directed by Cincpac.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-21T21:12Z",
+    "lat_raw": "24-59N",
+    "lon_raw": "167-51W",
+    "local": "1942-12-22 0812(L)",
+    "page": "rg38-74814563/p16",
+    "note": "Aircraft table: PBY, course 250, 500 ft. Approached and challenged",
+    "fix": "546 nm from Midway in 21 hours as typed (26 kt); zone L does not fit a west longitude either. Left off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -167.85,
+     24.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-26T19:50Z",
+    "lat_raw": "25-21.8N",
+    "lon_raw": "154-22E",
+    "local": "1942-12-27 0550(K)",
+    "page": "rg38-74814563/p15",
+    "note": "Enemy vessels table: Patrol, course 345. \"Headed for ship. Flashed white light. Apparently opened fire. No splashes observed.\" (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.3667,
+     25.3633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-12-30T05:43Z",
+    "lat_raw": "28-50N",
+    "lon_raw": "141-34E",
+    "local": "1942-12-30 1443(I)",
+    "page": "rg38-74814563/p15",
+    "note": "Enemy vessels table: Patrol, patrolling on station, 2 kt. About 125 ft, two masted raked stack, box structure aft (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.5667,
+     28.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-12-30T23:08Z",
+    "lat_raw": "30-53N",
+    "lon_raw": "131-29E",
+    "local": "1942-12-31 0808(I)",
+    "page": "rg38-74814563/p16",
+    "note": "Aircraft table: Japanese Navy Type 95 reconnaissance float, course 170, 500 ft. Apparently not observed by plane",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.4833,
+     30.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-01T02:29Z",
+    "lat_raw": "29-07N",
+    "lon_raw": "138-12E",
+    "local": "1943-01-01 1129(I)",
+    "page": "rg38-74814563/p15",
+    "note": "Enemy vessels table: Same as contact No. 2, patrolling on station. Closed to 2500 yds; 4\" or 5\" gun aft (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.2,
+     29.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-01T05:21Z",
+    "lat_raw": "29-13N",
+    "lon_raw": "138-03E",
+    "local": "1943-01-01 1421(I)",
+    "page": "rg38-74814563/p15",
+    "note": "Enemy vessels table: Sampan, course 090 (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.05,
+     29.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-03T09:19Z",
+    "lat_raw": "30-50N",
+    "lon_raw": "131-28E",
+    "local": "1943-01-03 1819(I)",
+    "page": "rg38-74814563/p16",
+    "note": "Aircraft table: Navy Type 95 reconnaissance float, course 270, 200 ft. Apparently not observed by plane",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.4667,
+     30.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-03T12:05Z",
+    "lat_raw": "30-52N",
+    "lon_raw": "131-45E",
+    "local": "1943-01-03 2105(I)",
+    "page": "rg38-74814563/p15",
+    "note": "Enemy vessels table: Sampan, 4 kts (hour's first digit faint) (target)",
+    "fix": "The narrative (p05) logs the radar contact at 2105 (I)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.75,
+     30.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-04T00:10Z",
+    "lat_raw": "31-13N",
+    "lon_raw": "131-24E",
+    "local": "1943-01-04 0910(I)",
+    "page": "rg38-74814563/p15",
+    "note": "Enemy vessels table: Patrol, course 350, 8 kts. Length 125-150 ft, 3\" gun fwd, 4\" or 5\" gun aft, about 500 tons (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.4,
+     31.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-04T06:32Z",
+    "lat_raw": "30-13N",
+    "lon_raw": "132-18E",
+    "local": "1943-01-04 1532(I)",
+    "page": "rg38-74814563/p16",
+    "note": "Aircraft table: Single pontoon monoplane, course 180, 2000 ft. Formation of 6 planes",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.3,
+     30.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-04T14:09Z",
+    "lat_raw": "31-16N",
+    "lon_raw": "131-40E",
+    "local": "1943-01-04 2309(I)",
+    "page": "rg38-74814563/p15",
+    "note": "Enemy vessels table: Patrol, course 330. Same vessel as contact No. 6 (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.6667,
+     31.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-07T01:23Z",
+    "lat_raw": "31-12N",
+    "lon_raw": "131-42E",
+    "local": "1943-01-07 1023(I)",
+    "page": "rg38-74814563/p16",
+    "note": "Aircraft table: Monoplane, retractable landing gear, squared wing tips, single motor, course 000, 2000 ft. Formation of 3 planes",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.7,
+     31.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-08T22:38Z",
+    "lat_raw": "31-19N",
+    "lon_raw": "132-25E",
+    "local": "1943-01-09 0738(I)",
+    "page": "rg38-74814563/p16",
+    "note": "Aircraft table: Same as #7, 200 ft. 1 plane",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.4167,
+     31.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-13T03:41Z",
+    "lat_raw": "30-38N",
+    "lon_raw": "131-19E",
+    "local": "1943-01-13 1241(I)",
+    "page": "rg38-74814563/p15",
+    "note": "Enemy vessels table: Motor sampan, 6 kts. About 100 ft (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.3167,
+     30.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-14T12:50Z",
+    "lat_raw": "31-10N",
+    "lon_raw": "131-38E",
+    "local": "1943-01-14 2150(I)",
+    "page": "rg38-74814563/p16",
+    "note": "Aircraft table: Course 000, 1500 ft. Apparently not observed by plane",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.6333,
+     31.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-17T12:30Z",
+    "lat_raw": "30-33N",
+    "lon_raw": "132-25E",
+    "local": "1943-01-17 2130(I)",
+    "page": "rg38-74814563/p15",
+    "note": "Enemy vessels table: Motor sampan type patrol boat, various courses. \"Made battle surface. Expended 15 rds. of 4\" and 480 rds of 20 MM. Destroyed.\" (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.4167,
+     30.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun attack",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-17T12:43Z",
+    "lat_raw": "30-33N",
+    "lon_raw": "132-25E",
+    "local": "1943-01-17 2143(I)",
+    "page": "rg38-74814563/p08",
+    "note": "\"With vessel about 1000 yards distant ... made battle surface. Opened fire with 4\\\" gun and 20 MM machine gun.\" Placed at Contact 9's position (assumed): \"Target settling aft\" (p09)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.4167,
+     30.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-18T08:50Z",
+    "lat_raw": "30-40N",
+    "lon_raw": "131-25E",
+    "local": "1943-01-18 1750(I)",
+    "page": "rg38-74814563/p16",
+    "note": "Aircraft table: Monoplane, course 180, 1000 ft. Showed running lights",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.4167,
+     30.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-19T08:04Z",
+    "lat_raw": "31-20N",
+    "lon_raw": "132-11E",
+    "local": "1943-01-19 1704(I)",
+    "page": "rg38-74814563/p15",
+    "note": "Enemy vessels table: ASASHIO type destroyer, course 300, 25-30 kts. Minimum range 12,000 yds (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.1833,
+     31.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-21T23:33Z",
+    "lat_raw": "31-25N",
+    "lon_raw": "132-07E",
+    "local": "1943-01-22 0833(I)",
+    "page": "rg38-74814563/p15",
+    "note": "Enemy vessels table: 9000 ton merchantman similar to KYUSHU MARU (ONI 208-J, pg. 53), course 045 (zigzag), 19.5 kts. Minimum range 9,000 yds (target)",
+    "fix": "The narrative (p10) logs Contacts 11-14 on January 22; the table types 1/23"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.1167,
+     31.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 12",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-22T07:05Z",
+    "lat_raw": "31-16N",
+    "lon_raw": "132-12E",
+    "local": "1943-01-22 1605(I)",
+    "page": "rg38-74814563/p16",
+    "note": "Enemy vessels table: Patrol, course 295, 12 kts. Similar to PC450 class (target)",
+    "fix": "The narrative (p10) logs Contacts 11-14 on January 22; the table types 1/23"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.2,
+     31.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 13",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-22T09:16Z",
+    "lat_raw": "31-13N",
+    "lon_raw": "132-09E",
+    "local": "1943-01-22 1816(I)",
+    "page": "rg38-74814563/p16",
+    "note": "Enemy vessels table: Patrol, course 330, 10 kts. Similar to contact #12 (target)",
+    "fix": "The narrative (p10) logs Contacts 11-14 on January 22; the table types 1/23"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.15,
+     31.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-22T10:46Z",
+    "lat_raw": "31-23N",
+    "lon_raw": "132-34E",
+    "local": "1943-01-22 1946(I)",
+    "page": "rg38-74814563/p16",
+    "note": "Aircraft table: Course 045, 200 ft. Details not noted. Range about 8000 yds",
+    "fix": "The narrative (p10) logs the plane at 1946 on January 22; the table types 1/23"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.5667,
+     31.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 14",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-22T13:36Z",
+    "lat_raw": "31-20N",
+    "lon_raw": "132-30E",
+    "local": "1943-01-22 2236(I)",
+    "page": "rg38-74814563/p16",
+    "note": "Enemy vessels table: Yacht type patrol vessel, course 180, 6 kts. About 150 ft; stopped and smoking heavily when first observed (target)",
+    "fix": "The narrative (p10) logs Contacts 11-14 on January 22; the table types 1/23"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.5,
+     31.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-02-06T21:49Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-02-06 0949(Y)",
+    "page": "rg38-74814563/p12",
+    "note": "\"Arrived Midway.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  }
+ ]
+}

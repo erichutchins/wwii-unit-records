@@ -1,0 +1,710 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1944-07-23T23:00Z",
+    "end": "1944-09-24T18:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      119.8667,
+      18.6833
+     ],
+     [
+      119.7833,
+      18.8
+     ],
+     [
+      120.8,
+      18.8
+     ],
+     [
+      120.9333,
+      18.6333
+     ],
+     [
+      123.25,
+      24.7667
+     ],
+     [
+      123.5167,
+      24.65
+     ],
+     [
+      124.1333,
+      24.6167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-07-23T23:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1944-07-23 1330(VW)",
+    "page": "rg38-74850165/p03",
+    "note": "\"Underway from Submarine Base, Pearl Harbor, T. H., for Midway, T. H., in company with PICUDA and REDFISH ... Task Group 17.12 (Coordinated Attack Group)\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-07-27T20:44Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-07-27 0944(X)",
+    "page": "rg38-74850165/p03",
+    "note": "\"Entered Midway Channel. Moored portside to Berth S-2.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-07-28T19:30Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-07-28 0730(Y)",
+    "page": "rg38-74850165/p03",
+    "note": "\"Underway for area in company with PICUDA and REDFISH.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-18T02:53Z",
+    "lat_raw": "19-38N",
+    "lon_raw": "121-13E",
+    "local": "1944-08-18 1053(H)",
+    "page": "rg38-74850165/p31",
+    "note": "Ship contacts table: Unk.; 20,000; 210, 10; Sound & Periscope; \"Smoke only, circling planes ind. position.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.2167,
+     19.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-18T13:58Z",
+    "lat_raw": "18-25N",
+    "lon_raw": "120-23E",
+    "local": "1944-08-18 2158(H)",
+    "page": "rg38-74850165/p31",
+    "note": "Ship contacts table: Unk.; 16,550; 350, 13.5; Radar; Attack #1",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3833,
+     18.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-18T17:10Z",
+    "lat_raw": "18-41N",
+    "lon_raw": "119-52E",
+    "local": "1944-08-19 0110(H)",
+    "page": "rg38-74850165/p38",
+    "note": "Torpedo attack form: Attack No. 1",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.8667,
+     18.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-18T18:01Z",
+    "lat_raw": "18-27N",
+    "lon_raw": "119-54E",
+    "local": "1944-08-19 0201(H)",
+    "page": "rg38-74850165/p31",
+    "note": "Ship contacts table: Transport; 20,500; 320, 16; Radar; Attack #2",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.9,
+     18.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-18T18:14Z",
+    "lat_raw": "18-34N",
+    "lon_raw": "119-41E",
+    "local": "1944-08-19 0214(H)",
+    "page": "rg38-74850165/p31",
+    "note": "Ship contacts table: Unk.; 22,650; Unk.; Radar; \"Another fugitive from RASHER attack\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.6833,
+     18.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-18T19:33Z",
+    "lat_raw": "18-48N",
+    "lon_raw": "119-47E",
+    "local": "1944-08-19 0333(H)",
+    "page": "rg38-74850165/p40",
+    "note": "Torpedo attack form: Attack No. 2",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7833,
+     18.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-18T21:48Z",
+    "lat_raw": "18-13N",
+    "lon_raw": "119-56E",
+    "local": "1944-08-19 0548(H)",
+    "page": "rg38-74850165/p31",
+    "note": "Ship contacts table: Sub.; 14,000; S.D.; \"Identified by SJ as RASHER; closed to signal.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.9333,
+     18.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-18T23:01Z",
+    "lat_raw": "18-18N",
+    "lon_raw": "120-10E",
+    "local": "1944-08-19 0701(H)",
+    "page": "rg38-74850165/p31",
+    "note": "Ship contacts table: DD; 15,000; 210, 16; S.D.; \"Patrolling vic. RASHER attack prev. night\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.1667,
+     18.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-19T21:10Z",
+    "lat_raw": "21-24N",
+    "lon_raw": "120-37E",
+    "local": "1944-08-20 0510(H)",
+    "page": "rg38-74850165/p31",
+    "note": "Ship contacts table: Patrol Boat; 14,000; S.D.; \"Patrolling south tip of FORMOSA\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6167,
+     21.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-21T03:24Z",
+    "lat_raw": "19-22N",
+    "lon_raw": "121-12E",
+    "local": "1944-08-21 1124(H)",
+    "page": "rg38-74850165/p31",
+    "note": "Ship contacts table: Trawler; ?,000; Southerly; Periscope; \"Patrolling off LUZON\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.2,
+     19.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-21T21:53Z",
+    "lat_raw": "18-51N",
+    "lon_raw": "120-51E",
+    "local": "1944-08-22 0553(H)",
+    "page": "rg38-74850165/p31",
+    "note": "Ship contacts table: Sampan; 6,000; Northerly; Periscope",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.85,
+     18.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-22T04:40Z",
+    "lat_raw": "18-48N",
+    "lon_raw": "120-53E",
+    "local": "1944-08-22 1240(H)",
+    "page": "rg38-74850165/p31",
+    "note": "Ship contacts table: 3 Tankers, 2 Escorts (1 DD); 15,000; 270, 13.5; Sound; \"Convoy out of BABUYAN CHANNEL Attack #3\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8833,
+     18.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-22T05:14Z",
+    "lat_raw": "18-48N",
+    "lon_raw": "120-48E",
+    "local": "1944-08-22 1314(H)",
+    "page": "rg38-74850165/p42",
+    "note": "Torpedo attack form: Attack No. 3",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8,
+     18.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-22T21:30Z",
+    "lat_raw": "18-39N",
+    "lon_raw": "120-58E",
+    "local": "1944-08-23 0530(H)",
+    "page": "rg38-74850165/p31",
+    "note": "Ship contacts table: Mutsuki DD; 7,000; Patrolling; Sound, Periscope; \"Patrolling entrance to PASALENG BAY where damaged tanker was beached. Attack #4.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9667,
+     18.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 12",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-22T22:01Z",
+    "lat_raw": "18-35N",
+    "lon_raw": "120-58E",
+    "local": "1944-08-23 0601(H)",
+    "page": "rg38-74850165/p32",
+    "note": "Ship contacts table: Tanker; 16,000; Beached; Periscope; \"Tanker damaged in attack #3\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9667,
+     18.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-23T02:15Z",
+    "lat_raw": "18-38N",
+    "lon_raw": "120-56E",
+    "local": "1944-08-23 1015(H)",
+    "page": "rg38-74850165/p44",
+    "note": "Torpedo attack form: Attack No. 4",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9333,
+     18.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 16",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-05T21:40Z",
+    "lat_raw": "24-26N",
+    "lon_raw": "123-17E",
+    "local": "1944-09-06 0640(I)",
+    "page": "rg38-74850165/p32",
+    "note": "Ship contacts table: Sampans; 15,000; Periscope; \"Going to fishing grounds.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.2833,
+     24.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 17",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-08T00:58Z",
+    "lat_raw": "25-01N",
+    "lon_raw": "122-05E",
+    "local": "1944-09-08 0958(I)",
+    "page": "rg38-74850165/p32",
+    "note": "Ship contacts table: Convoy 8-AK 3-Escorts; 18,000; 105, 8; Periscope; \"Proceeding eastward from Northern FORMOSA. Attack #5 & #6.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.0833,
+     25.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 18",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-08T09:50Z",
+    "lat_raw": "24-49N",
+    "lon_raw": "123-02E",
+    "local": "1944-09-08 1850(I)",
+    "page": "rg38-74850165/p32",
+    "note": "Ship contacts table: Sampan; 7,000; Radar; \"Fisherman headed for FORMOSA.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.0333,
+     24.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-08T11:33Z",
+    "lat_raw": "24-46N",
+    "lon_raw": "123-15E",
+    "typed": "24-46 123-15",
+    "local": "1944-09-08 2033(I)",
+    "page": "rg38-74850165/p46",
+    "note": "Torpedo attack form: Attack No. 5",
+    "fix": "Hemisphere letters not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.25,
+     24.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-08T13:23Z",
+    "lat_raw": "24-39N",
+    "lon_raw": "123-31E",
+    "typed": "24-39 123-31",
+    "local": "1944-09-08 2223(I)",
+    "page": "rg38-74850165/p49",
+    "note": "Torpedo attack form: Attack No. 6",
+    "fix": "Hemisphere letters not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.5167,
+     24.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 20",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-09T03:43Z",
+    "lat_raw": "24-28N",
+    "lon_raw": "123-55E",
+    "local": "1944-09-09 1243(I)",
+    "page": "rg38-74850165/p32",
+    "note": "Ship contacts table: PC-13 Escort; 9,000; 14; Periscope; \"Headed in to ?GURO WAN.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.9167,
+     24.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 21",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-09T08:05Z",
+    "lat_raw": "24-38N",
+    "lon_raw": "124-14E",
+    "local": "1944-09-09 1705(I)",
+    "page": "rg38-74850165/p32",
+    "note": "Ship contacts table: Escort Vessel; 12,000; 255, 14; Periscope; \"Small inter-island freighter well-deck ... Attack #7.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.2333,
+     24.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-09T08:31Z",
+    "lat_raw": "24-37N",
+    "lon_raw": "124-08E",
+    "typed": "24-37 124-08",
+    "local": "1944-09-09 1731(I)",
+    "page": "rg38-74850165/p52",
+    "note": "Torpedo attack form: Attack No. 7",
+    "fix": "Hemisphere letters not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.1333,
+     24.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-24T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1944-09-24 0900(VW)",
+    "page": "rg38-74850165/p29",
+    "note": "\"Met escort, PC-483.\" at 0630 VW; \"Arrived Submarine Base, Pearl Harbor, T. H.\" (port position; arrival time not typed, 0900 assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,597 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 5,
+    "start": "1943-05-17T20:45Z",
+    "end": "1943-07-01T02:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -169.5167,
+      16.7333
+     ],
+     [
+      -169.5167,
+      16.7333
+     ],
+     [
+      176.8667,
+      3.3333
+     ],
+     [
+      174.0,
+      0.4167
+     ],
+     [
+      169.65,
+      0.0
+     ],
+     [
+      167.4167,
+      -0.6
+     ],
+     [
+      166.6667,
+      -0.5333
+     ],
+     [
+      152.5,
+      -1.5
+     ],
+     [
+      150.55,
+      -2.8333
+     ],
+     [
+      152.1167,
+      -0.8
+     ],
+     [
+      152.0,
+      2.7833
+     ],
+     [
+      152.0,
+      2.7833
+     ],
+     [
+      152.1833,
+      2.1167
+     ],
+     [
+      156.2,
+      -11.5
+     ],
+     [
+      154.75,
+      -20.9333
+     ],
+     [
+      153.0333,
+      -27.4667
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl Harbor",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-17T20:45Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-05-17 1115(VW)",
+    "page": "rg38-134278665/p03",
+    "note": "Departed Pearl Harbor (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Johnston Island",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-19T19:45Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "local": "1943-05-19 0945(W)",
+    "page": "rg38-134278665/p04",
+    "note": "Moored at Johnston Island (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Johnston Island",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-19T23:03Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "local": "1943-05-19 1303(W)",
+    "page": "rg38-134278665/p04",
+    "note": "Departed Johnston Island (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-23T19:15Z",
+    "lat_raw": "3-20 N",
+    "lon_raw": "176-52 E",
+    "local": "1943-05-24 0715(M)",
+    "page": "rg38-134278665/p12",
+    "note": "Aircraft contact 1: 'At 0715 M submerged for one half hour on radar indication of 3 miles. No planes sighted.' (p04)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     176.8667,
+     3.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-24T20:50Z",
+    "lat_raw": "0-25N",
+    "lon_raw": "174-00 E",
+    "typed": "0-25 S 174-00 E",
+    "local": "1943-05-25 0850(M)",
+    "page": "rg38-134278665/p12",
+    "note": "Aircraft contact 2: 'Four engine bomber, type 97 sighted three times during morning, circling over atoll' (Apamama, p04)",
+    "fix": "the narrative crosses the equator only on 26 May (p04) and Apamama, sighted dead ahead at 0550, is north of it: S taken as a slip for N"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     174.0,
+     0.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "equator",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-26T04:00Z",
+    "lat_raw": "0-00N",
+    "lon_raw": "169-39E",
+    "typed": " 169\u00b0-39' East",
+    "local": "1943-05-26 1600(M)",
+    "page": "rg38-134278665/p04",
+    "note": "'Crossed equator at 1600, longitude 169\u00b0-39' East.'",
+    "fix": "the equator, in words; longitude with degree and minute marks"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.65,
+     0.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-26T19:34Z",
+    "lat_raw": "0-36 S",
+    "lon_raw": "167-25 E",
+    "local": "1943-05-27 0734(M)",
+    "page": "rg38-134278665/p12",
+    "note": "Aircraft contact 3: 'Sighted formation of three zero fighters at 0734 M taking off from airfield' (Nauru, p04)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.4167,
+     -0.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "west of Nauru",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-27T07:53Z",
+    "lat_raw": "0-32S",
+    "lon_raw": "166-40E",
+    "typed": " ",
+    "local": "1943-05-27 1953(M)",
+    "page": "rg38-134278665/p05",
+    "note": "'Surfaced at 1953 about 15 miles west of NAURU.'",
+    "fix": "placed (assumed): 15 miles west of Nauru, in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6667,
+     -0.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "wreckage",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-30T21:00Z",
+    "lat_raw": "01-30 S",
+    "lon_raw": "152-30 E",
+    "local": "1943-05-31 0900(M)",
+    "page": "rg38-134278665/p05",
+    "note": "'During morning and forenoon watch passed thru considerable wreckage, two improvised life rafts, both empty, some lumber and about ten oil drums. Lat 01-30 S Long 152-30 E.'",
+    "fix": "time not typed (assumed, the forenoon watch)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.5,
+     -1.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-01T03:40Z",
+    "lat_raw": "2-50 S",
+    "lon_raw": "150-33 E",
+    "local": "1943-06-01 1540(M)",
+    "page": "rg38-134278665/p12",
+    "note": "Aircraft contact 4 ('Patrol plane over airport at 1540', Kavieng, p05)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.55,
+     -2.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-03T21:05Z",
+    "lat_raw": "2-19 S",
+    "lon_raw": "150-36 E",
+    "local": "1943-06-04 0905(M)",
+    "page": "rg38-134278665/p12",
+    "note": "Ship contact 1, P.C.: 'at 0905 sighted mast ahead; identified as 500 ton patrol boat similar to our PC450 class' (p06)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.6,
+     -2.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-05T16:20Z",
+    "lat_raw": "0-28 S",
+    "lon_raw": "151-58 E",
+    "local": "1943-06-06 0420(M)",
+    "page": "rg38-134278665/p12",
+    "note": "Ship contact 2, MM: 'At 0420 sighted large merchant ship in a lightening flash' (p06); chased until 0552",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.9667,
+     -0.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-05T18:20Z",
+    "lat_raw": "0-48 S",
+    "lon_raw": "152-07 E",
+    "local": "1943-06-06 0620(M)",
+    "page": "rg38-134278665/p12",
+    "note": "Aircraft contact 5 ('submerged just as a plane put in its appearance', p07)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.1167,
+     -0.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-09T19:50Z",
+    "lat_raw": "0-55 N",
+    "lon_raw": "152-19 E",
+    "local": "1943-06-10 0750(M)",
+    "page": "rg38-134278665/p12",
+    "note": "Ship contact 3, four ships: 'At 0750 sighted ship bearing 328T range 16000 yards ... a convoy of one large passenger freighter, one ship never clearly observed, one escort vessel ... and one small merchantman' (p07)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.3167,
+     0.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-09T22:35Z",
+    "lat_raw": "0-51 N",
+    "lon_raw": "152-19 E",
+    "local": "1943-06-10 1035(M)",
+    "page": "rg38-134278665/p12",
+    "note": "Ship contact 4: 'at 1030 surfaced and sighted one large ship and smoke emerging from the rain squall' (p07); the table: attacked at 0104 11 June",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.3167,
+     0.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-10T13:04Z",
+    "lat_raw": "02-47 N",
+    "lon_raw": "152-00 E",
+    "local": "1943-06-11 0104(M)",
+    "page": "rg38-134278665/p13",
+    "note": "Summary of attacks, Attack 1: 4 fired, 3 hits, pass. freighter, sunk, about 10,000 tons. Narrative: 'At 0104 fired four torpedoes, ten second interval, no spread, straight bow shot, 80 starboard track' (p08)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.0,
+     2.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-10T13:18Z",
+    "lat_raw": "2-47 N",
+    "lon_raw": "152-00 E",
+    "local": "1943-06-11 0118(M)",
+    "page": "rg38-134278665/p13",
+    "note": "Summary of attacks, Attack 2: 1 stern torpedo, no hits, DM or small DD. Narrative: 'We ducked at range of 1700 yards at 0118 and fired one stern tube at the trailing escort as we went down' (p08)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.0,
+     2.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-11T00:20Z",
+    "lat_raw": "2-07 N",
+    "lon_raw": "152-11 E",
+    "local": "1943-06-11 1220(M)",
+    "page": "rg38-134278665/p12",
+    "note": "Aircraft contact 6: 'At 1220 sighted a patrol plane searching the area at altitude of about 500 feet' (p09)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.1833,
+     2.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-18T17:10Z",
+    "lat_raw": "2-43 N",
+    "lon_raw": "148-17 E",
+    "local": "1943-06-19 0510(M)",
+    "page": "rg38-134278665/p12",
+    "note": "Ship contact 5, USS GUARDFISH: 'At 0510 sighted submarine bearing 346T, exchanged recognition signals with U.S.S. GUARDFISH' (p10)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.2833,
+     2.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-26T20:00Z",
+    "lat_raw": "11-30 S",
+    "lon_raw": "156-12 E",
+    "local": "1943-06-27 0800(M)",
+    "page": "rg38-134278665/p12",
+    "note": "Aircraft contact 7, RAAF Hudson: '0750 exchanged recognition signals with Lockhead Hudson bomber with RAAF markings' (p10-p11)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.2,
+     -11.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Frederick Reef",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-29T04:30Z",
+    "lat_raw": "20-56S",
+    "lon_raw": "154-45E",
+    "typed": " ",
+    "local": "1943-06-29 1630(M)",
+    "page": "rg38-134278665/p11",
+    "note": "'At 1630 while 20 miles east of Fredrick Reef sighted empty corley raft. Took it aboard for identification.'",
+    "fix": "placed (assumed): 20 miles east of Frederick Reef, in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.75,
+     -20.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Brisbane",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-07-01T02:00Z",
+    "lat_raw": "27-28S",
+    "lon_raw": "153-02E",
+    "local": "1943-07-01 1200(K)",
+    "page": "rg38-134278665/p11",
+    "note": "'Arrived Brisbane Australia.' (port position; no time typed)",
+    "fix": "port position, not typed; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.0333,
+     -27.4667
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1232 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1942-09-21T17:32Z",
+    "end": "1942-11-01T18:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      142.25,
+      38.7833
+     ],
+     [
+      142.0333,
+      38.7667
+     ],
+     [
+      142.1833,
+      39.8
+     ],
+     [
+      142.1333,
+      39.8
+     ],
+     [
+      142.25,
+      39.6
+     ],
+     [
+      142.2167,
+      39.5833
+     ],
+     [
+      142.25,
+      39.55
+     ],
+     [
+      141.1667,
+      37.0
+     ],
+     [
+      141.45,
+      37.7333
+     ],
+     [
+      142.0333,
+      38.7667
+     ],
+     [
+      142.1333,
+      39.7667
+     ],
+     [
+      142.75,
+      39.6167
+     ],
+     [
+      145.0,
+      37.5
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -162.25,
+      22.0
+     ],
+     [
+      -160.45,
+      21.4667
+     ],
+     [
+      -160.3333,
+      21.4333
+     ],
+     [
+      -160.2833,
+      21.4333
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-09-21T17:32Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-09-22 0532(M)",
+    "page": "rg38-74817868/p43",
+    "note": "'Left Midway under escort.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-09-22T20:45Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-09-23 0845(M)",
+    "page": "rg38-74817868/p43",
+    "note": "'Moored alongside FULTON at Midway.' (returned for the No. 2 periscope; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-09-23T05:40Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-09-23 1740(M)",
+    "page": "rg38-74817868/p43",
+    "note": "'Departed Midway under escort.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-02T19:40Z",
+    "lat_raw": "38-47N",
+    "lon_raw": "142-15E",
+    "local": "1942-10-03 0440(I)",
+    "page": "rg38-74817868/p57",
+    "note": "Vessels sighted, no. 2 (table): 3000 Ton Freighter, 213T, 10",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.25,
+     38.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "approach abandoned",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-02T21:00Z",
+    "lat_raw": "38-47N",
+    "lon_raw": "142-15E",
+    "typed": "38\u00b0-47'N 142\u00b0-15'E",
+    "local": "1942-10-03 0600(I)",
+    "page": "rg38-74817868/p44",
+    "note": "'0440 sighted small freighter heading down coast ... 0600 abandoned approach; unable to close to less than 6000 yards. Lat. 38\u00b0-47'N, Long. 142\u00b0-15'E.'",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.25,
+     38.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-02T21:15Z",
+    "lat_raw": "38-46N",
+    "lon_raw": "142-02E",
+    "local": "1942-10-03 0615(I)",
+    "page": "rg38-74817868/p57",
+    "note": "Vessels sighted, no. 3 (table): 4000 T 3-island Freighter, 200T, 9",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0333,
+     38.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-02T22:00Z",
+    "lat_raw": "38-46N",
+    "lon_raw": "142-02E",
+    "typed": "38\u00b0-46' N 142\u00b0-02'E",
+    "local": "1942-10-03 0700(I)",
+    "page": "rg38-74817868/p45",
+    "note": "'0700 fired three (3) torpedoes. One (1) hit. (Attack No. 1) ... Target sank in less than six minutes. Target was about 4000 T., southbound ... Lat. 38\u00b0-46' N, Long. 142\u00b0-02'E.' (JANAC, janac:6/p16: KINKAI MARU, cargo, 5,852 tons, 3 Oct 1942, 38-46N 142-02E)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0333,
+     38.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-03T00:35Z",
+    "lat_raw": "39-42N",
+    "lon_raw": "142-23E",
+    "local": "1942-10-03 0935(I)",
+    "page": "rg38-74817868/p57",
+    "note": "Vessels sighted, no. 4 (table): Large patrol sampan, 2 masts, crow's nest forward, 060T, 12",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.3833,
+     39.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-03T21:23Z",
+    "lat_raw": "39-43N",
+    "lon_raw": "142-21E",
+    "local": "1942-10-04 0623(I)",
+    "page": "rg38-74817868/p57",
+    "note": "Vessels sighted, no. 6 (table): Steamer, hull down, 350, 10",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.35,
+     39.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-04T01:50Z",
+    "lat_raw": "39-45N",
+    "lon_raw": "142-16E",
+    "local": "1942-10-04 1050(I)",
+    "page": "rg38-74817868/p57",
+    "note": "Vessels sighted, no. 7 (table): Small freighter, hull down astern, 000T, 12 (latitude minutes 45 or 46)",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.2667,
+     39.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-04T02:10Z",
+    "lat_raw": "39-47N",
+    "lon_raw": "142-12E",
+    "local": "1942-10-04 1110(I)",
+    "page": "rg38-74817868/p57",
+    "note": "Vessels sighted, no. 8 (table): 3000 Ton freighter, 350T, 12",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.2,
+     39.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "yacht evaded",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-04T03:50Z",
+    "lat_raw": "39-48N",
+    "lon_raw": "142-11E",
+    "typed": "39\u00b0-48'N 142\u00b0-11'E",
+    "local": "1942-10-04 1250(I)",
+    "page": "rg38-74817868/p46",
+    "note": "'Yacht gradually passed out of sound range astern ... Lat. 39\u00b0-48'N, Long. 142\u00b0-11'E.' (after the yacht of 1250)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1833,
+     39.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "small ships inshore",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-04T05:35Z",
+    "lat_raw": "39-48N",
+    "lon_raw": "142-08E",
+    "typed": "39\u00b0-48'N 142\u00b0-08'E",
+    "local": "1942-10-04 1435(I)",
+    "page": "rg38-74817868/p46",
+    "note": "'Sighted three additional small ships further inshore ... Lat. 39\u00b0-48'N, Long. 142\u00b0-08'E.'",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1333,
+     39.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-06T18:00Z",
+    "lat_raw": "38-50N",
+    "lon_raw": "142-00E",
+    "local": "1942-10-07 0300(I)",
+    "page": "rg38-74817868/p57",
+    "note": "Vessels sighted, no. 16 (table): One (1) sampan, 6 knots",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0,
+     38.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-06T23:14Z",
+    "lat_raw": "38-50N",
+    "lon_raw": "141-49E",
+    "local": "1942-10-07 0814(I)",
+    "page": "rg38-74817868/p57",
+    "note": "Vessels sighted, no. 17 (table): 200 T patrol yacht, clipper bow, wide stack painted yellow-2 mast, 8 knots",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8167,
+     38.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 18",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-10T18:05Z",
+    "lat_raw": "39-14N",
+    "lon_raw": "142-13E",
+    "local": "1942-10-11 0305(I)",
+    "page": "rg38-74817868/p57",
+    "note": "Vessels sighted, no. 18 (table): One (1) lighted sampan, stopped",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.2167,
+     39.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 19",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-10T18:07Z",
+    "lat_raw": "39-14N",
+    "lon_raw": "142-13E",
+    "local": "1942-10-11 0307(I)",
+    "page": "rg38-74817868/p57",
+    "note": "Vessels sighted, no. 19 (table): One (1) lighted sampan or very small ship, possibly patrol vessel, Northerly, 8",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.2167,
+     39.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 20",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-12T11:00Z",
+    "lat_raw": "39-20N",
+    "lon_raw": "142-28E",
+    "local": "1942-10-12 2000(I)",
+    "page": "rg38-74817868/p57",
+    "note": "Vessels sighted, no. 20 (table): Two (2) lighted sampans",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.4667,
+     39.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "small ships inshore",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-12T21:10Z",
+    "lat_raw": "39-36N",
+    "lon_raw": "142-15E",
+    "typed": "39\u00b0-36'N 142\u00b0-15'E",
+    "local": "1942-10-13 0610(I)",
+    "page": "rg38-74817868/p48",
+    "note": "'Sighted three (3) small ships closer inshore, unable close to firing range ... Lat. 39\u00b0-36'N, Long. 142\u00b0-15'E.'",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.25,
+     39.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 22",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-12T21:10Z",
+    "lat_raw": "39-36N",
+    "lon_raw": "142-15E",
+    "local": "1942-10-13 0610(I)",
+    "page": "rg38-74817868/p58",
+    "note": "Vessels sighted, no. 22 (table): Three (3) small steamers, 030T, 8",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.25,
+     39.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "night station",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-13T11:34Z",
+    "lat_raw": "39-35N",
+    "lon_raw": "142-13E",
+    "typed": "39\u00b0-35'N 142-13'E",
+    "local": "1942-10-13 2034(I)",
+    "page": "rg38-74817868/p49",
+    "note": "'Steered course east at 4 kts during the night, having determined that this would just about keep us in the same position ... Lat. 39\u00b0-35'N, Long. 142-13'E.'",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.2167,
+     39.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-13T21:04Z",
+    "lat_raw": "39-33N",
+    "lon_raw": "142-15E",
+    "typed": " ",
+    "local": "1942-10-14 0604(I)",
+    "page": "rg38-74817868/p49",
+    "note": "'Sighted large ship to north, range 3000 yds. ... at 0604 attacked (Attack No. 3) with three (3) torpedoes. Three (3) hits. Target, a 9000 ton naval auxiliary, sank in less than six (6) minutes ... Attack took place 6 miles off TODO SAKI.' (JANAC, janac:6/p16: TAKUSEI MARU, cargo, 3,515 tons, 14 Oct 1942, 39-33N 142-15E)",
+    "fix": "placed (assumed): no position typed; JANAC's position, about 6 miles off Todo Saki as the narrative says"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.25,
+     39.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 32",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-14T21:15Z",
+    "lat_raw": "39-10N",
+    "lon_raw": "142-01E",
+    "local": "1942-10-15 0615(I)",
+    "page": "rg38-74817868/p58",
+    "note": "Vessels sighted, no. 32 (table): Patrol vessel or gunboat, 220T, 8",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0167,
+     39.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 33",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-15T03:00Z",
+    "lat_raw": "39-04N",
+    "lon_raw": "142-12E",
+    "local": "1942-10-15 1200(I)",
+    "page": "rg38-74817868/p58",
+    "note": "Vessels sighted, no. 33 (table): Patrol yacht, 160 to 220T, 10",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.2,
+     39.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 34",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-15T03:45Z",
+    "lat_raw": "39-03N",
+    "lon_raw": "142-12E",
+    "local": "1942-10-15 1245(I)",
+    "page": "rg38-74817868/p58",
+    "note": "Vessels sighted, no. 34 (table): Convoy consisting of 2 large patrol vessels, 1-10,000T freighter, 3-4000 to 6000 ton freighters, 200, 10",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.2,
+     39.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 35",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-15T19:15Z",
+    "lat_raw": "37-33N",
+    "lon_raw": "141-27E",
+    "typed": "37-33N 141-27E.",
+    "local": "1942-10-16 0415(I)",
+    "page": "rg38-74817868/p58",
+    "note": "Vessels sighted, no. 35 (table): 2 lighted sampans, stopped",
+    "fix": "spaces and full stop removed; the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.45,
+     37.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 36",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-16T03:40Z",
+    "lat_raw": "37-21N",
+    "lon_raw": "141-21E",
+    "local": "1942-10-16 1240(I)",
+    "page": "rg38-74817868/p58",
+    "note": "Vessels sighted, no. 36 (table): Large patrol vessel, 1500 T, 2 masts, crow's nest forward, single yellow stack, 345T, 12",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.35,
+     37.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 38",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-16T17:35Z",
+    "lat_raw": "37-00N",
+    "lon_raw": "141-10E",
+    "local": "1942-10-17 0235(I)",
+    "page": "rg38-74817868/p58",
+    "note": "Vessels sighted, no. 38 (table): Convoy comprising 1 DD or fast patrol vessel, 1-10,000T freighter, 3-5000T freighters, 210T, 8.5",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.1667,
+     37.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "convoy pulled away",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-16T20:30Z",
+    "lat_raw": "37-00N",
+    "lon_raw": "141-10E",
+    "typed": "37\u00b0-00'N 141\u00b0-10'E",
+    "local": "1942-10-17 0530(I)",
+    "page": "rg38-74817868/p51",
+    "note": "'Evaded by running silent. Convoy pulled away to south. Lat. 37\u00b0-00'N, Long. 141\u00b0-10'E. Retired to northeast' (no time typed: just before dawn, after the dive)",
+    "fix": "degree and minute marks removed; time placed at dawn (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.1667,
+     37.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "destroyer crossed bow",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-17T15:55Z",
+    "lat_raw": "37-44N",
+    "lon_raw": "141-27E",
+    "typed": "37\u00b0-44'N 141\u00b0-27'E",
+    "local": "1942-10-18 0055(I)",
+    "page": "rg38-74817868/p52",
+    "note": "'Destroyer crossed our bow starboard to port about 400 yds. ahead ... headed for ISHINOMAKI WAN and undoubtedly did not see GREENLING ... Lat. 37\u00b0-44'N, Long. 141\u00b0-27'E.'",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.45,
+     37.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 39",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-17T15:55Z",
+    "lat_raw": "37-44N",
+    "lon_raw": "141-27E",
+    "typed": "37-44 N 141-27E",
+    "local": "1942-10-18 0055(I)",
+    "page": "rg38-74817868/p59",
+    "note": "Vessels sighted, no. 39 (table): Destroyer, 270T, 15",
+    "fix": "spaces and full stop removed; the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.45,
+     37.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 40",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-17T18:05Z",
+    "lat_raw": "38-46N",
+    "lon_raw": "142-03E",
+    "typed": "38-46 N 142-03 E",
+    "local": "1942-10-18 0305(I)",
+    "page": "rg38-74817868/p59",
+    "note": "Vessels sighted, no. 40 (table): 11,000 T freighter, 200, 8",
+    "fix": "spaces and full stop removed; the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.05,
+     38.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-17T18:25Z",
+    "lat_raw": "38-46N",
+    "lon_raw": "142-02E",
+    "typed": "38\u00b0-46'N 142\u00b0-02'E",
+    "local": "1942-10-18 0325(I)",
+    "page": "rg38-74817868/p52",
+    "note": "'0305(I) Sighted large southbound ship. 0325 fired three (3) torpedoes. One (1) hit amidships. (Attack No.5) ... Target broke in two and sank two (2) minutes later. Lat. 38\u00b0-46'N, Long. 142\u00b0-02'E.' (the position typed after Attack 7; JANAC, janac:6/p16: HAKONESAN MARU, cargo, 6,673 tons, 18 Oct 1942, 38-46N 142-03E)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0333,
+     38.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 43",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-19T19:10Z",
+    "lat_raw": "39-42N",
+    "lon_raw": "142-09E",
+    "local": "1942-10-20 0410(I)",
+    "page": "rg38-74817868/p59",
+    "note": "Vessels sighted, no. 43 (table): Large sampan or small patrol vessel, South, 10",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.15,
+     39.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "light depth charge attack",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-19T22:00Z",
+    "lat_raw": "39-46N",
+    "lon_raw": "142-08E",
+    "typed": "39\u00b0-46'N 142\u00b0-08'E",
+    "local": "1942-10-20 0700(I)",
+    "page": "rg38-74817868/p53",
+    "note": "'Patrol vessel picked us up by sound, came close aboard and conducted light depth charge attack, three (3) charges, none close, no damage ... Lat. 39\u00b0-46'N, Long. 142\u00b0-08'E.'",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1333,
+     39.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 44",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-19T22:00Z",
+    "lat_raw": "39-46N",
+    "lon_raw": "142-08E",
+    "local": "1942-10-20 0700(I)",
+    "page": "rg38-74817868/p59",
+    "note": "Vessels sighted, no. 44 (table): Patrol vessel (sound contact only, followed by depth charges)",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1333,
+     39.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 46",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-20T15:05Z",
+    "lat_raw": "39-37N",
+    "lon_raw": "142-45E",
+    "typed": "39-37 N 142-45E",
+    "local": "1942-10-21 0005(I)",
+    "page": "rg38-74817868/p59",
+    "note": "Vessels sighted, no. 46 (table): 50 T sampan, North, 10",
+    "fix": "spaces and full stop removed; the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.75,
+     39.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Gun Attack 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-20T15:09Z",
+    "lat_raw": "39-37N",
+    "lon_raw": "142-45E",
+    "typed": "39\u00b0-37'N 142\u00b0-45'E",
+    "local": "1942-10-21 0009(I)",
+    "page": "rg38-74817868/p54",
+    "note": "'Sighted small darkened vessel, later identified as a 50 ton sampan. Attacked with machine guns and deck gun ... (Attack No. 8). Went close aboard threw two buckets of oil on sampan followed by a lighted fire-ball on a swab handle ... Lat. 39\u00b0-37'N, Long. 142\u00b0-45'E.' (the narrative's attack 8)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.75,
+     39.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 8",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-22T01:26Z",
+    "lat_raw": "37-30N",
+    "lon_raw": "145-00E",
+    "typed": "37\u00b0-30'N 145\u00b0-00'E",
+    "local": "1942-10-22 1026(I)",
+    "page": "rg38-74817868/p54",
+    "note": "'recognized it as a carrier or auxiliary carrier ... fired five (5) torpedoes, one degree spread, range 2800 yds. (Attack No. 9). Two (2) hits. (See par.9i). Lat. 37\u00b0-30'N, Long. 145\u00b0-00'E.' (the narrative's attack 9; sighted 1026, firing time not typed; no JANAC credit, janac:6/p16)",
+    "fix": "degree and minute marks removed; the sighting time"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0,
+     37.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 47",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-22T01:26Z",
+    "lat_raw": "37-30N",
+    "lon_raw": "145-00E",
+    "local": "1942-10-22 1026(I)",
+    "page": "rg38-74817868/p59",
+    "note": "Vessels sighted, no. 47 (table): Auxiliary carrier with DD escort, 060T, 16-17",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0,
+     37.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-28T01:41Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-10-27 1341(Y)",
+    "page": "rg38-74817868/p55",
+    "note": "'Joined escort vessel PY23 and proceeded Midway. Arrived Midway same date.' (port position; no arrival time typed, the joining time used)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-28T19:30Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-10-28 0730(Y)",
+    "page": "rg38-74817868/p55",
+    "note": "'October 24, 1942. Departed Midway for Pearl.' (typed after the arrival of 27 October; port position)",
+    "fix": "date typed October 24: after the arrival of 27 October and before 30 October, so 28 October (assumed); port position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-30T21:15Z",
+    "lat_raw": "25-15N",
+    "lon_raw": "173-00W",
+    "local": "1942-10-30 0915(Y)",
+    "page": "rg38-74817868/p60",
+    "note": "Aircraft table: 1 PBY, 320T, 500 ft. (narrative p55: 'Exchanged recognition signals')",
+    "fix": "622 miles from Air 2 (31 October 0800 X) in under 22 hours: the date (typed 30 October in both the table and the narrative) or the position is a slip; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -173.0,
+     25.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-31T19:00Z",
+    "lat_raw": "22-00N",
+    "lon_raw": "162-15W",
+    "local": "1942-10-31 0800(X)",
+    "page": "rg38-74817868/p60",
+    "note": "Aircraft table: 1 Large, unidentfied, West, 500 ft. (narrative p55: 'Plane apparently never saw GREENLING')",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -162.25,
+     22.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-01T02:41Z",
+    "lat_raw": "21-28N",
+    "lon_raw": "160-27W",
+    "local": "1942-10-31 1541(X)",
+    "page": "rg38-74817868/p60",
+    "note": "Aircraft table: 1 B24, East, 500 ft.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -160.45,
+     21.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-01T03:18Z",
+    "lat_raw": "21-26N",
+    "lon_raw": "160-20W",
+    "local": "1942-10-31 1618(X)",
+    "page": "rg38-74817868/p60",
+    "note": "Aircraft table: 1 Large, unidentfied, North, 1000 ft.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -160.3333,
+     21.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-01T03:29Z",
+    "lat_raw": "21-26N",
+    "lon_raw": "160-17W",
+    "local": "1942-10-31 1629(X)",
+    "page": "rg38-74817868/p60",
+    "note": "Aircraft table: 1 PBY, North, 500 ft.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -160.2833,
+     21.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-01T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-11-01 0900(VW)",
+    "page": "rg38-74817868/p55",
+    "note": "'Sighted escort destroyer ... WARD. Proceeded toward Pearl. Arrived Pearl same date.' (no time typed; port position)",
+    "fix": "port position, not typed; time placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

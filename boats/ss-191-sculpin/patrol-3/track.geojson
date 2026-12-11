@@ -1,0 +1,416 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1942-03-13T10:15Z",
+    "end": "1942-04-26T20:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      115.7333,
+      -32.05
+     ],
+     [
+      121.7833,
+      -10.6333
+     ],
+     [
+      124.3333,
+      -3.4667
+     ],
+     [
+      123.8667,
+      -2.5
+     ],
+     [
+      124.0,
+      -4.0
+     ],
+     [
+      124.0333,
+      -10.8667
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Fremantle",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-13T10:15Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "local": "1942-03-13 1745(GH)",
+    "page": "rg38-133917646/p03",
+    "note": "'got underway from Fremantle, Australia, at 1745 and proceeded as requisite clearing harbor and outer approaches. At 1937 completed sortie and set course 326T' (port position; zone from Part E's -7\u00bd)",
+    "fix": "port position, not typed; zone assumed from the contact table (-7\u00bd)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "landfall Sawoe",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-21T22:03Z",
+    "lat_raw": "10-38S",
+    "lon_raw": "121-47E",
+    "typed": " ",
+    "local": "1942-03-22 0533(GH)",
+    "page": "rg38-133917646/p04",
+    "note": "'Made landfall, Sawoe Island, bearing 030T, distance 10 miles. Submerged at 0533' (Sawu)",
+    "fix": "placed (assumed): 10 miles on 210 from Sawu Island (about 10-30S 121-52E), in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.7833,
+     -10.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-03-26T16:29Z",
+    "lat_raw": "3-28S",
+    "lon_raw": "124-20E",
+    "local": "1942-03-26 2359(GH)",
+    "page": "rg38-133917646/p17",
+    "note": "Part E, enemy ships sighted (time -7\u00bd): MERCH, 5000, 050, 10K: \"Slight clipper bow, long well deck forward ...\" (Attack 1's target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.3333,
+     -3.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-26T16:29Z",
+    "lat_raw": "3-28S",
+    "lon_raw": "124-20E",
+    "local": "1942-03-26 2359(GH)",
+    "page": "rg38-133917646/p04",
+    "note": "'At 2359 fired three torpedoes from forward tubes at cargo or auxiliary ship. Missed' (at contact 1's position)",
+    "fix": "at the contact table's position for the target"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.3333,
+     -3.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-03-27T18:14Z",
+    "lat_raw": "2-32S",
+    "lon_raw": "124-48E",
+    "local": "1942-03-28 0144(GH)",
+    "page": "rg38-133917646/p17",
+    "note": "Part E, enemy ships sighted (time -7\u00bd): SS, 1500: \"Ship disappeared in mist. Contact uncertain.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.8,
+     -2.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-03-27T23:00Z",
+    "lat_raw": "2-21S",
+    "lon_raw": "124-04E",
+    "local": "1942-03-28 0630(GH)",
+    "page": "rg38-133917646/p17",
+    "note": "Part E, enemy ships sighted (time -7\u00bd): AT, 5000, 000, 10K: \"Unable to close - only masts and upper works visible. One stack.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.0667,
+     -2.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-03-28T09:13Z",
+    "lat_raw": "2-30S",
+    "lon_raw": "123-52E",
+    "local": "1942-03-28 1643(GH)",
+    "page": "rg38-133917646/p17",
+    "note": "Part E, enemy ships sighted (time -7\u00bd): AT, 7500, 030, 12K: \"ASAKA MARU TYPE 460 ft long, high bridge amidships, 1 stack, 2 masts, straight bow, heavily loaded.\" (Attack 2's target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.8667,
+     -2.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-03-28T09:13Z",
+    "lat_raw": "2-30S",
+    "lon_raw": "123-52E",
+    "local": "1942-03-28 1643(GH)",
+    "page": "rg38-133917646/p17",
+    "note": "Part E, enemy ships sighted (time -7\u00bd): DD, 1500, 030, 12K: \"All guns and torpedo tubes removed, except 1 gun aft, single stick mast.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.8667,
+     -2.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-28T09:13Z",
+    "lat_raw": "2-30S",
+    "lon_raw": "123-52E",
+    "local": "1942-03-28 1643(GH)",
+    "page": "rg38-133917646/p05",
+    "note": "'At 1643 fired three torpedoes from forward tubes at cargo ship ... At 1643/55 heard two very faint explosions.' (at contact 4's position; no JANAC credit)",
+    "fix": "at the contact table's position for the target"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.8667,
+     -2.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-03-31T19:40Z",
+    "lat_raw": "4S",
+    "lon_raw": "124E",
+    "local": "1942-04-01 0310(GH)",
+    "page": "rg38-133917646/p17",
+    "note": "Part E, enemy ships sighted (time -7\u00bd): MERCH, 5000, 225, 10K: \"Single stack, small island, two stick masts, straight bow.\" (Attack 3's target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.0,
+     -4.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-31T19:40Z",
+    "lat_raw": "4S",
+    "lon_raw": "124E",
+    "local": "1942-04-01 0310(GH)",
+    "page": "rg38-133917646/p06",
+    "note": "'At 0310 fired three torpedoes from forward tubes at cargo ship ... no explosions were heard, no hits were observed' (at contact 6's position)",
+    "fix": "at the contact table's position for the target"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.0,
+     -4.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-04-05T07:25Z",
+    "lat_raw": "4-05S",
+    "lon_raw": "123-30E",
+    "local": "1942-04-05 1455(GH)",
+    "page": "rg38-133917646/p17",
+    "note": "Part E, enemy ships sighted (time -7\u00bd): MERCH, south-easterly: \"Sighted masts only. Could not close.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.5,
+     -4.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-04-17T00:34Z",
+    "lat_raw": "4S",
+    "lon_raw": "123-30E",
+    "local": "1942-04-17 0804(GH)",
+    "page": "rg38-133917646/p17",
+    "note": "Part E, enemy ships sighted (time -7\u00bd): AO, 10,000, 095, 11K: \"ITUKU SIMA MARU\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.5,
+     -4.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-04-17T00:34Z",
+    "lat_raw": "4S",
+    "lon_raw": "123-30E",
+    "local": "1942-04-17 0804(GH)",
+    "page": "rg38-133917646/p17",
+    "note": "Part E, enemy ships sighted (time -7\u00bd): DD, 1500, 095, 11K: \"One tripod gun forward. One stick mast. Supersonic gear.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.5,
+     -4.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "flares",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-19T20:58Z",
+    "lat_raw": "10-52S",
+    "lon_raw": "124-02E",
+    "local": "1942-04-20 0428(GH)",
+    "page": "rg38-133917646/p09",
+    "note": "'At 0428 and again at 0432, in latitude 10-52S, longitude 124-02E, saw flares to northwest.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.0333,
+     -10.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Fremantle",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-26T20:00Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "local": "1942-04-27 0330(GH)",
+    "page": "rg38-133917646/p09",
+    "note": "'At 0330 established contact with U.S.S. ISABEL and in company with her stood into Freemantle harbor thus concluding third war patrol.' (port position; the rendezvous, not the arrival)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}
