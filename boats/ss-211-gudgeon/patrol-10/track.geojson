@@ -1,0 +1,1062 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 10,
+    "start": "1943-10-30T21:00Z",
+    "end": "1943-12-11T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      141.5833,
+      29.5333
+     ],
+     [
+      140.4667,
+      32.6667
+     ],
+     [
+      131.5167,
+      27.7667
+     ],
+     [
+      129.4833,
+      28.4833
+     ],
+     [
+      129.4667,
+      28.5
+     ],
+     [
+      129.0167,
+      28.7333
+     ],
+     [
+      129.0167,
+      28.75
+     ],
+     [
+      126.6667,
+      28.3
+     ],
+     [
+      126.6667,
+      28.0
+     ],
+     [
+      128.7333,
+      28.8833
+     ],
+     [
+      128.2667,
+      29.0167
+     ],
+     [
+      127.6667,
+      29.0
+     ],
+     [
+      125.6667,
+      28.9333
+     ],
+     [
+      123.5833,
+      27.8333
+     ],
+     [
+      126.3,
+      27.5333
+     ],
+     [
+      129.0,
+      27.5333
+     ],
+     [
+      129.2333,
+      28.9167
+     ],
+     [
+      122.25,
+      28.75
+     ],
+     [
+      122.1917,
+      28.8217
+     ],
+     [
+      123.1667,
+      28.7
+     ],
+     [
+      127.4,
+      27.85
+     ],
+     [
+      140.6,
+      29.5833
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-10-30T21:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-10-31 0900(M)",
+    "page": "rg38-74820100/p03",
+    "note": "\"Underway enroute MIDWAY ISLANDS to patrol area.\" Zone typed (12) (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-08T23:45Z",
+    "lat_raw": "29-32N",
+    "lon_raw": "141-35E",
+    "local": "1943-11-09 0945(K)",
+    "page": "rg38-74820100/p16",
+    "note": "Ship contacts table: Aircraft carrier; 24,000; 350 T 15 knots; SD (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.5833,
+     29.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-08T23:46Z",
+    "lat_raw": "29-32N",
+    "lon_raw": "141-35E",
+    "local": "1943-11-09 0946(K)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: 12 mi., 1500 ft; R. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.5833,
+     29.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-09T04:24Z",
+    "lat_raw": "30-27N",
+    "lon_raw": "141-05E",
+    "local": "1943-11-09 1424(K)",
+    "page": "rg38-74820100/p16",
+    "note": "Ship contacts table: Trawler; 11,000; 120 T 5 knots; SD (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.0833,
+     30.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-09T21:10Z",
+    "lat_raw": "32-40N",
+    "lon_raw": "140-28E",
+    "local": "1943-11-10 0710(K)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: 9 mi.; R. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4667,
+     32.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-11T00:20Z",
+    "lat_raw": "30-44.5N",
+    "lon_raw": "137-15.5E",
+    "local": "1943-11-11 1020(K)",
+    "page": "rg38-74820100/p16",
+    "note": "Ship contacts table: Trawler; 20,000; 310 T; SD (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2583,
+     30.7417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-11T23:36Z",
+    "lat_raw": "28-24N",
+    "lon_raw": "132-22E",
+    "local": "1943-11-12 0836(I)",
+    "page": "rg38-74820100/p16",
+    "note": "Ship contacts table: Sail; 17,000; SD (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.3667,
+     28.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-12T03:25Z",
+    "lat_raw": "27-46N",
+    "lon_raw": "131-31E",
+    "local": "1943-11-12 1225(I)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: NELL; 10 mi.; 2500 ft; 200 T; S. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.5167,
+     27.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-12T05:48Z",
+    "lat_raw": "27-38N",
+    "lon_raw": "130-01E",
+    "local": "1943-11-12 1448(I)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: 10 mi.; 2000 ft; 015 T; S. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": "80 nm from Air 3 in 2 h 23 m as typed (34 kt); one of the two longitudes is wrong. Left off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0167,
+     27.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-12T21:30Z",
+    "lat_raw": "28-29N",
+    "lon_raw": "129-29E",
+    "local": "1943-11-13 0630(I)",
+    "page": "rg38-74820100/p16",
+    "note": "Ship contacts table: AK; 8,000; 160 T; P (Attack 1A-1B) (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4833,
+     28.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1A-1B",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-12T22:04Z",
+    "lat_raw": "28-29N",
+    "lon_raw": "129-29E",
+    "local": "1943-11-13 0704(I)",
+    "page": "rg38-74820100/p21",
+    "note": "Torpedo attack no. 1A & 1B, 0704 - 1014: \"5,000 ton, flush deck, single stack maru ... The only damage observed was to the protective device apparently rigged around the target.\" Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4833,
+     28.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-13T00:02Z",
+    "lat_raw": "28-30N",
+    "lon_raw": "129-28E",
+    "local": "1943-11-13 0902(I)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: 8 mi.; 1500 ft; 090 T; S. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4667,
+     28.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-13T01:10Z",
+    "lat_raw": "28-29N",
+    "lon_raw": "129-25E",
+    "local": "1943-11-13 1010(I)",
+    "page": "rg38-74820100/p17",
+    "note": "Ship contacts table: PC; 3,000; 300 T 7 knots; P (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4167,
+     28.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-13T01:58Z",
+    "lat_raw": "28-30N",
+    "lon_raw": "129-20E",
+    "local": "1943-11-13 1058(I)",
+    "page": "rg38-74820100/p17",
+    "note": "Ship contacts table: PC; 8,000; 050 T 6 knots; P (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.3333,
+     28.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-13T06:21Z",
+    "lat_raw": "28-29N",
+    "lon_raw": "129-19E",
+    "local": "1943-11-13 1521(I)",
+    "page": "rg38-74820100/p17",
+    "note": "Ship contacts table: PC; 20,000; 235 T 8 knots; SD (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.3167,
+     28.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-13T06:26Z",
+    "lat_raw": "28-44N",
+    "lon_raw": "129-01E",
+    "local": "1943-11-13 1526(I)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: 8 mi.; R. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0167,
+     28.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-13T07:09Z",
+    "lat_raw": "28-45N",
+    "lon_raw": "129-01E",
+    "local": "1943-11-13 1609(I)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: 6 mi.; 1000 ft; circ.; P. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0167,
+     28.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-14T00:58Z",
+    "lat_raw": "28-18N",
+    "lon_raw": "126-40E",
+    "local": "1943-11-14 0958(I)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: 28 mi.; R. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.6667,
+     28.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-14T03:43Z",
+    "lat_raw": "28-00N",
+    "lon_raw": "126-40E",
+    "local": "1943-11-14 1243(I)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: 13 mi.; R. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.6667,
+     28.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-14T23:21Z",
+    "lat_raw": "28-53N",
+    "lon_raw": "128-44E",
+    "local": "1943-11-15 0821(I)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: 8 mi.; R. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.7333,
+     28.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-15T01:10Z",
+    "lat_raw": "29-01N",
+    "lon_raw": "128-16E",
+    "local": "1943-11-15 1010(I)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: 11 mi.; R. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.2667,
+     29.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-15T03:34Z",
+    "lat_raw": "29-00N",
+    "lon_raw": "127-40E",
+    "local": "1943-11-15 1234(I)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: 28 mi.; R. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6667,
+     29.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-15T23:10Z",
+    "lat_raw": "28-56N",
+    "lon_raw": "125-40E",
+    "local": "1943-11-16 0810(I)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: 13 mi.; R. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.6667,
+     28.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-16T05:20Z",
+    "lat_raw": "28-56N",
+    "lon_raw": "124-33.5E",
+    "local": "1943-11-16 1420(I)",
+    "page": "rg38-74820100/p17",
+    "note": "Ship contacts table: Junks; 14,000; 235 T 6 knots; SD (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.5583,
+     28.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-16T23:39Z",
+    "lat_raw": "27-50N",
+    "lon_raw": "123-35E",
+    "local": "1943-11-17 0839(I)",
+    "page": "rg38-74820100/p18",
+    "note": "Aircraft contacts table: 30 mi.; R. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.5833,
+     27.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-17T01:22Z",
+    "lat_raw": "27-50N",
+    "lon_raw": "123-25E",
+    "local": "1943-11-17 1022(I)",
+    "page": "rg38-74820100/p17",
+    "note": "Ship contacts table: Junk; 10,000; 037 T 6 knots; SD. \"#1294 painted on bow. Boarded and investigated.\" (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4167,
+     27.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-18T01:41Z",
+    "lat_raw": "27-32N",
+    "lon_raw": "126-18E",
+    "local": "1943-11-18 1041(I)",
+    "page": "rg38-74820100/p19",
+    "note": "Aircraft contacts table: 9 mi.; R. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.3,
+     27.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-19T02:20Z",
+    "lat_raw": "27-32N",
+    "lon_raw": "129-00E",
+    "local": "1943-11-19 1120(I)",
+    "page": "rg38-74820100/p19",
+    "note": "Aircraft contacts table: 6 mi.; 800 ft; 260 T; S. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0,
+     27.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 17",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-21T01:50Z",
+    "lat_raw": "28-55N",
+    "lon_raw": "129-14E",
+    "local": "1943-11-21 1050(I)",
+    "page": "rg38-74820100/p19",
+    "note": "Aircraft contacts table: 7 mi.; 1000 ft; circ.; S. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.2333,
+     28.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-22T04:32Z",
+    "lat_raw": "28-38N",
+    "lon_raw": "123-13E",
+    "local": "1943-11-22 1332(I)",
+    "page": "rg38-74820100/p17",
+    "note": "Ship contacts table: Junk; 14,000; 120 T 6 knots; SD (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.2167,
+     28.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 18",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-22T08:25Z",
+    "lat_raw": "28-45N",
+    "lon_raw": "122-15E",
+    "local": "1943-11-22 1725(I)",
+    "page": "rg38-74820100/p19",
+    "note": "Aircraft contacts table: 10 mi.; R. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.25,
+     28.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 12",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-22T11:25Z",
+    "lat_raw": "28-45N",
+    "lon_raw": "122-13",
+    "local": "1943-11-22 2025(I)",
+    "page": "rg38-74820100/p17",
+    "note": "Ship contacts table: 13,000; 215 T 6 knots; R. \"Probably mine sweeper\" (longitude has no letter) (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.0167,
+     28.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attacks 2A-2E",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-22T18:15Z",
+    "lat_raw": "28-49.3N",
+    "lon_raw": "122-11.5E",
+    "local": "1943-11-23 0315(I)",
+    "page": "rg38-74820100/p25",
+    "note": "Torpedo attacks no. 2A - 2E, 0315 - 0615: \"3 ship convoy with 1 escort; AK, AO, and AP ... Ship(s) Sunk: AO - KYOKUTO? MARU type ... DD - ASASHIO class destroyer. AP - HUSIMI MARU type\". JANAC: NEKKA MARU. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.1917,
+     28.8217
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 13",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-22T18:15Z",
+    "lat_raw": "28-49.3N",
+    "lon_raw": "122-11.5E",
+    "local": "1943-11-23 0315(I)",
+    "page": "rg38-74820100/p17",
+    "note": "Ship contacts table: Convoy; 7,000; 215 T 11 knots; SN. \"Convoy consisted of AK, AO, AP and DD.\" (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.1917,
+     28.8217
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 19",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-23T06:30Z",
+    "lat_raw": "28-42N",
+    "lon_raw": "123-10E",
+    "local": "1943-11-23 1530(I)",
+    "page": "rg38-74820100/p19",
+    "note": "Aircraft contacts table: 11 mi.; S (narrative p13: 1530 (-9), \"Sighted airplane, range about 8 miles\"). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.1667,
+     28.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 20",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-24T03:55Z",
+    "lat_raw": "27-51N",
+    "lon_raw": "127-24E",
+    "local": "1943-11-24 1255(I)",
+    "page": "rg38-74820100/p19",
+    "note": "Aircraft contacts table: 13 mi.; R (faint). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4,
+     27.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 14",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-24T08:41Z",
+    "lat_raw": "27-36N",
+    "lon_raw": "128-41E",
+    "local": "1943-11-24 1741(I)",
+    "page": "rg38-74820100/p17",
+    "note": "Ship contacts table: SS; 15,000; 230 T; SD. \"Medium sized SS\" (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.6833,
+     27.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 15",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-11-26T22:10Z",
+    "lat_raw": "29-32N",
+    "lon_raw": "140-28E",
+    "local": "1943-11-27 0810(K)",
+    "page": "rg38-74820100/p17",
+    "note": "Ship contacts table: Convoy; 30,000; 150 T 9 knots; SD. \"two AK's, two subchasers, and one unidentified escort vessel.\" (target). Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4667,
+     29.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 22",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-26T23:38Z",
+    "lat_raw": "29-35N",
+    "lon_raw": "140-36E",
+    "local": "1943-11-27 0938(K)",
+    "page": "rg38-74820100/p19",
+    "note": "Aircraft contacts table: 15 mi.; 1500 ft; circ.; S. Zone typed \"L\" (local); entered as the narrative's (-10) east of 135E and (-9) west of it (assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.6,
+     29.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-06T03:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-12-06 1500(M)",
+    "page": "rg38-74820100/p15",
+    "note": "\"Underway enroute MIDWAY ISLANDS - PEARL HARBOR, T.H.\" after refuelling at Midway. Zone typed (12) (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-11T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-12-11 1200(VW)",
+    "page": "rg38-74820100/p15",
+    "note": "\"Returned PEARL HARBOR, T.H., from Tenth War Patrol.\" (time assumed; port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}
