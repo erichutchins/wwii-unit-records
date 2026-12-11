@@ -1,0 +1,234 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1943-09-06T01:30Z",
+    "end": "1943-10-10T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      156.1167,
+      34.6333
+     ],
+     [
+      139.3,
+      33.65
+     ],
+     [
+      141.3667,
+      33.75
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-09-06T01:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-09-05 1600(VW)",
+    "page": "rg38-74824730/p27",
+    "note": "\"Departed Pearl for Midway escorted by PC 586 until dark.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-09-16T02:35Z",
+    "lat_raw": "34-38N",
+    "lon_raw": "156-07E",
+    "typed": "34\u00b0-38\u00b0N 156\u00b0-07\u00b0E",
+    "local": "1943-09-16 1235(K)",
+    "page": "rg38-74824730/p31",
+    "note": "Aircraft sighted (the submarine's position): patrol, 20 mi., 250, sighted",
+    "fix": "typed with degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.1167,
+     34.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Inamba Shima",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-09-22T02:00Z",
+    "lat_raw": "33-39N",
+    "lon_raw": "139-18E",
+    "typed": " ",
+    "local": "1943-09-22 1200(K)",
+    "page": "rg38-74824730/p28",
+    "note": "\"Patrolled convoy lanes between the islands of the Izu Shoto in the vicinity of Inamba Shima and in the bottleneck at Onohara Shima. No contacts.\" (22-23 September)",
+    "fix": "placed (assumed): Inamba Shima, in words; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.3,
+     33.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-09-25T21:07Z",
+    "lat_raw": "33-45N",
+    "lon_raw": "141-22E",
+    "typed": "33\u00b0-45\u00b0N 141\u00b0-22\u00b0E",
+    "local": "1943-09-26 0707(K)",
+    "page": "rg38-74824730/p30",
+    "note": "Ship contacts: DD, 4800, 320\u00b0-14kts, periscope (\"Kamikaze Class - tripods have replaced the stick masts\", the narrative p29)",
+    "fix": "ship-contact positions are the target's; degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.3667,
+     33.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-09-25T21:16Z",
+    "lat_raw": "33-45N",
+    "lon_raw": "141-22E",
+    "typed": "33\u00b0-45\u00b0N 141\u00b0-22\u00b0E",
+    "local": "1943-09-26 0716(K)",
+    "page": "rg38-74824730/p31",
+    "note": "Attack #1: \"Destroyer - Kamikaze class - single ship.\" Four torpedoes, \"missed\" (the narrative p29)",
+    "fix": "typed with degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.3667,
+     33.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-09-27T12:46Z",
+    "lat_raw": "33-21N",
+    "lon_raw": "142-32E",
+    "typed": "33\u00b0-21\u00b0N 142\u00b0-32\u00b0E",
+    "local": "1943-09-27 2246(K)",
+    "page": "rg38-74824730/p30",
+    "note": "Ship contacts: Patrol, 4100, 6 kts, radar (\"a small, apparently wooden, patrol boat\", the narrative p29)",
+    "fix": "ship-contact positions are the target's; degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.5333,
+     33.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-10-06T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-10-05 1200(Y)",
+    "page": "rg38-74824730/p30",
+    "note": "\"Arrived Midway. Received 10,000 gallons of fuel and delivered 18 torpedoes to U.S.S. Sperry.\" (no time typed); departed 6 October 0700(Y)",
+    "fix": "port position, not typed; time placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-10-10T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1943-10-10 1200(VW)",
+    "page": "rg38-74824730/p30",
+    "note": "\"Arrived Pearl Harbor.\" (no time typed)",
+    "fix": "port position, not typed; time placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}
