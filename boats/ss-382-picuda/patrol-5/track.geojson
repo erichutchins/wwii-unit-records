@@ -1,0 +1,546 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 5,
+    "start": "1944-12-29T00:00Z",
+    "end": "1945-02-15T21:32Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      144.6333,
+      13.45
+     ],
+     [
+      144.7,
+      13.8
+     ],
+     [
+      135.25,
+      25.0
+     ],
+     [
+      121.1333,
+      25.6333
+     ],
+     [
+      120.6667,
+      24.6833
+     ],
+     [
+      120.2833,
+      24.1333
+     ],
+     [
+      120.9,
+      25.55
+     ],
+     [
+      120.9,
+      25.3833
+     ],
+     [
+      -168.8967,
+      20.6917
+     ],
+     [
+      -162.9833,
+      20.68
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Guam",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1944-12-29T00:00Z",
+    "lat_raw": "13-27N",
+    "lon_raw": "144-38E",
+    "local": "1944-12-29 1000(K)",
+    "page": "rg38-74830928/p03",
+    "note": "\"Departed Guam in company with QUEENFISH (17.21.1) and BARB (17.21.2) enroute patrol area, escorted by U.S.S. DEMPSEY (DE26).\" (port position; the time is typed 1000 (J): J is no zone letter, Guam's K entered, assumed; \"1100 Set clocks back to zone -9\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6333,
+     13.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1944-12-29T03:00Z",
+    "lat_raw": "13-48N",
+    "lon_raw": "144-42E",
+    "local": "1944-12-29 1200(I)",
+    "page": "rg38-74830928/p03",
+    "note": "\"Latitude 13-48 N. - Longitude 144-42 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.7,
+     13.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-01-01T00:45Z",
+    "lat_raw": "24-57N",
+    "lon_raw": "135-16E",
+    "local": "1945-01-01 0945(I)",
+    "page": "rg38-74830928/p17",
+    "note": "Ship contacts table: Fishing boat; 7,000 yds.; 000, 8 kts.; Sight; Gun Attack #1",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.2667,
+     24.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 1",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-01-01T01:48Z",
+    "lat_raw": "25-00N",
+    "lon_raw": "135-15E",
+    "local": "1945-01-01 1048(I)",
+    "page": "rg38-74830928/p29",
+    "note": "Gun attack report: Gun Attack Number 1, the fishing boat of Contact 1",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.25,
+     25.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-01-07T01:48Z",
+    "lat_raw": "25-39N",
+    "lon_raw": "121-11E",
+    "local": "1945-01-07 0948(H)",
+    "page": "rg38-74830928/p17",
+    "note": "Ship contacts table: 1 AO, 1 AK, 1 Unk, 3 DD (FUBUKI type); 12,000 yds.; 140, 11 kts.; SJ radar; Submerged Attack #1",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.1833,
+     25.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-01-07T02:25Z",
+    "lat_raw": "25-38N",
+    "lon_raw": "121-08E",
+    "local": "1945-01-07 1025(H)",
+    "page": "rg38-74830928/p19",
+    "note": "Torpedo attack report: Torpedo Attack Number 1",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.1333,
+     25.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-01-08T10:02Z",
+    "lat_raw": "24-47N",
+    "lon_raw": "120-40E",
+    "local": "1945-01-08 1802(H)",
+    "page": "rg38-74830928/p17",
+    "note": "Ship contacts table: 4 AK, 1 AO, 2 AK-AP, 1 AP, 6 escts.; 25,000 yds.; 160, 11 kts.; Sight; Surface radar Attack #2, #3",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6667,
+     24.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-01-08T11:54Z",
+    "lat_raw": "24-41N",
+    "lon_raw": "120-40E",
+    "local": "1945-01-08 1954(H)",
+    "page": "rg38-74830928/p21",
+    "note": "Torpedo attack report: Torpedo Attack Number 2",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6667,
+     24.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-01-08T15:16Z",
+    "lat_raw": "24-08N",
+    "lon_raw": "120-17E",
+    "local": "1945-01-08 2316(H)",
+    "page": "rg38-74830928/p23",
+    "note": "Torpedo attack report: Torpedo Attack Number 3",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2833,
+     24.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-01-13T07:11Z",
+    "lat_raw": "26-57N",
+    "lon_raw": "121-57E",
+    "local": "1945-01-13 1511(H)",
+    "page": "rg38-74830928/p17",
+    "note": "Ship contacts table: Periscope; 1,000 yds.; Sight; Evaded",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.95,
+     26.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-01-17T00:03Z",
+    "lat_raw": "25-35N",
+    "lon_raw": "120-16E",
+    "local": "1945-01-17 0803(H)",
+    "page": "rg38-74830928/p17",
+    "note": "Ship contacts table: Periscope; 4,000 yds.; Periscope (surface trim); Evaded",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2667,
+     25.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-01-18T17:03Z",
+    "lat_raw": "26-00N",
+    "lon_raw": "120-44E",
+    "local": "1945-01-19 0103(H)",
+    "page": "rg38-74830928/p17",
+    "note": "Ship contacts table: Hospital ship; 26,000 yds.; 030, 15 kts.; Proper AH markings",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7333,
+     26.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-01-26T03:45Z",
+    "lat_raw": "25-29N",
+    "lon_raw": "120-29E",
+    "local": "1945-01-26 1145(H)",
+    "page": "rg38-74830928/p17",
+    "note": "Ship contacts table: Large AK, 1 escort; 12,000 yds.; 260, 12 kts.; JK sound (heard pinging); Unable to close",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4833,
+     25.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-01-26T10:25Z",
+    "lat_raw": "25-35N",
+    "lon_raw": "120-23E",
+    "local": "1945-01-26 1825(H)",
+    "page": "rg38-74830928/p17",
+    "note": "Ship contacts table: Hospital ship; 14,000 yds.; 020, 13 kts.; Sight",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3833,
+     25.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-01-28T19:35Z",
+    "lat_raw": "25-30N",
+    "lon_raw": "120-47E",
+    "local": "1945-01-29 0335(H)",
+    "page": "rg38-74830928/p17",
+    "note": "Ship contacts table: 1 AP (med.), 1 AK (lrg.), 2 AK (med.), 1 AK (sml.), 4 Escorts; 17,000 yds.; 135, 8.5 kts.; SJ radar; Surface radar Attack #4",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7833,
+     25.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-01-28T21:39Z",
+    "lat_raw": "25-33N",
+    "lon_raw": "120-54E",
+    "local": "1945-01-29 0539(H)",
+    "page": "rg38-74830928/p25",
+    "note": "Torpedo attack report: Torpedo Attack Number 4",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9,
+     25.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4A",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-01-28T21:46Z",
+    "lat_raw": "25-23N",
+    "lon_raw": "120-54E",
+    "local": "1945-01-29 0546(H)",
+    "page": "rg38-74830928/p27",
+    "note": "Torpedo attack report: Torpedo Attack Number 4A",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9,
+     25.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-01-31T21:21Z",
+    "lat_raw": "29-57N",
+    "lon_raw": "130-22E",
+    "local": "1945-02-01 0521(H)",
+    "page": "rg38-74830928/p17",
+    "note": "Ship contacts table: Possible Midget Submarine; 5,000 yds.; Periscope (surface trim)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.3667,
+     29.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-02-13T23:00Z",
+    "lat_raw": "20-41.5N",
+    "lon_raw": "168-53.8W",
+    "local": "1945-02-13 1200(X)",
+    "page": "rg38-74830928/p16",
+    "note": "\"Latitude 20-41.5 N. - Longitude 168-53.8 W.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -168.8967,
+     20.6917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-02-14T23:00Z",
+    "lat_raw": "20-40.8N",
+    "lon_raw": "162-59W",
+    "local": "1945-02-14 1200(X)",
+    "page": "rg38-74830928/p16",
+    "note": "\"Latitude 20-40.8 N. - Longitude 162-59 W.\" (zone from the 0928 (X) entry)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -162.9833,
+     20.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-02-15T21:32Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1945-02-15 1202(VW)",
+    "page": "rg38-74830928/p16",
+    "note": "\"Moored Submarine Base, Pearl Harbor, T.H.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}
