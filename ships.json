@@ -1625,11 +1625,16 @@
   "class": "Balao",
   "silhouette": "balao",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Balao class, on her second war patrol",
+  "plain": "a fleet submarine of the Balao class, on her first and second war patrols",
   "max_kts": 20.5,
   "dives": false,
   "geojson": "boats/ss-403-atule/tracks.geojson",
   "periods": [
+   {
+    "n": 1,
+    "name": "First War Patrol",
+    "dates": "9 Oct 1944 – 11 Dec 1944"
+   },
    {
     "n": 2,
     "name": "Second War Patrol",

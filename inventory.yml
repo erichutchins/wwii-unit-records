@@ -255,6 +255,7 @@ boats:
   SS-403:   # ATULE, Balao class
     folder: boats/ss-403-atule
     patrols:
+      1: { status: mapped, nara: [74802145], first_fix: 1944-10-09, last_fix: 1944-12-11, files: [positions, claims], antisub: "aircraft contacts p39-p43 (table), A/S section p53, narrative p04-p35", note: "First War Patrol, Pearl Harbor 9 October by Saipan (21-22 October) to the Luzon Strait and the South China Sea with JALLAO and PINTADO, Majuro 11 December 1944. Entered: the ports, ship contacts 1-16 (p37-p38), aircraft contacts 1-41 (p39-p43, the track) and the four attack forms' positions (p45-p51). The narrative types no positions. Not entered: the depth log, attacks.csv. JANAC's four credits are in claims.yml; no Japanese record entered" }
       2: { status: mapped, nara: [74802211], first_fix: 1945-01-05, last_fix: 1945-03-07, files: [positions, depths, japanese, claims, attacks], antisub: "aircraft contacts p30-p31 (table), A/S section p35, narrative p03-p26", note: "position tables, attack sheets and narrative fixes; depth log: charges and bombs only" }
   SS-411:   # SPADEFISH, Balao class
     folder: boats/ss-411-spadefish
