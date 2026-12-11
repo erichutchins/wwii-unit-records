@@ -738,6 +738,38 @@ sosho:
   match: '^sosho:(\d{3})$'
   used_for: reference/jgrid/anchors.csv
 
+ito-2018:
+  title: 日本海軍暗号の敗北：D暗号はいかに破られたか (The Defeat of the Japanese Navy's Codes)
+  short: Itō
+  by: 伊藤秀美 (Itō Hidemi)
+  kind: secondary
+  of: jp
+  held: 紫峰出版, 2018 (ISBN 9784907625399; Google Books XHhsDwAAQBAJ, preview)
+  url: https://books.google.com/books?id=XHhsDwAAQBAJ
+  rights: In copyright; cite the page, don't copy the figures
+  cite: ito-2018/p<page>      # e.g. ito-2018/p21 (fig. 1.6, the 兵要地点図 used at Leyte)
+  match: '^ito-2018/p(\d+)$'
+  link: https://books.google.com/books?id=XHhsDwAAQBAJ&pg=PA{1}
+  used_for: reference/jgrid/key.yml (the kana sequence, the large blocks), guides/JAPANESE-GRID.md
+  note: >-
+    §1.1.2.7 (pp. 20-22, notes pp. 71-73) explains the ship position code (第5地点表示法) on the 兵要地点図, and fig.
+    1.6 redraws the chart used at Leyte from 戦史叢書 vol. 56, 付図第二, with its 45 coordinate kana on both edges.
+    Appendix I.1 (pp. 829-830) prints the eleven 地点表示法 of 機密聯合艦隊命令作第1号 (1941).
+
+jm-118:
+  title: "Japanese Monograph No. 118: Operational History of Naval Communications, December 1941-August 1945"
+  short: JM 118
+  by: Military History Section, Headquarters, Army Forces Far East (translated from the Japanese 海軍作戦通信史)
+  kind: secondary
+  of: jp
+  held: Office of the Chief of Military History; HyperWar scans (ibiblio), two PDF parts
+  url: https://www.ibiblio.org/hyperwar/Japan/Monos/
+  rights: Public domain
+  cite: jm-118/p<page>      # the monograph's printed page, e.g. jm-118/p245 (Chart 50-a, Place Indication System)
+  match: '^jm-118/p(\d+)$'
+  used_for: guides/JAPANESE-GRID.md
+  note: Part 2's Chart 50-a/b (pp. 245-246) is the English of the eleven place indication systems (CHI-HE 1-11).
+
 nlbsg:
   title: NewspaperSG, the National Library Board of Singapore's digitised newspapers (the Syonan Shimbun, 1942–45)
   kind: press

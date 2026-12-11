@@ -150,7 +150,7 @@ Bunker Hill's two divisions were VMF-221's eight Corsairs, up since 0904 under M
 Amami at 1140, fought Hellcats ten minutes later ([pico3298's transcription of the 210th's sortie,
 secondary](https://ameblo.jp/pico3298/entry-10001925591.html)). At noon Haynsworth was at 26-55N 129-31E ([war diary,
 p. 3](https://catalog.archives.gov/id/633422068?objectPage=3)). Between 1130 and 1420 the scouts reported four carrier
-groups, two of them at メキ三ツ and スキ三ツ (the second a probable reading); TG 58.3 at noon was 25-40 miles south of
+groups, two of them at メキ三ツ and スキ三ツ; TG 58.3 at noon was 25-40 miles south of
 both [[cite:jacar:C13120384700 p13]] [[cite:jacar:C13120531300 p09]].
 
 ## Into the formation

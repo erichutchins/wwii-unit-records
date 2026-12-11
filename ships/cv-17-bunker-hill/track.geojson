@@ -7,7 +7,7 @@
     "kind": "track",
     "patrol": 1,
     "start": "1945-04-05T23:00Z",
-    "end": "1945-04-06T11:00Z"
+    "end": "1945-04-29T11:00Z"
    },
    "geometry": {
     "type": "LineString",
@@ -27,6 +27,30 @@
      [
       130.1,
       27.1833
+     ],
+     [
+      129.75,
+      26.8867
+     ],
+     [
+      129.83,
+      26.8133
+     ],
+     [
+      130.5083,
+      27.24
+     ],
+     [
+      129.2133,
+      26.42
+     ],
+     [
+      129.4383,
+      26.7083
+     ],
+     [
+      130.3017,
+      26.7467
      ]
     ]
    }
@@ -120,6 +144,145 @@
     "coordinates": [
      130.1,
      27.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-20T23:00Z",
+    "lat_raw": "26-53.2N",
+    "lon_raw": "129-45E",
+    "local": "1945-04-21 0800(I)",
+    "page": "rg38-633434642/p24",
+    "note": "Typed \"26\u00b0 53.2' N\" \"129\u00b0 45' E\" under \"21 April 1945 (-9)\"; \"BUNKER HILL remained with the other station units of Task Group 58.3 in the operating area off Okinawa\" (same page)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.75,
+     26.8867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-21T03:00Z",
+    "lat_raw": "26-48.8N",
+    "lon_raw": "129-49.8E",
+    "local": "1945-04-21 1200(I)",
+    "page": "rg38-633434642/p24",
+    "note": "Zone as the 0800 row (stated)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.83,
+     26.8133
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-21T11:00Z",
+    "lat_raw": "27-14.4N",
+    "lon_raw": "130-30.5E",
+    "local": "1945-04-21 2000(I)",
+    "page": "rg38-633434642/p24",
+    "note": "Zone as the 0800 row (stated)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.5083,
+     27.24
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-28T23:00Z",
+    "lat_raw": "26-25.2N",
+    "lon_raw": "129-12.8E",
+    "local": "1945-04-29 0800(I)",
+    "page": "rg38-633434642/p31",
+    "note": "Typed \"26\u00b0 25.2' N\" \"129\u00b0 12.8' E\" under \"29 April 1945 (-9)\"; \"Remained in the operating area to the eastward of Okinawa\" (same page)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.2133,
+     26.42
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-29T03:00Z",
+    "lat_raw": "26-42.5N",
+    "lon_raw": "129-26.3E",
+    "typed": "25-42.5N 129-26.3E",
+    "local": "1945-04-29 1200(I)",
+    "page": "rg38-633434642/p31",
+    "note": "Zone as the 0800 row (stated). Typed \"25\u00b0 42.5' N\"",
+    "fix": "Essex, in the same task group, typed 26-40N 129-31E at 1200 (rg38-140006935/p10); 25-42.5N would put Bunker Hill 58 nm from her. Taken as a slip for 26"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4383,
+     26.7083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-29T11:00Z",
+    "lat_raw": "26-44.8N",
+    "lon_raw": "130-18.1E",
+    "local": "1945-04-29 2000(I)",
+    "page": "rg38-633434642/p31",
+    "note": "Zone as the 0800 row (stated)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.3017,
+     26.7467
     ]
    }
   }
