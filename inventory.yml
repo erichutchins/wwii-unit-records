@@ -160,6 +160,7 @@ boats:
   SS-304:   # SEAHORSE, Balao class
     folder: boats/ss-304-seahorse
     patrols:
+      1: { status: mapped, nara: [74844816], first_fix: 1943-08-03, last_fix: 1943-09-27, files: [positions, claims], antisub: "aircraft contacts p18 (16), narrative p04-p14", note: "First War Patrol, Pearl 3 August 1943 via Johnston to Palau, the Marianas 20-21 September, Midway 27 September. The track is the aircraft contacts table (p18) and the three torpedo attack forms (p19-p24, zone -9); the 14 ship contacts (p17) are targets. Not entered: the narrative day by day, attacks.csv, the depth charges. JANAC credits no ship (janac:6/p40)" }
       5: { status: mapped, nara: [74845019], first_fix: 1944-06-03, last_fix: 1944-07-19, files: [positions, depths, japanese, claims, attacks], antisub: "aircraft contacts p20-p24 (table), A/S section p37, narrative p03-p18", note: "position tables, attack sheets and narrative fixes; depth log: charges and bombs only. Japanese side for 4 July from the 2nd China Expeditionary Fleet diary" }
   SS-305:   # SKATE, Balao class
     folder: boats/ss-305-skate
