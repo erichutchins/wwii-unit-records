@@ -4,7 +4,7 @@ hull: SS-306
 class: Balao
 silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
 kind: submarine
-plain: "a fleet submarine of the Balao class; her third war patrol, in the East China and Yellow Seas in June and July 1944, sank ten ships by JANAC's count"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Balao class; her third war patrol, in the East China and Yellow Seas in June and July 1944, sank ten ships by JANAC's count; on her fifth, in the Formosa Strait in October 1944, she was sunk by her own last torpedo"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao); the check allows 30 nm of DR on top
 dives: false
 
@@ -14,3 +14,4 @@ map:
     - { n: 1, name: First War Patrol, dates: 22 Jan 1944 – 3 Mar 1944 }
     - { n: 2, name: Second War Patrol, dates: 16 Mar 1944 – 9 May 1944 }
     - { n: 3, name: Third War Patrol, dates: 8 Jun 1944 – 14 Jul 1944 }
+    - { n: 5, name: Fifth War Patrol, dates: 24 Sep 1944 – 24 Oct 1944 }
