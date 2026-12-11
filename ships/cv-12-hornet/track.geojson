@@ -7,7 +7,7 @@
     "kind": "track",
     "patrol": 1,
     "start": "1945-04-05T23:00Z",
-    "end": "1945-04-06T11:00Z"
+    "end": "1945-04-21T11:00Z"
    },
    "geometry": {
     "type": "LineString",
@@ -23,6 +23,30 @@
      [
       130.4,
       27.2417
+     ],
+     [
+      129.52,
+      27.4333
+     ],
+     [
+      130.0883,
+      27.22
+     ],
+     [
+      131.0717,
+      26.8817
+     ],
+     [
+      129.5133,
+      26.8367
+     ],
+     [
+      129.4917,
+      26.59
+     ],
+     [
+      131.2183,
+      25.5
      ]
     ]
    }
@@ -93,6 +117,144 @@
     "coordinates": [
      130.4,
      27.2417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-06T23:00Z",
+    "lat_raw": "27-26.0N",
+    "lon_raw": "129-31.2E",
+    "local": "1945-04-07 0800(I)",
+    "page": "rg38-140006155/p05",
+    "note": "Zone as 6 April (the diary's own statement, p01). The 7 April narrative (p04): the group moved slowly north through the morning and by 1022 was in the vicinity of 27-20 N 129-48 E, launching against the Japanese fleet",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.52,
+     27.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-07T03:00Z",
+    "lat_raw": "27-13.2N",
+    "lon_raw": "130-05.3E",
+    "local": "1945-04-07 1200(I)",
+    "page": "rg38-140006155/p05",
+    "note": "Zone as the 0800 row",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0883,
+     27.22
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-07T11:00Z",
+    "lat_raw": "26-52.9N",
+    "lon_raw": "131-04.3E",
+    "local": "1945-04-07 2000(I)",
+    "page": "rg38-140006155/p05",
+    "note": "Zone as the 0800 row",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0717,
+     26.8817
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-20T23:00Z",
+    "lat_raw": "26-50.2N",
+    "lon_raw": "129-30.8E",
+    "local": "1945-04-21 0800(I)",
+    "page": "rg38-140006155/p12",
+    "note": "Typed \"0800 - 26-50.2 N - 129-30.8 E\" under the entry headed \"21 April, 1945\" (p11); \"The Task Group began retirement to the fueling rendezvous in the vicinity of 23-30 N, 132-30 E\". Zone as 6 April (the diary's own statement, p01)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5133,
+     26.8367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-21T03:00Z",
+    "lat_raw": "26-35.4N",
+    "lon_raw": "129-29.5E",
+    "local": "1945-04-21 1200(I)",
+    "page": "rg38-140006155/p12",
+    "note": "Zone as the 0800 row",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4917,
+     26.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-21T11:00Z",
+    "lat_raw": "25-30N",
+    "lon_raw": "131-13.1E",
+    "local": "1945-04-21 2000(I)",
+    "page": "rg38-140006155/p12",
+    "note": "Zone as the 0800 row",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.2183,
+     25.5
     ]
    }
   }
