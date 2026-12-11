@@ -25,6 +25,16 @@ participants:
   - {id: springfield, name: Springfield, of: us, kind: cruiser, track: cl-66-springfield, context: true}
   - {id: astoria, name: Astoria, of: us, kind: cruiser, track: cl-90-astoria, context: true}
   - {id: wilkes-barre, name: Wilkes-Barre, of: us, kind: cruiser, track: cl-103-wilkes-barre, context: true}
+  - {id: hornet, name: Hornet, of: us, kind: carrier, hull: CV-12, sil: essex, track: cv-12-hornet, context: true, note: "Guide of TG 58.1, in one disposition with TG 58.3 from 0100; her war diary's three fixes"}
+  - {id: bennington, name: Bennington, of: us, kind: carrier, hull: CV-20, sil: essex, track: cv-20-bennington, context: true, note: "TG 58.1; her war diary's three fixes"}
+  - {id: belleau-wood, name: Belleau Wood, of: us, kind: light carrier, hull: CVL-24, sil: independence, track: cvl-24-belleau-wood, context: true, note: "TG 58.1; her war diary's three fixes (zone assumed)"}
+  - {id: san-jacinto, name: San Jacinto, of: us, kind: light carrier, hull: CVL-30, sil: independence, track: cvl-30-san-jacinto, context: true, note: "TG 58.1 (her 6 April heading types 58.2, read as a slip: the 5th and 7th type 58.1, all three 'HORNET guide'); her war diary's three fixes"}
+  - {id: yorktown, name: Yorktown, of: us, kind: carrier, hull: CV-10, sil: essex, track: cv-10-yorktown, context: true, note: "Flagship of TG 58.4, fuelling and rearming from TG 50.8 some 200 miles south of TG 58.3 (worked from the fixes); her war diary's three fixes"}
+  - {id: intrepid, name: Intrepid, of: us, kind: carrier, hull: CV-11, sil: essex, track: cv-11-intrepid, context: true, note: "TG 58.4; her war diary's three fixes (zone assumed)"}
+  - {id: missouri, name: Missouri, of: us, kind: battleship, hull: BB-63, track: bb-63-missouri, context: true, note: "TG 58.4; her war diary's three fixes, typed in seconds (zone assumed)"}
+  - {id: wisconsin, name: Wisconsin, of: us, kind: battleship, hull: BB-64, track: bb-64-wisconsin, context: true, note: "TG 58.4; her war diary's three fixes (zone assumed)"}
+  - {id: randolph, name: Randolph, of: us, kind: carrier, hull: CV-15, sil: essex, track: cv-15-randolph, context: true, note: "Flagship and guide of TG 58.2, from Ulithi on 5 April, some 700 miles south-east of TG 58.3 at 0800 on the 6th and 440 at 2000 (worked from the fixes); her war diary's fixes"}
+  - {id: enterprise, name: Enterprise, of: us, kind: carrier, hull: CV-6, track: cv-6-enterprise, context: true, note: "Joined TG 58.2 at dawn on the 6th; her war diary's fixes"}
   - {id: ag-83, name: "Air Group 83 (VF-83, VBF-83), Essex", of: us, kind: air group, sil: corsair, note: "TG CAP #2, 8 F6F and 8 F4U, airborne 0854-1252 by their ACA-1 report (CVG-83 no. 41, VF-83 no. 39)"}
   - {id: vmf-221, name: "VMF-221, Bunker Hill", of: us, kind: air group, sil: corsair, note: "Maj. Roberts's 8-plane CAP from 0904 to 1?30 (with Lt. Volney of VMF-451), by ACA-1 no. 33; 1st Lt. Carpenter missing from it"}
 places:
@@ -47,11 +57,13 @@ views:
   picket: {name: "TG 58.3 and its pickets, about 50 nm across", box: [[128.95, 26.38], [129.98, 27.22]]}
   close: {name: Haynsworth's station, box: [[129.36, 26.62], [129.86, 27.04]]}
   wounded: {name: "6-7 April: Haynsworth and South Dakota", box: [[128.45, 26.35], [131.0, 27.65]]}
+  force: {name: "Task Force 58's four groups", box: [[127.3, 15.6], [137.2, 31.9]]}
   ulithi: {name: Okinawa to Ulithi, box: [[127.0, 9.6], [141.0, 27.8]]}
 # the story's steps (events.yml `step`): each one's framing and its span in words
 steps:
   s1: {view: picket, when: "5 April, 1700, to 6 April, 0530"}
   s2: {view: approach, when: "6 April, 0700-0800"}
+  s2b: {view: force, when: "6 April, 0800"}
   s3: {view: theater, when: "6 April, 1015-1020"}
   s4: {view: approach, when: "6 April, 1056-1200"}
   s5: {view: picket, when: "6 April, 1201-1227"}
@@ -106,7 +118,12 @@ station #1, bearing 060° from the group, at 1700 on 5 April]] ([war diary, p.
 3](https://catalog.archives.gov/id/633422068?objectPage=3)). Waldron, in the screen, logged the same hour: "Walker,
 Weeks, Haynsworth assigned picket stations ... We have been informed that the enemy plans to attack in force
 tomorrow" ([Waldron war diary, p. 4](https://catalog.archives.gov/id/139999372?objectPage=4)). At 0100 Task Group 58.1
-joined, the two groups formed one disposition with TG 58.3 as guide, and at 0422 its axis swung to 015° (the same page).
+joined, the two groups formed one disposition with TG 58.3 as guide, and at 0422 its axis swung to 015° (the same page). [[step:s2b|The force's other two groups were far to the south]]: Task Group 58.4 (Yorktown,
+Intrepid, Missouri and Wisconsin among it) was "Enroute to vicinity latitude 23° north,
+longitude 131° east to rendezvous with Task Group 50.8 to refuel and rearm" ([Yorktown war diary, p.
+11](https://catalog.archives.gov/id/140001274?objectPage=11)), and Task Group 58.2 (Randolph and Enterprise), out of
+Ulithi the day before, formed up at dawn some 700 miles south-east and steamed north all day at 23 knots ([Randolph war
+diary, p. 4](https://catalog.archives.gov/id/140007383?objectPage=4)).
 The other two pickets kept their own diaries: John W. Weeks on #2X, due north, and Walker on #12, to the north-west
 ([Weeks war diary, p. 3](https://catalog.archives.gov/id/139998308?objectPage=3); [Walker war diary, p.
 4](https://catalog.archives.gov/id/140007760?objectPage=4)). Each typed three fixes for the day, at 0800, 1200 and
@@ -238,8 +255,8 @@ of it; and that afternoon's rain to the north-east. Haynsworth was at 27-23N 130
 ## The day, from both sides
 
 The clock under the map runs the day from both sides: play it, or step through it from the entries. The other ships
-of the group, the carriers, battleships, cruisers and the two other pickets, move with it in plain ink, each straight
-between the positions her own record gives: for most of them only 0800, 1200 and 2000, for Cabot 1227 and 1305, and for
+of the group, the carriers, battleships, cruisers and the two other pickets, and the carriers and battleships of the
+other three groups, move with it in plain ink, each straight between the positions her own record gives: for most of them only 0800, 1200 and 2000, for Cabot 1227 and 1305, and for
 Essex and Bunker Hill the launch positions in their air groups' combat reports; Haynsworth's track runs
 from her noon fix to the hit, which is drawn on her picket station, since her position at 1250 is not recorded. The
 Japanese charts give the planes' routes but seldom their times. The 252nd Air Group's attack chart has two routes from
