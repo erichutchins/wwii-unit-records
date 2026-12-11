@@ -1,0 +1,14 @@
+# USS ARCHERFISH (SS-311). Hand-edited; see boats/ss-385-bang/ship.yml. Her reports type her name ARCHER-FISH.
+name: ARCHERFISH
+hull: SS-311
+class: Balao
+silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Balao class, on her fifth war patrol as lifeguard for the B-29 raids on Tokyo, when she sank the carrier Shinano, 29 November 1944"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 5, name: Fifth War Patrol, dates: 30 Oct 1944 – 15 Dec 1944 }

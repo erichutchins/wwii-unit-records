@@ -123,6 +123,12 @@ boats:
     folder: boats/ss-308-apogon
     patrols:
       4: { status: mapped, nara: [74801303], first_fix: 1944-06-19, last_fix: 1944-07-26, files: [positions, depths, japanese, claims, attacks], antisub: "aircraft contacts p38-p40 (revised table), A/S section p43, narrative p24-p35", note: "Fourth War Patrol, Majuro 19 June to Pearl Harbor 26 July 1944 (folder pp. 23-55; pp. 02-22 are the Third, not transcribed). Aircraft and ship contacts, Attack 1 (12 July, rammed by a freighter of the convoy) and the daily narrative's typed positions. GUARDFISH's pack" }
+  SS-311:   # ARCHERFISH, Balao class (ARCHER-FISH in her reports)
+    folder: boats/ss-311-archerfish
+    note: "Patrol folders from nara.py find: 74801492 (Dec 1943 - Apr 1944), 74801544 (Jun - Sep 1944), 74801609 (Oct 1944 - Mar 1945, patrols 5 and 6), 74801679 (Jul - Sep 1945); war diaries' copies 78566711 (3rd), 139746886 (4th), 139923271 (6th), 77496697 (7th)"
+    patrols:
+      5: { status: mapped, nara: [74801609], first_fix: 1944-10-30, last_fix: 1944-12-15, files: [positions, depths, claims], antisub: "aircraft contacts p19 (table), narrative p03-p16", note: "Fifth War Patrol, Pearl 30 Oct by Saipan to lifeguard stations south of Honshu for the B-29 raids on Tokyo, Guam 15 Dec 1944; pp. 02-33 of 74801609. The narrative (p03-p16) types no positions: entered are the ports, the ship contacts (p18) and aircraft contacts (p19), the two attack forms (p20, p22; Attack 1, Shinano, to the whole degree), and the 14 depth charges of 29 Nov. The torpedo data on the forms not read: attacks.csv not written. JANAC credits Shinano (claims.yml); no Japanese record entered" }
+      6: { status: available, nara: [74801609, 139923271], note: "Jan - Mar 1945, pp. 34-69 of 74801609 (139923271 is the war diaries' copy)" }
   SS-312:   # BURRFISH, Balao class
     folder: boats/ss-312-burrfish
     patrols:
