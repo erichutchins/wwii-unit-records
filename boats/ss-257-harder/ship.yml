@@ -4,7 +4,7 @@ hull: SS-257
 class: Gato
 silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
 kind: submarine
-plain: "a fleet submarine of the Gato class, on her fifth war patrol, June 1944, off Sibutu Passage and Tawi Tawi, where she attacked five destroyers"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Gato class, on her fifth war patrol, June 1944, off Sibutu Passage and Tawi Tawi, where she attacked five destroyers; lost with all hands off Luzon on her sixth, 24 August 1944, last seen by HAKE"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
 dives: false
 
@@ -12,3 +12,4 @@ map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
     - { n: 5, name: Fifth War Patrol, dates: 26 May 1944 – 10 Jul 1944 }
+    - { n: 6, name: Sixth War Patrol, dates: 24 Aug 1944 }
