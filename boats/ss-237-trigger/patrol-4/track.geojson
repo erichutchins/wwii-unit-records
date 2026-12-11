@@ -1,0 +1,620 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 4,
+    "start": "1943-02-14T00:00Z",
+    "end": "1943-04-06T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      134.5333,
+      7.1667
+     ],
+     [
+      136.0,
+      5.6833
+     ],
+     [
+      145.0,
+      0.0
+     ],
+     [
+      145.0,
+      0.0
+     ],
+     [
+      145.0,
+      0.0
+     ],
+     [
+      145.0,
+      0.0
+     ],
+     [
+      144.2,
+      3.7333
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-02-14T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-02-13 1200(Y)",
+    "page": "rg38-74857231/p25",
+    "note": "'Underway from Midway.' (no time typed; time assumed noon; port position)",
+    "fix": "port position, not typed; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-02-20T08:05Z",
+    "lat_raw": "15-12N",
+    "lon_raw": "156-02E",
+    "local": "1943-02-20 1805(K)",
+    "page": "rg38-74857231/p34",
+    "note": "Vessels sighted: Unknown ('Sighted masts of a ship dead ahead', 1st contact, p25)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.0333,
+     15.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-02-26T20:34Z",
+    "lat_raw": "7-10N",
+    "lon_raw": "134-32E",
+    "local": "1943-02-27 0634(K)",
+    "page": "rg38-74857231/p34",
+    "note": "Vessels sighted: 8500 ton freighter like KASII MARU pg.47, entering Malakal entrance, Palau, 14 knts. (2nd contact, 1st Attack, p26)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5333,
+     7.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-02-26T20:52Z",
+    "lat_raw": "7-10N",
+    "lon_raw": "134-32E",
+    "local": "1943-02-27 0652(K)",
+    "page": "rg38-74857231/p35",
+    "note": "Summary of submarine attacks: 4 torpedoes, 0 hits, 8500 ton Frt., range 3000, bow, track 110 S. Narrative: '0652 (K) Fired 4 bow torpedoes on 110 starboard track, 3000 yard range ... she turned away and successfully avoided being hit.' (p26; date and time from the narrative)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5333,
+     7.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-02-28T19:02Z",
+    "lat_raw": "6-54N",
+    "lon_raw": "134-12E",
+    "local": "1943-03-01 0502(K)",
+    "page": "rg38-74857231/p34",
+    "note": "Vessels sighted: A/S vessel: 'We were sighted by this vessel at dawn, driven down depth charged.' (3rd contact, p26)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.2,
+     6.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-03T07:00Z",
+    "lat_raw": "7-12N",
+    "lon_raw": "134-24E",
+    "local": "1943-03-03 1700(K)",
+    "page": "rg38-74857231/p34",
+    "note": "Vessels sighted: 3 freighters with one escort, probably S or SW, 8 knots: 'Subsequent search problem unsuccessful' (4th contact, p27)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.4,
+     7.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-04T00:40Z",
+    "lat_raw": "5-41N",
+    "lon_raw": "136-00E",
+    "local": "1943-03-04 1040(K)",
+    "page": "rg38-74857231/p34",
+    "note": "Vessels sighted: 7000 ton freighter like KANKYU MARU page 61, 320, 12 knots: 'Enroute Palau.' (5th contact, 2nd Attack, p27)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.0,
+     5.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-04T02:16Z",
+    "lat_raw": "5-41N",
+    "lon_raw": "136-00E",
+    "local": "1943-03-04 1216(K)",
+    "page": "rg38-74857231/p35",
+    "note": "Summary of submarine attacks: 3 torpedoes, 0 hits, 7000 ton Frt., range 1900. Narrative: '1216 (K) Fired three bow torpedoes with speed spread of 2 knots. At least one torpedo ran circles.' (p28)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.0,
+     5.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-04T23:02Z",
+    "lat_raw": "4-08N",
+    "lon_raw": "137-43E",
+    "local": "1943-03-05 0902(K)",
+    "page": "rg38-74857231/p34",
+    "note": "Vessels sighted: Tanker, 060 to 100, 17 knots (6th contact, p28)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.7167,
+     4.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-12T08:50Z",
+    "lat_raw": "2-00N",
+    "lon_raw": "142-56E",
+    "local": "1943-03-12 1850(K)",
+    "page": "rg38-74857231/p34",
+    "note": "Vessels sighted: Unknown, about 300, about 14 knots (7th contact, p28)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.9333,
+     2.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-15T00:35Z",
+    "lat_raw": "0-00N",
+    "lon_raw": "145-00E",
+    "typed": "0-00 145-00E",
+    "local": "1943-03-15 1035(K)",
+    "page": "rg38-74857231/p34",
+    "note": "Vessels sighted: Convoy of 5 freighters with 2 esc., 300, 10 knots: 'One probably sunk. One damaged.' (8th contact, 3rd and 4th attacks, p29)",
+    "fix": "no hemisphere letter typed (the equator)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3a",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-15T02:15Z",
+    "lat_raw": "0-00N",
+    "lon_raw": "145-00E",
+    "typed": "0-00 145-00E",
+    "local": "1943-03-15 1215(K)",
+    "page": "rg38-74857231/p35",
+    "note": "Summary of submarine attacks: 3 torpedoes, 2 hits, 1 - 7072 ton damaged or probably sunk, freighter, range 1600, stern. Narrative: '1215 (K) Fired three stern tubes at the leading ship in the right hand column at 1600 yards 90 port track. Two hits.' (p29; JANAC MOMOHA MARU)",
+    "fix": "no hemisphere letter typed (the equator); the summary gives the convoy contact position for all four attacks of 15 March"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3b",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-15T02:17Z",
+    "lat_raw": "0-00N",
+    "lon_raw": "145-00E",
+    "typed": "0-00 145-00E",
+    "local": "1943-03-15 1217(K)",
+    "page": "rg38-74857231/p36",
+    "note": "Summary of submarine attacks: 3 torpedoes, 2 hits, 1 - 7191 ton damaged, freighter, range 700, bow, gyro 45 L. Narrative: '1217 (K) Fired three bow tubes at zero angle on the bow range 700 yards ... Two hits.' (p29)",
+    "fix": "no hemisphere letter typed (the equator); the summary gives the convoy contact position for all four attacks of 15 March"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4a",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-15T11:42Z",
+    "lat_raw": "0-00N",
+    "lon_raw": "145-00E",
+    "typed": "0-00 145-00E",
+    "local": "1943-03-15 2142(K)",
+    "page": "rg38-74857231/p36",
+    "note": "Summary of submarine attacks: 3 torpedoes, 0 hits, freighter, range 700, bow, target speed 2. Narrative: '2142 (K) Fired 3 bow tubes at 700 yards 90 port track to run at 15 feet.' (p30)",
+    "fix": "no hemisphere letter typed (the equator); the summary gives the convoy contact position for all four attacks of 15 March"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4b",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-15T12:01Z",
+    "lat_raw": "0-00N",
+    "lon_raw": "145-00E",
+    "typed": "0-00 145-00E",
+    "local": "1943-03-15 2201(K)",
+    "page": "rg38-74857231/p36",
+    "note": "Summary of submarine attacks: 3 torpedoes, 0 hits, freighter, range 1100, stern. Narrative: '2201 (K) Fired three stern shots at 1100 yards 100 port track ... The only one sound heard ran circles' (p30)",
+    "fix": "no hemisphere letter typed (the equator); the summary gives the convoy contact position for all four attacks of 15 March"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-16T15:27Z",
+    "lat_raw": "2-03N",
+    "lon_raw": "144-12E",
+    "local": "1943-03-17 0127(K)",
+    "page": "rg38-74857231/p34",
+    "note": "Vessels sighted: Convoy of 6 freighters with 1 escort, 120, 10 knots: 'Lost contact' (9th contact, p30)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.2,
+     2.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-16T22:20Z",
+    "lat_raw": "1-17N",
+    "lon_raw": "144-12E",
+    "local": "1943-03-17 0820(K)",
+    "page": "rg38-74857231/p34",
+    "note": "Vessels sighted: Smoke; possibly another convoy: 'Tracking contact #9 so avoided.' (10th contact, p30)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.2,
+     1.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-17T02:27Z",
+    "lat_raw": "0-47N",
+    "lon_raw": "144-38E",
+    "local": "1943-03-17 1227(K)",
+    "page": "rg38-74857231/p34",
+    "note": "Vessels sighted: Smoke; possibly another convoy (11th contact, p30)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6333,
+     0.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 12",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-19T22:05Z",
+    "lat_raw": "3-44N",
+    "lon_raw": "144-12E",
+    "local": "1943-03-20 0805(K)",
+    "page": "rg38-74857231/p34",
+    "note": "Vessels sighted: Convoy of 4 freighters, 140, 10 knots: 'One 7000 tonner damaged.' (12th Contact, 5th Attack, p31)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.2,
+     3.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 13",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-03-20T02:20Z",
+    "lat_raw": "3-44N",
+    "lon_raw": "144-08E",
+    "local": "1943-03-20 1220(K)",
+    "page": "rg38-74857231/p34",
+    "note": "Vessels sighted: One freighter, about 270, about 15 knots: 'Tracking contact #12 so avoided.' (13th Contact, p31)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.1333,
+     3.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-03-20T04:10Z",
+    "lat_raw": "3-44N",
+    "lon_raw": "144-12E",
+    "local": "1943-03-20 1410(K)",
+    "page": "rg38-74857231/p36",
+    "note": "Summary of submarine attacks: 3 torpedoes, 1 hit, 1 - 7530 damaged, freighter, range 1750, bow. Narrative: '1410(K) Fired a spread of three bow torpedoes at the leader (a 7000 tonner) 95 port track 1800 yards. One hit.' (p31)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.2,
+     3.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-04-02T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-04-01 1200(Y)",
+    "page": "rg38-74857231/p32",
+    "note": "'Arrived Midway twelve days from Area --- 2903 miles.' (no time typed; time assumed noon; port position)",
+    "fix": "port position, not typed; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-04-03T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-04-02 1200(Y)",
+    "page": "rg38-74857231/p32",
+    "note": "'Departed Midway.' (no time typed; time assumed noon; port position)",
+    "fix": "port position, not typed; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl Harbor",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-04-06T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-04-06 1200(VW)",
+    "page": "rg38-74857231/p32",
+    "note": "'Arrived Pearl Harbor.' (no time typed; time assumed noon; port position)",
+    "fix": "port position, not typed; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}
