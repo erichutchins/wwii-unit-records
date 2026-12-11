@@ -4,7 +4,7 @@ hull: SS-403
 class: Balao
 silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
 kind: submarine
-plain: "a fleet submarine of the Balao class, on her first three war patrols"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Balao class, on her four war patrols"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao) / 21 (Gato); the check allows 30 nm of DR on top
 dives: false
 
@@ -14,3 +14,4 @@ map:
     - { n: 1, name: First War Patrol, dates: 9 Oct 1944 – 11 Dec 1944 }
     - { n: 2, name: Second War Patrol, dates: 5 Jan 1945 – 7 Mar 1945 }
     - { n: 3, name: Third War Patrol, dates: 12 Apr 1945 – 30 May 1945 }
+    - { n: 4, name: Fourth War Patrol, dates: 3 Jul 1945 – 25 Aug 1945 }
