@@ -35,6 +35,8 @@ participants:
   - {id: taussig, name: Taussig, of: us, kind: destroyer, hull: DD-746, note: "TG 58.1's picket; her war diary's fixes"}
   - {id: collett, name: Collett, of: us, kind: destroyer, hull: DD-730, note: "TG 58.1's screen; the link between the groups until 1110, its picket #4X from 1900"}
   - {id: swenson, name: Lyman K. Swenson, of: us, kind: destroyer, hull: DD-729, note: "Destroyer Squadron 61, TG 58.1; the communication link between TG 58.1 and TG 58.3 from 1100"}
+  - {id: twining, name: Twining, of: us, kind: destroyer, hull: DD-540, note: "TG 58.1's picket station No. 3, 180°, 14 miles, on the night of 5-6 April; in the screen by day; No. 10, 240°, 12 miles, from dusk"}
+  - {id: blue, name: Blue, of: us, kind: destroyer, hull: DD-744, note: "TG 58.1's screen; carried mail to TG 58.3, 0930-1100"}
   - {id: ag-83, name: "Air Group 83 (VF-83, VBF-83), Essex", of: us, kind: air group, sil: corsair, note: "TG CAP #2, 8 F6F and 8 F4U, airborne 0854-1252 by their ACA-1 report (CVG-83 no. 41, VF-83 no. 39)"}
   - {id: vmf-221, name: "VMF-221, Bunker Hill", of: us, kind: air group, sil: corsair, note: "Maj. Roberts's 8-plane CAP from 0904 to 1?30 (with Lt. Volney of VMF-451), by ACA-1 no. 33; 1st Lt. Carpenter missing from it"}
 places:
