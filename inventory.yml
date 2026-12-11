@@ -35,6 +35,7 @@ boats:
   SS-200:   # THRESHER, Tambor class
     folder: boats/ss-200-thresher
     patrols:
+      12: { status: mapped, nara: [74855459], first_fix: 1944-03-18, last_fix: 1944-05-06, files: [positions, claims], antisub: "aircraft contacts p13-p19 (84, entered)", note: "pp. 01-27 of the folder. Lifeguard off Truk and photographic reconnaissance; the narrative types no positions, so the track is the aircraft-contact table (zone not typed; the narrative's K from 29 March, assumed). Air 35 and 65 off the track (typed longitudes impossible). Two ship contacts, Gun Attack 1 on Oroluk (11 Apr). No torpedo attacks, no JANAC credit; Pearl arrival day from the endorsement" }
       13: { status: mapped, nara: [74855459], first_fix: 1944-06-14, last_fix: 1944-07-27, files: [positions, depths, japanese, claims, attacks], antisub: "aircraft contacts p42-p44 (table), A/S section p53, forms p54-p55, narrative p29-p40", note: "Thirteenth War Patrol, Pearl Harbor 14 June to Midway 27 July 1944 (folder pp. 28-67; pp. 01-27 are the Twelfth, not transcribed). The density-layer table (GCT) is the position table; ship contacts and attacks 1-3 (16-17 July, zone H); aircraft contacts (p42-p44) entered; the two anti-submarine forms (p54: detected by an escort 0203 H 12 July; p55: the depth-charge attack 16-17 July, '25 (approx)') entered as positions and in depths.csv. GUARDFISH's pack" }
   SS-211:   # GUDGEON, Tambor class
     folder: boats/ss-211-gudgeon
