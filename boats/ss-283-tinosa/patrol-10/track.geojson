@@ -1,0 +1,1075 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 10,
+    "start": "1945-04-28T05:43Z",
+    "end": "1945-05-15T21:07Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      144.6667,
+      13.45
+     ],
+     [
+      146.1667,
+      11.2833
+     ],
+     [
+      146.1667,
+      11.2833
+     ],
+     [
+      146.4333,
+      10.95
+     ],
+     [
+      147.6833,
+      9.6333
+     ],
+     [
+      151.6333,
+      7.8333
+     ],
+     [
+      151.6167,
+      7.8667
+     ],
+     [
+      151.5,
+      7.9833
+     ],
+     [
+      151.8167,
+      7.7833
+     ],
+     [
+      151.7667,
+      7.8167
+     ],
+     [
+      151.6667,
+      7.8333
+     ],
+     [
+      151.4167,
+      7.85
+     ],
+     [
+      151.0667,
+      8.0667
+     ],
+     [
+      151.6333,
+      8.0667
+     ],
+     [
+      151.7833,
+      8.05
+     ],
+     [
+      151.4333,
+      8.05
+     ],
+     [
+      151.55,
+      7.85
+     ],
+     [
+      151.7,
+      7.8667
+     ],
+     [
+      151.8167,
+      7.8167
+     ],
+     [
+      151.5,
+      7.95
+     ],
+     [
+      151.7167,
+      7.15
+     ],
+     [
+      151.7,
+      7.0167
+     ],
+     [
+      151.7,
+      7.0167
+     ],
+     [
+      151.6833,
+      7.15
+     ],
+     [
+      151.4167,
+      7.95
+     ],
+     [
+      151.6,
+      7.9167
+     ],
+     [
+      151.5667,
+      7.9
+     ],
+     [
+      151.8167,
+      8.4167
+     ],
+     [
+      151.6833,
+      8.2
+     ],
+     [
+      151.7167,
+      7.15
+     ],
+     [
+      151.7333,
+      7.9667
+     ],
+     [
+      151.6667,
+      7.9667
+     ],
+     [
+      151.5333,
+      7.95
+     ],
+     [
+      149.6583,
+      8.5767
+     ],
+     [
+      147.6167,
+      11.1167
+     ],
+     [
+      144.6667,
+      13.45
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Guam",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-04-28T05:43Z",
+    "lat_raw": "13-27N",
+    "lon_raw": "144-40E",
+    "typed": " ",
+    "local": "1945-04-28 1543(K)",
+    "page": "rg38-74856535/p05",
+    "note": "\"Underway from APRA HARBOR, GUAM, for tenth war patrol.\" (\"All times are KING(-10)\"; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6667,
+     13.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1945-04-28T07:50Z",
+    "lat_raw": "13-04N",
+    "lon_raw": "144-39E",
+    "typed": "13-04 144-39",
+    "local": "1945-04-28 1750(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 1 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed; off the track: 13-04N 144-39E is Guam itself at 1750, after she sailed at 1543"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.65,
+     13.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1945-04-28T08:20Z",
+    "lat_raw": "13-04N",
+    "lon_raw": "144-39E",
+    "typed": "13-04 144-39",
+    "local": "1945-04-28 1820(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 2 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed; off the track: 13-04N 144-39E is Guam itself at 1750, after she sailed at 1543"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.65,
+     13.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-04-28T17:28Z",
+    "lat_raw": "11-17N",
+    "lon_raw": "146-10E",
+    "typed": "11-17 146-10",
+    "local": "1945-04-29 0328(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 3 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.1667,
+     11.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-04-28T17:28Z",
+    "lat_raw": "11-17N",
+    "lon_raw": "146-10E",
+    "typed": "11-17 146-10",
+    "local": "1945-04-29 0328(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 4 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.1667,
+     11.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-04-28T19:10Z",
+    "lat_raw": "10-57N",
+    "lon_raw": "146-26E",
+    "typed": "10-57 146-26",
+    "local": "1945-04-29 0510(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 5 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.4333,
+     10.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 04-29",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-04-29T02:00Z",
+    "lat_raw": "09-38N",
+    "lon_raw": "147-41E",
+    "typed": "09-38N. 147-41E.",
+    "local": "1945-04-29 1200(K)",
+    "page": "rg38-74856535/p05",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.6833,
+     9.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 04-30",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-04-30T02:00Z",
+    "lat_raw": "07-50N",
+    "lon_raw": "151-38E",
+    "typed": "07-50N. 151-38E.",
+    "local": "1945-04-30 1200(K)",
+    "page": "rg38-74856535/p05",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6333,
+     7.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-04-30T02:21Z",
+    "lat_raw": "07-52N",
+    "lon_raw": "151-37E",
+    "typed": "07-52 151-37",
+    "local": "1945-04-30 1221(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 6 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6167,
+     7.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-04-30T17:30Z",
+    "lat_raw": "07-59N",
+    "lon_raw": "151-30E",
+    "typed": "07-59 151-30",
+    "local": "1945-05-01 0330(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 7 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5,
+     7.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-01",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-01T02:00Z",
+    "lat_raw": "07-47N",
+    "lon_raw": "151-49E",
+    "typed": "07-47N. 151-49E.",
+    "local": "1945-05-01 1200(K)",
+    "page": "rg38-74856535/p06",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.8167,
+     7.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-01T09:13Z",
+    "lat_raw": "07-49N",
+    "lon_raw": "151-46E",
+    "typed": "07-49 151-46",
+    "local": "1945-05-01 1913(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 8 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.7667,
+     7.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-01T09:40Z",
+    "lat_raw": "07-50N",
+    "lon_raw": "151-40E",
+    "typed": "07-50 151-40",
+    "local": "1945-05-01 1940(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 9 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6667,
+     7.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-01T10:55Z",
+    "lat_raw": "07-51N",
+    "lon_raw": "151-25E",
+    "typed": "07-51 151-25",
+    "local": "1945-05-01 2055(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 10 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.4167,
+     7.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-01T14:15Z",
+    "lat_raw": "08-04N",
+    "lon_raw": "151-04E",
+    "typed": "08-04 151-04",
+    "local": "1945-05-02 0015(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 11 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.0667,
+     8.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-01T19:05Z",
+    "lat_raw": "08-04N",
+    "lon_raw": "151-38E",
+    "typed": "08-04 151-38",
+    "local": "1945-05-02 0505(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 12 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6333,
+     8.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-01T20:43Z",
+    "lat_raw": "08-03N",
+    "lon_raw": "151-47E",
+    "typed": "08-03 151-47",
+    "local": "1945-05-02 0643(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 13 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.7833,
+     8.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-02",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-02T02:00Z",
+    "lat_raw": "08-03N",
+    "lon_raw": "151-26E",
+    "typed": "08-03N. 151-26E.",
+    "local": "1945-05-02 1200(K)",
+    "page": "rg38-74856535/p06",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.4333,
+     8.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-03",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-03T02:00Z",
+    "lat_raw": "07-51N",
+    "lon_raw": "151-33E",
+    "typed": "07-51N. 151-33E.",
+    "local": "1945-05-03 1200(K)",
+    "page": "rg38-74856535/p06",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.55,
+     7.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "JAKE bomb",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-03T06:26Z",
+    "lat_raw": "7-52N",
+    "lon_raw": "151-42E",
+    "typed": "7-52N. 151-42E.",
+    "local": "1945-05-03 1626(K)",
+    "page": "rg38-74856535/p07",
+    "note": "\"'JAKE' flew one hundred yards overhead ... dropped one bomb ... Submerged, Position Lat. 7-52N., Long.151-42E.\"",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.7,
+     7.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-04",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-04T02:00Z",
+    "lat_raw": "07-49N",
+    "lon_raw": "151-49E",
+    "typed": "07-49N. 151-49E.",
+    "local": "1945-05-04 1200(K)",
+    "page": "rg38-74856535/p07",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.8167,
+     7.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-05",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-05T02:00Z",
+    "lat_raw": "7-57N",
+    "lon_raw": "151-30E",
+    "typed": "7-57N. 151-30E.",
+    "local": "1945-05-05 1200(K)",
+    "page": "rg38-74856535/p07",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5,
+     7.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-06",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-06T02:00Z",
+    "lat_raw": "07-09N",
+    "lon_raw": "151-43E",
+    "typed": "07-09N. 151-43E.",
+    "local": "1945-05-06 1200(K)",
+    "page": "rg38-74856535/p08",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.7167,
+     7.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-06T09:10Z",
+    "lat_raw": "07-01N",
+    "lon_raw": "151-42E",
+    "typed": "07-01 151-42",
+    "local": "1945-05-06 1910(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 14 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.7,
+     7.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-06T09:25Z",
+    "lat_raw": "07-01N",
+    "lon_raw": "151-42E",
+    "typed": "07-01 151-42",
+    "local": "1945-05-06 1925(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 15 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.7,
+     7.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-07",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-07T02:00Z",
+    "lat_raw": "07-09N",
+    "lon_raw": "151-41E",
+    "typed": "07-09N. 151-41E.",
+    "local": "1945-05-07 1200(K)",
+    "page": "rg38-74856535/p08",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6833,
+     7.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-08",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-08T02:00Z",
+    "lat_raw": "07-57N",
+    "lon_raw": "151-25E",
+    "typed": "07-57N. 151-25E.",
+    "local": "1945-05-08 1200(K)",
+    "page": "rg38-74856535/p08",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.4167,
+     7.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-09",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-09T02:00Z",
+    "lat_raw": "07-55N",
+    "lon_raw": "151-36E",
+    "typed": "07-55N. 151-36E.",
+    "local": "1945-05-09 1200(K)",
+    "page": "rg38-74856535/p09",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6,
+     7.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-09T02:01Z",
+    "lat_raw": "07-54N",
+    "lon_raw": "151-34E",
+    "typed": "07-54 151-34",
+    "local": "1945-05-09 1201(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 16 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5667,
+     7.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-10",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-10T02:00Z",
+    "lat_raw": "8-25N",
+    "lon_raw": "151-49E",
+    "typed": "8-25N. 151-49E.",
+    "local": "1945-05-10 1200(K)",
+    "page": "rg38-74856535/p09",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.8167,
+     8.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-10T10:43Z",
+    "lat_raw": "08-12N",
+    "lon_raw": "151-41E",
+    "typed": "08-12 151-41",
+    "local": "1945-05-10 2043(K)",
+    "page": "rg38-74856535/p16",
+    "note": "APR-1 contacts table, No. 17 (the submarine's position; zone K as the narrative)",
+    "fix": "N and E not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6833,
+     8.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-11",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-11T02:00Z",
+    "lat_raw": "7-09N",
+    "lon_raw": "151-43E",
+    "typed": "7-09N. 151-43E.",
+    "local": "1945-05-11 1200(K)",
+    "page": "rg38-74856535/p09",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.7167,
+     7.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-12",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-12T02:00Z",
+    "lat_raw": "7-58N",
+    "lon_raw": "151-44E",
+    "typed": "7-58N. 151-44E.",
+    "local": "1945-05-12 1200(K)",
+    "page": "rg38-74856535/p10",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.7333,
+     7.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-13",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-13T02:00Z",
+    "lat_raw": "07-58N",
+    "lon_raw": "151-40E",
+    "typed": "07-58N. 151-40E.",
+    "local": "1945-05-13 1200(K)",
+    "page": "rg38-74856535/p10",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6667,
+     7.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-14",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-14T02:00Z",
+    "lat_raw": "07-57N",
+    "lon_raw": "151-32E",
+    "typed": "07-57N. 151-32E.",
+    "local": "1945-05-14 1200(K)",
+    "page": "rg38-74856535/p10",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5333,
+     7.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-14T11:29Z",
+    "lat_raw": "8-34.6N",
+    "lon_raw": "149-39.5E",
+    "typed": "8-34.6M. 140-39.5E.",
+    "local": "1945-05-14 2129(K)",
+    "page": "rg38-74856535/p13",
+    "note": "Gun attack No. 1, bombardment of ULUL ISLAND: \"Damaged: Japanese Installations on ULUL ISLAND\" (no zone typed; K as the narrative, p11)",
+    "fix": "latitude typed M for N; longitude typed 140, 149 as Ulul Island (Namonuito) and the narrative, which sights ULUL at 10 miles at 1934 on leaving Truk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.6583,
+     8.5767
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 05-15",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-15T02:00Z",
+    "lat_raw": "11-07N",
+    "lon_raw": "147-37E",
+    "typed": "11-07N. 147-37E.",
+    "local": "1945-05-15 1200(K)",
+    "page": "rg38-74856535/p11",
+    "note": "\"1200 Position\" in the day's entries (lifeguard station off Truk)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.6167,
+     11.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Guam",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1945-05-15T21:07Z",
+    "lat_raw": "13-27N",
+    "lon_raw": "144-40E",
+    "typed": " ",
+    "local": "1945-05-16 0707(K)",
+    "page": "rg38-74856535/p11",
+    "note": "\"Moored starboard side to the port side U.S.S. PROTEUS in APRA HARBOR, GUAM.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6667,
+     13.45
+    ]
+   }
+  }
+ ]
+}
