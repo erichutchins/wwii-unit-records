@@ -1,0 +1,1073 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1944-06-08T23:00Z",
+    "end": "1944-07-15T00:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      129.5833,
+      32.5
+     ],
+     [
+      129.5833,
+      32.5
+     ],
+     [
+      130.0,
+      31.3333
+     ],
+     [
+      130.2,
+      31.2
+     ],
+     [
+      129.5,
+      31.0
+     ],
+     [
+      129.25,
+      31.05
+     ],
+     [
+      129.2167,
+      31.05
+     ],
+     [
+      124.5833,
+      34.45
+     ],
+     [
+      125.1333,
+      35.05
+     ],
+     [
+      123.7667,
+      34.45
+     ],
+     [
+      125.2,
+      34.55
+     ],
+     [
+      125.9333,
+      35.3667
+     ],
+     [
+      125.8,
+      36.0833
+     ],
+     [
+      123.6667,
+      38.6667
+     ],
+     [
+      124.3,
+      34.55
+     ],
+     [
+      125.8333,
+      32.8333
+     ],
+     [
+      133.5667,
+      29.75
+     ],
+     [
+      141.2,
+      30.0833
+     ],
+     [
+      -177.3667,
+      28.2167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-06-08T23:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1944-06-08 1330(VW)",
+    "page": "rg38-74853792/p03",
+    "note": "'1330 Underway in company with U.S.S. SEALION for MIDWAY' (no zone typed; port position)",
+    "fix": "port position, not typed; zone assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-06-12T20:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-06-12 0800(Y)",
+    "page": "rg38-74853792/p03",
+    "note": "'0800 Arrived MIDWAY, fueled', under JUNE 12 (+12) (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-06-13T04:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-06-12 1600(Y)",
+    "page": "rg38-74853792/p03",
+    "note": "'1600 Departed for EAST CHINA SEA at two engine speed' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small Craft 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-06-23T23:08Z",
+    "lat_raw": "32-04N",
+    "lon_raw": "128-50E",
+    "local": "1944-06-24 0808(I)",
+    "page": "rg38-74853792/p21",
+    "note": "Small craft: patrol boat (typed 32\u00b0-04N 128\u00b0-50E). Narrative p04: 0808 patrol boat sighted (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.8333,
+     32.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship Contact 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-06-24T12:40Z",
+    "lat_raw": "32-06N",
+    "lon_raw": "129-48E",
+    "local": "1944-06-24 2140(I)",
+    "page": "rg38-74853792/p21",
+    "note": "Convoy of six ships and sixteen escorts. Narrative p04: 2145 convoy at 20,000 yards (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.8,
+     32.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-06-24T14:53Z",
+    "lat_raw": "32-30N",
+    "lon_raw": "129-35E",
+    "local": "1944-06-24 2353(I)",
+    "page": "rg38-74853792/p23",
+    "note": "Aobasan Maru class, sunk, 7,500 tons (form). Narrative p05 times the firing 2352",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5833,
+     32.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-06-24T14:54Z",
+    "lat_raw": "32-30N",
+    "lon_raw": "129-35E",
+    "local": "1944-06-24 2354(I)",
+    "page": "rg38-74853792/p25",
+    "note": "Genyo Maru class tanker, sunk, 10,000 tons (form). Narrative p05 times the firing 2353",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5833,
+     32.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small Craft 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-06-25T10:00Z",
+    "lat_raw": "31-21N",
+    "lon_raw": "130-04E",
+    "local": "1944-06-25 1900(I)",
+    "page": "rg38-74853792/p21",
+    "note": "Small craft (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0667,
+     31.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small Craft 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-06-25T21:20Z",
+    "lat_raw": "31-20N",
+    "lon_raw": "130-02E",
+    "local": "1944-06-26 0620(I)",
+    "page": "rg38-74853792/p21",
+    "note": "Small craft (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0333,
+     31.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Aircraft 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-06-26T09:03Z",
+    "lat_raw": "31-20N",
+    "lon_raw": "130-00E",
+    "local": "1944-06-26 1803(I)",
+    "page": "rg38-74853792/p22",
+    "note": "Betty (typed 31\u00b0-20'N 130\u00b0E). The narrative (p06-p07) has its Bettys on 27 June: the table's date may be a day early (table revised; times as zone time, the boat's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0,
+     31.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship Contact 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-06-26T19:24Z",
+    "lat_raw": "31-16N",
+    "lon_raw": "130-15E",
+    "local": "1944-06-27 0424(I)",
+    "page": "rg38-74853792/p21",
+    "note": "Medium AK (Attack 3's target) (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.25,
+     31.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-06-26T20:51Z",
+    "lat_raw": "31-12N",
+    "lon_raw": "130-12E",
+    "local": "1944-06-27 0551(I)",
+    "page": "rg38-74853792/p27",
+    "note": "Ehime Maru, none sunk (form). 'Three thousand yards west of Bono Misaki'; the narrative's header for the attack reads June 26 (-9), the form and the ship table 27 June",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.2,
+     31.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Aircraft 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-06-27T01:08Z",
+    "lat_raw": "31-00N",
+    "lon_raw": "129-30E",
+    "local": "1944-06-27 1008(I)",
+    "page": "rg38-74853792/p22",
+    "note": "Betty; narrative p07 1008 (table revised; times as zone time, the boat's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5,
+     31.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Aircraft 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-06-27T07:08Z",
+    "lat_raw": "31-03N",
+    "lon_raw": "129-15E",
+    "local": "1944-06-27 1608(I)",
+    "page": "rg38-74853792/p22",
+    "note": "Lilly; narrative p07 1608 (table revised; times as zone time, the boat's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.25,
+     31.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Aircraft 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-06-27T08:58Z",
+    "lat_raw": "31-03N",
+    "lon_raw": "129-13E",
+    "local": "1944-06-27 1758(I)",
+    "page": "rg38-74853792/p22",
+    "note": "Float Pete; narrative p07 1758 (table revised; times as zone time, the boat's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.2167,
+     31.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small Craft 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-06-27T17:53Z",
+    "lat_raw": "31-52N",
+    "lon_raw": "127-52E",
+    "local": "1944-06-28 0253(I)",
+    "page": "rg38-74853792/p21",
+    "note": "Small craft (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.8667,
+     31.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship Contact 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-06-29T03:40Z",
+    "lat_raw": "34-30N",
+    "lon_raw": "124-50E",
+    "local": "1944-06-29 1140(H)",
+    "page": "rg38-74853792/p21",
+    "note": "(Attack 4A-4B's target) (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.8333,
+     34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4A",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-06-29T09:59Z",
+    "lat_raw": "34-27N",
+    "lon_raw": "124-35E",
+    "local": "1944-06-29 1759(H)",
+    "page": "rg38-74853792/p29",
+    "note": "Tazan Maru, no hits (form)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.5833,
+     34.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4B",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-06-29T17:01Z",
+    "lat_raw": "35-03N",
+    "lon_raw": "125-08E",
+    "local": "1944-06-30 0101(H)",
+    "page": "rg38-74853792/p31",
+    "note": "Tazan Maru, 5,464 tons, sunk (form)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.1333,
+     35.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small Craft 5",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-06-30T23:05Z",
+    "lat_raw": "34-47N",
+    "lon_raw": "124-13E",
+    "local": "1944-07-01 0705(H)",
+    "page": "rg38-74853792/p21",
+    "note": "Small craft (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.2167,
+     34.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship Contact 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-07-01T01:46Z",
+    "lat_raw": "34-37N",
+    "lon_raw": "124-36E",
+    "local": "1944-07-01 0946(H)",
+    "page": "rg38-74853792/p21",
+    "note": "Medium AK and escort AK (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.6,
+     34.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-07-01T06:44Z",
+    "lat_raw": "34-27N",
+    "lon_raw": "123-46E",
+    "local": "1944-07-01 1444(H)",
+    "page": "rg38-74853792/p33",
+    "note": "Escort freighter, Amakasu Maru class, 2,000 tons, sunk (form)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.7667,
+     34.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-07-01T14:47Z",
+    "lat_raw": "34-33N",
+    "lon_raw": "125-12E",
+    "local": "1944-07-01 2247(H)",
+    "page": "rg38-74853792/p35",
+    "note": "Samarang Maru, 4,000 tons, sunk (form)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.2,
+     34.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small Craft 6",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-07-02T02:07Z",
+    "lat_raw": "34-54N",
+    "lon_raw": "124-08E",
+    "local": "1944-07-02 1007(H)",
+    "page": "rg38-74853792/p21",
+    "note": "Small craft (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.1333,
+     34.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship Contact 5",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-07-03T20:00Z",
+    "lat_raw": "35-35N",
+    "lon_raw": "125-51E",
+    "local": "1944-07-04 0400(H)",
+    "page": "rg38-74853792/p21",
+    "note": "AO, probable XAV (time typed 04-0700; Attack 7's target) (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.85,
+     35.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small Craft 7",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-07-03T20:00Z",
+    "lat_raw": "35-35N",
+    "lon_raw": "125-51E",
+    "local": "1944-07-04 0400(H)",
+    "page": "rg38-74853792/p21",
+    "note": "Small craft: 37 sampans (time typed 04-0700) (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.85,
+     35.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-07-03T22:26Z",
+    "lat_raw": "35-22N",
+    "lon_raw": "125-56E",
+    "local": "1944-07-04 0626(H)",
+    "page": "rg38-74853792/p37",
+    "note": "Kurosio Maru class XAV, sunk (form)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.9333,
+     35.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship Contact 6",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-07-04T11:53Z",
+    "lat_raw": "36-06N",
+    "lon_raw": "125-52E",
+    "local": "1944-07-04 1953(H)",
+    "page": "rg38-74853792/p21",
+    "note": "Ore ship (Attack 8's target) (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.8667,
+     36.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 8",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-07-04T13:28Z",
+    "lat_raw": "36-05N",
+    "lon_raw": "125-48E",
+    "local": "1944-07-04 2128(H)",
+    "page": "rg38-74853792/p39",
+    "note": "'Ama-auka Maru', 7,000-10,000 tons (form); the narrative (p14) names her from a prisoner, 'AMA-AUKA MARU' as he said it",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.8,
+     36.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small Craft 8",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-07-04T19:12Z",
+    "lat_raw": "36-45N",
+    "lon_raw": "125-10E",
+    "local": "1944-07-05 0312(H)",
+    "page": "rg38-74853792/p21",
+    "note": "Small craft (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.1667,
+     36.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship Contact 7",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-07-05T14:53Z",
+    "lat_raw": "38-10N",
+    "lon_raw": "124-15E",
+    "local": "1944-07-05 2253(H)",
+    "page": "rg38-74853792/p21",
+    "note": "Medium AK (Attack 9's target) (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.25,
+     38.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 9",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-07-05T19:20Z",
+    "lat_raw": "38-40N",
+    "lon_raw": "123-40E",
+    "local": "1944-07-06 0320(H)",
+    "page": "rg38-74853792/p41",
+    "note": "Osaka Maru, 4,000 tons (form; latitude typed 38\u00b0-40N)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.6667,
+     38.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small Craft 9",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-07-05T20:59Z",
+    "lat_raw": "38-11N",
+    "lon_raw": "123-39E",
+    "local": "1944-07-06 0459(H)",
+    "page": "rg38-74853792/p21",
+    "note": "Small craft (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.65,
+     38.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small Craft 10",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-07-06T13:15Z",
+    "lat_raw": "36-44N",
+    "lon_raw": "123-51E",
+    "local": "1944-07-06 2115(H)",
+    "page": "rg38-74853792/p21",
+    "note": "Small craft (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.85,
+     36.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Aircraft 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-07-06T20:27Z",
+    "lat_raw": "34-33N",
+    "lon_raw": "124-18E",
+    "local": "1944-07-07 0427(H)",
+    "page": "rg38-74853792/p22",
+    "note": "Betty (table revised; times as zone time, the boat's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.3,
+     34.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Aircraft 6",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-07-07T11:14Z",
+    "lat_raw": "32-50N",
+    "lon_raw": "125-50E",
+    "local": "1944-07-07 1914(H)",
+    "page": "rg38-74853792/p22",
+    "note": "Betty (table revised; times as zone time, the boat's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.8333,
+     32.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small Craft 11",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-07-07T13:55Z",
+    "lat_raw": "32-29N",
+    "lon_raw": "126-35E",
+    "local": "1944-07-07 2155(H)",
+    "page": "rg38-74853792/p21",
+    "note": "Small craft: killer group. Narrative p15: killer group at 2155 (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.5833,
+     32.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small Craft 12",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-07-08T13:52Z",
+    "lat_raw": "29-44N",
+    "lon_raw": "129-52E",
+    "local": "1944-07-08 2252(I)",
+    "page": "rg38-74853792/p21",
+    "note": "Small craft: two patrols (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.8667,
+     29.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small Craft 13",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-07-08T14:33Z",
+    "lat_raw": "29-44N",
+    "lon_raw": "130-05E",
+    "local": "1944-07-08 2333(I)",
+    "page": "rg38-74853792/p21",
+    "note": "Small craft (the table types no zone: the narrative's zone of the day)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0833,
+     29.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Aircraft 7",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-07-08T23:39Z",
+    "lat_raw": "29-45N",
+    "lon_raw": "133-34E",
+    "local": "1944-07-09 0839(I)",
+    "page": "rg38-74853792/p22",
+    "note": "Flying boat (table revised; times as zone time, the boat's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.5667,
+     29.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Aircraft 8",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-07-10T01:31Z",
+    "lat_raw": "30-05N",
+    "lon_raw": "141-12E",
+    "local": "1944-07-10 1031(I)",
+    "page": "rg38-74853792/p22",
+    "note": "Transport (table revised; times as zone time, the boat's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.2,
+     30.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-07-15T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-07-14 1200(Y)",
+    "page": "rg38-74853792/p16",
+    "note": "Arrived Midway, zone typed (+12) (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  }
+ ]
+}
