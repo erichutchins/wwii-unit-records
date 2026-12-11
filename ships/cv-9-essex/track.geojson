@@ -7,7 +7,7 @@
     "kind": "track",
     "patrol": 1,
     "start": "1945-04-05T19:30Z",
-    "end": "1945-04-06T11:00Z"
+    "end": "1945-04-29T11:00Z"
    },
    "geometry": {
     "type": "LineString",
@@ -39,6 +39,30 @@
      [
       130.1167,
       27.1333
+     ],
+     [
+      129.8333,
+      25.9167
+     ],
+     [
+      129.8333,
+      26.7667
+     ],
+     [
+      130.4667,
+      27.2667
+     ],
+     [
+      129.3,
+      26.3667
+     ],
+     [
+      129.5167,
+      26.6667
+     ],
+     [
+      130.2667,
+      26.7
      ]
     ]
    }
@@ -270,6 +294,144 @@
     "coordinates": [
      130.1167,
      27.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-20T23:00Z",
+    "lat_raw": "25-55N",
+    "lon_raw": "129-50E",
+    "local": "1945-04-21 0800(I)",
+    "page": "rg38-140006935/p08",
+    "note": "Typed \"25 - 55 N\" \"129 - 50 E\" under \"21 April 1945\", \"Positions: 0800\"; page headed \"19 - 22 April 1945. Zone -(9).\": \"Operating about 50-100 miles East of OKINAWA JIMA\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.8333,
+     25.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-21T03:00Z",
+    "lat_raw": "26-46N",
+    "lon_raw": "129-50E",
+    "local": "1945-04-21 1200(I)",
+    "page": "rg38-140006935/p08",
+    "note": "Zone as the 0800 row (stated)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.8333,
+     26.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-21T11:00Z",
+    "lat_raw": "27-16N",
+    "lon_raw": "130-28E",
+    "local": "1945-04-21 2000(I)",
+    "page": "rg38-140006935/p08",
+    "note": "Zone as the 0800 row (stated)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.4667,
+     27.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-28T23:00Z",
+    "lat_raw": "26-22N",
+    "lon_raw": "129-18E",
+    "local": "1945-04-29 0800(I)",
+    "page": "rg38-140006935/p10",
+    "note": "Typed \"26 - 22 N\" \"129 - 18 E\" under \"29 April 1945\"; page headed \"28 - 30 April 1945. Zone -(9).\": \"Operating about 100 miles East of OKINAWA JIMA\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.3,
+     26.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-29T03:00Z",
+    "lat_raw": "26-40N",
+    "lon_raw": "129-31E",
+    "local": "1945-04-29 1200(I)",
+    "page": "rg38-140006935/p10",
+    "note": "Zone as the 0800 row (stated)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5167,
+     26.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "diary",
+    "ref": "",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1945-04-29T11:00Z",
+    "lat_raw": "26-42N",
+    "lon_raw": "130-16E",
+    "local": "1945-04-29 2000(I)",
+    "page": "rg38-140006935/p10",
+    "note": "Zone as the 0800 row (stated)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.2667,
+     26.7
     ]
    }
   }
