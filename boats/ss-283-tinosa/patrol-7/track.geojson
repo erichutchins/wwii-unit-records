@@ -1,0 +1,1699 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 7,
+    "start": "1944-06-07T02:12Z",
+    "end": "1944-07-30T15:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      171.2,
+      7.0833
+     ],
+     [
+      151.4333,
+      29.6
+     ],
+     [
+      150.95,
+      29.5667
+     ],
+     [
+      140.3833,
+      29.5
+     ],
+     [
+      136.3833,
+      29.6333
+     ],
+     [
+      136.0167,
+      29.6333
+     ],
+     [
+      135.4,
+      29.6167
+     ],
+     [
+      135.2333,
+      29.6
+     ],
+     [
+      127.2833,
+      33.2833
+     ],
+     [
+      128.05,
+      33.75
+     ],
+     [
+      128.45,
+      33.6167
+     ],
+     [
+      128.95,
+      33.7167
+     ],
+     [
+      127.15,
+      33.3
+     ],
+     [
+      127.2833,
+      32.1833
+     ],
+     [
+      127.3,
+      32.15
+     ],
+     [
+      127.3667,
+      32.1667
+     ],
+     [
+      127.45,
+      32.2
+     ],
+     [
+      127.6333,
+      32.5833
+     ],
+     [
+      129.3333,
+      32.0667
+     ],
+     [
+      128.3167,
+      32.6833
+     ],
+     [
+      128.2333,
+      32.7167
+     ],
+     [
+      127.6333,
+      33.9333
+     ],
+     [
+      128.7767,
+      32.4083
+     ],
+     [
+      129.35,
+      30.7167
+     ],
+     [
+      127.7167,
+      32.3167
+     ],
+     [
+      127.0,
+      32.2
+     ],
+     [
+      128.7167,
+      32.2167
+     ],
+     [
+      129.1167,
+      32.9333
+     ],
+     [
+      129.7,
+      30.75
+     ],
+     [
+      129.6833,
+      30.7833
+     ],
+     [
+      129.6667,
+      30.8
+     ],
+     [
+      129.6833,
+      30.8333
+     ],
+     [
+      129.6833,
+      30.85
+     ],
+     [
+      129.65,
+      30.9833
+     ],
+     [
+      127.8667,
+      31.7667
+     ],
+     [
+      127.8167,
+      31.8
+     ],
+     [
+      127.7167,
+      31.8
+     ],
+     [
+      127.6833,
+      31.8167
+     ],
+     [
+      129.25,
+      30.35
+     ],
+     [
+      144.7,
+      29.35
+     ],
+     [
+      145.4667,
+      29.4167
+     ],
+     [
+      163.4833,
+      30.7833
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Majuro",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-07T02:12Z",
+    "lat_raw": "7-05N",
+    "lon_raw": "171-12E",
+    "typed": " ",
+    "local": "1944-06-07 1312(L)",
+    "page": "rg38-74856406/p03",
+    "note": "\"Departed Majuro with DE19 as escort.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.2,
+     7.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-12T23:42Z",
+    "lat_raw": "29-36.0N",
+    "lon_raw": "151-26.0E",
+    "local": "1944-06-13 0942(K)",
+    "page": "rg38-74856406/p31",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Emily, lookout 10 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.4333,
+     29.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-13T01:22Z",
+    "lat_raw": "29-34.0N",
+    "lon_raw": "150-57.0E",
+    "local": "1944-06-13 1122(K)",
+    "page": "rg38-74856406/p31",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Betty, OOD 7 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.95,
+     29.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-06-14T00:30Z",
+    "lat_raw": "29-34N",
+    "lon_raw": "145-09E",
+    "typed": "L-29-34 N Lo-145-09E",
+    "local": "1944-06-14 1030(K)",
+    "page": "rg38-74856406/p29",
+    "note": "Ship contacts: Sub, 5 Mi., C-115 S-?, SD; \"Submerged for approach. Lost contact.\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.15,
+     29.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-06-14T17:40Z",
+    "lat_raw": "29-35N",
+    "lon_raw": "141-00E",
+    "typed": "L-29-35 N Lo-141-00E",
+    "local": "1944-06-15 0340(K)",
+    "page": "rg38-74856406/p29",
+    "note": "Ship contacts: Prob. DD, 5\u00bd Mi., C-345 S-10, R; \"Made approach. Target turned away.\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.0,
+     29.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-06-14T20:15Z",
+    "lat_raw": "29-28N",
+    "lon_raw": "140-47E",
+    "typed": "L-29-28 N Lo-140-47E",
+    "local": "1944-06-15 0615(K)",
+    "page": "rg38-74856406/p29",
+    "note": "Ship contacts: 2 small AOs 1 Med AK 2DD, 6 Mi., C-315 S-8, SD; \"Made attack on AO's fired 6 torpedoes. All missed\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.7833,
+     29.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-14T21:12Z",
+    "lat_raw": "29-30N",
+    "lon_raw": "140-23E",
+    "typed": "29\u00b0-30' N. 140\u00b0-23'E.",
+    "local": "1944-06-14 2112(Z)",
+    "page": "rg38-74856406/p36",
+    "note": "Torpedo attack No. 1 (time GCT): six bow torpedoes at \"2 Small AO (2800 Tons) in convoy with one medium AK and a 2DD escort\", all missed (Ship 3 at 0615(K) on 15 June)",
+    "fix": "degree and minute signs typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3833,
+     29.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-15T22:33Z",
+    "lat_raw": "29-38.0N",
+    "lon_raw": "136-23.0E",
+    "local": "1944-06-16 0733(I)",
+    "page": "rg38-74856406/p31",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Un, SD radar 4 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3833,
+     29.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-16T00:55Z",
+    "lat_raw": "29-38.0N",
+    "lon_raw": "136-01.0E",
+    "local": "1944-06-16 0955(I)",
+    "page": "rg38-74856406/p31",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Un, SD radar 6 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.0167,
+     29.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-16T04:10Z",
+    "lat_raw": "29-37.0N",
+    "lon_raw": "135-24.0E",
+    "local": "1944-06-16 1310(I)",
+    "page": "rg38-74856406/p31",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Un, SD radar 8 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.4,
+     29.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-16T05:26Z",
+    "lat_raw": "29-36.0N",
+    "lon_raw": "135-14.0E",
+    "local": "1944-06-16 1426(I)",
+    "page": "rg38-74856406/p31",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Un, lookout 7 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.2333,
+     29.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-06-16T06:54Z",
+    "lat_raw": "29-42N",
+    "lon_raw": "134-41E",
+    "typed": "L-29-42 N Lo-134-41E",
+    "local": "1944-06-16 1554(I)",
+    "page": "rg38-74856406/p29",
+    "note": "Ship contacts: Sub, 3/4 Mi; \"Sighted periscope. Turned away to evade.\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6833,
+     29.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-06-17T02:10Z",
+    "lat_raw": "29-02N",
+    "lon_raw": "129-55E",
+    "typed": "L-29-02 N Lo-129-55E",
+    "local": "1944-06-17 1110(I)",
+    "page": "rg38-74856406/p29",
+    "note": "Ship contacts: Sub, 1/2 Mi; \"Sighted periscope turned towards to drive him down.\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.9167,
+     29.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-18T04:25Z",
+    "lat_raw": "33-17.0N",
+    "lon_raw": "127-17.0E",
+    "local": "1944-06-18 1325(I)",
+    "page": "rg38-74856406/p31",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Un, SD radar 14 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.2833,
+     33.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-06-18T09:20Z",
+    "lat_raw": "33-49N",
+    "lon_raw": "127-52E",
+    "typed": "L-33-49 N Lo-127-52E",
+    "local": "1944-06-18 1820(I)",
+    "page": "rg38-74856406/p29",
+    "note": "Ship contacts: 3 masted sailing vessel 400 Ton, 7 Mi., C-310 S-5; \"Attacked and sunk. (gunfire)\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.8667,
+     33.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 1",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-18T12:10Z",
+    "lat_raw": "33-45N",
+    "lon_raw": "128-03E",
+    "typed": "33\u00b0-45'N. 128\u00b0-03' E.",
+    "local": "1944-06-18 2110(I)",
+    "page": "rg38-74856406/p38",
+    "note": "Gun attack No. 1 (time typed I): \"One four hundred ton, three-masted sailing vessel\" sunk",
+    "fix": "degree and minute signs typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.05,
+     33.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-18T23:40Z",
+    "lat_raw": "33-37N",
+    "lon_raw": "128-27E",
+    "local": "1944-06-19 0840(I)",
+    "page": "rg38-74856406/p32",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): 2 Un, SD radar 14 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.45,
+     33.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-19T01:55Z",
+    "lat_raw": "33-43N",
+    "lon_raw": "128-57E",
+    "local": "1944-06-19 1055(I)",
+    "page": "rg38-74856406/p32",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Un, SD radar 16 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.95,
+     33.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-20T10:00Z",
+    "lat_raw": "33-18N",
+    "lon_raw": "127-09E",
+    "local": "1944-06-20 1900(I)",
+    "page": "rg38-74856406/p32",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Un, OOD 12 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.15,
+     33.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-20T23:20Z",
+    "lat_raw": "32-11N",
+    "lon_raw": "127-17E",
+    "local": "1944-06-21 0820(I)",
+    "page": "rg38-74856406/p32",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Un, SD radar 3 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.2833,
+     32.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11 (0845)",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-20T23:45Z",
+    "lat_raw": "32-09N",
+    "lon_raw": "127-18E",
+    "local": "1944-06-21 0845(I)",
+    "page": "rg38-74856406/p32",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Betty, periscope 1 mile",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.3,
+     32.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11 (0940)",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-21T00:40Z",
+    "lat_raw": "32-10N",
+    "lon_raw": "127-22E",
+    "local": "1944-06-21 0940(I)",
+    "page": "rg38-74856406/p32",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Betty, periscope 4 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.3667,
+     32.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11 (1042)",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-21T01:42Z",
+    "lat_raw": "32-12N",
+    "lon_raw": "127-27E",
+    "local": "1944-06-21 1042(I)",
+    "page": "rg38-74856406/p32",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Betty, periscope 4 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.45,
+     32.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-21T07:10Z",
+    "lat_raw": "32-35N",
+    "lon_raw": "127-38E",
+    "local": "1944-06-21 1610(I)",
+    "page": "rg38-74856406/p32",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Un, SD radar 9 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6333,
+     32.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-06-22T09:35Z",
+    "lat_raw": "32-40N",
+    "lon_raw": "127-35E",
+    "typed": "L-32-40 N Lo-127-35E",
+    "local": "1944-06-22 1835(I)",
+    "page": "rg38-74856406/p29",
+    "note": "Ship contacts: Sampan 50 Tons, 5 Mi., C-030 S-8; \"Attacked and sunk. (gunfire)\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.5833,
+     32.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 2",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-06-22T10:50Z",
+    "lat_raw": "33-43N",
+    "lon_raw": "127-44E",
+    "typed": "33\u00b0-43' N. 127\u00b0-44'E",
+    "local": "1944-06-22 1950(I)",
+    "page": "rg38-74856406/p39",
+    "note": "Gun attack No. 2 (time typed I): \"One fifty ton diesel powered fishing sampan\" sunk (Ship 7, 1835 at 32-40N 127-35E)",
+    "fix": "degree and minute signs typed; off the track: Ship 7 puts this sampan at 32-40N 127-35E at 1835"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.7333,
+     33.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-06-22T14:45Z",
+    "lat_raw": "32-41N",
+    "lon_raw": "128-34E",
+    "typed": "L-32-41 N Lo-128-34E",
+    "local": "1944-06-22 2345(I)",
+    "page": "rg38-74856406/p29",
+    "note": "Ship contacts: 1 DE, 1 LC, 2 Mi., C-060 S-15; \"Turned away. Evaded.\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.5667,
+     32.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-06-23T10:30Z",
+    "lat_raw": "32-15N",
+    "lon_raw": "128-29E",
+    "typed": "L-32-15 N Lo-128-29E",
+    "local": "1944-06-23 1930(I)",
+    "page": "rg38-74856406/p29",
+    "note": "Ship contacts: Sub, 1 Mi.; \"Turned away. Evaded.\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.4833,
+     32.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-27T01:00Z",
+    "lat_raw": "32-04N",
+    "lon_raw": "129-20E",
+    "local": "1944-06-27 1000(I)",
+    "page": "rg38-74856406/p33",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Pete, periscope 4 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.3333,
+     32.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-06-27T01:20Z",
+    "lat_raw": "32-05N",
+    "lon_raw": "129-20E",
+    "typed": "L-32-05 N Lo-129-20E",
+    "local": "1944-06-27 1020(I)",
+    "page": "rg38-74856406/p29",
+    "note": "Ship contacts: Small Trawler, 7 Mi., C-295 S-6; \"Avoided.\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.3333,
+     32.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-28T01:17Z",
+    "lat_raw": "32-41N",
+    "lon_raw": "128-19E",
+    "local": "1944-06-28 1017(I)",
+    "page": "rg38-74856406/p33",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Unk, SD radar 8 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.3167,
+     32.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-06-28T04:43Z",
+    "lat_raw": "32-43N",
+    "lon_raw": "128-14E",
+    "local": "1944-06-28 1343(I)",
+    "page": "rg38-74856406/p33",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Unk, periscope 8 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.2333,
+     32.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-07-01T19:56Z",
+    "lat_raw": "34-19N",
+    "lon_raw": "127-56E",
+    "typed": "L-34-19 N Lo-127-56E",
+    "local": "1944-07-02 0456(I)",
+    "page": "rg38-74856406/p29",
+    "note": "Ship contacts: Large AK, 8 Mi., C-250; \"Started end around, forced down by two aircraft. Bombed and depth charged for fourteen hours.\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.9333,
+     34.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-01T21:20Z",
+    "lat_raw": "33-56N",
+    "lon_raw": "127-38E",
+    "local": "1944-07-02 0620(I)",
+    "page": "rg38-74856406/p33",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): 2 Betty, lookouts 10-13 miles (bombed, Ship 11)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6333,
+     33.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-07-02T12:30Z",
+    "lat_raw": "33-29N",
+    "lon_raw": "127-50E",
+    "typed": "L-33-29 N Lo-127-50E",
+    "local": "1944-07-02 2130(I)",
+    "page": "rg38-74856406/p30",
+    "note": "Ship contacts: Sub, 1 Mi.; \"Sighted periscope. Turned away to evade.\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.8333,
+     33.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-07-03T02:05Z",
+    "lat_raw": "32-24N",
+    "lon_raw": "128-34E",
+    "typed": "L-32-24 N Lo-128-34E",
+    "local": "1944-07-03 1105(I)",
+    "page": "rg38-74856406/p30",
+    "note": "Ship contacts: 11 small Trawlers, 8 Mi., C-290 S-6.5; \"Avoided to prevent detection.\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.5667,
+     32.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-07-03T12:33Z",
+    "lat_raw": "32-10N",
+    "lon_raw": "128-50E",
+    "typed": "L-32-10 N Lo-128-50E",
+    "local": "1944-07-03 2133(I)",
+    "page": "rg38-74856406/p30",
+    "note": "Ship contacts: 1 large AP, 2 large AK, 1 small AO, 1 DD, 4 escorts, 9 Mi., C-000 S-8.5, R; \"Attacked and sunk: 1 Large AP-SUWA MARU type-10800 Tons. 1 Large AK-TAIHOKU MARU type-8,252 Ton\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.8333,
+     32.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-03T14:12Z",
+    "lat_raw": "32-24.5N",
+    "lon_raw": "128-46.6E",
+    "typed": "320\u00b0-24.5'N. 128\u00b0-46.6E",
+    "local": "1944-07-03 1412(Z)",
+    "page": "rg38-74856406/p37",
+    "note": "Torpedo attack No. 2 (time GCT): \"Suwa Maru (Large AP), Taihoku Maru (Large AK)\" in convoy; both claimed sunk, three hits of four (Ship 14 at 2133(I))",
+    "fix": "latitude typed 320\u00b0; 32 as Ship 14 (32-10N)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.7767,
+     32.4083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 17",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-05T03:45Z",
+    "lat_raw": "30-43N",
+    "lon_raw": "129-21E",
+    "local": "1944-07-05 1245(I)",
+    "page": "rg38-74856406/p33",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Betty, periscope 8 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.35,
+     30.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 18",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-09T07:00Z",
+    "lat_raw": "32-19N",
+    "lon_raw": "127-43E",
+    "local": "1944-07-09 1600(I)",
+    "page": "rg38-74856406/p33",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Jake, lookouts 8 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.7167,
+     32.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-07-09T22:45Z",
+    "lat_raw": "32-12N",
+    "lon_raw": "127-00E",
+    "typed": "L-32-12 N Lo-127-00E",
+    "local": "1944-07-10 0745(I)",
+    "page": "rg38-74856406/p30",
+    "note": "Ship contacts: 1 Trawler 100 Tons, 15 Mi., C-040 S-7; \"Attacked and sunk. (gunfire)\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0,
+     32.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 3",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-09T22:45Z",
+    "lat_raw": "32-12N",
+    "lon_raw": "127-00E",
+    "typed": "32\u00b0-12' N 127\u00b0-00' E.",
+    "local": "1944-07-10 0745(I)",
+    "page": "rg38-74856406/p40",
+    "note": "Gun attack No. 3 (time typed I): \"One 90 foot, two masted, ONE hundred ton diesel powered trawler\" sunk",
+    "fix": "degree and minute signs typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0,
+     32.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 19",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-10T03:45Z",
+    "lat_raw": "32-13N",
+    "lon_raw": "128-43E",
+    "local": "1944-07-10 1245(I)",
+    "page": "rg38-74856406/p33",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Unk, SD radar 6 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.7167,
+     32.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 20",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-11T22:45Z",
+    "lat_raw": "32-56N",
+    "lon_raw": "129-07E",
+    "local": "1944-07-12 0745(I)",
+    "page": "rg38-74856406/p34",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): 4 two-engine bombers, periscope 10 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.1167,
+     32.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 21",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-12T23:34Z",
+    "lat_raw": "30-45N",
+    "lon_raw": "129-42E",
+    "local": "1944-07-13 0834(I)",
+    "page": "rg38-74856406/p34",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): 3 Pete, periscope",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.7,
+     30.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 21 (0903)",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-13T00:03Z",
+    "lat_raw": "30-47N",
+    "lon_raw": "129-41E",
+    "local": "1944-07-13 0903(I)",
+    "page": "rg38-74856406/p34",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Pete, periscope 5 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.6833,
+     30.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 21 (0948)",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-13T00:48Z",
+    "lat_raw": "30-48N",
+    "lon_raw": "129-40E",
+    "local": "1944-07-13 0948(I)",
+    "page": "rg38-74856406/p34",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): 2 Pete, periscope 7 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.6667,
+     30.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 22",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-13T01:33Z",
+    "lat_raw": "30-50N",
+    "lon_raw": "129-41E",
+    "local": "1944-07-13 1033(I)",
+    "page": "rg38-74856406/p34",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Jake, periscope 6 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.6833,
+     30.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 23",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-13T01:55Z",
+    "lat_raw": "30-51N",
+    "lon_raw": "129-41E",
+    "local": "1944-07-13 1055(I)",
+    "page": "rg38-74856406/p34",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Betty, periscope 2 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.6833,
+     30.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 24",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-13T05:39Z",
+    "lat_raw": "30-59N",
+    "lon_raw": "129-39E",
+    "local": "1944-07-13 1439(I)",
+    "page": "rg38-74856406/p34",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Tess, periscope 6 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.65,
+     30.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 25",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-13T21:34Z",
+    "lat_raw": "31-46N",
+    "lon_raw": "127-52E",
+    "local": "1944-07-14 0634(I)",
+    "page": "rg38-74856406/p35",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Unk, SD radar and lookouts 10 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.8667,
+     31.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 26",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-14T03:00Z",
+    "lat_raw": "31-48N",
+    "lon_raw": "127-49E",
+    "local": "1944-07-14 1200(I)",
+    "page": "rg38-74856406/p35",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Betty, periscope 5 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.8167,
+     31.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 27",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-14T05:57Z",
+    "lat_raw": "31-48N",
+    "lon_raw": "127-43E",
+    "local": "1944-07-14 1457(I)",
+    "page": "rg38-74856406/p35",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): 2 Betty, lookout 5 and 10 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.7167,
+     31.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 28",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-14T06:15Z",
+    "lat_raw": "31-49N",
+    "lon_raw": "127-41E",
+    "local": "1944-07-14 1515(I)",
+    "page": "rg38-74856406/p35",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): 2 engine bomber, periscope 1 mile",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6833,
+     31.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 29",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-15T07:50Z",
+    "lat_raw": "30-21N",
+    "lon_raw": "129-15E",
+    "local": "1944-07-15 1650(I)",
+    "page": "rg38-74856406/p35",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Unk, SD radar 4 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.25,
+     30.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-07-15T10:49Z",
+    "lat_raw": "30-28N",
+    "lon_raw": "129-15E",
+    "typed": "L-30-28 N Lo-129-15E",
+    "local": "1944-07-15 1949(I)",
+    "page": "rg38-74856406/p30",
+    "note": "Ship contacts: I-161 class Sub, 8 Mi., C-315 S-13; \"Made approach. Lost contact due to Radar failure.\"",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.25,
+     30.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 30",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-20T23:27Z",
+    "lat_raw": "29-21N",
+    "lon_raw": "144-42E",
+    "local": "1944-07-21 0827(I)",
+    "page": "rg38-74856406/p35",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Mavis, SD radar and lookout 23 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.7,
+     29.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 31",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-21T02:02Z",
+    "lat_raw": "29-25N",
+    "lon_raw": "145-28E",
+    "local": "1944-07-21 1102(I)",
+    "page": "rg38-74856406/p35",
+    "note": "Aircraft contacts (revised; the submarine's position, degrees and minutes in separate lines): Mavis, lookouts 8 miles",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.4667,
+     29.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 18",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-07-21T17:10Z",
+    "lat_raw": "29-30N",
+    "lon_raw": "149-13E",
+    "typed": "L-29-30 N Lo 149-13W",
+    "local": "1944-07-22 0210(I)",
+    "page": "rg38-74856406/p30",
+    "note": "Ship contacts: Sub believed TUNA, 5 Mi., C-270 S-14; \"Avoided\" (the narrative: 0210(K), 29 30' N 149 32 E, p25)",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed; longitude typed W, E as the narrative and the track (the table zone I; the narrative K)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.2167,
+     29.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "SJ interference",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-23T13:05Z",
+    "lat_raw": "30-47N",
+    "lon_raw": "163-29E",
+    "typed": "30\u00b0 47' N 163\u00b0 29' E",
+    "local": "1944-07-24 0005(L)",
+    "page": "rg38-74856406/p25",
+    "note": "\"Interference on SJ radar bearing 067(T) ... Identified as friendly.\" (the submarine's position)",
+    "fix": "degree and minute signs typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     163.4833,
+     30.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-26T03:44Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-07-25 1544(Y)",
+    "page": "rg38-74856406/p25",
+    "note": "\"Arrived Midway.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-27T01:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-07-26 1400(X)",
+    "page": "rg38-74856406/p25",
+    "note": "\"Got underway and set course for Pearl.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 19",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-07-27T02:15Z",
+    "lat_raw": "27-57N",
+    "lon_raw": "177-13W",
+    "typed": "L-27-57N Fo177-13W",
+    "local": "1944-07-26 1515(X)",
+    "page": "rg38-74856406/p30",
+    "note": "Ship contacts: Sub, 1\u00bd Mi.; \"Avoided\" (periscope, the narrative p25)",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.2167,
+     27.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl Harbor",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1944-07-30T15:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-07-30 0500(W)",
+    "page": "rg38-74856406/p26",
+    "note": "\"Rendezvoused with PC 487 as escort and entered Pearl Harbor.\" (zone letter faint, W read; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}
