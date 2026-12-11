@@ -1,0 +1,754 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 6,
+    "start": "1943-07-18T06:00Z",
+    "end": "1943-09-12T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      115.7333,
+      -32.05
+     ],
+     [
+      113.0,
+      -28.5667
+     ],
+     [
+      114.15,
+      -22.1833
+     ],
+     [
+      115.4167,
+      -9.85
+     ],
+     [
+      115.75,
+      -8.75
+     ],
+     [
+      111.4333,
+      -6.5167
+     ],
+     [
+      112.15,
+      -4.3167
+     ],
+     [
+      111.8667,
+      -5.3
+     ],
+     [
+      120.7667,
+      -5.5167
+     ],
+     [
+      120.75,
+      -5.5167
+     ],
+     [
+      128.45,
+      -2.3667
+     ],
+     [
+      145.2167,
+      18.2833
+     ],
+     [
+      145.8,
+      18.3333
+     ],
+     [
+      149.5333,
+      20.1667
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fremantle",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-07-18T06:00Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "local": "1943-07-18 1400(H)",
+    "page": "rg38-74814615/p34",
+    "note": "\"Underway for day and night training with H.N.M.S. TJERK HIDDES.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-07-19T04:00Z",
+    "lat_raw": "28-34S",
+    "lon_raw": "113-00E",
+    "local": "1943-07-19 1200(H)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: U.S. Navy Catalina (time assumed) (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.0,
+     -28.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Exmouth Gulf",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-07-21T05:29Z",
+    "lat_raw": "22-11S",
+    "lon_raw": "114-09E",
+    "local": "1943-07-21 1329(H)",
+    "page": "rg38-74814615/p34",
+    "note": "\"Moored alongside Dutch Tanker, S.S. ODINA, in Exmouth Gulf to fuel.\" (placed at the anchorage FINBACK gives in her fifth report, p15: assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.15,
+     -22.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-07-24T06:10Z",
+    "lat_raw": "9-51S",
+    "lon_raw": "115-25E",
+    "local": "1943-07-24 1410(H)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: 2 dive bombers (time from the narrative, p34: \"two planes dead ahead\") (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.4167,
+     -9.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-07-24T12:30Z",
+    "lat_raw": "8-45S",
+    "lon_raw": "115-45E",
+    "local": "1943-07-24 2030(H)",
+    "page": "rg38-74814615/p34",
+    "note": "\"started passage of Lombok Strait.\" (placed: assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.75,
+     -8.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1943-07-30T04:00Z",
+    "lat_raw": "6-42S",
+    "lon_raw": "112-12E",
+    "local": "1943-07-30 1200(H)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: 1 Mitsubishi 96 bomber (time assumed) (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": "The table types no time: off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.2,
+     -6.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-07-30T15:11Z",
+    "lat_raw": "6-31S",
+    "lon_raw": "111-26E",
+    "local": "1943-07-30 1511(Z)",
+    "page": "rg38-74814615/p55",
+    "note": "Summary of submarine attacks (1), \"Use G.C.T.\": 3 Mk XIV torpex, 1 hit, AK 10,800 tons sunk, range 1,800, surface night radar. \"2nd torpedo prematured.\" JANAC: RYUZAN MARU (dated 30 June)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.4333,
+     -6.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1943-08-01T04:00Z",
+    "lat_raw": "3-50S",
+    "lon_raw": "112-08E",
+    "local": "1943-08-01 1200(H)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: 1 Kawasaki 97 light bomber (time assumed) (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": "The table types no time: off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.1333,
+     -3.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-08-01T14:34Z",
+    "lat_raw": "4-19S",
+    "lon_raw": "112-09E",
+    "local": "1943-08-01 1434(Z)",
+    "page": "rg38-74814615/p55",
+    "note": "Summary of submarine attacks (2), \"Use G.C.T.\": 4 Mk XIV torpex, 1 hit, AK 5,660 tons damaged, range 1,300, periscope. \"1st and 2nd torpedoes prematured.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.15,
+     -4.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1943-08-03T04:00Z",
+    "lat_raw": "6-41S",
+    "lon_raw": "112-19E",
+    "local": "1943-08-03 1200(H)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: 1 reconnaissance - Mitsubishi 98 (time assumed) (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": "The table types no time: off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.3167,
+     -6.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-08-03T15:19Z",
+    "lat_raw": "5-18S",
+    "lon_raw": "111-52E",
+    "local": "1943-08-03 1519(Z)",
+    "page": "rg38-74814615/p55",
+    "note": "Summary of submarine attacks (3), \"Use G.C.T.\": 3 Mk XIV torpex, 0 hits, AK, range 1,730, surface night radar",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.8667,
+     -5.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1943-08-03T15:22Z",
+    "lat_raw": "5-18S",
+    "lon_raw": "111-52E",
+    "local": "1943-08-03 1522(Z)",
+    "page": "rg38-74814615/p55",
+    "note": "Summary of submarine attacks (4), \"Use G.C.T.\": 2 Mk XIV torpex (stern), 2 hits, AK 5,471 tons sunk, range 2,000, surface night radar (time and position faint). JANAC: KAISHO MARU",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.8667,
+     -5.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-08-10T16:21Z",
+    "lat_raw": "5-31S",
+    "lon_raw": "120-46E",
+    "local": "1943-08-10 1621(Z)",
+    "page": "rg38-74814615/p56",
+    "note": "Summary of submarine attacks (5), \"Use G.C.T.\": 3 Mk XIV torpex (stern), 1 hit, AK 6,344 tons damaged, range 2,000, periscope night radar",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7667,
+     -5.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1943-08-10T19:33Z",
+    "lat_raw": "5-31S",
+    "lon_raw": "120-46E",
+    "local": "1943-08-10 1933(Z)",
+    "page": "rg38-74814615/p56",
+    "note": "Summary of submarine attacks (6), \"Use G.C.T.\": 2 Mk XIV torpex, 0 hits, AK, range 3,800, surface night radar. \"Two prematures at 17 seconds.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7667,
+     -5.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-08-10T20:47Z",
+    "lat_raw": "5-31S",
+    "lon_raw": "120-45E",
+    "local": "1943-08-10 2047(Z)",
+    "page": "rg38-74814615/p56",
+    "note": "Summary of submarine attacks (7), \"Use G.C.T.\": 2 Mk XIV torpex, 0 hits, AK, range 3,900, surface night radar. \"Two misses astern.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.75,
+     -5.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1943-08-11T04:00Z",
+    "lat_raw": "5-31S",
+    "lon_raw": "120-46E",
+    "local": "1943-08-11 1200(H)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: 1 reconnaissance (Divine Wind?) (time assumed) (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": "The table types no time: off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7667,
+     -5.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1943-08-13T04:00Z",
+    "lat_raw": "5-49S",
+    "lon_raw": "122-25E",
+    "local": "1943-08-13 1200(H)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: 1 heavy bomber (time assumed) (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": "The table types no time: off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.4167,
+     -5.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 8",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-08-24T15:07Z",
+    "lat_raw": "2-22S",
+    "lon_raw": "128-27E",
+    "local": "1943-08-24 1507(Z)",
+    "page": "rg38-74814615/p56",
+    "note": "Summary of submarine attacks (8), \"Use G.C.T.\": 2 Mk XIV torpex, 0 hits, AK, range 1,450, surface night radar",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.45,
+     -2.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1943-09-01T02:00Z",
+    "lat_raw": "18-14N",
+    "lon_raw": "144-59E",
+    "local": "1943-09-01 1200(K)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: Unknown - radar (time assumed) (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": "The table types no time: off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.9833,
+     18.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-09-01T04:20Z",
+    "lat_raw": "18-17N",
+    "lon_raw": "145-13E",
+    "local": "1943-09-01 1420(K)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: 1 reconnaissance (time from the narrative, p50: \"dived when lookout sighted reconnaissance plane\") (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.2167,
+     18.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pagan",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-09-01T08:10Z",
+    "lat_raw": "18-20N",
+    "lon_raw": "145-48E",
+    "local": "1943-09-01 1810(K)",
+    "page": "rg38-74814615/p50",
+    "note": "\"passed between Pagan and Agrihan Islands, Marianas.\" Time read 1810 (the second digit is faint, after 1517) (placed: assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.8,
+     18.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-09-02T02:25Z",
+    "lat_raw": "20-10N",
+    "lon_raw": "149-32E",
+    "local": "1943-09-02 1225(K)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: 1 reconnaissance (time from the narrative, p50: \"240 miles from Pagan Island\") (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.5333,
+     20.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1943-09-05T00:00Z",
+    "lat_raw": "23-40N",
+    "lon_raw": "164-06E",
+    "local": "1943-09-05 1200(M)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: 1 bomber - Mitsubishi 96 Mk III (time and zone assumed) (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": "The table types no time: off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     164.1,
+     23.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1943-09-08T00:00Z",
+    "lat_raw": "27-54N",
+    "lon_raw": "178-30W",
+    "local": "1943-09-07 1200(Y)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: U.S. Army - B-24 (time assumed) (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": "The table types no time: off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -178.5,
+     27.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1943-09-08T00:00Z",
+    "lat_raw": "27-54N",
+    "lon_raw": "178-30W",
+    "local": "1943-09-07 1200(Y)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: Unidentified (time assumed) (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": "The table types no time: off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -178.5,
+     27.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-09-08T04:38Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-09-07 1638(Y)",
+    "page": "rg38-74814615/p50",
+    "note": "\"Arrived Midway. Moored to U.S.S. SPERRY.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-09-09T03:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-09-08 1500(Y)",
+    "page": "rg38-74814615/p50",
+    "note": "\"Departed Midway for Pearl in company with TAMBOR.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 6,
+    "on_track": false,
+    "utc": "1943-09-10T23:00Z",
+    "lat_raw": "22-46N",
+    "lon_raw": "169-02W",
+    "local": "1943-09-10 1200(X)",
+    "page": "rg38-74814615/p54",
+    "note": "Aircraft table: B-24 (time and zone assumed) (typed L- 6\u00b0-25'(S) \u03bb-112\u00b0-43'(E))",
+    "fix": "The table types no time: off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.0333,
+     22.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 6,
+    "on_track": true,
+    "utc": "1943-09-12T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-09-12 1200(VW)",
+    "page": "rg38-74814615/p50",
+    "note": "\"Arrived Pearl.\" (time assumed; port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}
