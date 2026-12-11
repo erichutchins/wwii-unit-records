@@ -30,7 +30,7 @@ boats:
   SS-193:   # SWORDFISH, Sargo class
     folder: boats/ss-193-swordfish
     patrols:
-      9: { status: available, nara: [74853187], note: "Ninth War Patrol, to Midway 5 December 1943 (p21; folder pp. 02-19; the cover sheet titles the folder Ninth / Tenth)" }
+      9: { status: mapped, nara: [74853187], first_fix: 1943-10-24, last_fix: 1943-12-05, files: [positions, depths], antisub: "aircraft contacts p12 (table), narrative p03-p09", note: "Ninth War Patrol (folder pp. 02-19), Pearl Harbor 24 October, Midway 28 October - 8 November (new commanding officer), the south coast of Honshu (Ichie Saki, Susami, Muroto Saki) and a line south of it, cut short by jammed stern planes, Midway 5 December 1943. No noon positions and no attacks: the ship contact table (13, p10-p11, among them a carrier and destroyers on 27 November) and the aircraft contact table (13, p12), the ports, and the depth charges and bombs. JANAC credits nothing" }
       10: { status: mapped, nara: [74853187], first_fix: 1943-12-29, last_fix: 1944-02-07, files: [positions, japanese, claims, attacks], note: "Tenth War Patrol, Midway 29 December 1943 (left in company with STEELHEAD, p21) - Pearl 7 February 1944, by Midway 3 February (p39), the Izu Islands south of Tokyo (folder pp. 20-70). The narrative types no positions: entered are the ports, ship contacts 1-37 (p41-p43), aircraft contacts 1-9 (p44) and attacks 1-4B (sheets p45-p54). Attack 2 sank the decoy ship Delhi Maru, paired with her own action report (jacar:C08030764000); attacks 1, 3 and 4 are not paired with a Japanese record" }
   SS-200:   # THRESHER, Tambor class
     folder: boats/ss-200-thresher
