@@ -1,0 +1,708 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1943-10-21T03:00Z",
+    "end": "1943-12-12T20:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      135.4,
+      31.4
+     ],
+     [
+      135.6,
+      30.8
+     ],
+     [
+      134.2667,
+      31.1
+     ],
+     [
+      134.7833,
+      28.6167
+     ],
+     [
+      134.75,
+      28.6167
+     ],
+     [
+      134.75,
+      28.6167
+     ],
+     [
+      126.9833,
+      32.1667
+     ],
+     [
+      127.7333,
+      34.0
+     ],
+     [
+      129.45,
+      32.0333
+     ],
+     [
+      129.0,
+      31.9333
+     ],
+     [
+      128.9333,
+      31.2333
+     ],
+     [
+      128.7167,
+      31.2667
+     ],
+     [
+      128.5833,
+      33.6
+     ],
+     [
+      128.4667,
+      33.2667
+     ],
+     [
+      127.45,
+      34.4
+     ],
+     [
+      127.4167,
+      33.4333
+     ],
+     [
+      128.95,
+      33.6
+     ],
+     [
+      129.0833,
+      33.6333
+     ],
+     [
+      130.4333,
+      29.8833
+     ],
+     [
+      140.7833,
+      28.5667
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-10-21T03:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-10-20 1500(Y)",
+    "page": "rg38-74844854/p03",
+    "note": "\"Departed MIDWAY.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "trawler",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-10-28T23:30Z",
+    "lat_raw": "31-24N",
+    "lon_raw": "135-24E",
+    "typed": "Lat. 31-24N Long. 135-24E",
+    "local": "1943-10-29 0830(I)",
+    "page": "rg38-74844854/p03",
+    "note": "\"Sighted trawler in Lat. 31-24N, Long. 135-24E.\" (the target of Gun Attack I)",
+    "fix": "the target's position, typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.4,
+     31.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack I",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-10-29T05:17Z",
+    "lat_raw": "31-24N",
+    "lon_raw": "135-24E",
+    "typed": "31-24.5 N 135-24.5 E",
+    "local": "1943-10-29 1417(I)",
+    "page": "rg38-74844854/p39",
+    "note": "Gun attack No. I, the trawler",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.4,
+     31.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack II",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-10-30T08:00Z",
+    "lat_raw": "30-48N",
+    "lon_raw": "135-36E",
+    "typed": "30-48 N 135-36.4 E",
+    "local": "1943-10-30 1700(I)",
+    "page": "rg38-74844854/p40",
+    "note": "Gun attack No. II",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.6,
+     30.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-01T01:57Z",
+    "lat_raw": "31-06N",
+    "lon_raw": "134-16E",
+    "typed": "31-06 N 134-16.3 E",
+    "local": "1943-11-01 1057(I)",
+    "page": "rg38-74844854/p24",
+    "note": "Aircraft contacts (the submarine's position): low wing monoplane landplane, circling over DDs, \"Went deep\"",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.2667,
+     31.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack III",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-11-01T09:22Z",
+    "lat_raw": "31-19N",
+    "lon_raw": "134-13E",
+    "typed": "31-19 N. 134-13 E.",
+    "local": "1943-11-01 1722(H)",
+    "page": "rg38-74844854/p41",
+    "note": "Gun attack No. III (zone typed (H))",
+    "fix": "typed with spaces or tenths of a minute (rounded); kept off the track: 165 miles from Attack I seven hours later (26 knots); the form's date, time, zone (H, where the day's aircraft contact is I) or position is wrong, not resolved"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.2167,
+     31.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack I",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-01T15:48Z",
+    "lat_raw": "28-37N",
+    "lon_raw": "134-47E",
+    "typed": "28-37 N 134-47 E",
+    "local": "1943-11-02 0048(I)",
+    "page": "rg38-74844854/p25",
+    "note": "Torpedo attack No. I: \"10,400 ton AP in convoy with 1 AK and three escorts\"",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.7833,
+     28.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack II",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-01T19:18Z",
+    "lat_raw": "28-37N",
+    "lon_raw": "134-45E",
+    "typed": "28-37 N 134-45 E",
+    "local": "1943-11-02 0418(I)",
+    "page": "rg38-74844854/p27",
+    "note": "Torpedo attack No. II: \"10,385 ton AO in convoy with 1 AK and two escorts\"",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.75,
+     28.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack III",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-01T19:18Z",
+    "lat_raw": "28-37N",
+    "lon_raw": "134-45E",
+    "typed": "28-37 N 134-45 E",
+    "local": "1943-11-02 0418(I)",
+    "page": "rg38-74844854/p29",
+    "note": "Torpedo attack No. III (time and position typed as for No. II)",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.75,
+     28.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-11T01:02Z",
+    "lat_raw": "32-10N",
+    "lon_raw": "126-59E",
+    "typed": "32-10.4 N 126-58.7E",
+    "local": "1943-11-11 0902(H)",
+    "page": "rg38-74844854/p24",
+    "note": "Aircraft contacts (the submarine's position): 2 eng. monoplane low wing, 095, \"Dived\"",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.9833,
+     32.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-13T01:48Z",
+    "lat_raw": "34-00N",
+    "lon_raw": "127-44E",
+    "typed": "34-00 N 127-44.5E",
+    "local": "1943-11-13 0948(H)",
+    "page": "rg38-74844854/p24",
+    "note": "Aircraft contacts (the submarine's position): biplane-float type, 030, \"Observed\"",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.7333,
+     34.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-16T23:55Z",
+    "lat_raw": "32-02N",
+    "lon_raw": "129-27E",
+    "typed": "32-01.5 N 129-27.2E",
+    "local": "1943-11-17 0755(H)",
+    "page": "rg38-74844854/p24",
+    "note": "Aircraft contacts (the submarine's position): single float low wing monoplane, 270, \"Went to 150'\"",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.45,
+     32.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-17T09:15Z",
+    "lat_raw": "31-56N",
+    "lon_raw": "129-00E",
+    "typed": "31-56 N 129-00 E",
+    "local": "1943-11-17 1715(H)",
+    "page": "rg38-74844854/p24",
+    "note": "Aircraft contacts (the submarine's position): unknown, overhead, \"Droped flare - heard motors - Dived\"",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0,
+     31.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-19T02:10Z",
+    "lat_raw": "31-14N",
+    "lon_raw": "128-56E",
+    "typed": "31-14.3 N 128.56 E",
+    "local": "1943-11-19 1010(H)",
+    "page": "rg38-74844854/p24",
+    "note": "Aircraft contacts (the submarine's position): 2 eng. patrol - float, 340, \"Dived-2 close bombs\"",
+    "fix": "typed with spaces or tenths of a minute (rounded); the longitude typed 128.56"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.9333,
+     31.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-19T06:34Z",
+    "lat_raw": "31-16N",
+    "lon_raw": "128-43E",
+    "typed": "31-16 N 128-43 E",
+    "local": "1943-11-19 1434(H)",
+    "page": "rg38-74844854/p24",
+    "note": "Aircraft contacts (the submarine's position): small float plane, 330, \"Went to 150'\"",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.7167,
+     31.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack IV",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-21T18:45Z",
+    "lat_raw": "33-36N",
+    "lon_raw": "128-35E",
+    "typed": "33-36.5 N 128-35 E",
+    "local": "1943-11-22 0245(H)",
+    "page": "rg38-74844854/p31",
+    "note": "Torpedo attack No. IV",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.5833,
+     33.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-22T00:10Z",
+    "lat_raw": "33-16N",
+    "lon_raw": "128-28E",
+    "typed": "33-16 N 128-28 E",
+    "local": "1943-11-22 0810(H)",
+    "page": "rg38-74844854/p24",
+    "note": "Aircraft contacts (the submarine's position): low wing float plane single engine, 010, \"Went deep - 2 distant bombs\"",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.4667,
+     33.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-25T01:21Z",
+    "lat_raw": "34-24N",
+    "lon_raw": "127-27E",
+    "typed": "34-24.5 N 127-27 E",
+    "local": "1943-11-25 0921(H)",
+    "page": "rg38-74844854/p24",
+    "note": "Aircraft contacts (the submarine's position): not identified, radar, \"Dived\"",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.45,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-26T06:16Z",
+    "lat_raw": "33-26N",
+    "lon_raw": "127-25E",
+    "typed": "33--25.8 N 127-25.1 E",
+    "local": "1943-11-26 1416(H)",
+    "page": "rg38-74844854/p24",
+    "note": "Aircraft contacts (the submarine's position): two engine bomber, circling over convoy, \"Went to 300'\"",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4167,
+     33.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack V",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-26T15:02Z",
+    "lat_raw": "33-36N",
+    "lon_raw": "128-57E",
+    "typed": "33-36 N. 128-57 E.",
+    "local": "1943-11-26 2302(H)",
+    "page": "rg38-74844854/p33",
+    "note": "Torpedo attack No. V",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.95,
+     33.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack VI",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-26T16:25Z",
+    "lat_raw": "33-38N",
+    "lon_raw": "129-05E",
+    "typed": "33-38 N. 129-05 E.",
+    "local": "1943-11-27 0025(H)",
+    "page": "rg38-74844854/p35",
+    "note": "Torpedo attack No. VI",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0833,
+     33.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-28T00:30Z",
+    "lat_raw": "29-53N",
+    "lon_raw": "130-26E",
+    "typed": "29-53 N 130-26.1 E",
+    "local": "1943-11-28 0830(H)",
+    "page": "rg38-74844854/p24",
+    "note": "Aircraft contacts (the submarine's position): unknown, radar, \"Dived\"",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.4333,
+     29.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack VII",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-30T15:38Z",
+    "lat_raw": "28-34N",
+    "lon_raw": "140-47E",
+    "typed": "28-34 N. 140-47 E.",
+    "local": "1943-12-01 0038(I)",
+    "page": "rg38-74844854/p37",
+    "note": "Torpedo attack No. VII (the narrative p19: \"A successful attack is indicated by the following facts\")",
+    "fix": "typed with spaces or tenths of a minute (rounded)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.7833,
+     28.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-12-08T03:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-12-07 1500(Y)",
+    "page": "rg38-74844854/p19",
+    "note": "\"Arrived MIDWAY. Commenced fueling ship.\" Departed 8 December 1300 (Y) (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-12-12T20:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-12-12 1100(VW)",
+    "page": "rg38-74844854/p19",
+    "note": "\"arrived PEARL.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}
