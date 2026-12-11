@@ -104,7 +104,7 @@ boats:
     folder: boats/ss-256-hake
     note: "Patrol folders from nara.py find: 74822234 (Apr 1943 - Feb 1944), 74822302 (Mar-Apr 1944), 74822341 (May-Jul 1944), 74822391 (Aug-Sep 1944), 74822437 (Oct-Dec 1944)"
     patrols:
-      6: { status: available, nara: [74822391], note: "Sixth War Patrol, Aug - Sep 1944, western Luzon with HADDO and HARDER; narrative from p03, ship contacts p21 (positions typed), torpedo forms p22 on. Its 24 August pages (p09, p21) are entered under HARDER patrol 6, the last record of her; the patrol itself is not transcribed" }
+      6: { status: mapped, nara: [74822391], first_fix: 1944-08-05, last_fix: 1944-09-24, files: [positions, depths, claims], antisub: "aircraft contacts p22-p27 (forms), narrative p03-p20", note: "Sixth War Patrol, Fremantle 5 Aug by Darwin (13 Aug), Sibutu Passage and Mindoro to the west coast of Luzon (Dasol Bay, Cape Bolinao) with HADDO and HARDER, then the South China Sea and Lubang, back by Sibutu, Makassar and Lombok to Fremantle about 24 Sep 1944. The narrative (p03-p20, zone H) types no positions: the track is the aircraft contact forms (p22-p27, 38 contacts; the seventh column of each page runs off the scan, so contacts 7, 14, 21, 28 and 35 are partial and off the track), the ship contact table (p21, 12) and the two attack forms (p28, p30). Every depth charge, bomb and gunfire in the narrative entered. Its 24 August pages (p09, p21) also stand under HARDER patrol 6. Not read: the torpedo data (p29, p31), the sections after p31. JANAC credits nothing (claims.yml); no Japanese record entered" }
   SS-280:   # STEELHEAD, Gato class
     folder: boats/ss-280-steelhead
     patrols:
