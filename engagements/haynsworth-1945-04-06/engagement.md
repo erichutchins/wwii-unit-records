@@ -25,6 +25,18 @@ participants:
   - {id: springfield, name: Springfield, of: us, kind: cruiser, track: cl-66-springfield, context: true}
   - {id: astoria, name: Astoria, of: us, kind: cruiser, track: cl-90-astoria, context: true}
   - {id: wilkes-barre, name: Wilkes-Barre, of: us, kind: cruiser, track: cl-103-wilkes-barre, context: true}
+  - {id: hornet, name: Hornet, of: us, kind: carrier, hull: CV-12, note: "OTC and guide of TG 58.1; her war diary's fixes place the group"}
+  - {id: sigsbee, name: Sigsbee, of: us, kind: destroyer, note: "ComDesDiv 50's flagship, TG 58.1's screen; the radar picket line 25 miles north of TG 58.3"}
+  - {id: dashiell, name: Dashiell, of: us, kind: destroyer, note: "DesDiv 50 on the radar picket line; shot down a Zeke close aboard at 1256"}
+  - {id: harrison, name: Harrison, of: us, kind: destroyer, note: "With DesDiv 50 on the radar picket line; shot down two suicide planes close aboard at 1254-1255"}
+  - {id: black, name: Black, of: us, kind: destroyer, note: "ComDesDiv 96's flagship, TG 58.3's screen; the radar picket line, 9 miles west of DesDiv 50"}
+  - {id: bullard, name: Bullard, of: us, kind: destroyer, note: "DesDiv 96; fighter-director ship of the picket line in Chauncey's place"}
+  - {id: kidd, name: Kidd, of: us, kind: destroyer, note: "DesDiv 96; recovered a Japanese parachute after the 1102 crash"}
+  - {id: taussig, name: Taussig, of: us, kind: destroyer, hull: DD-746, note: "TG 58.1's picket; her war diary's fixes"}
+  - {id: collett, name: Collett, of: us, kind: destroyer, hull: DD-730, note: "TG 58.1's screen; the link between the groups until 1110, its picket #4X from 1900"}
+  - {id: swenson, name: Lyman K. Swenson, of: us, kind: destroyer, hull: DD-729, note: "Destroyer Squadron 61, TG 58.1; the communication link between TG 58.1 and TG 58.3 from 1100"}
+  - {id: twining, name: Twining, of: us, kind: destroyer, hull: DD-540, note: "TG 58.1's picket station No. 3, 180°, 14 miles, on the night of 5-6 April; in the screen by day; No. 10, 240°, 12 miles, from dusk"}
+  - {id: blue, name: Blue, of: us, kind: destroyer, hull: DD-744, note: "TG 58.1's screen; carried mail to TG 58.3, 0930-1100"}
   - {id: ag-83, name: "Air Group 83 (VF-83, VBF-83), Essex", of: us, kind: air group, sil: corsair, note: "TG CAP #2, 8 F6F and 8 F4U, airborne 0854-1252 by their ACA-1 report (CVG-83 no. 41, VF-83 no. 39)"}
   - {id: vmf-221, name: "VMF-221, Bunker Hill", of: us, kind: air group, sil: corsair, note: "Maj. Roberts's 8-plane CAP from 0904 to 1?30 (with Lt. Volney of VMF-451), by ACA-1 no. 33; 1st Lt. Carpenter missing from it"}
 places:
@@ -250,6 +262,21 @@ carrier group and turned back without a fight [[cite:jacar:C16120697000]]. The c
 are placed from the war history's sketch to about 15 miles, in their hours (1130-1420 and 1505-1535)
 [[cite:jacar:C13120384700 p13]]. Where a chart gives no times, a plane is taken to move at an assumed 150 knots from
 its recorded take-off, and the chart doesn't say whether the 252nd's legs are the plan or the flight.
+
+The two carrier groups flew about 850 sorties between them that day, every launch listed in `launches.csv` from the
+carriers' own war diaries and action reports. TG 58.3 flew about 450: strikes and sweeps on the Kikai, Tokuno and
+Amami airfields the attackers staged through, searches to 300 miles towards Kyushu, and its combat air patrols. TG 58.1
+flew about 400, all of them fighter patrols over Okinawa, over the group and over the destroyer pickets: "No bombing
+missions were scheduled" ([Hornet war diary, p. 3](https://catalog.archives.gov/id/140006155?objectPage=3)).
+Bennington's diary gives her day as "Takeoffs: 144 Landings: 139"
+([Bennington war diary, p. 6](https://catalog.archives.gov/id/633421783?objectPage=8)), and Belleau Wood's table of
+sorties has 55 combat air patrol sorties for the 6th and nothing else
+([Belleau Wood report, encl. C, p. 2](https://catalog.archives.gov/id/139990848?objectPage=27)). The counts are
+launches, so a pilot who flew twice is counted twice. Some carriers' figures are not exact: Bunker Hill's air records
+were lost in the fire of 11 May and two of her flights are worked out from her report's table of sorties; six of
+Essex's 133 sorties have no surviving action report; Hornet's diary gives her patrols without times or night fighters;
+Bataan's report gives her morning strike three ways, so her day lies between 36 and 41. The Japanese side sent 96
+sorties against the carrier force that day, out of about 384 in the general attack [[cite:jacar:C16120652200]].
 
 ## The wounded, and the dead
 
