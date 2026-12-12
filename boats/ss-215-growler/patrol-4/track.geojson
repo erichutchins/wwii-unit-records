@@ -1,0 +1,1089 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 4,
+    "start": "1943-01-01T04:00Z",
+    "end": "1943-02-17T01:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.0333,
+      -27.4667
+     ],
+     [
+      148.35,
+      -6.5
+     ],
+     [
+      148.3333,
+      -6.5
+     ],
+     [
+      148.1667,
+      -6.4167
+     ],
+     [
+      152.0,
+      -3.9167
+     ],
+     [
+      152.0833,
+      -3.9167
+     ],
+     [
+      151.9167,
+      -4.0
+     ],
+     [
+      151.95,
+      -3.9667
+     ],
+     [
+      151.95,
+      -3.9667
+     ],
+     [
+      151.6667,
+      -3.9667
+     ],
+     [
+      151.65,
+      -3.9167
+     ],
+     [
+      151.6333,
+      -3.8333
+     ],
+     [
+      149.4167,
+      -2.8333
+     ],
+     [
+      149.4167,
+      -2.3333
+     ],
+     [
+      149.0,
+      -2.3333
+     ],
+     [
+      148.75,
+      -2.3833
+     ],
+     [
+      150.7833,
+      -2.3333
+     ],
+     [
+      146.6167,
+      -1.4833
+     ],
+     [
+      148.9167,
+      -1.2333
+     ],
+     [
+      145.5833,
+      -1.3333
+     ],
+     [
+      149.0,
+      -2.0
+     ],
+     [
+      152.0,
+      -4.0
+     ],
+     [
+      151.15,
+      -3.5667
+     ],
+     [
+      156.1667,
+      -13.5
+     ],
+     [
+      153.0333,
+      -27.4667
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Brisbane",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-01T04:00Z",
+    "lat_raw": "27-28S",
+    "lon_raw": "153-02E",
+    "local": "1943-01-01 1500(L)",
+    "page": "rg38-74818721/p03",
+    "note": "'1500 (L) Departed Brisbane, Queensland under escort of U.S.S. MUGFORD.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.0333,
+     -27.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-08T14:51Z",
+    "lat_raw": "6-30S",
+    "lon_raw": "148-21E",
+    "local": "1943-01-09 0051(K)",
+    "page": "rg38-74818721/p22",
+    "note": "Part 6: 'Unidentified - Dropped flare.' Narrative (p03): 'While proceeding on surface at 15 knots, observed flare in water 200 yards on port beam. Radar had picked up no plane and none was heard. O.O.D. dived.' (Table typed '6-30\u00b0South 148-21\u00b0East', as all its positions)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.35,
+     -6.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-08T15:27Z",
+    "lat_raw": "6-30S",
+    "lon_raw": "148-20E",
+    "local": "1943-01-09 0127(K)",
+    "page": "rg38-74818721/p22",
+    "note": "Part 6: 'Same as above'. Narrative (p03-p04): 'A flare burst directly overhead ... About 5 seconds after flare opened an explosion was heard both on the bridge and inside the ship. Intensity of explosion appeared to be about that of a 5\" or 6\" projectile ... (Was east of LAE).'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.3333,
+     -6.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-08T17:35Z",
+    "lat_raw": "6-25S",
+    "lon_raw": "148-10E",
+    "local": "1943-01-09 0335(K)",
+    "page": "rg38-74818721/p22",
+    "note": "Part 6: 'Same as #1'. Narrative (p04): '0338 (K) Sighted flare bearing 243\u00b0T, distance 5 to 7 miles. Definitely a plane flare.' (Table 0335, narrative 0338; a mark over the latitude's second digit)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.1667,
+     -6.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-11T19:50Z",
+    "lat_raw": "4-01S",
+    "lon_raw": "152-16E",
+    "local": "1943-01-12 0550(K)",
+    "page": "rg38-74818721/p19",
+    "note": "Part 5: NAGARA MARU (7000 ton), various headed south, 14. Narrative (p04): 'Sighted masts of steamer bearing 337\u00b0T, course 155\u00b0T, range 8-9 miles ... Maru (7000 tons, similar to NAGARA MARU - page 79) passed ahead at range of 5000 yards.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.2667,
+     -4.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-11T20:23Z",
+    "lat_raw": "4-00S",
+    "lon_raw": "152-12E",
+    "local": "1943-01-12 0623(K)",
+    "page": "rg38-74818721/p19",
+    "note": "Part 5: Maru (unidentified), various headed north, 12. Narrative (p04): 'Never had any chance of closing this vessel.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.2,
+     -4.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ships 6-7",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-11T20:47Z",
+    "lat_raw": "4-02S",
+    "lon_raw": "152-19E",
+    "local": "1943-01-12 0647(K)",
+    "page": "rg38-74818721/p19",
+    "note": "Part 5: Patrol Vessels (110-150 ft.), 000\u00b0T & various, 15. Narrative (p04): 'Sighted two patrol boats ... both pinging ... During evasive tactics GROWLER was within 1000 yards of one patrol vessel for at least 10 minutes without detection.' (A mark over the latitude's last digit)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.3167,
+     -4.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged patrol",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-12T20:00Z",
+    "lat_raw": "3-55S",
+    "lon_raw": "152-00E",
+    "local": "1943-01-13 0600(K)",
+    "page": "rg38-74818721/p05",
+    "note": "'Established submerged patrol about position latitude 3\u00b055' South, longitude 152\u00b0 East.' (No time typed; placed at dawn, after the 0153 entry)",
+    "fix": "time placed; no time typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.0,
+     -3.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "patrol position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-13T20:00Z",
+    "lat_raw": "3-55S",
+    "lon_raw": "152-05E",
+    "local": "1943-01-14 0600(K)",
+    "page": "rg38-74818721/p05",
+    "note": "'Established patrol at position 3\u00b0-55' South, 152\u00b0-05' East.' (No time typed; placed before the 0900 entry)",
+    "fix": "time placed; no time typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.0833,
+     -3.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ships 10-11",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-13T23:00Z",
+    "lat_raw": "3-55S",
+    "lon_raw": "152-05E",
+    "local": "1943-01-14 0900(K)",
+    "page": "rg38-74818721/p19",
+    "note": "Part 5: Maru (8500 ton) and Patrol Boat (110 ft), various headed south, 15. Narrative (p05): 'Was never able to close nearer than 5000 yards ... Identified target as similar to KONGO MARU, 8500 tons'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.0833,
+     -3.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ships 12-13",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-14T03:58Z",
+    "lat_raw": "3-50S",
+    "lon_raw": "151-57E",
+    "local": "1943-01-14 1358(K)",
+    "page": "rg38-74818721/p19",
+    "note": "Part 5: Tanker (8650 Ton), Patrol Boat (110 ft), various headed south, 14. Narrative (p05): 'Identified tanker as similar to HOYO MARU, 8650 tons'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.95,
+     -3.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-14T19:15Z",
+    "lat_raw": "2-58S",
+    "lon_raw": "151-06E",
+    "local": "1943-01-15 0515(K)",
+    "page": "rg38-74818721/p19",
+    "note": "Part 5: Patrol Boat (Catcher type), 310, 10. Narrative (p06): 'steamer was recognized as similar to catcher type patrol boat, about 150 feet long. Broke off approach.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.1,
+     -2.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-14T21:07Z",
+    "lat_raw": "2-57S",
+    "lon_raw": "151-04E",
+    "local": "1943-01-15 0707(K)",
+    "page": "rg38-74818721/p19",
+    "note": "Part 5: Patrol Boat (Catcher type), 330, 10. Narrative (p06): 'Positively identified as patrol craft carrying depth charges, about 225 feet in lenght.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.0667,
+     -2.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ships 16-26",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-15T22:45Z",
+    "lat_raw": "4-00S",
+    "lon_raw": "151-55E",
+    "local": "1943-01-16 0845(K)",
+    "page": "rg38-74818721/p19",
+    "note": "Part 5: 'Convoy of 8 Marus 1 DD - 2 Patrol vessels. 1 Maru attacked and belie[ved] sunk', various on westerly heading, 10. Narrative (p06): 'Established submerged patrol 6 miles from [WATOM] island. 0845 (K) Sighted convoy bearing 101\u00b0T, distant 10 miles ... eight (8) Marus escorted by two patrol boats and one (1) ASASHIO class destroyer.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.9167,
+     -4.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-16T00:05Z",
+    "lat_raw": "4-00S",
+    "lon_raw": "151-55E",
+    "typed": " ",
+    "local": "1943-01-16 1005(K)",
+    "page": "rg38-74818721/p06",
+    "note": "'1005 Fired two torpedoes at leading ship southern column, range 800 yards, 100\u00b0 port track, speed 10 knots, estimated draft 12', torpedoes were set at 0 feet. Both torpedoes hit. Ship took heavy list to port and trimmed down heavily by the stern. Ship similar to BRISBANE MARU type' Summary (p23): 2 torpedoes, 2 hits, 'Stern under water 1 hour later.' (JANAC, janac:6/p16: CHIFUKU MARU, passenger-cargo, 5,857 tons, at 4-00S 151-55E)",
+    "fix": "no position typed for the attack; the contact table's position for the convoy (Contacts 16-26) at 800 yards' range"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.9167,
+     -4.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-16T00:45Z",
+    "lat_raw": "3-58S",
+    "lon_raw": "151-57E",
+    "local": "1943-01-16 1045(K)",
+    "page": "rg38-74818721/p22",
+    "note": "Part 6: 'Jap Monoplane (land) (Bombed this vessel at 1214 (K))', 1045 until 1400. Narrative (p06): 'two planes were observed searching at about 500 feet elevation, range 2 miles.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.95,
+     -3.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-16T00:45Z",
+    "lat_raw": "3-58S",
+    "lon_raw": "151-57E",
+    "local": "1943-01-16 1045(K)",
+    "page": "rg38-74818721/p22",
+    "note": "Part 6: 'Jap Biplane (land)', 1045 until 1400",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.95,
+     -3.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 27",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-16T07:10Z",
+    "lat_raw": "3-52S",
+    "lon_raw": "152-02E",
+    "local": "1943-01-16 1710(K)",
+    "page": "rg38-74818721/p20",
+    "note": "Part 5: Patrol Boat (110 ft.), various on northwest heading, 10-12. Narrative (p07): 'Remaining in sight until 1935.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.0333,
+     -3.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-16T12:30Z",
+    "lat_raw": "3-58S",
+    "lon_raw": "151-40E",
+    "local": "1943-01-16 2230(K)",
+    "page": "rg38-74818721/p22",
+    "note": "Part 6: 'Plane Flares'. Narrative (p07): 'Planes dropped two flares bearing 090\u00b0T. Both flares dropped this side of horizon estimated range 4 miles.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6667,
+     -3.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-16T13:10Z",
+    "lat_raw": "3-55S",
+    "lon_raw": "151-39E",
+    "local": "1943-01-16 2310(K)",
+    "page": "rg38-74818721/p22",
+    "note": "Part 6: 'Plane Flares'. Narrative (p07): 'Two more flares bearing 090\u00b0T, range 7 miles.' (Narrative 2310; table 2310)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.65,
+     -3.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-16T14:08Z",
+    "lat_raw": "3-50S",
+    "lon_raw": "151-38E",
+    "local": "1943-01-17 0008(K)",
+    "page": "rg38-74818721/p22",
+    "note": "Part 6: 'Plane Flares'. Narrative (p07): 'Four flares dropped bearing 130\u00b0T, range 8-10 miles.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6333,
+     -3.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 28",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-16T23:15Z",
+    "lat_raw": "3-32S",
+    "lon_raw": "151-10E",
+    "local": "1943-01-17 0915(K)",
+    "page": "rg38-74818721/p20",
+    "note": "Part 5: Patrol Boat (110 ft.), various, 10 (longitude typed '151-10 East' without the degree mark). Narrative (p07): 'Remained at least 3000 yards away from him.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.1667,
+     -3.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ships 29-30",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-18T01:57Z",
+    "lat_raw": "3-52S",
+    "lon_raw": "151-40E",
+    "local": "1943-01-18 1157(K)",
+    "page": "rg38-74818721/p20",
+    "note": "Part 5: 'Maru (KOZAN MURA or similar) DD (ASASHIO class)', various, 11. Narrative (p08): 'With target bearing 350\u00b0T, course 050\u00b0T, range 7000 yards had to give up attack ... Their track plotted as headed for KALILI HARBOR, NEW IRELAND.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6667,
+     -3.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 31",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-18T19:40Z",
+    "lat_raw": "3-50S",
+    "lon_raw": "152-00E",
+    "local": "1943-01-19 0540(K)",
+    "page": "rg38-74818721/p20",
+    "note": "Part 5: Patrol Boat (110 ft.), 130\u00b0T, 12. Narrative (p08): 'Slowed and evaded.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.0,
+     -3.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "new area",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-19T20:00Z",
+    "lat_raw": "2-50S",
+    "lon_raw": "149-25E",
+    "local": "1943-01-20 0600(K)",
+    "page": "rg38-74818721/p08",
+    "note": "'0100 (K) Entered new assigned area 15 miles south of DYAUL ISLAND and proceeded toward point at 2\u00b0-50' South, 149\u00b0-25' East, where much traffic has been reported. Established submerged patrol at above point.' (Time placed at dawn)",
+    "fix": "time placed; the position is the patrol point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.4167,
+     -2.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "patrol position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-21T20:00Z",
+    "lat_raw": "2-20S",
+    "lon_raw": "149-25E",
+    "local": "1943-01-22 0600(K)",
+    "page": "rg38-74818721/p08",
+    "note": "'Established patrol at 2\u00b0-20' South, 149\u00b0-25' East guarding approaches from northward toward RABAUL' (No time typed; placed before the 1025 entry)",
+    "fix": "time placed; no time typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.4167,
+     -2.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged patrol",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-23T20:00Z",
+    "lat_raw": "2-20S",
+    "lon_raw": "149-00E",
+    "local": "1943-01-24 0600(K)",
+    "page": "rg38-74818721/p09",
+    "note": "'Started submerged patrol at 2\u00b0-20' South, 149\u00b0-00' East.' (No time typed; placed before 0944, when she surfaced)",
+    "fix": "time placed; no time typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.0,
+     -2.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-24T00:02Z",
+    "lat_raw": "2-23S",
+    "lon_raw": "148-45E",
+    "local": "1943-01-24 1002(K)",
+    "page": "rg38-74818721/p22",
+    "note": "Part 6: '6 Planes, single wing, Japanese'. Narrative (p09): '6 planes coming through the clouds, dead ahead bearing 290\u00b0T, altitude 4000 feet, course 110\u00b0T ... This vessel was in the sun and apparently was not seen.' (A mark between 148 and 45)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.75,
+     -2.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ships 33-34",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-26T05:01Z",
+    "lat_raw": "1-30S",
+    "lon_raw": "150-50E",
+    "local": "1943-01-26 1501(K)",
+    "page": "rg38-74818721/p20",
+    "note": "Part 5: 'Maru 4120 tons 2 Patrol Boats (1sighted)', various, 10. Narrative (p09-p10): 'Target similar to MIKAGE MARU #18, 4319 tons ... 2311 (K) Both patrol boats commenced firing at this vessel ... When projectiles started to land within 50 yards, turned north.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8333,
+     -1.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ships 35-36",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-28T02:15Z",
+    "lat_raw": "2-20S",
+    "lon_raw": "150-47E",
+    "local": "1943-01-28 1215(K)",
+    "page": "rg38-74818721/p20",
+    "note": "Part 5: Tanker 10000 Tons, Patrol Boat, various base 090\u00b0T, 12. Narrative (p10-p11): 'Established submerged patrol fifteen miles north of NORTH CAPE ... the best we could do was to close to range of 5 miles.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.7833,
+     -2.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-28T02:28Z",
+    "lat_raw": "2-20S",
+    "lon_raw": "150-47E",
+    "local": "1943-01-28 1228(K)",
+    "page": "rg38-74818721/p22",
+    "note": "Part 6: 'Float type Biplane Type 95, 1000' Altitude'. Narrative (p11): 'Sighted float type biplane, type 95, patrolling over ship.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.7833,
+     -2.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-29T04:13Z",
+    "lat_raw": "1-29S",
+    "lon_raw": "146-37E",
+    "local": "1943-01-29 1413(K)",
+    "page": "rg38-74818721/p22",
+    "note": "Part 6: 'Unidentified'. Narrative (p11): 'Sighted unidentified plane bearing 300\u00b0T, headed on northerly course, range 8-10 miles.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.6167,
+     -1.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 37",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-30T07:47Z",
+    "lat_raw": "1-14S",
+    "lon_raw": "148-55E",
+    "local": "1943-01-30 1747(K)",
+    "page": "rg38-74818721/p20",
+    "note": "Part 5: Maru 6500 tons, various base 150\u00b0T, 14. Narrative (p12): 'identified vessel as cargo steamer similar to KOGYO MARU, 6500 tons'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.9167,
+     -1.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-30T08:52Z",
+    "lat_raw": "1-14S",
+    "lon_raw": "148-55E",
+    "typed": " ",
+    "local": "1943-01-30 1852(K)",
+    "page": "rg38-74818721/p12",
+    "note": "'1852 (K) Fired 3 torpedoes on tracks of 115\u00b0 to 120\u00b0 starboard, range 2000 yards, target course 140\u00b0T, speed 14 knots ... All missed. Target opened with gun fire immediately ... 1855 (K) Fired one torpedo which hit at bow at 1856-10.' Summary (p23): 4 torpedoes, track angles 115-118-120-35 S, 2000 yds, 1 hit. Searched until 2400, not found. (No JANAC credit)",
+    "fix": "no position typed for the attack; the contact table's position for the target (Contact 37) at 1747"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.9167,
+     -1.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 38",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-01-31T05:30Z",
+    "lat_raw": "1-20S",
+    "lon_raw": "145-35E",
+    "local": "1943-01-31 1530(K)",
+    "page": "rg38-74818721/p20",
+    "note": "Part 5: 'Patrol Boat 1500 to 2500 tons', 225\u00b0T, 10. Narrative (p12): 'Target turned out to be converted patrol or gun boat. It was about 225 feet long, with goal post mast forward, tripod mast aft, carrying depth charges' (the table's row marked with an asterisk)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5833,
+     -1.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-01-31T07:02Z",
+    "lat_raw": "1-20S",
+    "lon_raw": "145-35E",
+    "typed": " ",
+    "local": "1943-01-31 1702(K)",
+    "page": "rg38-74818721/p13",
+    "note": "'Fired one torpedo at range 800 yards on 100\u00b0 starboard track, estimated draft 10 feet, torpedo depth set at 0 feet. Saw torpedo run under target and observed crew members watch it run under their ship.' Summary (p23): 1 torpedo, 'Did not explode.'",
+    "fix": "no position typed for the attack; the contact table's position for the target (Contact 38) at 1530"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5833,
+     -1.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "surface patrol",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-02-01T20:00Z",
+    "lat_raw": "2-00S",
+    "lon_raw": "149-00E",
+    "local": "1943-02-02 0600(K)",
+    "page": "rg38-74818721/p13",
+    "note": "'Established surface patrol at 2\u00b0 South, 149\u00b0 East, patrolling on southeast and southwesterly courses along 160\u00b0 track to RABAUL.' (No time typed; placed at dawn)",
+    "fix": "time placed; no time typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.0,
+     -2.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged patrol",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-02-02T20:00Z",
+    "lat_raw": "4-00S",
+    "lon_raw": "152-00E",
+    "local": "1943-02-03 0600(K)",
+    "page": "rg38-74818721/p13",
+    "note": "'Established submerged patrol at latitude 4\u00b0 South and longitude 152\u00b0 East.' (No time typed; placed at dawn)",
+    "fix": "time placed; no time typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.0,
+     -4.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 46",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1943-02-06T15:10Z",
+    "lat_raw": "3-34S",
+    "lon_raw": "151-09E",
+    "local": "1943-02-07 0110(K)",
+    "page": "rg38-74818721/p21",
+    "note": "Part 5: 'Patrol Vessel (2500 Tons)', 100\u00b0T, 15, 'Rammed and holed forward.' Narrative (p15): 'Sighted ship on starboard bow, opposite course, range 2000 yards ... ship sighted us and reversed course to attack.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.15,
+     -3.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "rammed patrol vessel",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-02-06T15:35Z",
+    "lat_raw": "3-34S",
+    "lon_raw": "151-09E",
+    "typed": " ",
+    "local": "1943-02-07 0135(K)",
+    "page": "rg38-74818721/p16",
+    "note": "'0134 (K) Range too close on TDC and by radar to fire. Bridge gave order \"Left full rudder\" and sounded the collision alarm. 0135 (K) GROWLER hit enemy vessel head on, swinging with left rudder, at 17 knots ... The enemy opened fire with several machine guns (.50 cal.) at point blank range ... The Commanding Officer, Assistant O.O.D. and one lookout were left on the bridge. It is believed they were killed by enemy gun fire and washed overboard.' (Surfaced at 0201 and cleared the area to westward)",
+    "fix": "no position typed; the contact table's position for the vessel rammed (Contact 46) at 0110"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.15,
+     -3.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-02-12T22:50Z",
+    "lat_raw": "13-30S",
+    "lon_raw": "156-10E",
+    "local": "1943-02-13 0850(K)",
+    "page": "rg38-74818721/p22",
+    "note": "Part 6: 'Unidentified'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.1667,
+     -13.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Brisbane",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-02-17T01:00Z",
+    "lat_raw": "27-28S",
+    "lon_raw": "153-02E",
+    "local": "1943-02-17 1200(L)",
+    "page": "rg38-74818721/p03",
+    "note": "'REPORT OF FOURTH WAR PATROL - PERIOD FROM JANUARY 1, 1943 TO February 17, 1943.' (The narrative ends 8 February; the arrival day from the period, time and port position assumed)",
+    "fix": "arrival day from the report's period; time and port position assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.0333,
+     -27.4667
+    ]
+   }
+  }
+ ]
+}

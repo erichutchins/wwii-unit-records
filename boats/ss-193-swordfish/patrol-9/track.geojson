@@ -1,0 +1,778 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 9,
+    "start": "1943-10-24T22:35Z",
+    "end": "1943-12-05T20:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -160.9167,
+      24.25
+     ],
+     [
+      -162.0,
+      25.0
+     ],
+     [
+      -169.75,
+      27.2833
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      151.75,
+      33.3167
+     ],
+     [
+      140.7167,
+      32.4167
+     ],
+     [
+      135.5,
+      33.5
+     ],
+     [
+      135.5,
+      33.5
+     ],
+     [
+      135.3333,
+      33.3333
+     ],
+     [
+      135.3333,
+      32.6667
+     ],
+     [
+      135.3333,
+      32.6667
+     ],
+     [
+      137.2833,
+      28.4
+     ],
+     [
+      140.65,
+      32.7833
+     ],
+     [
+      151.6,
+      33.7333
+     ],
+     [
+      -177.3667,
+      28.2167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl Harbor",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-10-24T22:35Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-10-24 1305(VW)",
+    "page": "rg38-74853187/p03",
+    "note": "'Departed Submarine Base, Pearl Harbor. Met escort YMS 118 at Entrance Buoys.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-10-25T18:09Z",
+    "lat_raw": "24-15N",
+    "lon_raw": "160-55W",
+    "local": "1943-10-25 0839(VW)",
+    "page": "rg38-74853187/p12",
+    "note": "Aircraft contacts: Unidentified, 10 miles, SD: \"Not sighted by plane\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -160.9167,
+     24.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-10-25T22:06Z",
+    "lat_raw": "25-00N",
+    "lon_raw": "162-00W",
+    "local": "1943-10-25 1236(VW)",
+    "page": "rg38-74853187/p12",
+    "note": "Aircraft contacts: PBY, 6 miles, SD: \"Exchanged recognition signals\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -162.0,
+     25.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-10-26T20:53Z",
+    "lat_raw": "27-17N",
+    "lon_raw": "169-45W",
+    "local": "1943-10-26 1023(WX)",
+    "page": "rg38-74853187/p12",
+    "note": "Aircraft contacts: PBY, 10 miles, SD: \"Exchanged recognition signals\" (zone typed WX)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.75,
+     27.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-10-28T20:30Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-10-28 0830(Y)",
+    "page": "rg38-74853187/p03",
+    "note": "'Arrived Midway.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-11-09T02:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-11-08 1400(Y)",
+    "page": "rg38-74853187/p04",
+    "note": "'Departed Midway with air escort.' (port position; after a change of commanding officer and repairs, 29 Oct - 8 Nov)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-11-15T00:14Z",
+    "lat_raw": "33-19N",
+    "lon_raw": "151-45E",
+    "local": "1943-11-15 1114(L)",
+    "page": "rg38-74853187/p12",
+    "note": "Aircraft contacts: \"MAVIS\", 8 miles, SD: \"Not sighted by plane\" (submerged, p04)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.75,
+     33.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-11-16T23:53Z",
+    "lat_raw": "32-25N",
+    "lon_raw": "140-43E",
+    "local": "1943-11-17 0953(K)",
+    "page": "rg38-74853187/p12",
+    "note": "Aircraft contacts: Unidentified, 10 miles, radar: \"Not sighted by plane\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.7167,
+     32.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-11-17T04:38Z",
+    "lat_raw": "32-09N",
+    "lon_raw": "140-10E",
+    "local": "1943-11-17 1438(K)",
+    "page": "rg38-74853187/p10",
+    "note": "Ship contacts: Sampan, 13000 yds, 045 6, SD: \"Fishing or patrol\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.1667,
+     32.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-11-17T05:38Z",
+    "lat_raw": "32-07N",
+    "lon_raw": "140-00E",
+    "local": "1943-11-17 1538(K)",
+    "page": "rg38-74853187/p10",
+    "note": "Ship contacts: Large fishing vessel, 15000 yds, 000 8, SD: \"Fishing or patrol\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0,
+     32.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-11-19T21:40Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "135-30E",
+    "local": "1943-11-20 0740(K)",
+    "page": "rg38-74853187/p10",
+    "note": "Ship contacts: Sail vessels and auxiliaries, 6-8000 yds, various, sound and P: \"Fishing or patrol\" (off Ichie Saki)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.5,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-11-20T00:55Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "135-30E",
+    "local": "1943-11-20 1055(K)",
+    "page": "rg38-74853187/p12",
+    "note": "Aircraft contacts: \"DAVE\", 2 miles, periscope: \"2 ship convoy escort\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.5,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-11-20T01:37Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "135-30E",
+    "local": "1943-11-20 1137(K)",
+    "page": "rg38-74853187/p10",
+    "note": "Ship contacts: Coastal freighters (two), 5500 yds, 300 9 1/2 kn, sound and P: \"2500 ton each with air screen and trailing escort\" (the narrative types 1130)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.5,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-11-20T04:00Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "135-30E",
+    "local": "1943-11-20 1400(K)",
+    "page": "rg38-74853187/p10",
+    "note": "Ship contacts: Patrol boat similar to our YMS, 8000 yds, 120-300 8 kn: \"Definitely patrolling\" (Ichie Saki to Okinokuro Shima, p06)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.5,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-11-20T06:00Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "135-30E",
+    "local": "1943-11-20 1600(K)",
+    "page": "rg38-74853187/p12",
+    "note": "Aircraft contacts: Three unidentified, 4-8 miles, periscope: \"They were training or patrolling\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.5,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-11-21T04:00Z",
+    "lat_raw": "33-20N",
+    "lon_raw": "135-20E",
+    "typed": "33-20-N 135-20E",
+    "local": "1943-11-21 1400(K)",
+    "page": "rg38-74853187/p12",
+    "note": "Aircraft contacts: Three unidentified, 8 miles, periscope: \"They were training or patrolling\" (over Susami, p06)",
+    "fix": "stray dash removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.3333,
+     33.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-11-22T01:00Z",
+    "lat_raw": "33-15N",
+    "lon_raw": "134-13E",
+    "local": "1943-11-22 1100(K)",
+    "page": "rg38-74853187/p11",
+    "note": "Ship contacts: Sail boats and auxiliaries, 5-8000 yds, various, P: \"Fishing or patrol\" (off Muroto Saki)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.2167,
+     33.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-11-22T01:45Z",
+    "lat_raw": "33-15N",
+    "lon_raw": "134-13E",
+    "local": "1943-11-22 1145(K)",
+    "page": "rg38-74853187/p11",
+    "note": "Ship contacts: Small steamer, 8000 yds, 015 8 kn, sound and P: \"Cargo or patrol\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.2167,
+     33.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-11-22T13:12Z",
+    "lat_raw": "33-05N",
+    "lon_raw": "134-13E",
+    "local": "1943-11-22 2312(K)",
+    "page": "rg38-74853187/p11",
+    "note": "Ship contacts: Unknown, sound: \"Small fast screws\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.2167,
+     33.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-11-22T14:40Z",
+    "lat_raw": "33-06N",
+    "lon_raw": "134-46E",
+    "local": "1943-11-23 0040(K)",
+    "page": "rg38-74853187/p11",
+    "note": "Ship contacts: Unknown, 2850 yds, radar",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.7667,
+     33.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-11-23T23:45Z",
+    "lat_raw": "32-40N",
+    "lon_raw": "135-20E",
+    "local": "1943-11-24 0945(K)",
+    "page": "rg38-74853187/p12",
+    "note": "Aircraft contacts: \"MAVIS\", 5 miles, periscope: \"Patrol\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.3333,
+     32.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-11-24T03:58Z",
+    "lat_raw": "32-40N",
+    "lon_raw": "135-20E",
+    "local": "1943-11-24 1358(K)",
+    "page": "rg38-74853187/p12",
+    "note": "Aircraft contacts: \"MAVIS\", 7 miles, periscope: \"Patrol\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.3333,
+     32.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-11-24T14:35Z",
+    "lat_raw": "31-44N",
+    "lon_raw": "136-11E",
+    "local": "1943-11-25 0035(K)",
+    "page": "rg38-74853187/p11",
+    "note": "Ship contacts: Unknown, 1000 yds, SW: \"Sighting light only\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.1833,
+     31.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-11-26T01:00Z",
+    "lat_raw": "29-21N",
+    "lon_raw": "136-43E",
+    "local": "1943-11-26 1100(K)",
+    "page": "rg38-74853187/p11",
+    "note": "Ship contacts: Sampan, 8000 yds, 020 5 kn, P and sound: \"Maybe fishing.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7167,
+     29.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 12",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-11-27T00:28Z",
+    "lat_raw": "28-28N",
+    "lon_raw": "137-21E",
+    "local": "1943-11-27 1028(K)",
+    "page": "rg38-74853187/p11",
+    "note": "Ship contacts: Carrier and several DD's, 19000 yds, 180 20 kn, P: \"90 port angle on bow - Too bad\" (no attack)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.35,
+     28.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-11-27T02:22Z",
+    "lat_raw": "28-24N",
+    "lon_raw": "137-17E",
+    "local": "1943-11-27 1222(K)",
+    "page": "rg38-74853187/p12",
+    "note": "Aircraft contacts: (Two) unidentified, 5 miles, periscope: \"Carrier air screen\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2833,
+     28.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-11-28T22:20Z",
+    "lat_raw": "32-47N",
+    "lon_raw": "140-39E",
+    "local": "1943-11-29 0820(K)",
+    "page": "rg38-74853187/p12",
+    "note": "Aircraft contacts: (Three) unidentified, 4, 6, 12 miles, radar: \"Probably patrol\" (the narrative types 0822)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.65,
+     32.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-12-01T00:50Z",
+    "lat_raw": "33-44N",
+    "lon_raw": "151-36E",
+    "local": "1943-12-01 1050(K)",
+    "page": "rg38-74853187/p12",
+    "note": "Aircraft contacts: \"MAVIS\", 8 miles, SD: \"Patrol\" ('We are 570 miles from MARCUS', p09)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6,
+     33.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 13",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1943-12-02T03:00Z",
+    "lat_raw": "33-37N",
+    "lon_raw": "160-03E",
+    "local": "1943-12-02 1400(L)",
+    "page": "rg38-74853187/p11",
+    "note": "Ship contacts: Patrol yacht, 12000 yds, 110 2-4 kn, SD: \"Believe not sighted\" (zone L; 'We are 680 miles from MARCUS', p09)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     160.05,
+     33.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1943-12-05T20:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-12-05 0800(Y)",
+    "page": "rg38-74853187/p09",
+    "note": "'Arrived Midway.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  }
+ ]
+}

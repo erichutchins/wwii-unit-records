@@ -1,0 +1,799 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1944-09-03T23:00Z",
+    "end": "1944-10-25T01:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      152.8333,
+      32.8667
+     ],
+     [
+      145.3833,
+      34.5
+     ],
+     [
+      135.5167,
+      33.4583
+     ],
+     [
+      135.5,
+      33.4667
+     ],
+     [
+      135.4667,
+      33.5
+     ],
+     [
+      135.4833,
+      33.4917
+     ],
+     [
+      135.5667,
+      33.45
+     ],
+     [
+      136.3,
+      33.9333
+     ],
+     [
+      138.1667,
+      33.5833
+     ],
+     [
+      139.9,
+      33.65
+     ],
+     [
+      139.5333,
+      32.9667
+     ],
+     [
+      139.35,
+      32.7833
+     ],
+     [
+      140.0,
+      34.65
+     ],
+     [
+      139.7,
+      34.6
+     ],
+     [
+      139.7,
+      34.6083
+     ],
+     [
+      139.7,
+      34.6833
+     ],
+     [
+      139.6833,
+      34.7167
+     ],
+     [
+      139.8,
+      34.7167
+     ],
+     [
+      171.3667,
+      7.1
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-03T23:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1944-09-03 1330(VW)",
+    "page": "rg38-74843872/p03",
+    "note": "\"Underway for MIDWAY in company with PC1078 as escort until dark.\" (typed under \"September 3 (+9 1/2)\"; port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-07T20:35Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-09-07 0835(Y)",
+    "page": "rg38-74843872/p03",
+    "note": "\"Moored to pier at MIDWAY.\" (typed (+12); port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-08T20:35Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-09-08 0835(Y)",
+    "page": "rg38-74843872/p03",
+    "note": "\"Underway for areas 4 and 5 in accordance with OPorder\" (typed (+12); port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-14T05:30Z",
+    "lat_raw": "32-52N",
+    "lon_raw": "152-50 E",
+    "typed": "32 52 N 152-50 E",
+    "local": "1944-09-14 1630(L)",
+    "page": "rg38-74843872/p23",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-11): Surf, 15 knots, 275",
+    "fix": "typed \"32 52 N\" without the hyphen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.8333,
+     32.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-14T16:30Z",
+    "lat_raw": "33-16 N",
+    "lon_raw": "150-46 E",
+    "local": "1944-09-15 0230(K)",
+    "page": "rg38-74843872/p21",
+    "note": "Ship contacts table, zone typed (-10): \"2 sampan type patrol boats\", 7200 yd, 105 9 kts, R; \"Tracked. See Narrative.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.7667,
+     33.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-15T18:32Z",
+    "lat_raw": "34-32 N",
+    "lon_raw": "145-16 E",
+    "local": "1944-09-16 0432(K)",
+    "page": "rg38-74843872/p21",
+    "note": "Ship contacts table, zone typed (-10): \"Submarine I5-8 class (E.C.)\", 8340 yd, 090 9.5 kts, R; \"Tracked. See Narrative.\" (Attack 1)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.2667,
+     34.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-15T19:45Z",
+    "lat_raw": "34-30N",
+    "lon_raw": "145-23E",
+    "local": "1944-09-16 0545(K)",
+    "page": "rg38-74843872/p26",
+    "note": "Torpedo Attack No. 1, typed \"Lat.34\u00b0-30'N Long.145\u00b0-23' E.\" (zone from Ship Contact 2, (-10)): \"I5 - I8 type Japanese submarine (EC)\"; \"Ship sunk: 1 Japanese submarine of I5 - I8 class.\" JANAC credits RO 42 (965 tons) at this position, dated 15 Sep 1944 (janac:6/p39)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.3833,
+     34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-21T20:40Z",
+    "lat_raw": "33-27 N",
+    "lon_raw": "135-30 E",
+    "local": "1944-09-22 0540(I)",
+    "page": "rg38-74843872/p21",
+    "note": "Ship contacts table, zone typed (-9): \"Small coastal freighter 1000 tons\", 5000 yd, 110 8 kts, PER; \"Too small. Along beach.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.5,
+     33.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-21T23:50Z",
+    "lat_raw": "33-27.5N",
+    "lon_raw": "135-31 E",
+    "typed": "33-27-5 N 135-31 E",
+    "local": "1944-09-22 0850(I)",
+    "page": "rg38-74843872/p23",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-9): PER (latitude typed 33-27-5)",
+    "fix": "typed 33-27-5, read as 27.5 minutes (the narrative and Ship Contact 5 have 33-27.5)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.5167,
+     33.4583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-22T00:35Z",
+    "lat_raw": "33-27.5 N",
+    "lon_raw": "135-30.5 E",
+    "local": "1944-09-22 0935(I)",
+    "page": "rg38-74843872/p21",
+    "note": "Ship contacts table, zone typed (-9): \"Small coastal freighter. 1000 ton\", 5000 yd, 110 7 kts, PER; \"Too small. Along beach.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.5083,
+     33.4583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-22T00:50Z",
+    "lat_raw": "33-28 N",
+    "lon_raw": "135-30 E",
+    "local": "1944-09-22 0950(I)",
+    "page": "rg38-74843872/p23",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-9): PER",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.5,
+     33.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-22T02:05Z",
+    "lat_raw": "33-29.5 N",
+    "lon_raw": "135-30 E",
+    "local": "1944-09-22 1105(I)",
+    "page": "rg38-74843872/p21",
+    "note": "Ship contacts table, zone typed (-9): \"Small Patrol boat\", 6000 yd, 110 9 kts, PER; \"Patrolling back and forth\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.5,
+     33.4917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-22T04:05Z",
+    "lat_raw": "33-30 N",
+    "lon_raw": "135-28 E",
+    "local": "1944-09-22 1305(I)",
+    "page": "rg38-74843872/p21",
+    "note": "Ship contacts table, zone typed (-9): \"Small convoy\", 12,000, 290 8 kts, PER; \"See Narrative.\" (Attack 2)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.4667,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-22T04:15Z",
+    "lat_raw": "33-30 N",
+    "lon_raw": "135-28 E",
+    "local": "1944-09-22 1315(I)",
+    "page": "rg38-74843872/p23",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-9): PER",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.4667,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-22T04:43Z",
+    "lat_raw": "33-29.5N",
+    "lon_raw": "135-29E",
+    "local": "1944-09-22 1343(I)",
+    "page": "rg38-74843872/p28",
+    "note": "Torpedo Attack No. 2, typed \"Lat. 33\u00b0-29 1/2' Long. 135\u00b0-29' E.\" (no N; zone from Ship Contact 7, (-9)): \"Convoy of one 4000 ton AK., one 1500 ton AK., one CHIDORI type torpedo boat; and one small escort.\" Ships sunk: None",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.4833,
+     33.4917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-22T06:05Z",
+    "lat_raw": "33-27 N",
+    "lon_raw": "135-34 E",
+    "local": "1944-09-22 1505(I)",
+    "page": "rg38-74843872/p23",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-9): PER",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.5667,
+     33.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-25T05:53Z",
+    "lat_raw": "33-55 N",
+    "lon_raw": "136-19.5 E",
+    "local": "1944-09-25 1453(I)",
+    "page": "rg38-74843872/p21",
+    "note": "Ship contacts table, zone typed (-9): \"Four patrol boats\", 10,000 yds., 030 10 kts, PER SD; \"Tracked\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.325,
+     33.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-25T06:30Z",
+    "lat_raw": "33-56 N",
+    "lon_raw": "136-18 E",
+    "local": "1944-09-25 1530(I)",
+    "page": "rg38-74843872/p24",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-9): PER",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3,
+     33.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-25T22:47Z",
+    "lat_raw": "33-35 N",
+    "lon_raw": "138-10 E",
+    "local": "1944-09-26 0747(I)",
+    "page": "rg38-74843872/p24",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-9): PER",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.1667,
+     33.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-09-29T13:08Z",
+    "lat_raw": "33-46 N",
+    "lon_raw": "139-50 E",
+    "local": "1944-09-29 2208(I)",
+    "page": "rg38-74843872/p22",
+    "note": "Ship contacts table, zone typed (-9): \"Large Patrol Boat\", 9,000 yds, 220, 5 kts, sight; \"Tracked and ran around.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8333,
+     33.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-29T14:04Z",
+    "lat_raw": "33-39 N",
+    "lon_raw": "139-54 E",
+    "local": "1944-09-29 2304(I)",
+    "page": "rg38-74843872/p24",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-9): Surf, 16 knots",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9,
+     33.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-29T21:37Z",
+    "lat_raw": "32-58N",
+    "lon_raw": "139-32E",
+    "local": "1944-09-30 0637(I)",
+    "page": "rg38-74843872/p30",
+    "note": "Torpedo Attack No. 3: \"Convoy of one 4000 ton AK; one 1500 ton AK; one destroyer; and one small escort.\" Ships sunk: None",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.5333,
+     32.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-09-30T00:42Z",
+    "lat_raw": "32-47 N",
+    "lon_raw": "139-21 E",
+    "local": "1944-09-30 0942(I)",
+    "page": "rg38-74843872/p24",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-9): Surf, 18 knots",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.35,
+     32.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-02T23:36Z",
+    "lat_raw": "34-39 N",
+    "lon_raw": "140-00 E",
+    "local": "1944-10-03 0836(I)",
+    "page": "rg38-74843872/p24",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-9): PER",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0,
+     34.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-11T00:10Z",
+    "lat_raw": "34-36 N",
+    "lon_raw": "139-42 E",
+    "local": "1944-10-11 0910(I)",
+    "page": "rg38-74843872/p25",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-9): PER",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7,
+     34.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-11T00:26Z",
+    "lat_raw": "34-36.5 N",
+    "lon_raw": "139-42 E",
+    "local": "1944-10-11 0926(I)",
+    "page": "rg38-74843872/p25",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-9): PER",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7,
+     34.6083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-11T07:55Z",
+    "lat_raw": "34-41 N",
+    "lon_raw": "139-42 E",
+    "local": "1944-10-11 1655(I)",
+    "page": "rg38-74843872/p25",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-9): PER",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7,
+     34.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-12T22:28Z",
+    "lat_raw": "34-43 N",
+    "lon_raw": "139-41 E",
+    "local": "1944-10-13 0728(I)",
+    "page": "rg38-74843872/p25",
+    "note": "Aircraft contacts table (the submarine's position), zone typed (-9): PER",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6833,
+     34.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-16T03:42Z",
+    "lat_raw": "34-43N",
+    "lon_raw": "139-48E",
+    "local": "1944-10-16 1242(I)",
+    "page": "rg38-74843872/p32",
+    "note": "Torpedo Attack No. 4: \"1500 ton AK or 'Q' ship, identified as ISSIN MARU or similar type.\" Ship sunk: None",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8,
+     34.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Majuro",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-10-25T01:00Z",
+    "lat_raw": "7-06N",
+    "lon_raw": "171-22E",
+    "local": "1944-10-25 1200(L)",
+    "page": "rg38-74843872/p18",
+    "note": "\"Arrived Majuro.\" (typed 25 October (-11), no time; noon assumed; port position placed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.3667,
+     7.1
+    ]
+   }
+  }
+ ]
+}

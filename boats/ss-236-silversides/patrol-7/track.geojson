@@ -1,0 +1,637 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 7,
+    "start": "1943-10-04T18:05Z",
+    "end": "1943-11-08T21:32Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.1667,
+      -26.8
+     ],
+     [
+      158.1,
+      -11.4167
+     ],
+     [
+      158.35,
+      -6.2
+     ],
+     [
+      156.9167,
+      -5.2667
+     ],
+     [
+      153.2,
+      -3.7167
+     ],
+     [
+      153.1667,
+      -3.8333
+     ],
+     [
+      152.8333,
+      -1.95
+     ],
+     [
+      152.8333,
+      -1.8333
+     ],
+     [
+      152.85,
+      -1.65
+     ],
+     [
+      143.2667,
+      1.0
+     ],
+     [
+      148.4167,
+      -1.85
+     ],
+     [
+      147.4,
+      -0.0667
+     ],
+     [
+      147.0833,
+      1.05
+     ],
+     [
+      146.5667,
+      1.7
+     ],
+     [
+      144.65,
+      2.0833
+     ],
+     [
+      144.65,
+      2.0833
+     ],
+     [
+      140.6833,
+      2.75
+     ],
+     [
+      152.05,
+      1.1
+     ],
+     [
+      152.0667,
+      1.0667
+     ],
+     [
+      156.3833,
+      0.1333
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Moreton Bay",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-04T18:05Z",
+    "lat_raw": "26-48S",
+    "lon_raw": "153-10E",
+    "typed": " ",
+    "local": "1943-10-05 0505(L)",
+    "page": "rg38-74848422/p152",
+    "note": "\"Departed vicinity CALOUNDRA HEAD, MORETON BAY, AUSTRALIA and set course to join USS COUCAL, USS GROWLER and USS BALAO\" (\"All times 'Love' -11, unless specified otherwise\")",
+    "fix": "placed off Caloundra Head, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.1667,
+     -26.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-08T21:00Z",
+    "lat_raw": "11-25S",
+    "lon_raw": "158-06E",
+    "typed": "11-25S 15806E",
+    "local": "1943-10-09 0800(L)",
+    "page": "rg38-74848422/p171",
+    "note": "Aircraft contacts (date typed \"Oct. 9\"): Unknown, 20 miles, Unknown, Lookout; \"Probably friendly.\"",
+    "fix": "longitude typed without its hyphen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.1,
+     -11.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-10T21:03Z",
+    "lat_raw": "6-12S",
+    "lon_raw": "158-21E",
+    "local": "1943-10-11 0803(L)",
+    "page": "rg38-74848422/p171",
+    "note": "Aircraft contacts (date typed \"Oct. 11\"): Unknown, 25 miles, Lookout; \"Plane did not sight us.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.35,
+     -6.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-11T04:01Z",
+    "lat_raw": "5-16S",
+    "lon_raw": "156-55E",
+    "local": "1943-10-11 1501(L)",
+    "page": "rg38-74848422/p171",
+    "note": "Aircraft contacts (date typed \"Oct. 11\"): PBY or \"CHERRY\", 6 miles, 180 T/110 kts., Lookout; submerged",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.9167,
+     -5.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-12T00:13Z",
+    "lat_raw": "3-43S",
+    "lon_raw": "153-12E",
+    "local": "1943-10-12 1113(L)",
+    "page": "rg38-74848422/p171",
+    "note": "Aircraft contacts (date typed \"Oct. 12\"): \"LILLY\", 6 miles, 330/200, Periscope; \"Two planes of same type\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.2,
+     -3.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-12T19:58Z",
+    "lat_raw": "3-50S",
+    "lon_raw": "153-10E",
+    "local": "1943-10-13 0658(L)",
+    "page": "rg38-74848422/p171",
+    "note": "Aircraft contacts (date typed \"Oct. 13\"): \"DAVE\", 7 miles, 170 T/125, Periscope",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.1667,
+     -3.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-14T00:40Z",
+    "lat_raw": "1-57S",
+    "lon_raw": "152-50E",
+    "local": "1943-10-14 1140(L)",
+    "page": "rg38-74848422/p171",
+    "note": "Aircraft contacts (date typed \"Oct. 14\"): \"SALLY\", 6 miles, 000 T/140, Lookout; submerged",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.8333,
+     -1.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-14T02:02Z",
+    "lat_raw": "1-50S",
+    "lon_raw": "152-50E",
+    "local": "1943-10-14 1302(L)",
+    "page": "rg38-74848422/p171",
+    "note": "Aircraft contacts (date typed \"Oct. 14\"): Unknown, 10 miles, Lookout; submerged",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.8333,
+     -1.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-14T05:30Z",
+    "lat_raw": "1-39S",
+    "lon_raw": "152-51E",
+    "local": "1943-10-14 1630(L)",
+    "page": "rg38-74848422/p171",
+    "note": "Aircraft contacts (date typed \"Oct.14\"): \"MAVIS\", 6 miles, 180/110, Periscope; \"Plane took advantage of low clouds.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.85,
+     -1.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-10-15T12:33Z",
+    "lat_raw": "1-00S",
+    "lon_raw": "150-53E",
+    "local": "1943-10-15 2333(L)",
+    "page": "rg38-74848422/p171",
+    "note": "Ship contacts (date typed \"Oct.15\"): Patrol Boat or SS, 12,000, Various, Lookout; \"Possibly GROWLER or GATO, avoided.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8833,
+     -1.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-10-17T03:16Z",
+    "lat_raw": "0-23N",
+    "lon_raw": "142-03E",
+    "local": "1943-10-17 1416(L)",
+    "page": "rg38-74848422/p171",
+    "note": "Ship contacts (date typed \"Oct.17\"): 3 AK or AP 2 AO, 2 PC, 25 miles, Var. Courses Speed 9.5; \"Attack # 1. Sank TAIRIN MARU.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.05,
+     0.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-17T18:39Z",
+    "lat_raw": "1-00N",
+    "lon_raw": "143-16E",
+    "local": "1943-10-18 0539(L)",
+    "page": "rg38-74848422/p173",
+    "note": "Torpedo attack form (zone L): the convoy of ship contact 2; JANAC's TAIRIN MARU (1-00N 143-16E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.2667,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-19T20:58Z",
+    "lat_raw": "1-51S",
+    "lon_raw": "148-25E",
+    "local": "1943-10-20 0758(L)",
+    "page": "rg38-74848422/p172",
+    "note": "Aircraft contacts (date typed \"Oct. 20\"): \"DAVE\", 8 miles, Var/125, Periscope; \"Plane apparently patrolling. MUSSAU Area.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.4167,
+     -1.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-21T06:16Z",
+    "lat_raw": "0-04S",
+    "lon_raw": "147-24E",
+    "local": "1943-10-21 1716(L)",
+    "page": "rg38-74848422/p172",
+    "note": "Aircraft contacts (date typed \"Oct. 21\"): Unknown, 14 miles, Radar; \"Not sighted due to low clouds.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.4,
+     -0.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-22T19:23Z",
+    "lat_raw": "1-03N",
+    "lon_raw": "147-05E",
+    "typed": "1-03S 147-05E",
+    "local": "1943-10-23 0623(L)",
+    "page": "rg38-74848422/p174",
+    "note": "Torpedo attack form (zone L): \"Convoy of six ships, possibly more\"; four stern tubes, a premature (narrative p162); sank \"Probably none\"",
+    "fix": "the narrative types the boat at 1-42N 146-34E at 1225 the same day (p163), 168 miles from 1-03S; read as N, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.0833,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-23T01:25Z",
+    "lat_raw": "1-42N",
+    "lon_raw": "146-34E",
+    "local": "1943-10-23 1225(L)",
+    "page": "rg38-74848422/p172",
+    "note": "Aircraft contacts (date typed \"Oct. 23\"): Unknown, 10 miles, Lookout; \"Apparently equipped with radar\" (the narrative, p163, numbers it AIRCRAFT CONTACT # 12 and types the same position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.5667,
+     1.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-23T13:43Z",
+    "lat_raw": "2-05N",
+    "lon_raw": "144-39E",
+    "local": "1943-10-24 0043(L)",
+    "page": "rg38-74848422/p175",
+    "note": "Torpedo attack form (zone L): six bow tubes; \"One AK estimated 7000 tons. One AK named KAZAN MARU, 1893 Tons.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.65,
+     2.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-24T07:49Z",
+    "lat_raw": "2-05N",
+    "lon_raw": "144-39E",
+    "local": "1943-10-24 1849(L)",
+    "page": "rg38-74848422/p176",
+    "note": "Torpedo attack form (zone L): a passenger freighter resembling JOHORE MARU, the cripple of Attack 3; gun attack tried first (the form types the night attack's position again)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.65,
+     2.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-25T14:10Z",
+    "lat_raw": "2-45N",
+    "lon_raw": "140-41E",
+    "local": "1943-10-26 0110(L)",
+    "page": "rg38-74848422/p177",
+    "note": "Torpedo attack form (zone L): the convoy's remnants, three medium AK",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.6833,
+     2.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-28T02:25Z",
+    "lat_raw": "1-06N",
+    "lon_raw": "152-03E",
+    "local": "1943-10-28 1325(L)",
+    "page": "rg38-74848422/p172",
+    "note": "Aircraft contacts (date typed \"Oct. 28\"): Unknown, 6 miles, Radar",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.05,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-28T03:30Z",
+    "lat_raw": "1-04N",
+    "lon_raw": "152-04E",
+    "typed": "1-04N 152-04",
+    "local": "1943-10-28 1430(L)",
+    "page": "rg38-74848422/p172",
+    "note": "Aircraft contacts (date typed \"Oct. 28\"): \"MAVIS\", 6 miles, 240/110, Lookout; \"Probably same as contact # 12.\" (no E typed)",
+    "fix": "hemisphere not typed; E as the row before"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.0667,
+     1.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-29T02:10Z",
+    "lat_raw": "0-08N",
+    "lon_raw": "156-23E",
+    "local": "1943-10-29 1310(L)",
+    "page": "rg38-74848422/p172",
+    "note": "Aircraft contacts (date typed \"Oct. 29\"): Unknown, 8 miles, Radar; \"Apparently equipped with radar.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.3833,
+     0.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-08T21:32Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1943-11-08 1132(W)",
+    "page": "rg38-74848422/p169",
+    "note": "\"1132 W Moored Submarine Base, Pearl Harbor, T.H.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

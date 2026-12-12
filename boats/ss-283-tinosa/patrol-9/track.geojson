@@ -1,0 +1,1515 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 9,
+    "start": "1945-03-01T23:56Z",
+    "end": "1945-04-07T05:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -164.02,
+      20.6833
+     ],
+     [
+      -170.93,
+      20.7267
+     ],
+     [
+      -177.53,
+      20.5983
+     ],
+     [
+      175.6533,
+      20.2667
+     ],
+     [
+      168.7883,
+      20.1117
+     ],
+     [
+      162.2367,
+      19.5467
+     ],
+     [
+      155.5217,
+      18.9133
+     ],
+     [
+      149.2533,
+      17.4483
+     ],
+     [
+      145.7167,
+      15.2333
+     ],
+     [
+      145.7167,
+      15.2333
+     ],
+     [
+      141.3633,
+      15.5467
+     ],
+     [
+      137.545,
+      18.0917
+     ],
+     [
+      137.4933,
+      22.225
+     ],
+     [
+      137.5317,
+      26.8033
+     ],
+     [
+      133.6167,
+      29.25
+     ],
+     [
+      129.4333,
+      28.7833
+     ],
+     [
+      129.0333,
+      28.7967
+     ],
+     [
+      127.5,
+      28.7167
+     ],
+     [
+      127.0833,
+      28.4833
+     ],
+     [
+      126.8583,
+      28.5833
+     ],
+     [
+      126.61,
+      28.7433
+     ],
+     [
+      126.1917,
+      28.7833
+     ],
+     [
+      125.8967,
+      28.9367
+     ],
+     [
+      125.045,
+      29.5
+     ],
+     [
+      124.65,
+      29.6167
+     ],
+     [
+      124.625,
+      28.975
+     ],
+     [
+      124.9417,
+      29.2283
+     ],
+     [
+      128.5217,
+      31.4167
+     ],
+     [
+      129.4317,
+      32.295
+     ],
+     [
+      128.97,
+      31.495
+     ],
+     [
+      129.0567,
+      30.5117
+     ],
+     [
+      129.0833,
+      28.4333
+     ],
+     [
+      132.09,
+      29.1583
+     ],
+     [
+      132.25,
+      29.1583
+     ],
+     [
+      133.2367,
+      29.395
+     ],
+     [
+      137.3683,
+      29.4417
+     ],
+     [
+      137.4017,
+      23.18
+     ],
+     [
+      138.5233,
+      17.4083
+     ],
+     [
+      144.2233,
+      13.945
+     ],
+     [
+      144.6667,
+      13.45
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl Harbor",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-01T23:56Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1945-03-01 1426(VW)",
+    "page": "rg38-74856464/p41",
+    "note": "\"Observers left ship in retriever. Underway for SAIPAN.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-03-02T19:21Z",
+    "lat_raw": "20-44.9N",
+    "lon_raw": "162-52.2W",
+    "local": "1945-03-02 0951(VW)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): USS BATFISH Submarine, 11,000 yds, 090 18 kts, sight",
+    "fix": "ship-contact positions are the target's; zone VW as the narrative's 1000(VW) (p41), which types 1000"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -162.87,
+     20.7483
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-02",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-02T22:00Z",
+    "lat_raw": "20-41N",
+    "lon_raw": "164-01.2W",
+    "typed": "20-41 N. 164-01.2W",
+    "local": "1945-03-02 1200(W)",
+    "page": "rg38-74856464/p41",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -164.02,
+     20.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-03",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-03T23:00Z",
+    "lat_raw": "20-43.6N",
+    "lon_raw": "170-55.8W",
+    "typed": "20-43.6N. 170-55.8W.",
+    "local": "1945-03-03 1200(X)",
+    "page": "rg38-74856464/p41",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -170.93,
+     20.7267
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-04",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-04T23:00Z",
+    "lat_raw": "20-35.9N",
+    "lon_raw": "177-31.8W",
+    "typed": "20-35.9N. 177-31.8W.",
+    "local": "1945-03-04 1200(X)",
+    "page": "rg38-74856464/p41",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.53,
+     20.5983
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-06",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-06T00:00Z",
+    "lat_raw": "20-16N",
+    "lon_raw": "175-39.2E",
+    "typed": "20-16N. 175-39.2E.",
+    "local": "1945-03-06 1200(M)",
+    "page": "rg38-74856464/p41",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     175.6533,
+     20.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-07",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-07T01:00Z",
+    "lat_raw": "20-06.7N",
+    "lon_raw": "168-47.3E",
+    "typed": "20-06.7N. 168-47.3#.",
+    "local": "1945-03-07 1200(L)",
+    "page": "rg38-74856464/p41",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     168.7883,
+     20.1117
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-08",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-08T01:00Z",
+    "lat_raw": "19-32.8N",
+    "lon_raw": "162-14.2E",
+    "typed": "19-32.8N. 162-14.2E.",
+    "local": "1945-03-08 1200(L)",
+    "page": "rg38-74856464/p42",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     162.2367,
+     19.5467
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-09",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-09T02:00Z",
+    "lat_raw": "18-54.8N",
+    "lon_raw": "155-31.3E",
+    "typed": "18-54.8N. 155-31.3E.",
+    "local": "1945-03-09 1200(K)",
+    "page": "rg38-74856464/p42",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.5217,
+     18.9133
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-10",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-10T02:00Z",
+    "lat_raw": "17-26.9N",
+    "lon_raw": "149-15.2E",
+    "typed": "17-26.9N. 149-15.2E.",
+    "local": "1945-03-10 1200(K)",
+    "page": "rg38-74856464/p42",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.2533,
+     17.4483
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Saipan",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-11T00:46Z",
+    "lat_raw": "15-14N",
+    "lon_raw": "145-43E",
+    "typed": " ",
+    "local": "1945-03-11 1046(K)",
+    "page": "rg38-74856464/p42",
+    "note": "\"Moored starboard side to U.S.S. FULTON, in TANAPAG HARBOR, M.I.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.7167,
+     15.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Saipan",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-17T04:34Z",
+    "lat_raw": "15-14N",
+    "lon_raw": "145-43E",
+    "typed": " ",
+    "local": "1945-03-17 1334(I)",
+    "page": "rg38-74856464/p43",
+    "note": "\"Underway from TANAPAG HARBOR, M.I., for ninth War Patrol.\" (\"All times hereafter are ITEM\"; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.7167,
+     15.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-18",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-18T03:00Z",
+    "lat_raw": "15-32.8N",
+    "lon_raw": "141-21.8E",
+    "typed": "15.32.8N. 141-21.8E.",
+    "local": "1945-03-18 1200(I)",
+    "page": "rg38-74856464/p43",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.3633,
+     15.5467
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-03-18T11:40Z",
+    "lat_raw": "16-24.0N",
+    "lon_raw": "140-09.7E",
+    "local": "1945-03-18 2040(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): USS HADDOCK (SS231), radar interference",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.1617,
+     16.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-03-19T01:40Z",
+    "lat_raw": "18-07N",
+    "lon_raw": "135-07E",
+    "local": "1945-03-19 1040(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): USS SPADEFISH, 13,000yds, 300 18 knots, sight",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.1167,
+     18.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-19",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-19T03:00Z",
+    "lat_raw": "18-05.5N",
+    "lon_raw": "137-32.7E",
+    "typed": "18-05.5N. 137-32.7E.",
+    "local": "1945-03-19 1200(I)",
+    "page": "rg38-74856464/p43",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.545,
+     18.0917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-20",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-20T03:00Z",
+    "lat_raw": "22-13.5N",
+    "lon_raw": "137-29.6E",
+    "typed": "22-13.5N. 137-29.6E.",
+    "local": "1945-03-20 1200(I)",
+    "page": "rg38-74856464/p43",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.4933,
+     22.225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-03-20T18:10Z",
+    "lat_raw": "24-33N",
+    "lon_raw": "137-35.2E",
+    "local": "1945-03-21 0310(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): USS BLUEFISH (SS222), 6,800yds, 090 12 knots, radar; \"Challenge not answered\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.5867,
+     24.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-03-20T22:12Z",
+    "lat_raw": "25-44N",
+    "lon_raw": "137-27E",
+    "local": "1945-03-21 0712(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): USS DEVILFISH, 16000yds, 180 14 knots, sight; \"Exchanged calls visually.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.45,
+     25.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-21",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-21T03:00Z",
+    "lat_raw": "26-48.2N",
+    "lon_raw": "137-31.9E",
+    "typed": "26-48.2N. 137-31.9E.",
+    "local": "1945-03-21 1200(I)",
+    "page": "rg38-74856464/p43",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.5317,
+     26.8033
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-22",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-22T03:00Z",
+    "lat_raw": "29-15N",
+    "lon_raw": "133-37E",
+    "typed": "29-15N. 133-37E.",
+    "local": "1945-03-22 1200(I)",
+    "page": "rg38-74856464/p44",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.6167,
+     29.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-22T21:05Z",
+    "lat_raw": "28-47N",
+    "lon_raw": "129-26E",
+    "typed": "28-47N. 129-26E.",
+    "local": "1945-03-23 0605(I)",
+    "page": "rg38-74856464/p44",
+    "note": "\"Submerged at LAT. 28-47N., LONG. 129-26E., with APR 1 signal on 153 mgs.\"",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4333,
+     28.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-23",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-23T03:00Z",
+    "lat_raw": "28-47.8N",
+    "lon_raw": "129-02E",
+    "typed": "28-47.8N. 129-02E.",
+    "local": "1945-03-23 1200(I)",
+    "page": "rg38-74856464/p44",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0333,
+     28.7967
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-03-23T09:37Z",
+    "lat_raw": "28-37.9N",
+    "lon_raw": "128-51.5E",
+    "local": "1945-03-23 1837(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): 2 PC Patrol Boats, 10000yds, 000 8 knots, pinging, radar",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.8583,
+     28.6317
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-03-23T22:02Z",
+    "lat_raw": "28-57N",
+    "lon_raw": "127-47E",
+    "local": "1945-03-24 0702(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): Unidentified (Mast), 18,000yds, sight; \"Doubtful contact.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.7833,
+     28.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-24",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-24T03:00Z",
+    "lat_raw": "28-43N",
+    "lon_raw": "127-30E",
+    "typed": "28-43N. 127-30E.",
+    "local": "1945-03-24 1200(I)",
+    "page": "rg38-74856464/p45",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.5,
+     28.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-25",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-25T03:00Z",
+    "lat_raw": "28-29N",
+    "lon_raw": "127-05E",
+    "typed": "28-29N. 127-05E.",
+    "local": "1945-03-25 1200(I)",
+    "page": "rg38-74856464/p45",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0833,
+     28.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-25T07:20Z",
+    "lat_raw": "28-35N",
+    "lon_raw": "126-51.5E",
+    "typed": "28-35N. 126-51.5E.",
+    "local": "1945-03-25 1620(I)",
+    "page": "rg38-74856464/p45",
+    "note": "\"Sighted floating mine ... LAT. 28-35N., LONG. 126-51.5E.\" (the boat's position, near the mine)",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.8583,
+     28.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-25T13:20Z",
+    "lat_raw": "28-44.6N",
+    "lon_raw": "126-36.6E",
+    "typed": "28-44.6N. 126-36.6E.",
+    "local": "1945-03-25 2220(I)",
+    "page": "rg38-74856464/p46",
+    "note": "\"Attempted to anchor ... chain parted ... Position LAT. 28-44.6N., LONG. 126-36.6E.\"",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.61,
+     28.7433
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-25T22:58Z",
+    "lat_raw": "28-47N",
+    "lon_raw": "126-11.5E",
+    "typed": "28-47N. 126-11.5E.",
+    "local": "1945-03-26 0758(I)",
+    "page": "rg38-74856464/p46",
+    "note": "\"Sank Type 93 Mod.1 mine with small arms. Position LAT. 28-47N., LONG. 126-11.5E.\"",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.1917,
+     28.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-26",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-26T03:00Z",
+    "lat_raw": "28-56.2N",
+    "lon_raw": "125-53.8E",
+    "typed": "28-56.2N. 125-53.8E.",
+    "local": "1945-03-26 1200(I)",
+    "page": "rg38-74856464/p46",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.8967,
+     28.9367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-26T22:38Z",
+    "lat_raw": "29-30N",
+    "lon_raw": "125-02.7E",
+    "typed": "29-30N. 125-02.7E.",
+    "local": "1945-03-27 0738(I)",
+    "page": "rg38-74856464/p46",
+    "note": "\"Sank Type 93 Mod. 1 mine with small arms. Position LAT. 29-30N., LONG. 125-02.7E.\"",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.045,
+     29.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-27",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-27T03:00Z",
+    "lat_raw": "29-37N",
+    "lon_raw": "124-39E",
+    "typed": "29-37N. 124-39E.",
+    "local": "1945-03-27 1200(I)",
+    "page": "rg38-74856464/p46",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.65,
+     29.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-27T21:28Z",
+    "lat_raw": "28-58.5N",
+    "lon_raw": "124-37.5E",
+    "typed": "28-58.5N. 124-37.5E.",
+    "local": "1945-03-28 0628(I)",
+    "page": "rg38-74856464/p46",
+    "note": "\"Commenced running through oil slicks, dead Japs, and other debris ... LAT. 28-58.5N., LONG. 124-37.5E.\"",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.625,
+     28.975
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-28",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-28T03:00Z",
+    "lat_raw": "29-13.7N",
+    "lon_raw": "124-56.5E",
+    "typed": "29-13.7N. 124-56.5E.",
+    "local": "1945-03-28 1200(I)",
+    "page": "rg38-74856464/p46",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.9417,
+     29.2283
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-03-28T03:40Z",
+    "lat_raw": "29-14.8N",
+    "lon_raw": "124-56.7E",
+    "local": "1945-03-28 1240(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): Sampan, 12,000yds, 275 2 knots, periscope",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.945,
+     29.2467
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-03-28T23:47Z",
+    "lat_raw": "21-35.7N",
+    "lon_raw": "127-57.8E",
+    "typed": "21-35.7N. 127-57.8E.",
+    "local": "1945-03-29 0847(I)",
+    "page": "rg38-74856464/p47",
+    "note": "\"Passed floating Type 93 mine ... LAT. 21-35.7N., LONG 127-57.8E.\" (latitude 21 as typed; the day's noon is 31-25N)",
+    "fix": "points typed after the figures; off the track: 21-35.7N is 600 nm south of the noon, probably 31-35.7N, which cannot be told"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.9633,
+     21.595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-29",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-29T03:00Z",
+    "lat_raw": "31-25N",
+    "lon_raw": "128-31.3E",
+    "typed": "31-25N. 128-31.3E.",
+    "local": "1945-03-29 1200(I)",
+    "page": "rg38-74856464/p47",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.5217,
+     31.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-30",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-30T03:00Z",
+    "lat_raw": "32-17.7N",
+    "lon_raw": "129-25.9E",
+    "typed": "32-17.7N. 129-25.9E.",
+    "local": "1945-03-30 1200(I)",
+    "page": "rg38-74856464/p47",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4317,
+     32.295
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 03-31",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-03-31T03:00Z",
+    "lat_raw": "31-29.7N",
+    "lon_raw": "128-58.2E",
+    "typed": "31-29.7N. 128-58.2E.",
+    "local": "1945-03-31 1200(I)",
+    "page": "rg38-74856464/p47",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.97,
+     31.495
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-03-31T08:10Z",
+    "lat_raw": "31-26.0N",
+    "lon_raw": "129-17.8E",
+    "local": "1945-03-31 1710(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): Small landing craft, 6 mile, starboard lookout; \"Approx 25 live Japs in boat.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.2967,
+     31.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 04-01",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-04-01T03:00Z",
+    "lat_raw": "30-30.7N",
+    "lon_raw": "129-03.4E",
+    "typed": "30-30.7N. 129-03.4E.",
+    "local": "1945-04-01 1200(I)",
+    "page": "rg38-74856464/p48",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0567,
+     30.5117
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-04-01T03:24Z",
+    "lat_raw": "30-30.7N",
+    "lon_raw": "129-03.4E",
+    "local": "1945-04-01 1224(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): 6 mine craft, 14,000yds, 225 12 knots, pinging, sonar; \"Turned toward. Sighted, went by.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0567,
+     30.5117
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 04-02",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-04-02T03:00Z",
+    "lat_raw": "28-26N",
+    "lon_raw": "129-05E",
+    "typed": "28-26N. 129-05E.",
+    "local": "1945-04-02 1200(I)",
+    "page": "rg38-74856464/p49",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0833,
+     28.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-04-02T21:50Z",
+    "lat_raw": "29-09.5N",
+    "lon_raw": "132-05.4E",
+    "typed": "29-09.5N. 132-05.4E.",
+    "local": "1945-04-03 0650(I)",
+    "page": "rg38-74856464/p49",
+    "note": "\"Sighted a packaged or still-bound-up aviators life raft. LAT. 29-09.5N., LONG. 132-05.4E.\"",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.09,
+     29.1583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-04-02T22:24Z",
+    "lat_raw": "29-09.5N",
+    "lon_raw": "132-15E",
+    "typed": "29-09.5N. 132-15E.",
+    "local": "1945-04-03 0724(I)",
+    "page": "rg38-74856464/p49",
+    "note": "\"Sighted a Type 93 mine afloat. Attempted to sink or explode it ... LAT. 29-09.5N., LONG. 132-15E.\"",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.25,
+     29.1583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 04-03",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-04-03T03:00Z",
+    "lat_raw": "29-23.7N",
+    "lon_raw": "133-14.2E",
+    "typed": "29-23:7N. 133-14.2E.",
+    "local": "1945-04-03 1200(I)",
+    "page": "rg38-74856464/p49",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.2367,
+     29.395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 04-04",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-04-04T03:00Z",
+    "lat_raw": "29-26.5N",
+    "lon_raw": "137-22.1E",
+    "typed": "29-26.5N. 137-22.1E.",
+    "local": "1945-04-04 1200(I)",
+    "page": "rg38-74856464/p50",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.3683,
+     29.4417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-04-04T03:40Z",
+    "lat_raw": "29-26.5N",
+    "lon_raw": "137-22.1E",
+    "local": "1945-04-04 1240(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): USS SUNFISH (SS281), 6 miles, 000 12 knots, high periscope",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.3683,
+     29.4417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 04-05",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-04-05T03:00Z",
+    "lat_raw": "23-10.8N",
+    "lon_raw": "137-24.1E",
+    "typed": "23-10.8N. 137-24.1E.",
+    "local": "1945-04-05 1200(I)",
+    "page": "rg38-74856464/p50",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.4017,
+     23.18
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-04-05T07:02Z",
+    "lat_raw": "22-06.2N",
+    "lon_raw": "137-24.0E",
+    "local": "1945-04-05 1602(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): USS SENNETT (SS408), 12,000yds, 000 12 knots, starboard lookout; \"Unable to establish communications.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.4,
+     22.1033
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 04-06",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-04-06T03:00Z",
+    "lat_raw": "17-24.5N",
+    "lon_raw": "138-31.4E",
+    "typed": "17-24.5N. 138-31.4E.",
+    "local": "1945-04-06 1200(I)",
+    "page": "rg38-74856464/p50",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.5233,
+     17.4083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-04-06T17:15Z",
+    "lat_raw": "15-17.5N",
+    "lon_raw": "141-55.6E",
+    "typed": "15-17.5N 141-55.6",
+    "local": "1945-04-07 0215(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): USS BONEFISH (SS223) SS, 20 miles, 000 15 knots, SJ radar interference",
+    "fix": "ship-contact positions are the target's; longitude typed without E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.9267,
+     15.2917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-04-06T21:55Z",
+    "lat_raw": "15-17.5N",
+    "lon_raw": "141-55.6E",
+    "typed": "15-17.5N 141-55.6",
+    "local": "1945-04-07 0655(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): Friendly SS, 5 miles, 320 14, high periscope; \"Unable to establish communication.\"",
+    "fix": "ship-contact positions are the target's; longitude typed without E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.9267,
+     15.2917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon 04-07",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-04-07T03:00Z",
+    "lat_raw": "13-56.7N",
+    "lon_raw": "144-13.4E",
+    "typed": "13-56.7N. 144-13.4E.",
+    "local": "1945-04-07 1200(I)",
+    "page": "rg38-74856464/p50",
+    "note": "\"1200 Position\" in the day's entries",
+    "fix": "points typed after the figures"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.2233,
+     13.945
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Guam",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1945-04-07T05:00Z",
+    "lat_raw": "13-27N",
+    "lon_raw": "144-40E",
+    "typed": " ",
+    "local": "1945-04-07 1400(I)",
+    "page": "rg38-74856464/p51",
+    "note": "\"Moored to starboard side U.S.S. PROTEUS(AS19), in Apra Harbor, GUAM.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6667,
+     13.45
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+# USS BOWFIN (SS-287). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: BOWFIN
+hull: SS-287
+class: Balao
+silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Balao class; on her second war patrol, November and December 1943, from Fremantle through Makassar Strait and Sibutu to the coast of Indochina off Cape Varella, where with BILLFISH she attacked two convoys"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 25 Aug 1943 – 10 Oct 1943, area: "South China Sea: Macclesfield Bank, the Indochina coast" }
+    - { n: 2, name: Second War Patrol, dates: 1 Nov 1943 – 9 Dec 1943 }

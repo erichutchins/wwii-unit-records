@@ -1,0 +1,288 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1942-06-25T18:30Z",
+    "end": "1942-08-11T01:35Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      177.45,
+      51.7333
+     ],
+     [
+      -166.5333,
+      53.8833
+     ],
+     [
+      -166.5333,
+      53.8833
+     ],
+     [
+      -178.2333,
+      53.05
+     ],
+     [
+      -176.8,
+      52.9167
+     ],
+     [
+      -176.9167,
+      52.7083
+     ],
+     [
+      -175.4667,
+      52.75
+     ],
+     [
+      -177.3167,
+      52.5833
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-25T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-06-25 0900(VW)",
+    "page": "rg38-74814512/p04",
+    "note": "'Underway from Pearl in company with TRITON escorted by LITCHFIELD in accordance with ComTask Force Seven dispatch 240064.' (time typed 0900-VX; port position)",
+    "fix": "port position, not typed; zone typed VX, read as VW (Hawaii war time, as FINBACK patrol 2 types it)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-07-06T02:54Z",
+    "lat_raw": "51-44N",
+    "lon_raw": "177-27E",
+    "typed": "51\u00b0-44' N 177\u00b0-27' E",
+    "local": "1942-07-05 1454(Y)",
+    "page": "rg38-74814512/p10",
+    "note": "Ship contact 4 (table): course 060, speed 17, 'Two Destroyers (1 Amagiri Class and 1 Asashio Class)'",
+    "fix": "degree and minute marks removed; the targets' position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     177.45,
+     51.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-06T03:07Z",
+    "lat_raw": "51-44N",
+    "lon_raw": "177-27E",
+    "typed": "51\u00b0-44' N 177\u00b0-27' E",
+    "local": "1942-07-05 1507(Y)",
+    "page": "rg38-74814512/p05",
+    "note": "Narrative: 'At 1507 fired tubes #1, #2 and #3 at first destroyer and #4, #5 and #6 at second destroyer ... Received total of eighteen depth charges and heard one explosion. Time of explosion indicates one hit on second destroyer.' (no attack form; placed at ship contact 4, 13 minutes earlier, range 6500 yards. The endorsement credits FINBACK with damage to one destroyer, p02; JANAC credits nothing on this patrol, janac:6/p12)",
+    "fix": "placed (assumed): ship contact 4's position (p10)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     177.45,
+     51.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Dutch Harbor",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-17T23:00Z",
+    "lat_raw": "53-53N",
+    "lon_raw": "166-32W",
+    "local": "1942-07-17 1300(W)",
+    "page": "rg38-74814512/p07",
+    "note": "'Arrived Dutch Harbor, transferred patient and commenced taking on fuel and stores.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -166.5333,
+     53.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Dutch Harbor",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-20T02:00Z",
+    "lat_raw": "53-53N",
+    "lon_raw": "166-32W",
+    "local": "1942-07-19 1600(W)",
+    "page": "rg38-74814512/p07",
+    "note": "'Underway for station assigned in ComTaskFor Eight Operation Order No. 8-42, off Kiska Island.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -166.5333,
+     53.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-09T17:38Z",
+    "lat_raw": "53-03 N",
+    "lon_raw": "178-14 W",
+    "local": "1942-08-09 0538(Y)",
+    "page": "rg38-74814512/p10",
+    "note": "Aircraft contact (table): PBY (JAP 97), altitude 500, course 030",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -178.2333,
+     53.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-09T22:52Z",
+    "lat_raw": "52-55 N",
+    "lon_raw": "176-48W",
+    "typed": "52-55 N 176-48 N",
+    "local": "1942-08-09 1052(Y)",
+    "page": "rg38-74814512/p10",
+    "note": "Aircraft contact (table): 'Radar contacts - Plane not sighted.'",
+    "fix": "longitude typed N: W, as the other rows"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -176.8,
+     52.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-10T01:40Z",
+    "lat_raw": "52-42.5 N",
+    "lon_raw": "176-55 W",
+    "local": "1942-08-09 1340(Y)",
+    "page": "rg38-74814512/p10",
+    "note": "Aircraft contact (table): 'Made dive when \"Tip\" got in to from 12 to 15 miles'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -176.9167,
+     52.7083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-10T20:39Z",
+    "lat_raw": "52-45 N",
+    "lon_raw": "175-28 W",
+    "local": "1942-08-10 0839(Y)",
+    "page": "rg38-74814512/p10",
+    "note": "Aircraft contact (table): (radar; not sighted)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -175.4667,
+     52.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-11T01:35Z",
+    "lat_raw": "52-35 N",
+    "lon_raw": "177-19 W",
+    "local": "1942-08-10 1335(Y)",
+    "page": "rg38-74814512/p10",
+    "note": "Aircraft contact (table): (radar; not sighted)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3167,
+     52.5833
+    ]
+   }
+  }
+ ]
+}

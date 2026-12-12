@@ -1,0 +1,1024 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 4,
+    "start": "1942-07-12T01:00Z",
+    "end": "1942-09-01T19:33Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -158.1167,
+      21.3
+     ],
+     [
+      -158.8,
+      21.1333
+     ],
+     [
+      -160.7667,
+      20.3833
+     ],
+     [
+      -162.8333,
+      20.0833
+     ],
+     [
+      154.7,
+      9.8167
+     ],
+     [
+      151.3,
+      7.4
+     ],
+     [
+      151.1067,
+      7.43
+     ],
+     [
+      150.1667,
+      7.6167
+     ],
+     [
+      149.75,
+      7.5333
+     ],
+     [
+      150.0667,
+      7.4167
+     ],
+     [
+      150.2967,
+      7.6167
+     ],
+     [
+      150.72,
+      7.6367
+     ],
+     [
+      150.6167,
+      7.79
+     ],
+     [
+      150.9,
+      7.7167
+     ],
+     [
+      151.0167,
+      7.6833
+     ],
+     [
+      151.225,
+      7.7233
+     ],
+     [
+      151.05,
+      7.7833
+     ],
+     [
+      150.0667,
+      7.3667
+     ],
+     [
+      131.3,
+      1.05
+     ],
+     [
+      129.0833,
+      0.0
+     ],
+     [
+      127.8833,
+      -3.9667
+     ],
+     [
+      123.25,
+      -10.5
+     ],
+     [
+      113.85,
+      -19.0333
+     ],
+     [
+      112.35,
+      -26.5
+     ],
+     [
+      113.625,
+      -30.1333
+     ],
+     [
+      113.6583,
+      -30.1667
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-12T01:00Z",
+    "lat_raw": "21-18N",
+    "lon_raw": "158-07W",
+    "local": "1942-07-11 1400(X)",
+    "page": "rg38-74819842/p03",
+    "note": "\"Took departure on course 254 T, escorted by U.S.S. BREESE\" from the operating area off BARBER'S POINT (placed at Barbers Point: assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -158.1167,
+     21.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-12T02:33Z",
+    "lat_raw": "21-08N",
+    "lon_raw": "158-48W",
+    "local": "1942-07-11 1603(WX)",
+    "page": "rg38-74819842/p19",
+    "note": "Aircraft table: PBY, easterly, 1000 ft, friendly",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -158.8,
+     21.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-07-12T17:05Z",
+    "lat_raw": "20-23N",
+    "lon_raw": "161-45W",
+    "local": "1942-07-12 0605(X)",
+    "page": "rg38-74819842/p19",
+    "note": "Aircraft table: PBY, westerly, 1000 ft, friendly",
+    "fix": "Four hours before Air 3 a degree further east: one of the two longitudes is the planes' or a slip"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -161.75,
+     20.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-12T17:10Z",
+    "lat_raw": "20-23N",
+    "lon_raw": "160-46W",
+    "local": "1942-07-12 0610(X)",
+    "page": "rg38-74819842/p19",
+    "note": "Aircraft table: PBY, westerly, 1000 ft, friendly",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -160.7667,
+     20.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-12T23:25Z",
+    "lat_raw": "20-05N",
+    "lon_raw": "162-50W",
+    "local": "1942-07-12 1225(X)",
+    "page": "rg38-74819842/p19",
+    "note": "Aircraft table: PBY, easterly, 800 ft, friendly",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -162.8333,
+     20.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-07-22T20:20Z",
+    "lat_raw": "09-45N",
+    "lon_raw": "154-38E",
+    "local": "1942-07-23 0620(K)",
+    "page": "rg38-74819842/p18",
+    "note": "Vessels table: patrol vessel (Q-ship type), 200-250 ft, course 085 T, 5 kts (three torpedoes - no hits) (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.6333,
+     9.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-22T23:20Z",
+    "lat_raw": "09-49N",
+    "lon_raw": "154-42E",
+    "local": "1942-07-23 0920(K)",
+    "page": "rg38-74819842/p20",
+    "note": "Summary (1): patrol vessel, 3 torpedoes, 0 hits. Narrative (p05): \"Fired three torpedoes from bow tubes, in lat 9-49 N, long 154-42 E ... All missed.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.7,
+     9.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-07-24T11:45Z",
+    "lat_raw": "08-33.5N",
+    "lon_raw": "149-17E",
+    "local": "1942-07-24 2145(K)",
+    "page": "rg38-74819842/p18",
+    "note": "Vessels table: two destroyers and unidentified ship, course 140, 12 kts. Narrative (p06): \"Sighted destroyer in lat 8-33.5 N, long 149-17.5 E\" (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.2833,
+     8.5583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-07-29T02:45Z",
+    "lat_raw": "07-27N",
+    "lon_raw": "151-13.8E",
+    "local": "1942-07-29 1245(K)",
+    "page": "rg38-74819842/p18",
+    "note": "Vessels table: small fishing vessel, course 197 (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.23,
+     7.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-29T05:45Z",
+    "lat_raw": "07-24N",
+    "lon_raw": "151-18E",
+    "local": "1942-07-29 1545(K)",
+    "page": "rg38-74819842/p19",
+    "note": "Aircraft table: flying boat, south, 1000 ft. Narrative (p08): \"Sighted seaplane dead ahead against TOL ISLAND\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.3,
+     7.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-07-29T07:36Z",
+    "lat_raw": "07-25.5N",
+    "lon_raw": "151-08E",
+    "local": "1942-07-29 1736(K)",
+    "page": "rg38-74819842/p18",
+    "note": "Vessels table: small trawler, course 345, 10 kts (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.1333,
+     7.425
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-30T05:38Z",
+    "lat_raw": "07-25.8N",
+    "lon_raw": "151-06.4E",
+    "local": "1942-07-30 1538(K)",
+    "page": "rg38-74819842/p19",
+    "note": "Aircraft table: seaplane circling overhead, 1000 ft, \"AICHI A1 104\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.1067,
+     7.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-07-30T17:12Z",
+    "lat_raw": "07-37N",
+    "lon_raw": "150-10E",
+    "local": "1942-07-31 0312(K)",
+    "page": "rg38-74819842/p18",
+    "note": "Vessels table: destroyer and freighter (8500 tons similar to GINYO MARU), course 100, 7.5 kts (three torpedoes - two hits) (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.1667,
+     7.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-30T17:12Z",
+    "lat_raw": "07-37N",
+    "lon_raw": "150-10E",
+    "local": "1942-07-31 0312(K)",
+    "page": "rg38-74819842/p20",
+    "note": "Summary (2): freighter \"Ginyo Maru\", 3 torpedoes, 2 hits, surface night. Narrative (p09): \"Two hits checked with torpedo run ... Latitude 7-37 N, long 150-10 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.1667,
+     7.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-07-30T20:28Z",
+    "lat_raw": "07-32N",
+    "lon_raw": "149-45E",
+    "local": "1942-07-31 0628(K)",
+    "page": "rg38-74819842/p18",
+    "note": "Vessels table: BRAZIL MARU, course 100, 18 kts. Narrative (p09): \"large passenger liner about 15,000 tons similar to BRAZIL MARU ... Lat 7-32 N, long 149-45 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.75,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fix",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-30T20:28Z",
+    "lat_raw": "7-32N",
+    "lon_raw": "149-45E",
+    "local": "1942-07-31 0628(K)",
+    "page": "rg38-74819842/p09",
+    "note": "The narrative types the position with the sighting (Contact 6)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.75,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-07-31T10:50Z",
+    "lat_raw": "07-25N",
+    "lon_raw": "150-05E",
+    "local": "1942-07-31 2050(K)",
+    "page": "rg38-74819842/p18",
+    "note": "Vessels table: small craft (fish boat) showing lights, 4 kts (target). Narrative (p10) types 7-25 N, long 150-04 E for the boat",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.0833,
+     7.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fix",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-31T10:50Z",
+    "lat_raw": "7-25N",
+    "lon_raw": "150-04E",
+    "local": "1942-07-31 2050(K)",
+    "page": "rg38-74819842/p10",
+    "note": "\"We were in heavy rain squall at this time. Latitude 7-25 N, long 150-04 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.0667,
+     7.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-02T19:23Z",
+    "lat_raw": "07-37N",
+    "lon_raw": "150-17.8E",
+    "local": "1942-08-03 0523(K)",
+    "page": "rg38-74819842/p10",
+    "note": "Narrative: \"Fired three torpedoes ... #2 and #3 hit. Latitude 7-37 N, long 150-17.8 E.\" Summary (3, p20) types 0528 K. JANAC: NANIWA MARU",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.2967,
+     7.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-08-02T19:27Z",
+    "lat_raw": "07-37N",
+    "lon_raw": "150-18E",
+    "local": "1942-08-03 0527(K)",
+    "page": "rg38-74819842/p18",
+    "note": "Vessels table: freighter (9500 tons similar to AFRICA MARU), course 105, 10 kts (3 torpedoes - 2 hits) (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.3,
+     7.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Wreckage",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-04T21:09Z",
+    "lat_raw": "7-38.2N",
+    "lon_raw": "150-43.2E",
+    "local": "1942-08-05 0709(K)",
+    "page": "rg38-74819842/p11",
+    "note": "\"Sighted what appeared to be scattered floating wreckage and several large boxes in posit lat 7-38.2 N, long 150-43.2 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.72,
+     7.6367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-08-05T18:40Z",
+    "lat_raw": "07-47N",
+    "lon_raw": "150-37E",
+    "local": "1942-08-06 0440(K)",
+    "page": "rg38-74819842/p18",
+    "note": "Vessels table: patrol vessel, course 340. Narrative (p11): \"Sighted unidentified vessel dead ahead, bearing 120 T, lat 7-47.4 N, long 150-37 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.6167,
+     7.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fix",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-05T18:40Z",
+    "lat_raw": "7-47.4N",
+    "lon_raw": "150-37E",
+    "local": "1942-08-06 0440(K)",
+    "page": "rg38-74819842/p11",
+    "note": "The narrative types the position with the sighting (Contact 9)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.6167,
+     7.79
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-15T20:12Z",
+    "lat_raw": "07-43N",
+    "lon_raw": "150-54E",
+    "local": "1942-08-16 0612(K)",
+    "page": "rg38-74819842/p19",
+    "note": "Aircraft table: flying boat 97 KAWANISHI, westerly, 1000 ft (\"heading west from TRUK\", p12)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.9,
+     7.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-16T01:48Z",
+    "lat_raw": "07-41N",
+    "lon_raw": "151-01E",
+    "local": "1942-08-16 1148(K)",
+    "page": "rg38-74819842/p19",
+    "note": "Aircraft table: flying boat 97 KAWANISHI, easterly, 1000 ft",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.0167,
+     7.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-08-17T00:22Z",
+    "lat_raw": "07-42N",
+    "lon_raw": "151-12E",
+    "local": "1942-08-17 1022(K)",
+    "page": "rg38-74819842/p18",
+    "note": "Vessels table: ship, two high masts and one stack, course 90, 15 kts. Narrative (p12): \"Sighted masts of ship in lat. 7-42 N, long 151-12 E\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.2,
+     7.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-08-17T01:35Z",
+    "lat_raw": "07-43N",
+    "lon_raw": "151-14E",
+    "local": "1942-08-17 1135(K)",
+    "page": "rg38-74819842/p18",
+    "note": "Vessels table: two destroyers and two freighter-transports (GOYO MARU type - 8500 tons), course 197, 15 kts (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.2333,
+     7.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-17T01:35Z",
+    "lat_raw": "07-43.4N",
+    "lon_raw": "151-13.5E",
+    "local": "1942-08-17 1135(K)",
+    "page": "rg38-74819842/p20",
+    "note": "Summary (4): freighter-transport, 3 torpedoes, 3 hits. Narrative (p12): \"Sighted smoke and masts of several ships to northward in lat 7-43.4 N, long 151-13.5 E\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.225,
+     7.7233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-17T06:06Z",
+    "lat_raw": "07-47N",
+    "lon_raw": "151-03E",
+    "local": "1942-08-17 1606(K)",
+    "page": "rg38-74819842/p19",
+    "note": "Aircraft table: similar to our SOC, south, 1000 ft, \"Apparently searching area.\" (latitude's hemisphere letter faint)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.05,
+     7.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-18T01:35Z",
+    "lat_raw": "07-22N",
+    "lon_raw": "150-04E",
+    "local": "1942-08-18 1135(K)",
+    "page": "rg38-74819842/p19",
+    "note": "Aircraft table: similar to our SOC, easterly, 1000 ft, single engine",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.0667,
+     7.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Asia Islands",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-22T10:07Z",
+    "lat_raw": "01-03N",
+    "lon_raw": "131-18E",
+    "local": "1942-08-22 1907(I)",
+    "page": "rg38-74819842/p14",
+    "note": "\"Sighted ASIA ISLANDS and passed them abeam to port at 1907 I, distant 10 miles.\" (placed from the words: assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.3,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Equator",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-22T20:43Z",
+    "lat_raw": "00-00",
+    "lon_raw": "129-05E",
+    "local": "1942-08-23 0543(I)",
+    "page": "rg38-74819842/p14",
+    "note": "\"Crossed EQUATOR north to south at long 129-05 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0833,
+     0.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Ambon",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-24T03:00Z",
+    "lat_raw": "03-58S",
+    "lon_raw": "127-53E",
+    "local": "1942-08-24 1100(H)",
+    "page": "rg38-74819842/p15",
+    "note": "\"Dove 21 miles southwest of entrance to AMBON BAY\" (placed from the words: assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.8833,
+     -3.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Timor",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-26T12:00Z",
+    "lat_raw": "10-30S",
+    "lon_raw": "123-15E",
+    "local": "1942-08-26 2000(H)",
+    "page": "rg38-74819842/p15",
+    "note": "\"When clear of south western end of TIMOR sent GUDGEON 261200 ... reporting position\" (placed from the words: assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.25,
+     -10.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-29T00:07Z",
+    "lat_raw": "19-02S",
+    "lon_raw": "113-51E",
+    "local": "1942-08-29 0807(H)",
+    "page": "rg38-74819842/p19",
+    "note": "Aircraft table: PBY, NE, 1000 ft, \"Friendly ?\" Narrative (p16): \"in lat 19-02 S, long 113-51 E\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.85,
+     -19.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-08-30T23:45Z",
+    "lat_raw": "26-30S",
+    "lon_raw": "112-21E",
+    "local": "1942-08-31 0745(H)",
+    "page": "rg38-74819842/p19",
+    "note": "Aircraft table: PBY ?, south, 800 ft, \"Friendly ?\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.35,
+     -26.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-09-01T06:10Z",
+    "lat_raw": "30-08S",
+    "lon_raw": "113-37.5E",
+    "local": "1942-09-01 1410(H)",
+    "page": "rg38-74819842/p19",
+    "note": "Aircraft table: PBY ?, southeast, 500 ft, \"Friendly ?\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.625,
+     -30.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Periscope",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-09-01T06:38Z",
+    "lat_raw": "30-10S",
+    "lon_raw": "113-39.5E",
+    "local": "1942-09-01 1438(H)",
+    "page": "rg38-74819842/p16",
+    "note": "\"In lat 30-10 S, long 113-39.5 E lookout reported periscope broad on starboard quarter distant 2000 yards.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.6583,
+     -30.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fremantle",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-09-01T19:33Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "local": "1942-09-02 0333(H)",
+    "page": "rg38-74819842/p16",
+    "note": "\"Contacted escort vessel and proceeded into FREMANTLE.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}

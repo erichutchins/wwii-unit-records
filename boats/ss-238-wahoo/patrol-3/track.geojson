@@ -1,0 +1,558 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1943-01-15T22:00Z",
+    "end": "1943-02-07T18:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.0333,
+      -27.4667
+     ],
+     [
+      143.5667,
+      -3.3833
+     ],
+     [
+      143.5667,
+      -3.3833
+     ],
+     [
+      143.5667,
+      -3.3833
+     ],
+     [
+      139.2333,
+      1.9167
+     ],
+     [
+      139.2333,
+      1.9167
+     ],
+     [
+      139.2333,
+      1.9167
+     ],
+     [
+      139.2333,
+      1.9167
+     ],
+     [
+      139.2333,
+      1.9167
+     ],
+     [
+      139.4167,
+      2.5667
+     ],
+     [
+      139.7,
+      2.6167
+     ],
+     [
+      139.7333,
+      2.5
+     ],
+     [
+      140.6667,
+      4.5167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Brisbane",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-15T22:00Z",
+    "lat_raw": "27-28S",
+    "lon_raw": "153-02E",
+    "local": "1943-01-16 0900(L)",
+    "page": "rg38-74859023/p45",
+    "note": "Departed BRISBANE at 0900L, 16 January; zone L until 1400L 18 January, then K (-10) (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.0333,
+     -27.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-23T20:30Z",
+    "lat_raw": "3-23S",
+    "lon_raw": "143-34E",
+    "local": "1943-01-24 0630(K)",
+    "page": "rg38-74859023/p53",
+    "note": "2 CHIDORI torpedo boats (Typed 3-23 S 143-34E, the area off Wewak)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.5667,
+     -3.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-24T03:18Z",
+    "lat_raw": "3-23S",
+    "lon_raw": "143-34E",
+    "local": "1943-01-24 1318(K)",
+    "page": "rg38-74859023/p53",
+    "note": "1 FUBUKI destroyer, speed 20. Narrative (p46): '1318 an object sighted in the bight of MUSHU ISLAND'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.5667,
+     -3.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-24T04:41Z",
+    "lat_raw": "3-23S",
+    "lon_raw": "143-34E",
+    "local": "1943-01-24 1441(K)",
+    "page": "rg38-74859023/p54",
+    "note": "Summary: 3 torpedoes, 0 hits, range 1800 yds, FUBUKI Class Destroyer. Narrative (p47): 'At 1441 fired spread of three torpedoes on 110\u00b0 starboard track, range 1800 yards, using target speed fifteen ... ' (Typed 3\u00b0 23' S 143\u00b0 34' E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.5667,
+     -3.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-24T04:41Z",
+    "lat_raw": "3-23S",
+    "lon_raw": "143-34E",
+    "local": "1943-01-24 1441(K)",
+    "page": "rg38-74859023/p54",
+    "note": "Summary: 1 torpedo, 0 hits, range 1900 yds. Narrative (p47): 'Observed torpedoes going aft as sound indicated 18 knots, so fired another fish with enemy speed 20.' (Narrative gives no separate time)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.5667,
+     -3.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-24T04:49Z",
+    "lat_raw": "3-23S",
+    "lon_raw": "143-34E",
+    "local": "1943-01-24 1449(K)",
+    "page": "rg38-74859023/p54",
+    "note": "Summary: 2 torpedoes, 1 hit, range 800 yds, 'sunk', 1850 tons, FUBUKI Class Destroyer. Narrative (p47): 'Delayed firing our fifth torpedo until the destroyer had closed to about 1200 yards ... This last one, fired at 1449, clipped him amidships in twenty-five seconds and broke his back.' (JANAC credits no sinking here; postwar sources name the destroyer Harusame, damaged)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.5667,
+     -3.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-25T22:45Z",
+    "lat_raw": "1-55N",
+    "lon_raw": "139-14E",
+    "local": "1943-01-26 0845(K)",
+    "page": "rg38-74859023/p53",
+    "note": "AK DAKAR MARU and AK ARIZONA MARU, course 095, speed 10. Narrative (p48): '0757 sighted smoke'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2333,
+     1.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-26T00:41Z",
+    "lat_raw": "1-55N",
+    "lon_raw": "139-14E",
+    "local": "1943-01-26 1041(K)",
+    "page": "rg38-74859023/p54",
+    "note": "Summary: 2 torpedoes, 2 hits, range 1300 yds, 'sunk', 7160 tons, DAKAR MARU Class freight. Narrative (p48): '1041 fired two torpedoes at the leading ship and two at the second' (JANAC, janac:6/p54: FUKUEI MARU NO 2, 1,901 tons, at 1-55N 139-14E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2333,
+     1.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-26T00:41Z",
+    "lat_raw": "1-55N",
+    "lon_raw": "139-14E",
+    "local": "1943-01-26 1041(K)",
+    "page": "rg38-74859023/p55",
+    "note": "Summary: 2 torpedoes, 1 hit, range 1550 yds, damaged, ARIZONA MARU Class freighter",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2333,
+     1.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-26T00:45Z",
+    "lat_raw": "1-55N",
+    "lon_raw": "139-14E",
+    "local": "1943-01-26 1045(K)",
+    "page": "rg38-74859023/p53",
+    "note": "AP SEIWA MARU, course 095, speed 10",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2333,
+     1.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-26T00:47Z",
+    "lat_raw": "1-55N",
+    "lon_raw": "139-14E",
+    "local": "1943-01-26 1047(K)",
+    "page": "rg38-74859023/p55",
+    "note": "Summary: 3 torpedoes, 2 hits, range 1800 yds, damaged, SEIWA MARU CL Transport. Narrative (p48): '1047 fired three at the transport'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2333,
+     1.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-26T00:47Z",
+    "lat_raw": "1-55N",
+    "lon_raw": "139-14E",
+    "local": "1943-01-26 1047(K)",
+    "page": "rg38-74859023/p55",
+    "note": "Summary: 2 torpedoes, 1 hit, range 800 yds, damaged, ARIZONA MARU. Narrative (p48): 'two bow torpedoes at the second target'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2333,
+     1.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 8",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-26T01:35Z",
+    "lat_raw": "1-55N",
+    "lon_raw": "139-14E",
+    "local": "1943-01-26 1135(K)",
+    "page": "rg38-74859023/p56",
+    "note": "Summary: 2 torpedoes, 1 hit and 1 dud, range '1100 and 900', 'sunk', 7210 tons, SEIWA MARU Class Transport. Narrative (p48): '1133 fired a dud ... 1135 the second torpedo sank the transport' (JANAC, janac:6/p54: BUYO MARU, transport, 5,447 tons, at 1-55N 139-14E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2333,
+     1.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-26T01:55Z",
+    "lat_raw": "1-55N",
+    "lon_raw": "139-14E",
+    "local": "1943-01-26 1155(K)",
+    "page": "rg38-74859023/p53",
+    "note": "AO MANZYU MARU, course 350, speed 10",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2333,
+     1.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 9",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-26T08:29Z",
+    "lat_raw": "2-34N",
+    "lon_raw": "139-25E",
+    "local": "1943-01-26 1829(K)",
+    "page": "rg38-74859023/p56",
+    "note": "Summary: 3 torpedoes, 1 hit, range 2200 yds, damaged, MANZYU MARU Cl. Tanker. Narrative (p49): '1829 fired three bow torpedoes at the tanker' (Typed 2\u00b0 34' N 139\u00b0 25' E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.4167,
+     2.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 10",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-26T10:25Z",
+    "lat_raw": "2-37N",
+    "lon_raw": "139-42E",
+    "local": "1943-01-26 2025(K)",
+    "page": "rg38-74859023/p57",
+    "note": "Summary: 2 torpedoes, 1 hit, 'sunk', 6520 tons, MANZYU MARU Class Tanker. Narrative (p49-p50): '2025 fired two at the tanker' ... 'Only the bow section was afloat and its mast canted over when we left him astern.' (JANAC, janac:6/p54: UNKNOWN MARU, cargo, 4,000 tons (estimated), at 2-37N 139-42E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7,
+     2.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 11",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-26T11:13Z",
+    "lat_raw": "2-30N",
+    "lon_raw": "139-44E",
+    "local": "1943-01-26 2113(K)",
+    "page": "rg38-74859023/p57",
+    "note": "Summary: 2 torpedoes, 2 hits, 'sunk', 9500 tons, ARIZONA MARU Class Freighter. Narrative (p50): 'At 2110 when the range was 29?? yards by radar, twisted to the left for a straight stern shot ... Three minutes later ... fired our last two torpedoes without spread. They both hit ... Fifteen minutes after firing the freighter sank ... It had required four hits from three separate attacks to sink this ship.' (No JANAC credit at this position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7333,
+     2.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-26T22:00Z",
+    "lat_raw": "4-15N",
+    "lon_raw": "140-05E",
+    "local": "1943-01-27 0800(K)",
+    "page": "rg38-74859023/p53",
+    "note": "5 AK 1 AO, course 146, speed 9. Narrative (p50): '0720 Sighted smoke ... At 0801 when masts of three ships were in sight, dived ... The mean course was plotted as 146\u00b0' ; (p51) 'At 1000 when we had closed to 7500 yards ... the upper works of a corvette or destroyer were in sight.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0833,
+     4.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "evading destroyer",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-01-27T00:35Z",
+    "lat_raw": "4-31N",
+    "lon_raw": "140-40E",
+    "local": "1943-01-27 1035(K)",
+    "page": "rg38-74859023/p58",
+    "note": "Part 11: 'While evading attack by destroyer January 27 in 4-31N; 140-40E, two density layers were encountered.' Narrative (p51): 'Dived ... Went to 300 feet and received six depth charges fifteen minutes later ... Lost sound contact at 1120.' (time placed between the dive, about 1020, and 1120)",
+    "fix": "time placed from the narrative; the position has no time typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.6667,
+     4.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-01-28T04:00Z",
+    "lat_raw": "9-45N",
+    "lon_raw": "140-30E",
+    "local": "1943-01-28 1400(K)",
+    "page": "rg38-74859023/p53",
+    "note": "Inter-island AK, 'underway and anchored', like the Q-ship in GUDGEON's 2nd report. Narrative (p51-p52): 'This plan was frustrated by the arrival at 1400 of an Inter-Island Steamer with efficient looking gun mounts forward and aft ... She swung and moored to the buoy off the Refinery Point' (FAIS ISLAND)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.5,
+     9.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-02-07T18:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-02-07 0830(VW)",
+    "page": "rg38-74859023/p52",
+    "note": "'February 7th: (All times V-W) 0830 Arrived PEARL.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

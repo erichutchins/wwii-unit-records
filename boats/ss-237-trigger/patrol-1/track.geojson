@@ -1,0 +1,573 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1942-06-26T18:31Z",
+    "end": "1942-08-11T07:16Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -159.7333,
+      26.7833
+     ],
+     [
+      -160.0833,
+      30.4667
+     ],
+     [
+      172.3317,
+      52.9883
+     ],
+     [
+      177.5833,
+      52.75
+     ],
+     [
+      174.25,
+      53.3833
+     ],
+     [
+      175.445,
+      52.6383
+     ],
+     [
+      173.595,
+      53.0483
+     ],
+     [
+      173.5,
+      52.9633
+     ],
+     [
+      173.6633,
+      52.9617
+     ],
+     [
+      177.6,
+      53.5467
+     ],
+     [
+      180.0,
+      53.5833
+     ],
+     [
+      -172.0333,
+      53.8833
+     ],
+     [
+      -166.5333,
+      53.8833
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl Harbor",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-26T18:31Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-06-26 0901(VW)",
+    "page": "rg38-74857174/p03",
+    "note": "\"0901 departed PEARL ... in company with THRESHER, LITCHFIELD and LONG.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-28T00:28Z",
+    "lat_raw": "26-47N",
+    "lon_raw": "159-44W",
+    "local": "1942-06-27 1458(VW)",
+    "page": "rg38-74857174/p15",
+    "note": "Aircraft sighted: Army B-24, 150, 2000 ft; \"Submerged and fired emergency identification signal.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -159.7333,
+     26.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-28T19:15Z",
+    "lat_raw": "30-28N",
+    "lon_raw": "160-05W",
+    "local": "1942-06-28 0945(VW)",
+    "page": "rg38-74857174/p15",
+    "note": "Aircraft sighted: Army B-24, 000, 2000 ft; \"Exchanged recognition signals.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -160.0833,
+     30.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Cape Wrangell landfall",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-06T12:00Z",
+    "lat_raw": "52-59.3N",
+    "lon_raw": "172-19.9E",
+    "typed": " ",
+    "local": "1942-07-06 0100(X)",
+    "page": "rg38-74857174/p03",
+    "note": "\"Closed Attu Island to search Abraham and Etienne Bays ... Abandoned attempt when 2 1/2 miles north of Chuniksak Point.\" (p11: \"The initial landfall was made on Cape Wrangell by approaching the island from the northwest\"; placed off Cape Wrangell)",
+    "fix": "placed 5 nm NW of Cape Wrangell, assumed; time is the 0100 despatch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     172.3317,
+     52.9883
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-07-10T01:01Z",
+    "lat_raw": "52-23.1N",
+    "lon_raw": "177-56.9E",
+    "typed": " ",
+    "local": "1942-07-09 1401(X)",
+    "page": "rg38-74857174/p14",
+    "note": "Ships sighted: \"2 destroyers of SHIGURE class column formation, 1000 yard distance between ships. Believe patrolling.\" 095, 10 kts (narrative p04: range 8900 yards)",
+    "fix": "placed 20 nm 040 from Sirius Point (landmark position approximate), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     177.9483,
+     52.385
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "assigned point",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-11T03:34Z",
+    "lat_raw": "52-45N",
+    "lon_raw": "177-35E",
+    "local": "1942-07-10 1634(X)",
+    "page": "rg38-74857174/p04",
+    "note": "\"1634 passed through assigned point Lat. 52-45N., Long. 177-35E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     177.5833,
+     52.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-07-11T03:53Z",
+    "lat_raw": "52-54.5N",
+    "lon_raw": "177-28E",
+    "typed": " ",
+    "local": "1942-07-10 1653(X)",
+    "page": "rg38-74857174/p14",
+    "note": "Ships sighted: \"Fleet type submarine. Believe to have been GRUNION. On course toward Kiska\" (narrative p04: about 8 miles)",
+    "fix": "placed 47 nm 354 from Sirius Point (landmark position approximate), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     177.4667,
+     52.9083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "assigned point",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-11T12:45Z",
+    "lat_raw": "53-23N",
+    "lon_raw": "174-15E",
+    "local": "1942-07-11 0145(X)",
+    "page": "rg38-74857174/p04",
+    "note": "\"0145 passed through assigned point Lat. 53-23 N., Long. 174-15 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     174.25,
+     53.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-07-11T15:20Z",
+    "lat_raw": "53-09.9N",
+    "lon_raw": "173-38.3E",
+    "typed": " ",
+    "local": "1942-07-11 0420(X)",
+    "page": "rg38-74857174/p14",
+    "note": "Ships sighted: \"Medium size freighter on course toward Attu Island.\" 225, 12 kts (narrative p04: about 4 miles; \"Surfaced and chased at 18 knots\")",
+    "fix": "placed 22 nm 020 from Chirikof Point (landmark position approximate), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     173.6383,
+     53.165
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-07-11T17:06Z",
+    "lat_raw": "53-25N",
+    "lon_raw": "173-58E",
+    "local": "1942-07-11 0606(X)",
+    "page": "rg38-74857174/p14",
+    "note": "Ships sighted: \"Two destroyers on course toward Kiska.\" 090",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     173.9667,
+     53.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-07-14T23:00Z",
+    "lat_raw": "53-03.4N",
+    "lon_raw": "171-58.7E",
+    "typed": " ",
+    "local": "1942-07-14 1200(X)",
+    "page": "rg38-74857174/p14",
+    "note": "Ships sighted: \"Large freighter on course toward Attu or Kiska.\" 080, 12 kts (narrative p06: smoke at about 10 miles)",
+    "fix": "placed 18 nm 295 from Cape Wrangell (landmark position approximate), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.9783,
+     53.0567
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "line 291 from Sirius Point",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-22T15:28Z",
+    "lat_raw": "52-38.3N",
+    "lon_raw": "175-26.7E",
+    "typed": " ",
+    "local": "1942-07-22 0428(X)",
+    "page": "rg38-74857174/p06",
+    "note": "\"0428 arrived in initial position 291 (T) distance 85 miles from Sirius Point. Obtained good fix by pelorus bearing and radar range of high peak of Buldir Island.\"",
+    "fix": "placed 85 nm 291 from Sirius Point (landmark position approximate), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     175.445,
+     52.6383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "NE of Chichagof Harbor",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-25T19:31Z",
+    "lat_raw": "53-02.9N",
+    "lon_raw": "173-35.7E",
+    "typed": " ",
+    "local": "1942-07-25 0831(X)",
+    "page": "rg38-74857174/p07",
+    "note": "\"0831 submerged 10 miles northeast of Chichagof Harbor.\"",
+    "fix": "placed 10 nm 045 from Chichagof Harbor (landmark position approximate), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     173.595,
+     53.0483
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "north of Sarana Bay",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-26T23:41Z",
+    "lat_raw": "52-57.8N",
+    "lon_raw": "173-30E",
+    "typed": " ",
+    "local": "1942-07-26 1241(X)",
+    "page": "rg38-74857174/p07",
+    "note": "\"1241 while 5 miles north of Sarana Bay sighted small patrol boat bearing 175 (T), distance about 3 miles\" (Contact No. 6)",
+    "fix": "placed 5 nm 000 from Sarana Bay (landmark position approximate), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     173.5,
+     52.9633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-07-26T23:41Z",
+    "lat_raw": "52-54.4N",
+    "lon_raw": "173-20.8E",
+    "typed": " ",
+    "local": "1942-07-26 1241(X)",
+    "page": "rg38-74857174/p14",
+    "note": "Ships sighted: \"Modern submarine chaser with trim lines.\" 280, 15-20 kts",
+    "fix": "placed 6 nm 330 from Chirikof Point (landmark position approximate), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     173.3467,
+     52.9067
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-08-06T07:16Z",
+    "lat_raw": "53-07.5N",
+    "lon_raw": "173-37.5E",
+    "typed": " ",
+    "local": "1942-08-05 2016(X)",
+    "page": "rg38-74857174/p14",
+    "note": "Ships sighted: \"One medium size freighter screened by two destroyers\" 270, 12 kts (narrative p09-p10: closest range 8000 yards)",
+    "fix": "placed 13 nm 055 from Red Head (landmark position approximate), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     173.625,
+     53.125
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Chirikof Point",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-08T03:00Z",
+    "lat_raw": "52-57.7N",
+    "lon_raw": "173-39.8E",
+    "typed": " ",
+    "local": "1942-08-07 1600(X)",
+    "page": "rg38-74857174/p10",
+    "note": "\"1600 in position 12 miles bearing 045 (T) from Chirikof Point to intercept any traffic from Kiska.\"",
+    "fix": "placed 12 nm 045 from Chirikof Point (landmark position approximate), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     173.6633,
+     52.9617
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "85 miles north of Sirius Point",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-09T13:40Z",
+    "lat_raw": "53-32.8N",
+    "lon_raw": "177-36E",
+    "typed": " ",
+    "local": "1942-08-09 0240(X)",
+    "page": "rg38-74857174/p10",
+    "note": "\"2224 set course for Dutch Harbor via point 85 miles North of Sirius Point.\" (8 Aug); \"0240 cleared Attu Area\" (9 Aug); placed at the point, time assumed",
+    "fix": "placed 85 nm 000 from Sirius Point (landmark position approximate), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     177.6,
+     53.5467
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "180th meridian",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-10T00:45Z",
+    "lat_raw": "53-35N",
+    "lon_raw": "180-00E",
+    "typed": " ",
+    "local": "1942-08-09 1345(X)",
+    "page": "rg38-74857174/p10",
+    "note": "\"1345 crossed 180th Meridian.\" (latitude assumed on the line from the point 85 miles north of Sirius Point to Dutch Harbor)",
+    "fix": "latitude assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     180.0,
+     53.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-10T17:38Z",
+    "lat_raw": "53-53N",
+    "lon_raw": "172-02W",
+    "local": "1942-08-10 0538(Y)",
+    "page": "rg38-74857174/p15",
+    "note": "Aircraft sighted: Bomber, 270, 2000 ft; \"Large land-type bomber. Submerged.\" (time typed 0538(Y))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -172.0333,
+     53.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Dutch Harbor",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-11T07:16Z",
+    "lat_raw": "53-53N",
+    "lon_raw": "166-32W",
+    "typed": " ",
+    "local": "1942-08-10 2016(X)",
+    "page": "rg38-74857174/p10",
+    "note": "\"2016 anchored Dutch Harbor.\" (zone as typed, X by the narrative's heading; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -166.5333,
+     53.8833
+    ]
+   }
+  }
+ ]
+}

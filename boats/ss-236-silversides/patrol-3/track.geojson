@@ -1,0 +1,1268 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1942-10-02T18:30Z",
+    "end": "1942-11-20T22:34Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      170.0,
+      10.8333
+     ],
+     [
+      169.8333,
+      10.6667
+     ],
+     [
+      165.5,
+      10.3333
+     ],
+     [
+      152.7333,
+      6.8833
+     ],
+     [
+      151.8,
+      7.1
+     ],
+     [
+      151.8,
+      7.1
+     ],
+     [
+      151.8167,
+      7.0667
+     ],
+     [
+      151.3333,
+      7.3
+     ],
+     [
+      150.6667,
+      -2.45
+     ],
+     [
+      150.6833,
+      -2.4333
+     ],
+     [
+      150.6667,
+      -2.45
+     ],
+     [
+      150.7167,
+      -2.45
+     ],
+     [
+      150.7,
+      -2.45
+     ],
+     [
+      150.6833,
+      -2.5
+     ],
+     [
+      150.6667,
+      -2.4667
+     ],
+     [
+      150.8,
+      -2.4667
+     ],
+     [
+      150.8,
+      -2.4667
+     ],
+     [
+      150.8,
+      -2.4667
+     ],
+     [
+      150.8,
+      -2.4667
+     ],
+     [
+      150.7,
+      -2.45
+     ],
+     [
+      150.8333,
+      -2.4667
+     ],
+     [
+      150.8,
+      -2.3667
+     ],
+     [
+      150.7833,
+      -2.3833
+     ],
+     [
+      150.7667,
+      -2.3833
+     ],
+     [
+      154.1667,
+      -5.9667
+     ],
+     [
+      154.5,
+      -5.5
+     ],
+     [
+      154.5167,
+      -5.6667
+     ],
+     [
+      156.3,
+      -9.4
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-02T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-10-02 0900(VW)",
+    "page": "rg38-74848422/p51",
+    "note": "\"Departed Pearl at 0900 V.W. for assigned area.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-08T22:47Z",
+    "lat_raw": "10-50N",
+    "lon_raw": "170-00E",
+    "local": "1942-10-09 1047(M)",
+    "page": "rg38-74848422/p61",
+    "note": "Aircraft sighted: Radar Contact, 16000 (\"70 miles north of WOTJE\", the narrative p51)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.0,
+     10.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-09T04:02Z",
+    "lat_raw": "10-40N",
+    "lon_raw": "169-50E",
+    "local": "1942-10-09 1602(M)",
+    "page": "rg38-74848422/p61",
+    "note": "Aircraft sighted: 2 engine bomber, 6000, 2000, 225 (\"18 miles south of TAKA atoll\", the narrative p51)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.8333,
+     10.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-10T04:05Z",
+    "lat_raw": "10-20N",
+    "lon_raw": "165-30E",
+    "local": "1942-10-10 1505(L)",
+    "page": "rg38-74848422/p61",
+    "note": "Aircraft sighted: Radar contact, 50000",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     165.5,
+     10.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lossap",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-13T05:55Z",
+    "lat_raw": "6-53N",
+    "lon_raw": "152-44E",
+    "typed": " ",
+    "local": "1942-10-13 1555(K)",
+    "page": "rg38-74848422/p51",
+    "note": "\"Made landfall on LOSSAP Island at 1555 K.\" (island position)",
+    "fix": "placed (assumed): Lossap Island, in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.7333,
+     6.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-13T20:50Z",
+    "lat_raw": "7-12N",
+    "lon_raw": "152-04E",
+    "local": "1942-10-14 0650(K)",
+    "page": "rg38-74848422/p60",
+    "note": "Contacts: Patrol, 8000, 6000, V; \"Converted Trawler, Sail rigged forw'd.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.0667,
+     7.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-14T07:45Z",
+    "lat_raw": "7-00N",
+    "lon_raw": "152-05E",
+    "local": "1942-10-14 1745(K)",
+    "page": "rg38-74848422/p60",
+    "note": "Contacts: Destroyer, 9000, 6300, 90; \"HATSUHARU Class\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.0833,
+     7.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-16T00:30Z",
+    "lat_raw": "7-06N",
+    "lon_raw": "151-48E",
+    "local": "1942-10-16 1030(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Aircraft sighted: Observation Seaplane, 20000, 1500, V (time faint)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.8,
+     7.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-16T01:05Z",
+    "lat_raw": "7-06N",
+    "lon_raw": "151-48E",
+    "local": "1942-10-16 1105(K)",
+    "page": "rg38-74848422/p60",
+    "note": "Contacts: Freighter, 14000, 11000, 80; \"Single stack, Guns fore&aft, Inside TRUK Atoll.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.8,
+     7.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-16T01:30Z",
+    "lat_raw": "7-06N",
+    "lon_raw": "151-48E",
+    "local": "1942-10-16 1130(K)",
+    "page": "rg38-74848422/p60",
+    "note": "Contacts: Patrol, 12000, 6700, V; \"Large converted trawler\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.8,
+     7.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-16T01:30Z",
+    "lat_raw": "7-06N",
+    "lon_raw": "151-48E",
+    "local": "1942-10-16 1130(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Aircraft sighted: Unidentified, 20000, 1000, V",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.8,
+     7.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-16T04:20Z",
+    "lat_raw": "7-04N",
+    "lon_raw": "151-49E",
+    "local": "1942-10-16 1420(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Aircraft sighted: Patrol, 10000, 1000, 45",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.8167,
+     7.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-17T20:28Z",
+    "lat_raw": "7-18N",
+    "lon_raw": "151-20E",
+    "local": "1942-10-18 0628(K)",
+    "page": "rg38-74848422/p60",
+    "note": "Contacts: Destroyer, 8000, 6000, 045; \"SHIGURE Class\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.3333,
+     7.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-17T21:26Z",
+    "lat_raw": "7-18N",
+    "lon_raw": "151-20E",
+    "local": "1942-10-18 0726(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Aircraft sighted: Observation Seaplane, 8000, 1000, 90",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.3333,
+     7.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-17T21:49Z",
+    "lat_raw": "7-18N",
+    "lon_raw": "151-20E",
+    "local": "1942-10-18 0749(K)",
+    "page": "rg38-74848422/p60",
+    "note": "Contacts: Patrol, 12000, 8000, V; \"Large converted trawler\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.3333,
+     7.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-17T22:00Z",
+    "lat_raw": "7-17N",
+    "lon_raw": "151-20E",
+    "local": "1942-10-18 0800(K)",
+    "page": "rg38-74848422/p60",
+    "note": "Contacts: Cruiser, 14000, 1500, 240; \"KINUGASA Class Zigged away just before we were ready to fire.\" (time faint)",
+    "fix": "ship-contact positions are the target's; time faint, read 0800 (assumed: between Ships 6 and 8 of the day)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.3333,
+     7.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-19T14:30Z",
+    "lat_raw": "6-45N",
+    "lon_raw": "151-30E",
+    "local": "1942-10-20 0030(K)",
+    "page": "rg38-74848422/p60",
+    "note": "Contacts: Freighter, 10000, 1700, 027; \"MANILA MARU. Fired 3 torpedoes, 2 hits, obs. sinking.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5,
+     6.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-19T14:30Z",
+    "lat_raw": "6-45N",
+    "lon_raw": "151-30E",
+    "local": "1942-10-20 0030(K)",
+    "page": "rg38-74848422/p60",
+    "note": "Contacts: Patrol, 5000, 1000, V; \"Delivered depth charge attack. Converted trawler.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5,
+     6.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-19T14:32Z",
+    "lat_raw": "6-45N",
+    "lon_raw": "151-20E",
+    "local": "1942-10-20 0032(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Attack #1: Freighter, initial range 10000, firing range 1800, course 027, speed 7, 3 torpedoes, 2 hits (the contact table p60 types the position 151-30E and the time 0030 K, \"MANILA MARU\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.3333,
+     6.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-24T02:12Z",
+    "lat_raw": "3-50S",
+    "lon_raw": "155-30E",
+    "local": "1942-10-24 1212(K)",
+    "page": "rg38-74848422/p60",
+    "note": "Contacts: Large Sampan, 6000, 6000; \"Deck house similar to our S boats.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.5,
+     -3.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-27T05:00Z",
+    "lat_raw": "2-27S",
+    "lon_raw": "150-40E",
+    "local": "1942-10-27 1500(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Aircraft sighted: 6 heavy bombers, 15000, V, V",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.6667,
+     -2.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-10-27T15:45Z",
+    "lat_raw": "2-15S",
+    "lon_raw": "150-50E",
+    "local": "1942-10-28 0145(K)",
+    "page": "rg38-74848422/p60",
+    "note": "Contacts: Patrol, 11000, 5300, V; \"Converted trawler\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8333,
+     -2.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-27T21:55Z",
+    "lat_raw": "2-26S",
+    "lon_raw": "150-41E",
+    "local": "1942-10-28 0755(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Aircraft sighted: Seaplane, 11000 (no zone typed)",
+    "fix": "no zone typed; K as the rows around it"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.6833,
+     -2.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-27T22:00Z",
+    "lat_raw": "2-27S",
+    "lon_raw": "150-40E",
+    "local": "1942-10-28 0800(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Aircraft sighted: Float Seaplanes, 8000, 5000, 70",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.6667,
+     -2.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-27T23:45Z",
+    "lat_raw": "2-27S",
+    "lon_raw": "150-43E",
+    "local": "1942-10-28 0945(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Aircraft sighted: Bomber, 5000, 2000, 250",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.7167,
+     -2.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-28T23:32Z",
+    "lat_raw": "2-27S",
+    "lon_raw": "150-42E",
+    "local": "1942-10-29 0932(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: MITSUBISHI 97, 10000, 1000, V",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.7,
+     -2.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-10-30T00:15Z",
+    "lat_raw": "2-30S",
+    "lon_raw": "150-41E",
+    "local": "1942-10-30 1015(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: MITSUBISHI 97, 10000",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.6833,
+     -2.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-01T21:47Z",
+    "lat_raw": "2-28S",
+    "lon_raw": "150-40E",
+    "local": "1942-11-02 0747(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: 2 Patrol planes, 14000, 2000",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.6667,
+     -2.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-01T23:48Z",
+    "lat_raw": "2-28S",
+    "lon_raw": "150-48E",
+    "local": "1942-11-02 0948(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: 2 Heavy bombers, 10000",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8,
+     -2.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-01T23:57Z",
+    "lat_raw": "2-28S",
+    "lon_raw": "150-48E",
+    "local": "1942-11-02 0957(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: 1 heavy bomber, 10000",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8,
+     -2.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 17",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-01T23:59Z",
+    "lat_raw": "2-28S",
+    "lon_raw": "150-48E",
+    "local": "1942-11-02 0959(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: 3 heavy bombers, 22000, 2000, 130",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8,
+     -2.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 18",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-02T00:00Z",
+    "lat_raw": "2-28S",
+    "lon_raw": "150-48E",
+    "local": "1942-11-02 1000(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: MITSUBISHI DAISAI 108, 15000",
+    "fix": "last time digit unclear (assumed 1000)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8,
+     -2.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 19",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-02T03:20Z",
+    "lat_raw": "2-27S",
+    "lon_raw": "150-42E",
+    "local": "1942-11-02 1320(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: Single Float Seaplane, 14000, 2000",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.7,
+     -2.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-11-03T18:10Z",
+    "lat_raw": "2-10S",
+    "lon_raw": "150-50E",
+    "local": "1942-11-04 0410(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Contacts: Patrol, 14000, 4000, V; \"Converted Trawler\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8333,
+     -2.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-11-04T13:25Z",
+    "lat_raw": "2-12S",
+    "lon_raw": "150-48E",
+    "local": "1942-11-04 2325(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Contacts: Patrol, 10000, 4000, 000; \"Converted Trawler\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8,
+     -2.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-11-05T16:20Z",
+    "lat_raw": "2-10S",
+    "lon_raw": "150-50E",
+    "local": "1942-11-06 0220(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Contacts: Light Mine Lay., 8000, 8000, V; \"SHIRATAKA Class\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8333,
+     -2.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 20",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-05T21:43Z",
+    "lat_raw": "2-28S",
+    "lon_raw": "150-50E",
+    "local": "1942-11-06 0743(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: Single float Seaplane, 10000, 1000, 15",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8333,
+     -2.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 21",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-06T23:10Z",
+    "lat_raw": "2-22S",
+    "lon_raw": "150-48E",
+    "local": "1942-11-07 0910(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: 6 heavy bombers, 20000, 2000, 270",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8,
+     -2.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 22",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-07T00:46Z",
+    "lat_raw": "2-23S",
+    "lon_raw": "150-47E",
+    "local": "1942-11-07 1046(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: Single float Seaplane, 14000, 2000, 90",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.7833,
+     -2.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 23",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-07T03:00Z",
+    "lat_raw": "2-23S",
+    "lon_raw": "150-46E",
+    "local": "1942-11-07 1300(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: Single float Seaplane, 10000, 2000, 40 (time faint)",
+    "fix": "time faint (assumed 1300)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.7667,
+     -2.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-11-09T12:51Z",
+    "lat_raw": "2-26S",
+    "lon_raw": "149-36E",
+    "local": "1942-11-09 2251(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Contacts: Destroyer or DM, 10000, 1200, V; \"Too dark to determine class fired 5 torpedoes, 2 sure; 1 probably hit\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.6,
+     -2.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-11-09T12:51Z",
+    "lat_raw": "2-26S",
+    "lon_raw": "149-36E",
+    "local": "1942-11-09 2251(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Attack #2: Destroyer, initial range 10000, firing range 1500, course 60&260, speed 7, 5 torpedoes, \"2 sure, 1 probable\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.6,
+     -2.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-11-09T14:25Z",
+    "lat_raw": "2-21S",
+    "lon_raw": "149-36E",
+    "local": "1942-11-10 0025(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Contacts: Unidentified, 10000, 10000, 000; \"To dark to identify.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.6,
+     -2.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 24",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-15T04:15Z",
+    "lat_raw": "5-58S",
+    "lon_raw": "154-10E",
+    "typed": "5-5?S 154-?0E",
+    "local": "1942-11-15 1415(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: Patrol, 5000, 1000, 315 (faint)",
+    "fix": "digits faint: read 1415, 5-58S, 154-10E (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.1667,
+     -5.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-11-19T00:02Z",
+    "lat_raw": "5-30S",
+    "lon_raw": "154-30E",
+    "local": "1942-11-19 1002(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Contacts: 2 small boats, 10000, 7000, 290; \"One native boat, 1 small trawler\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.5,
+     -5.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 25",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-19T00:02Z",
+    "lat_raw": "5-30S",
+    "lon_raw": "154-30E",
+    "local": "1942-11-19 1002(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: Patrol, 20000, 2000, V (longitude faint, as Ship 17)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.5,
+     -5.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 18",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-11-19T03:45Z",
+    "lat_raw": "5-35S",
+    "lon_raw": "154-31E",
+    "typed": "5-35 154-31E",
+    "local": "1942-11-19 1345(K)",
+    "page": "rg38-74848422/p61",
+    "note": "Contacts: Unidentified, 20000, 18000, 290; \"Only tops and stack seen\"",
+    "fix": "ship-contact positions are the target's; latitude typed without S"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.5167,
+     -5.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 26",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-19T06:00Z",
+    "lat_raw": "5-40S",
+    "lon_raw": "154-31E",
+    "typed": "5-40S 154-3?E",
+    "local": "1942-11-19 1600(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: Patrol, 22000, 2000, V",
+    "fix": "last longitude digit faint, read 154-31E as Ship 18 (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.5167,
+     -5.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 27",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-20T22:34Z",
+    "lat_raw": "9-24S",
+    "lon_raw": "156-18E",
+    "typed": "9-24S 15?-18E",
+    "local": "1942-11-21 0834(K)",
+    "page": "rg38-74848422/p62",
+    "note": "Aircraft sighted: Heavy bomber, 14000, 500, 315 (\"Sighted heavy bomber at 0834 on course 315\", the narrative p59)",
+    "fix": "third longitude digit faint, read 156 (assumed: on the way to Brisbane)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.3,
+     -9.4
+    ]
+   }
+  }
+ ]
+}

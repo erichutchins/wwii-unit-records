@@ -1,0 +1,1977 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 4,
+    "start": "1944-08-01T03:55Z",
+    "end": "1944-08-25T09:05Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      142.25,
+      33.5333
+     ],
+     [
+      141.1667,
+      32.5
+     ],
+     [
+      137.8333,
+      34.5
+     ],
+     [
+      137.5833,
+      34.5833
+     ],
+     [
+      137.9167,
+      34.55
+     ],
+     [
+      136.3167,
+      34.2
+     ],
+     [
+      136.3167,
+      34.2
+     ],
+     [
+      136.4667,
+      33.7
+     ],
+     [
+      139.8333,
+      32.8333
+     ],
+     [
+      139.7833,
+      32.85
+     ],
+     [
+      139.5,
+      33.7667
+     ],
+     [
+      140.2,
+      34.8833
+     ],
+     [
+      140.3667,
+      34.9
+     ],
+     [
+      140.85,
+      35.0167
+     ],
+     [
+      140.8333,
+      35.0667
+     ],
+     [
+      140.45,
+      33.6833
+     ],
+     [
+      140.5333,
+      33.6
+     ],
+     [
+      140.5833,
+      33.05
+     ],
+     [
+      140.6,
+      33.6667
+     ],
+     [
+      143.05,
+      32.45
+     ],
+     [
+      143.8333,
+      32.0833
+     ],
+     [
+      144.0833,
+      31.75
+     ],
+     [
+      143.3333,
+      32.0833
+     ],
+     [
+      136.0167,
+      33.6167
+     ],
+     [
+      136.5,
+      33.9167
+     ],
+     [
+      135.65,
+      33.3333
+     ],
+     [
+      135.4833,
+      33.5
+     ],
+     [
+      136.35,
+      34.0333
+     ],
+     [
+      137.8333,
+      34.5833
+     ],
+     [
+      137.8333,
+      34.5833
+     ],
+     [
+      137.8333,
+      34.5833
+     ],
+     [
+      137.8167,
+      34.6167
+     ],
+     [
+      137.8333,
+      34.6167
+     ],
+     [
+      136.2167,
+      33.9
+     ],
+     [
+      136.2167,
+      33.9
+     ],
+     [
+      136.3,
+      33.9167
+     ],
+     [
+      136.3,
+      33.9167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-01T03:55Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-07-31 1555(Y)",
+    "page": "rg38-74853841/p03",
+    "note": "'1555 Underway for areas four and five at two engine speed.' (July 31 (+12); port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-08T00:50Z",
+    "lat_raw": "33-32N",
+    "lon_raw": "142-15E",
+    "local": "1944-08-08 0950(I)",
+    "page": "rg38-74853841/p23",
+    "note": "Aircraft contact 1 (revised table, all -9): 1 Betty, Lookout, Surf",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.25,
+     33.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-08T05:10Z",
+    "lat_raw": "32-30N",
+    "lon_raw": "141-10E",
+    "local": "1944-08-08 1410(I)",
+    "page": "rg38-74853841/p23",
+    "note": "Aircraft contact 2 (revised table, all -9): 1 2Eng Bomb., Sight, Surf",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.1667,
+     32.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 1",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-09T19:57Z",
+    "lat_raw": "34-36N",
+    "lon_raw": "137-47E",
+    "local": "1944-08-10 0457(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 1 (table): PC Boat 2 Masts, 12,000, Various, 12kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.7833,
+     34.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-09T23:50Z",
+    "lat_raw": "34-30N",
+    "lon_raw": "137-50E",
+    "local": "1944-08-10 0850(I)",
+    "page": "rg38-74853841/p23",
+    "note": "Aircraft contact 3 (revised table, all -9): 3 2Eng. Bomb., Per., Per",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.8333,
+     34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-10T00:05Z",
+    "lat_raw": "34-36N",
+    "lon_raw": "137-50E",
+    "local": "1944-08-10 0905(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 1 (table): Eng.Aft Freighter, 12,000, 110, 9kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.8333,
+     34.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 2",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-10T00:35Z",
+    "lat_raw": "34-35N",
+    "lon_raw": "137-42E",
+    "typed": "3?-35N 137-?2E",
+    "local": "1944-08-10 0935(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 2 (table): Patrol, 6,000, Various, 12kts., Periscope",
+    "fix": "two digits illegible: read from small craft 1 (34-36N 137-47E) at 0457 and ship contact 1 at 0905 (assumed); the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.7,
+     34.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-10T01:10Z",
+    "lat_raw": "34-35N",
+    "lon_raw": "137-35E",
+    "local": "1944-08-10 1010(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 2 (table): TANKER, 8,000, 115, 9kts., Periscope, 'Attack No. 1'",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.5833,
+     34.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-10T01:10Z",
+    "lat_raw": "34-35N",
+    "lon_raw": "137-35E",
+    "local": "1944-08-10 1010(I)",
+    "page": "rg38-74853841/p27",
+    "note": "Torpedo attack form No. 1: '1 Medium Tanker, 5000 tons.' 'Ship Sunk: None.' Range 1200 (the narrative fires at 1034, p04)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.5833,
+     34.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-10T01:25Z",
+    "lat_raw": "34-33N",
+    "lon_raw": "137-55E",
+    "local": "1944-08-10 1025(I)",
+    "page": "rg38-74853841/p23",
+    "note": "Aircraft contact 4 (revised table, all -9): 1 2Eng. Bomb., Per., Per",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.9167,
+     34.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 3",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-10T22:45Z",
+    "lat_raw": "33-56N",
+    "lon_raw": "136-19E",
+    "local": "1944-08-11 0745(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 3 (table): Patrol, 7,000, Various, 10kts, Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3167,
+     33.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 4",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-10T23:53Z",
+    "lat_raw": "33-57N",
+    "lon_raw": "136-19E",
+    "local": "1944-08-11 0853(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 4 (table): Fishing Boat, 5,000, 160, 7kts, Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3167,
+     33.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-11T04:55Z",
+    "lat_raw": "33-53N",
+    "lon_raw": "136-17E",
+    "local": "1944-08-11 1355(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 4 (table): Medium Tanker, 7,000, 000-040, 10kts, Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.2833,
+     33.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-11T08:15Z",
+    "lat_raw": "34-12N",
+    "lon_raw": "136-19E",
+    "local": "1944-08-11 1715(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 5 (table): 2 Med.Frs. 2 Escorts., 8,000, 020, 6kts, Periscope, 'ATTACK Nos.2&3'",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3167,
+     34.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-11T08:15Z",
+    "lat_raw": "34-12N",
+    "lon_raw": "136-19E",
+    "local": "1944-08-11 1715(I)",
+    "page": "rg38-74853841/p29",
+    "note": "Torpedo attack form No. 2: '1 Medium freighter, BIYO MARU Class, (EC) 5425 tons.' Sunk: '1 Medium freighter, 5425 tons.' (narrative p05, fired 1741. JANAC, janac:6/p48: ROKO MARU, cargo, 3,328 tons, 11 Aug, 34-12N 136-19E: the form's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3167,
+     34.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-11T08:15Z",
+    "lat_raw": "34-12N",
+    "lon_raw": "136-19E",
+    "local": "1944-08-11 1715(I)",
+    "page": "rg38-74853841/p31",
+    "note": "Torpedo attack form No. 3: '1 Medium freighter, AKASI MARU Class, (EU) 3057 - 3461 tons.' 'Ship Damaged: 1 Medium freighter, 4000 tons.' (narrative p05, fired 1741)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3167,
+     34.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-11T10:14Z",
+    "lat_raw": "33-42N",
+    "lon_raw": "136-28E",
+    "local": "1944-08-11 1914(I)",
+    "page": "rg38-74853841/p23",
+    "note": "Aircraft contact 5 (revised table, all -9): 1 Float, Per., Per",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.4667,
+     33.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 5",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-11T22:36Z",
+    "lat_raw": "33-43N",
+    "lon_raw": "139-32E",
+    "local": "1944-08-12 0736(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 5 (table): Patrol, 6,000, Various, 7kts, Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.5333,
+     33.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-12T01:06Z",
+    "lat_raw": "32-50N",
+    "lon_raw": "139-50E",
+    "typed": "32-50N 12?-50E",
+    "local": "1944-08-12 1006(I)",
+    "page": "rg38-74853841/p23",
+    "note": "Aircraft contact 6 (revised table, all -9): 1 2Eng. Bomb., Per., Per",
+    "fix": "third degree digit unclear (129 or 139): the narrative has TANG south of Mikura Shima (p06) and contact 7 at 139-47 three hours later: 139 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8333,
+     32.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 6",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-12T02:35Z",
+    "lat_raw": "33-45N",
+    "lon_raw": "139-48E",
+    "local": "1944-08-12 1135(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 6 (table): Patrol, 6,000, 090, 6kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8,
+     33.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-12T04:55Z",
+    "lat_raw": "32-51N",
+    "lon_raw": "139-47E",
+    "typed": "32-51N 139-47",
+    "local": "1944-08-12 1355(I)",
+    "page": "rg38-74853841/p23",
+    "note": "Aircraft contact 7 (revised table, all -9): 1 Lily, Per., Per",
+    "fix": "hemisphere letter off the edge of the page"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7833,
+     32.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-12T06:05Z",
+    "lat_raw": "33-42N",
+    "lon_raw": "139-10E",
+    "typed": "33-42N 129-10E",
+    "local": "1944-08-12 1505(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 6 (table): Smoke, 20 mi., 000, 8kts, Periscope",
+    "fix": "typed 129-10E: the narrative has TANG off Mikura Shima that day (p06; small craft 5-7, 139-32E to 139-54E): 139 assumed; the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.1667,
+     33.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 7",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-12T06:05Z",
+    "lat_raw": "33-47N",
+    "lon_raw": "139-54E",
+    "local": "1944-08-12 1505(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 7 (table): Patrol, 6,000, Various, 8kts, Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9,
+     33.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-12T07:22Z",
+    "lat_raw": "33-46N",
+    "lon_raw": "139-30E",
+    "local": "1944-08-12 1622(I)",
+    "page": "rg38-74853841/p24",
+    "note": "Aircraft contact 8 (revised table, all -9): 1 --",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.5,
+     33.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-12T21:54Z",
+    "lat_raw": "34-54N",
+    "lon_raw": "140-16E",
+    "local": "1944-08-13 0654(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 7 (table): Medium Freighter, 20 mi., 300, 12kts, Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2667,
+     34.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 8",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-12T22:17Z",
+    "lat_raw": "34-59N",
+    "lon_raw": "140-23E",
+    "local": "1944-08-13 0717(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 8 (table): Sampans Patrol, 8,000, Various, 6kts, Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3833,
+     34.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-13T00:35Z",
+    "lat_raw": "34-53N",
+    "lon_raw": "140-12E",
+    "local": "1944-08-13 0935(I)",
+    "page": "rg38-74853841/p24",
+    "note": "Aircraft contact 9 (revised table, all -9): 4 2Eng Bomb.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2,
+     34.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 9",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-13T01:28Z",
+    "lat_raw": "34-56N",
+    "lon_raw": "140-20E",
+    "local": "1944-08-13 1028(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 9 (table): Fishing Patrol, 12,000, 280, 6kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3333,
+     34.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 10",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-13T02:33Z",
+    "lat_raw": "34-56N",
+    "lon_raw": "140-20E",
+    "local": "1944-08-13 1133(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 10 (table): Sampans Patrols, 8,000, Various 240, 6kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3333,
+     34.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-13T02:40Z",
+    "lat_raw": "34-54N",
+    "lon_raw": "140-22E",
+    "local": "1944-08-13 1140(I)",
+    "page": "rg38-74853841/p24",
+    "note": "Aircraft contact 10 (revised table, all -9): 2 2Eng Bomb.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3667,
+     34.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 11",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-13T05:00Z",
+    "lat_raw": "34-58N",
+    "lon_raw": "140-22E",
+    "local": "1944-08-13 1400(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 11 (table): Fishing Boat, 10,000, 293, 5kts, Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3667,
+     34.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-13T05:17Z",
+    "lat_raw": "35-01N",
+    "lon_raw": "140-51E",
+    "local": "1944-08-13 1417(I)",
+    "page": "rg38-74853841/p24",
+    "note": "Aircraft contact 11 (revised table, all -9): 1 Betty",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.85,
+     35.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-13T07:20Z",
+    "lat_raw": "35-04N",
+    "lon_raw": "140-50E",
+    "local": "1944-08-13 1620(I)",
+    "page": "rg38-74853841/p24",
+    "note": "Aircraft contact 12 (revised table, all -9): 2 Bomb",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.8333,
+     35.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 12",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-13T19:24Z",
+    "lat_raw": "33-50N",
+    "lon_raw": "140-36E",
+    "local": "1944-08-14 0424(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 12 (table): Patrol Yacht, 8,000, Various, Various, Periscope, 'Gun Attack No.1'",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.6,
+     33.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-14T01:02Z",
+    "lat_raw": "33-41N",
+    "lon_raw": "140-27E",
+    "local": "1944-08-14 1002(I)",
+    "page": "rg38-74853841/p24",
+    "note": "Aircraft contact 13 (revised table, all -9): 1 ---",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.45,
+     33.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-14T05:55Z",
+    "lat_raw": "33-36N",
+    "lon_raw": "140-32E",
+    "typed": "33-36N 140-32.",
+    "local": "1944-08-14 1455(I)",
+    "page": "rg38-74853841/p24",
+    "note": "Aircraft contact 14 (revised table, all -9): 1 Bomb.",
+    "fix": "hemisphere letter off the edge of the page"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.5333,
+     33.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Gun Attack 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-14T09:32Z",
+    "lat_raw": "33-03N",
+    "lon_raw": "140-35E",
+    "local": "1944-08-14 1832(I)",
+    "page": "rg38-74853841/p45",
+    "note": "Gun attack form No. 1: 'Damaged: Patrol Yatcht' 'Damage determined by: Observed hits' (narrative p07: 'only eight sure hits were observed ... With eighty-eight rounds expended and the enemy still under control ... proceeded to the south')",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.5833,
+     33.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-14T14:25Z",
+    "lat_raw": "33-40N",
+    "lon_raw": "140-36E",
+    "local": "1944-08-14 2325(I)",
+    "page": "rg38-74853841/p25",
+    "note": "Aircraft contact 15 (revised table, all -9): 1 ---, Lookout, Surf.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.6,
+     33.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-16T04:50Z",
+    "lat_raw": "32-27N",
+    "lon_raw": "143-03E",
+    "local": "1944-08-16 1350(I)",
+    "page": "rg38-74853841/p25",
+    "note": "Aircraft contact 16 (revised table, all -9): 1 Mavis, Lookout, Surf. (narrative p07, 1339: it dropped one depth charge thirty minutes later)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.05,
+     32.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 17",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-16T22:25Z",
+    "lat_raw": "32-05N",
+    "lon_raw": "143-50E",
+    "local": "1944-08-17 0725(I)",
+    "page": "rg38-74853841/p25",
+    "note": "Aircraft contact 17 (revised table, all -9): 1, Lookout, Surf.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.8333,
+     32.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 18",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-17T04:26Z",
+    "lat_raw": "31-45N",
+    "lon_raw": "144-05E",
+    "local": "1944-08-17 1326(I)",
+    "page": "rg38-74853841/p25",
+    "note": "Aircraft contact 18 (revised table, all -9): 1, Radar, Surf.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.0833,
+     31.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 19",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-18T04:10Z",
+    "lat_raw": "32-05N",
+    "lon_raw": "143-20E",
+    "local": "1944-08-18 1310(I)",
+    "page": "rg38-74853841/p25",
+    "note": "Aircraft contact 19 (revised table, all -9): 1 Mavis, Lookout, Surf.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.3333,
+     32.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 13",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-19T19:50Z",
+    "lat_raw": "33-50N",
+    "lon_raw": "136-10E",
+    "local": "1944-08-20 0450(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 13 (table): Sampan Fishing, 10,000, Stopped, 5kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.1667,
+     33.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 14",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-19T20:00Z",
+    "lat_raw": "33-50N",
+    "lon_raw": "136-10E",
+    "local": "1944-08-20 0500(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 14 (table): Fishing Sampan(2), 15,000, Stopped, 5kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.1667,
+     33.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-20T00:47Z",
+    "lat_raw": "33-37N",
+    "lon_raw": "136-01E",
+    "local": "1944-08-20 0947(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 8 (table): Eng.Aft.Fr. 2 Escorts., 8,000, 218, 8kts, Periscope, 'Attack No. 4'",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.0167,
+     33.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-20T02:08Z",
+    "lat_raw": "33-37N",
+    "lon_raw": "136-01E",
+    "local": "1944-08-20 1108(I)",
+    "page": "rg38-74853841/p33",
+    "note": "Torpedo attack form No. 4: 'Medium freighter, engines aft.' 'Ship Sunk: None.' Range 900 (narrative p08: two Mk 23 torpedoes, 'The first torpedo evidently missed astern and exploded on the beach, while the second torpedo left the tube with a clonk but did not run.')",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.0167,
+     33.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 20",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-20T08:17Z",
+    "lat_raw": "33-55N",
+    "lon_raw": "136-30E",
+    "local": "1944-08-20 1717(I)",
+    "page": "rg38-74853841/p25",
+    "note": "Aircraft contact 20 (revised table, all -9): 1 Dave, Radar, Per.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.5,
+     33.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-20T23:55Z",
+    "lat_raw": "33-22N",
+    "lon_raw": "135-37E",
+    "local": "1944-08-21 0855(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 9 (table): 1 Ship 2 Escorts, 10,000, 100, 8kts, Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.6167,
+     33.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 21",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-21T00:10Z",
+    "lat_raw": "33-20N",
+    "lon_raw": "135-39E",
+    "local": "1944-08-21 0910(I)",
+    "page": "rg38-74853841/p25",
+    "note": "Aircraft contact 21 (revised table, all -9): 1 Float, Radar, Per.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.65,
+     33.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-21T01:39Z",
+    "lat_raw": "33-27N",
+    "lon_raw": "135-34E",
+    "local": "1944-08-21 1039(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 10 (table): 1 Eng.Aft.Fr. 2 Escorts, 8,000, 285, 8kts, Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.5667,
+     33.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-21T03:43Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "135-29E",
+    "local": "1944-08-21 1243(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 11 (table): 1 Med.Freighter 3 Escorts, 8,000, 290, 8kts., Periscope, 'Attack No.5'",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.4833,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-21T04:17Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "135-29E",
+    "local": "1944-08-21 1317(I)",
+    "page": "rg38-74853841/p35",
+    "note": "Torpedo attack form No. 5: 'Medium freighter' 'Ship Sunk: None.' Range 1650 (narrative p09: three Mark 18-1 torpedoes, 'All torpedoes exploded on the beach.')",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.4833,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-21T15:33Z",
+    "lat_raw": "34-02N",
+    "lon_raw": "136-21E",
+    "local": "1944-08-22 0033(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 12 (table): Gun Boat, 6,400, Anchored, 0, SJ Radar, 'Attack No. 6'",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.35,
+     34.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-21T16:42Z",
+    "lat_raw": "34-02N",
+    "lon_raw": "136-21E",
+    "local": "1944-08-22 0142(I)",
+    "page": "rg38-74853841/p37",
+    "note": "Torpedo attack form No. 6: '1 Patrol Gun Boat, 1500 tons standard displacement.' Sunk: 'Patrol Gun Boat, 1500 tons.' (narrative p09-p10, off Kuki Saki in Owase Wan; the hit at 0200. No JANAC credit on 22 August, janac:6/p48)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.35,
+     34.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 22",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-22T21:15Z",
+    "lat_raw": "34-35N",
+    "lon_raw": "137-50E",
+    "typed": "34-35' 137-50",
+    "local": "1944-08-23 0615(I)",
+    "page": "rg38-74853841/p26",
+    "note": "Aircraft contact 22 (revised table, all -9): 1 Dave",
+    "fix": "typed without hemisphere letters (and with degree and minute marks on 22-26 August): N and E from the ship contacts at the same places"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.8333,
+     34.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 23",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-22T22:10Z",
+    "lat_raw": "34-35N",
+    "lon_raw": "137-50E",
+    "typed": "34-35' 137-50'",
+    "local": "1944-08-23 0710(I)",
+    "page": "rg38-74853841/p26",
+    "note": "Aircraft contact 23 (revised table, all -9): 1 Kate",
+    "fix": "typed without hemisphere letters (and with degree and minute marks on 22-26 August): N and E from the ship contacts at the same places"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.8333,
+     34.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 15",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-22T22:30Z",
+    "lat_raw": "34-35N",
+    "lon_raw": "137-50E",
+    "local": "1944-08-23 0730(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 15 (table): Sailboat, 15,000, 320, 4kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.8333,
+     34.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 24",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-22T22:30Z",
+    "lat_raw": "34-35N",
+    "lon_raw": "137-50E",
+    "typed": "34-35' 137-50'",
+    "local": "1944-08-23 0730(I)",
+    "page": "rg38-74853841/p26",
+    "note": "Aircraft contact 24 (revised table, all -9): 3 Kate",
+    "fix": "typed without hemisphere letters (and with degree and minute marks on 22-26 August): N and E from the ship contacts at the same places"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.8333,
+     34.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-22T23:15Z",
+    "lat_raw": "34-36N",
+    "lon_raw": "137-49E",
+    "local": "1944-08-23 0815(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 13 (table): 3 Freighters 3 Escorts., 10,000, 280, 9kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.8167,
+     34.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-23T00:23Z",
+    "lat_raw": "34-37N",
+    "lon_raw": "137-50E",
+    "local": "1944-08-23 0923(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 14 (table): Old Type DD, 8,000, Various, 15kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.8333,
+     34.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 16",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-23T00:23Z",
+    "lat_raw": "34-37N",
+    "lon_raw": "137-50E",
+    "local": "1944-08-23 0923(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 16 (table): PG Boat, 800, 270, 6kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.8333,
+     34.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 25",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-23T01:10Z",
+    "lat_raw": "34-37N",
+    "lon_raw": "137-49E",
+    "typed": "34-37 137-49",
+    "local": "1944-08-23 1010(I)",
+    "page": "rg38-74853841/p26",
+    "note": "Aircraft contact 25 (revised table, all -9): 4 Nell",
+    "fix": "typed without hemisphere letters (and with degree and minute marks on 22-26 August): N and E from the ship contacts at the same places"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.8167,
+     34.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-23T01:17Z",
+    "lat_raw": "34-37N",
+    "lon_raw": "137-50E",
+    "local": "1944-08-23 1017(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 15 (table): Naval Trans. 4 Escorts, 13,000, 95, 8kts., Periscope, 'Attack No. 7'",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.8333,
+     34.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-23T02:18Z",
+    "lat_raw": "34-37N",
+    "lon_raw": "137-50E",
+    "local": "1944-08-23 1118(I)",
+    "page": "rg38-74853841/p39",
+    "note": "Torpedo attack form No. 7: 'Large Naval Transport.' Sunk: 'Large Naval Transport. Gross Tonnage about 10,000 Estimated standard displacement 15,000.' (narrative p11-p12, off Omai Saki. JANAC, janac:6/p48: TSUKUSHI MARU (typed TSUKUKSHI), transport, 8,135 tons, 23 Aug, 34-37N 137-50E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.8333,
+     34.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-24T00:52Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "135-21E",
+    "local": "1944-08-24 0952(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 16 (table): Diesel Tanker 1 Escort, 12,000, 093, 9kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.35,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 17",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-24T00:52Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "135-21E",
+    "local": "1944-08-24 0952(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 17 (table): 2 Patrol Boats, 8,000, 355, 10kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.35,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 18",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-24T01:20Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "135-21E",
+    "local": "1944-08-24 1020(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 18 (table): Trawler, 2,300, 265, 8kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.35,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-24T03:25Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "135-22E",
+    "local": "1944-08-24 1225(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 17 (table): 2 Frieghters 7 Escorts, 12,000, 315, 10kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.3667,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 18",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-24T14:42Z",
+    "lat_raw": "33-40N",
+    "lon_raw": "136-16E",
+    "local": "1944-08-24 2342(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 18 (table): Submarine, 1,100, 145, 12kts, Sight",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.2667,
+     33.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 20",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-25T01:02Z",
+    "lat_raw": "33-54N",
+    "lon_raw": "136-13E",
+    "local": "1944-08-25 1002(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 20 (table): Sampans, Various, Various, 5kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.2167,
+     33.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 27",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-25T01:25Z",
+    "lat_raw": "33-54N",
+    "lon_raw": "136-13E",
+    "typed": "33-54 136-13",
+    "local": "1944-08-25 1025(I)",
+    "page": "rg38-74853841/p26",
+    "note": "Aircraft contact 27 (revised table, all -9): 1 Dave",
+    "fix": "typed without hemisphere letters (and with degree and minute marks on 22-26 August): N and E from the ship contacts at the same places"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.2167,
+     33.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 28",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-25T02:18Z",
+    "lat_raw": "33-54N",
+    "lon_raw": "136-13E",
+    "typed": "33-54 136-13",
+    "local": "1944-08-25 1118(I)",
+    "page": "rg38-74853841/p26",
+    "note": "Aircraft contact 28 (revised table, all -9): 2 Bombers",
+    "fix": "typed without hemisphere letters (and with degree and minute marks on 22-26 August): N and E from the ship contacts at the same places; last digit of the time 8 or 3: 1118"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.2167,
+     33.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 19",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-25T02:35Z",
+    "lat_raw": "33-54N",
+    "lon_raw": "136-16E",
+    "local": "1944-08-25 1135(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 19 (table): 2 Freighters, 4,800, 015, 8kts, Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.2667,
+     33.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 21",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-25T05:29Z",
+    "lat_raw": "33-54N",
+    "lon_raw": "136-13E",
+    "typed": "33-5? 136-13E",
+    "local": "1944-08-25 1429(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 21 (table): 2 Patrols, 10,000, 050, 8kts, Periscope",
+    "fix": "last digit and hemisphere illegible: 33-54N from contacts 19, 20 and 22; the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.2167,
+     33.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small craft 22",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-25T06:30Z",
+    "lat_raw": "33-54N",
+    "lon_raw": "136-13E",
+    "local": "1944-08-25 1530(I)",
+    "page": "rg38-74853841/p22",
+    "note": "Small craft contact 22 (table): 2 Fishing Boats 2 Patrols, 5,000, Various, 6kts., Periscope",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.2167,
+     33.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 20",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-08-25T08:43Z",
+    "lat_raw": "33-55N",
+    "lon_raw": "136-18E",
+    "local": "1944-08-25 1743(I)",
+    "page": "rg38-74853841/p21",
+    "note": "Ship contact 20 (table): 1 Diesel Tanker 5 Escorts, 8,000, 033, 8kts., Periscope, 'Attacks No. 8&9'",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3,
+     33.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 8",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-25T09:05Z",
+    "lat_raw": "33-55N",
+    "lon_raw": "136-18E",
+    "local": "1944-08-25 1805(I)",
+    "page": "rg38-74853841/p41",
+    "note": "Torpedo attack form No. 8: '1 Medium Diesel Tanker, 5,000 tons.' Sunk: '1 Medium Diesel Tanker, 5,000 tons.' (narrative p14-p15, off Nigishima Saki; no JANAC credit on 25 August, janac:6/p48)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3,
+     33.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 9",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-08-25T09:05Z",
+    "lat_raw": "33-55N",
+    "lon_raw": "136-18E",
+    "local": "1944-08-25 1805(I)",
+    "page": "rg38-74853841/p43",
+    "note": "Torpedo attack form No. 9: 'Three Patrol vessels on line of bearing' Sunk: 'KUSHIRO MARU class escort vessel (PCE), (EU), 600 tons standard displacement.' (narrative p15: the third torpedo 'just blew hell out of the leading escort')",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3,
+     33.9167
+    ]
+   }
+  }
+ ]
+}

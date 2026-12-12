@@ -1,0 +1,373 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1942-09-09T18:30Z",
+    "end": "1942-11-04T00:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      135.6667,
+      33.5
+     ],
+     [
+      135.6667,
+      33.5
+     ],
+     [
+      135.1667,
+      33.25
+     ],
+     [
+      132.25,
+      32.8333
+     ],
+     [
+      -177.3667,
+      28.2167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-09T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-09-09 0900(VW)",
+    "page": "rg38-74825188/p03",
+    "note": "\"Departed Pearl under surface escort for assigned area via Midway.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-13T21:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-09-13 0900(Y)",
+    "page": "rg38-74825188/p03",
+    "note": "\"Moored alongside FULTON and took on 10,000 gallons of fuel.\" (port position); departed 1300 (Y)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-23T18:00Z",
+    "lat_raw": "33-00N",
+    "lon_raw": "136-00E",
+    "typed": "Lat. 33\u00b0N. Long.136\u00b0E",
+    "local": "1942-09-24 0300(I)",
+    "page": "rg38-74825188/p16",
+    "note": "Ship contacts table (Part V; the rows are unnumbered, numbered here in the table's order): \"Sampan\", 10,000, various 0-4, \"Small lighted fishing sampan.\"",
+    "fix": "ship-contact positions are the target's; typed with \"Lat.\" and \"Long.\""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.0,
+     33.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-24T01:41Z",
+    "lat_raw": "33-05N",
+    "lon_raw": "135-40E",
+    "typed": "Lat.33-05N Long.135-40 E.",
+    "local": "1942-09-24 1041(I)",
+    "page": "rg38-74825188/p16",
+    "note": "Ship contacts table (Part V; the rows are unnumbered, numbered here in the table's order): \"Patrol Vessel\", 10,000, \"About 400 tons; long bow sprit clipper bow. 3\\\" gun forward.\"",
+    "fix": "ship-contact positions are the target's; typed with \"Lat.\" and \"Long.\""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.6667,
+     33.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-24T08:40Z",
+    "lat_raw": "33-24N",
+    "lon_raw": "135-40E",
+    "typed": "Lat.33-24N Long.135-40E.",
+    "local": "1942-09-24 1740(I)",
+    "page": "rg38-74825188/p16",
+    "note": "Ship contacts table (Part V; the rows are unnumbered, numbered here in the table's order): \"2 Patrol Vessels 2 small freighters\", 4,000, 120 12, \"Could not attain attack position.\"",
+    "fix": "ship-contact positions are the target's; typed with \"Lat.\" and \"Long.\""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.6667,
+     33.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-25T00:30Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "135-40E",
+    "local": "1942-09-25 0930(I)",
+    "page": "rg38-74825188/p15",
+    "note": "Aircraft table (the submarine's position): \"(2) Type 97 Seaplanes ... Patrolling coast between ICHIE SAKI and SHIONO MISAKI\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.6667,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-25T04:15Z",
+    "lat_raw": "33-27N",
+    "lon_raw": "135-38E",
+    "typed": "Lat.33-27N Long.135-38 E.",
+    "local": "1942-09-25 1315(I)",
+    "page": "rg38-74825188/p16",
+    "note": "Ship contacts table (Part V; the rows are unnumbered, numbered here in the table's order): \"1 DD 2 patrol boats 3 freighters\", 4,000, 125 8 1/2, \"1 DD TOMOZURU class ... 3 frts, 4-7000 tons. Outbound from Kobe. Attacked last ship in column.\" (the narrative, p05: 1413 fired three torpedoes, one hit)",
+    "fix": "ship-contact positions are the target's; typed with \"Lat.\" and \"Long.\""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.6333,
+     33.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-25T05:13Z",
+    "lat_raw": "33-27N",
+    "lon_raw": "135-38E",
+    "local": "1942-09-25 1413(I)",
+    "page": "rg38-74825188/p05",
+    "note": "\"1413 fired three torpedoes at last ship in column at estimated range of 3000 yards. First torpedo hit 130 seconds after firing\" (no position typed; placed at the 1315 ship contact's position, p16)",
+    "fix": "placed at the ship contact's position, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.6333,
+     33.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-10-01T02:35Z",
+    "lat_raw": "33-30 N",
+    "lon_raw": "135-40E",
+    "local": "1942-10-01 1135(I)",
+    "page": "rg38-74825188/p15",
+    "note": "Aircraft table (the submarine's position): \"Same as above\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.6667,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-10-01T06:08Z",
+    "lat_raw": "33-35N",
+    "lon_raw": "135-15E",
+    "local": "1942-10-01 1508(I)",
+    "page": "rg38-74825188/p06",
+    "note": "\"1508 Fired 3 torpedoes at freighter ... First torpedo hit freighter aft ... Target was down by stern ... settling rapidly.\" No position typed; placed at JANAC's position for YOMEI MARU (cargo, 2,860 tons, 1 Oct 1942, janac:6/p25)",
+    "fix": "placed at JANAC's position, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.25,
+     33.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-10-08T02:00Z",
+    "lat_raw": "33-15 N",
+    "lon_raw": "135-10E",
+    "local": "1942-10-08 1100(I)",
+    "page": "rg38-74825188/p15",
+    "note": "Aircraft table (the submarine's position): \"(2) same as above ... Patrolling off MUROTO SAKI\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.1667,
+     33.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-10-21T05:00Z",
+    "lat_raw": "32-50N",
+    "lon_raw": "132-15E",
+    "local": "1942-10-21 1400(I)",
+    "page": "rg38-74825188/p15",
+    "note": "Aircraft table (the submarine's position): \"1 Type 98 Light Bomber ... Circling ... Finally headed towards MUROTO SAKI\" (the narrative, p13, has her patrolling in the vicinity of Ashizuri Saki)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.25,
+     32.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-10-23T06:01Z",
+    "lat_raw": "33-45N",
+    "lon_raw": "135-25E",
+    "local": "1942-10-23 1501(I)",
+    "page": "rg38-74825188/p13",
+    "note": "\"1501 Fired two torpedoes at larger freighter at 650 yards range. Two hits.\" About ten miles south of Ichie Saki; no position typed; placed at JANAC's position for SEIKYO MARU (ex-gunboat, 2,608 tons, 23 Oct 1942, janac:6/p25)",
+    "fix": "placed at JANAC's position, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.4167,
+     33.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-11-04T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-11-03 1200(Y)",
+    "page": "rg38-74825188/p19",
+    "note": "\"Entered Midway for refit.\" (no time typed, noon assumed; port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  }
+ ]
+}

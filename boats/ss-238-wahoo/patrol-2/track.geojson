@@ -1,0 +1,382 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1942-11-08T18:30Z",
+    "end": "1942-12-25T16:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      176.25,
+      7.8333
+     ],
+     [
+      154.8167,
+      -4.9167
+     ],
+     [
+      155.9167,
+      -5.3333
+     ],
+     [
+      156.25,
+      -5.3333
+     ],
+     [
+      154.9667,
+      -4.9333
+     ],
+     [
+      156.2,
+      -4.4833
+     ],
+     [
+      156.2167,
+      -6.3667
+     ],
+     [
+      156.15,
+      -6.5
+     ],
+     [
+      156.2167,
+      -5.75
+     ],
+     [
+      155.0833,
+      -5.25
+     ],
+     [
+      154.0,
+      -6.3333
+     ],
+     [
+      153.4667,
+      -27.0333
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-08T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-11-08 0900(VW)",
+    "page": "rg38-74859023/p24",
+    "note": "\"Underway for patrol in company with small escort vessel P-28.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "ComSoPac",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-14T00:00Z",
+    "lat_raw": "7-50N",
+    "lon_raw": "176-15E",
+    "typed": "Lat. 7-50N Long. 176-15E.",
+    "local": "1942-11-14 0000(Z)",
+    "page": "rg38-74859023/p24",
+    "note": "\"Passed to command of ComSoPac at zero hours zed at Lat. 7-50N; Long. 176-15E.\"",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     176.25,
+     7.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "smoke",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-30T10:30Z",
+    "lat_raw": "4-55S",
+    "lon_raw": "154-49E",
+    "typed": "Lat. 4\u00b0 55'S Long. 154-49E",
+    "local": "1942-11-30 2030(K)",
+    "page": "rg38-74859023/p25",
+    "note": "\"At 2030(K) in Lat. 4\u00b0 55'S; Long. 154-49E sighted the smoke of a ship bearing 150\u00b0 T.\" (a freighter or transport with a destroyer escort; no shot)",
+    "fix": "typed with a degree sign and minute mark"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.8167,
+     -4.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "propellers",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-07T10:36Z",
+    "lat_raw": "5-20S",
+    "lon_raw": "155-55E",
+    "typed": "Lat. 5-20 S Long. 155-55 E",
+    "local": "1942-12-07 2036(K)",
+    "page": "rg38-74859023/p26",
+    "note": "\"At 2036(K) in Lat. 5-20 S; Long. 155-55 E, picked up propellers on sound.\" (moving east to the Truk-Shortlands route)",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.9167,
+     -5.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "tanker",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-07T16:20Z",
+    "lat_raw": "5-20S",
+    "lon_raw": "156-15E",
+    "typed": "Lat. 5-20 S Long. 156-15 E",
+    "local": "1942-12-08 0220(K)",
+    "page": "rg38-74859023/p26",
+    "note": "\"At 0220(K) in Lat. 5-20 S; Long. 156-15 E, sound picked up echo ranging to northward.\" A large tanker, loaded, headed for the Shortlands; the approach failed",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.25,
+     -5.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-10T04:57Z",
+    "lat_raw": "4-56S",
+    "lon_raw": "154-58E",
+    "typed": "Lat. 4\u00b0-56' S Long. 154-58 E",
+    "local": "1942-12-10 1457(K)",
+    "page": "rg38-74859023/p28",
+    "note": "\"(Attack No. 1) At 1457 while in Lat. 4\u00b0-56' S; Long. 154-58 E, sighted heavy smoke\" (three AKs and an ASASHIO class DD); at 1627(K) \"fired a spread of four (4) torpedoes at a range of 700 yards ... Three torpedoes hit\"; the target, \"similar to the SYOEI MARU\", sank (bulkheads heard at 1815)",
+    "fix": "typed with a degree sign and minute mark; the position is the 1457 sighting"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.9667,
+     -4.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "cargo ship",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-11T16:35Z",
+    "lat_raw": "4-29S",
+    "lon_raw": "156-12E",
+    "typed": "Lat. 4-29N Long. 156-12E",
+    "local": "1942-12-12 0235(K)",
+    "page": "rg38-74859023/p29",
+    "note": "\"At 0235 in Lat. 4-29N; Long. 156-12E, sound picked up a noise similar to echo ranging. Shortly thereafter a cargo ship was sighted\" (trailed; unescorted)",
+    "fix": "the latitude is typed N; S meant (the boat is off Bougainville, 4-5 degrees south)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.2,
+     -4.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "hospital ship",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-13T22:15Z",
+    "lat_raw": "6-22S",
+    "lon_raw": "156-13E",
+    "typed": "Lat. 6-22N Long. 156-13E",
+    "local": "1942-12-14 0815(K)",
+    "page": "rg38-74859023/p29",
+    "note": "\"At 0815(K) sighted hospital ship similar to MANILA MARU in Lat. 6-22N; Long. 156-13E, heading for the SHORTLANDS on course 190\u00b0.\" (approach broken off) (the boat's position)",
+    "fix": "the latitude is typed N; S meant (off the Shortlands)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.2167,
+     -6.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-14T03:21Z",
+    "lat_raw": "6-30S",
+    "lon_raw": "156-09E",
+    "typed": "Lat. 6-30 S Long. 156-09 E",
+    "local": "1942-12-14 1321(K)",
+    "page": "rg38-74859023/p29",
+    "note": "\"(Attack No. 2) At 1321(K), sighted a submarine on the surface in Lat. 6-30 S; Long. 156-09 E, on course 015\u00b0 departing the SHORTLAND area.\" Fired three torpedoes at 800 yards; \"First torpedo hit about 20 feet forward of conning tower\" (identified as Japanese, \"the designation I2 painted on the side of the conning tower\"; JANAC credits no submarine)",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.15,
+     -6.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "echo ranging",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-16T16:05Z",
+    "lat_raw": "5-45S",
+    "lon_raw": "156-13E",
+    "typed": "Lat. 5-45 S Long. 156-13 E",
+    "local": "1942-12-17 0205(K)",
+    "page": "rg38-74859023/p30",
+    "note": "\"At 0205(K) while patrolling in Lat. 5-45 S; Long. 156-13 E, picked up echo ranging.\" (a small destroyer or escort vessel; approach broken off)",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.2167,
+     -5.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "plane east of Buka",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-19T14:30Z",
+    "lat_raw": "5-15S",
+    "lon_raw": "155-05E",
+    "typed": " ",
+    "local": "1942-12-20 0030(K)",
+    "page": "rg38-74859023/p30",
+    "note": "\"At 0030(K) while about 30 miles East of BUKA Island we picked up a plane by its motor noise.\" Cleared the area for Brisbane at 2000(K)",
+    "fix": "placed (assumed): 30 miles east of Buka Island (about 5-15S 154-35E), in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.0833,
+     -5.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "smoke",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-21T06:50Z",
+    "lat_raw": "6-20S",
+    "lon_raw": "154-00E",
+    "typed": "Lat. 6-20S Long. 154-00E",
+    "local": "1942-12-21 1650(K)",
+    "page": "rg38-74859023/p30",
+    "note": "\"At 1650(K) sighted smoke bearing 048\u00b0T. Position Lat. 6-20S; Long. 154-00E.\" (never sighted the ship)",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.0,
+     -6.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Moreton Island light",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-25T16:30Z",
+    "lat_raw": "27-02S",
+    "lon_raw": "153-28E",
+    "typed": " ",
+    "local": "1942-12-26 0330(L)",
+    "page": "rg38-74859023/p31",
+    "note": "\"Passed MORETON Island light for entrance into BRISBANE at 0330 (Love).\"",
+    "fix": "placed (assumed): Cape Moreton light, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.4667,
+     -27.0333
+    ]
+   }
+  }
+ ]
+}

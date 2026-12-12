@@ -1,0 +1,568 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1942-09-23T18:30Z",
+    "end": "1942-11-04T21:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      142.1,
+      31.6667
+     ],
+     [
+      134.3,
+      28.7333
+     ],
+     [
+      132.0667,
+      32.35
+     ],
+     [
+      131.8,
+      32.4667
+     ],
+     [
+      131.8833,
+      32.4833
+     ],
+     [
+      131.9167,
+      32.55
+     ],
+     [
+      132.5833,
+      32.0
+     ],
+     [
+      132.5667,
+      32.1
+     ],
+     [
+      132.5667,
+      32.1
+     ],
+     [
+      146.0833,
+      31.9167
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl Harbor",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-09-23T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-09-23 0900(VW)",
+    "page": "rg38-74857174/p26",
+    "note": "\"Departed Pearl Harbor in company with USS FINBACK and CACHALOT escorted by USS LITCHFIELD.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-09-27T21:49Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1942-09-27 0949(Y)",
+    "page": "rg38-74857174/p26",
+    "note": "\"Arrived Midway in company with USS FINBACK and moored to USS FULTON.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-09-28T04:54Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1942-09-27 1654(Y)",
+    "page": "rg38-74857174/p26",
+    "note": "\"Departed Midway enroute assigned areas.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-04T18:20Z",
+    "lat_raw": "31-40N",
+    "lon_raw": "142-06E",
+    "local": "1942-10-05 0420(K)",
+    "page": "rg38-74857174/p26",
+    "note": "\"(1st Contact) (1st Attack) Lat. 31-40 N. Long. 142-06 E 4000 ton Freighter - Damaged.\" Gunfire, then torpedoes; vessels table p37: \"Possibly a Q-Ship. Attack #1. Damaged possibly sunk.\" (table longitude typed over, \"?142-06 E\") (the target's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1,
+     31.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-07T15:35Z",
+    "lat_raw": "30-42N",
+    "lon_raw": "133-03E",
+    "local": "1942-10-08 0135(K)",
+    "page": "rg38-74857174/p37",
+    "note": "Vessels sighted: Tanker, 160, 15 kts; \"Heavily loaded ... Enroute from BUNGO SUIDO.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.05,
+     30.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-08T00:50Z",
+    "lat_raw": "28-44N",
+    "lon_raw": "134-18E",
+    "local": "1942-10-08 1050(K)",
+    "page": "rg38-74857174/p38",
+    "note": "Aircraft sighted: Small landplane, 160, about 2000 ft; \"like KAWASAKI 97.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3,
+     28.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-16T19:41Z",
+    "lat_raw": "32-21N",
+    "lon_raw": "132-04E",
+    "local": "1942-10-17 0541(K)",
+    "page": "rg38-74857174/p37",
+    "note": "Vessels sighted: Freighter (5000 tons), 010, 10 kts; \"Attack #2. Sunk. Similar to picture #122.\" (the target's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.0667,
+     32.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-17T03:35Z",
+    "lat_raw": "32-28N",
+    "lon_raw": "131-48E",
+    "local": "1942-10-17 1335(K)",
+    "page": "rg38-74857174/p37",
+    "note": "Vessels sighted: Freighter (5000 tons), 200, 10 kts; \"Attack #3. Miss.\" (the target's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.8,
+     32.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-17T07:30Z",
+    "lat_raw": "32-29N",
+    "lon_raw": "131-53E",
+    "local": "1942-10-17 1730(K)",
+    "page": "rg38-74857174/p38",
+    "note": "Aircraft sighted: Small landplane, 090, about 2000 ft; \"Near BUNGO SUIDO.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.8833,
+     32.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-17T10:10Z",
+    "lat_raw": "32-33N",
+    "lon_raw": "131-55E",
+    "local": "1942-10-17 2010(K)",
+    "page": "rg38-74857174/p37",
+    "note": "Vessels sighted: Destroyer, 205, 30 kts; \"Depth charge attack. Counter-attack by this vessel with torpedoes. Attack #4. Possibly damaged. Forward well-deck type.\" (the target's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.9167,
+     32.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-18T00:35Z",
+    "lat_raw": "31-38N",
+    "lon_raw": "132-38E",
+    "typed": "31-38N 132-38E",
+    "local": "1942-10-18 1035(K)",
+    "page": "rg38-74857174/p37",
+    "note": "Vessels sighted: Tanker, 340, over 15 kts; \"Could not close. Similar to our Neoshos. Tanker high in the water.\" (longitude typed \"182-38\", read 132)",
+    "fix": "longitude typed \"182-38\", 132 meant; ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.6333,
+     31.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-19T03:02Z",
+    "lat_raw": "31-33N",
+    "lon_raw": "132-34E",
+    "local": "1942-10-19 1302(K)",
+    "page": "rg38-74857174/p37",
+    "note": "Vessels sighted: Tanker, 340, over 15 kts; \"Ditto\" (digits overtyped)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.5667,
+     31.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-20T08:15Z",
+    "lat_raw": "32-00N",
+    "lon_raw": "132-35E",
+    "local": "1942-10-20 1815(K)",
+    "page": "rg38-74857174/p37",
+    "note": "Vessels sighted: Tanker, 160, 15 kts; \"Fully loaded. Enroute from BUNGO SUIDO. Attack #5. Sunk.\" (the target's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.5833,
+     32.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-20T14:33Z",
+    "lat_raw": "31-13N",
+    "lon_raw": "132-50E",
+    "local": "1942-10-21 0033(K)",
+    "page": "rg38-74857174/p37",
+    "note": "Vessels sighted: Destroyer, 315, 25 kts; \"No attack by either followed.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.8333,
+     31.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-22T11:10Z",
+    "lat_raw": "31-14N",
+    "lon_raw": "132-58E",
+    "local": "1942-10-22 2110(K)",
+    "page": "rg38-74857174/p37",
+    "note": "Vessels sighted: Destroyer, 090, 25 kts; \"Ditto\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.9667,
+     31.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-10-23T22:24Z",
+    "lat_raw": "32-05N",
+    "lon_raw": "132-37E",
+    "local": "1942-10-24 0824(K)",
+    "page": "rg38-74857174/p37",
+    "note": "Vessels sighted: Freighter (7000 tons), 000, 12 kts; \"Could not close.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.6167,
+     32.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-24T00:31Z",
+    "lat_raw": "32-06N",
+    "lon_raw": "132-34E",
+    "local": "1942-10-24 1031(K)",
+    "page": "rg38-74857174/p37",
+    "note": "Vessels sighted: Tanker 10000 tons, 340, 20 kts; \"Empty. Headed for BUNGO SUIDO. Three hits heard. Severly damaged. Torpedoes on board have now been expended.\" (the target's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.5667,
+     32.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-24T04:05Z",
+    "lat_raw": "32-06N",
+    "lon_raw": "132-34E",
+    "local": "1942-10-24 1405(K)",
+    "page": "rg38-74857174/p38",
+    "note": "Aircraft sighted: Two light bombers, circling, about 1000 ft; \"Air coverage for tanker damaged in Attack #6.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.5667,
+     32.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-10-28T01:25Z",
+    "lat_raw": "31-55N",
+    "lon_raw": "146-05E",
+    "local": "1942-10-28 1125(K)",
+    "page": "rg38-74857174/p38",
+    "note": "Aircraft sighted: Patrol; \"Excellent radar contact which went from 12 to 5 miles in about 2 minutes. Plane not seen.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.0833,
+     31.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-04T02:56Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1942-11-03 1456(Y)",
+    "page": "rg38-74857174/p35",
+    "note": "\"Arrived Midway.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-04T21:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1942-11-04 0900(Y)",
+    "page": "rg38-74857174/p35",
+    "note": "\"Underway for Pearl.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  }
+ ]
+}

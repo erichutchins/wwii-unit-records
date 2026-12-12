@@ -1,0 +1,1989 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1943-05-03T22:30Z",
+    "end": "1943-06-20T00:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -161.3333,
+      23.9167
+     ],
+     [
+      -162.8833,
+      24.2667
+     ],
+     [
+      -163.1833,
+      24.6333
+     ],
+     [
+      -176.8,
+      28.2
+     ],
+     [
+      178.15,
+      29.1667
+     ],
+     [
+      132.4333,
+      31.75
+     ],
+     [
+      132.3833,
+      31.7167
+     ],
+     [
+      132.3,
+      31.6833
+     ],
+     [
+      131.3333,
+      31.4
+     ],
+     [
+      130.75,
+      30.8333
+     ],
+     [
+      129.4,
+      29.25
+     ],
+     [
+      130.5667,
+      31.0833
+     ],
+     [
+      130.55,
+      31.05
+     ],
+     [
+      130.55,
+      31.05
+     ],
+     [
+      132.9167,
+      31.25
+     ],
+     [
+      136.45,
+      31.6667
+     ],
+     [
+      -177.3667,
+      28.2167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-05-03T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-05-03 1300(VW)",
+    "page": "rg38-74856140/p04",
+    "note": "\"Departed Pearl under surface escort for assigned area via Midway.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-05-04T18:28Z",
+    "lat_raw": "23-55N",
+    "lon_raw": "161-20W",
+    "local": "1943-05-04 0828(W)",
+    "page": "rg38-74856140/p20",
+    "note": "Aircraft sighted (the submarine's position): PBY, 320, 800 feet, \"Distance 6 miles\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -161.3333,
+     23.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-05-04T23:50Z",
+    "lat_raw": "24-16N",
+    "lon_raw": "162-53W",
+    "local": "1943-05-04 1350(W)",
+    "page": "rg38-74856140/p20",
+    "note": "Aircraft sighted (the submarine's position): PB2Y, 110, 900 feet, \"Distance 7 miles - Radar\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -162.8833,
+     24.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-05-05T00:48Z",
+    "lat_raw": "24-38N",
+    "lon_raw": "163-11W",
+    "local": "1943-05-04 1448(W)",
+    "page": "rg38-74856140/p20",
+    "note": "Aircraft sighted (the submarine's position): PBY, 100, 900 feet",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -163.1833,
+     24.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-05-07T17:15Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "176-48W",
+    "local": "1943-05-07 0615(X)",
+    "page": "rg38-74856140/p20",
+    "note": "Aircraft sighted (the submarine's position): (2) SBD, 270, 600 feet, \"Escort to Midway\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -176.8,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-05-09T00:28Z",
+    "lat_raw": "29-10N",
+    "lon_raw": "178-09E",
+    "local": "1943-05-09 1228(M)",
+    "page": "rg38-74856140/p20",
+    "note": "Aircraft sighted (the submarine's position): PBY, 110, 1000 feet, \"Exch. Recognition\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     178.15,
+     29.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-15T09:52Z",
+    "lat_raw": "31-03N",
+    "lon_raw": "140-42E",
+    "local": "1943-05-15 1852(I)",
+    "page": "rg38-74856140/p16",
+    "note": "Enemy vessels sighted: Sampan - small, two masts, \"Showing light\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.7,
+     31.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-15T16:28Z",
+    "lat_raw": "31-35N",
+    "lon_raw": "138-40E",
+    "local": "1943-05-16 0128(I)",
+    "page": "rg38-74856140/p16",
+    "note": "Enemy vessels sighted: Sampan, \"Lighted\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.6667,
+     31.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-17T11:45Z",
+    "lat_raw": "31-42N",
+    "lon_raw": "132-12E",
+    "local": "1943-05-17 2045(I)",
+    "page": "rg38-74856140/p16",
+    "note": "Enemy vessels sighted: Convoy - 5000-7000T, 060, 9, \"Convoy in line of four merchant ship 4 DD escorts\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.2,
+     31.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-17T21:16Z",
+    "lat_raw": "32-28-30N",
+    "lon_raw": "132-52E",
+    "local": "1943-05-18 0616(I)",
+    "page": "rg38-74856140/p16",
+    "note": "Enemy vessels sighted: 2 Sampans, \"Many people, white hats (1) Fishing line on Bow Planes\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.8667,
+     32.475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-18T05:15Z",
+    "lat_raw": "32-29.5",
+    "lon_raw": "132-52.5",
+    "local": "1943-05-18 1415(I)",
+    "page": "rg38-74856140/p16",
+    "note": "Enemy vessels sighted: Small P.C., \"Picked up by sound. He made 1 ping\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.8667,
+     32.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-20T01:07Z",
+    "lat_raw": "31-06-00",
+    "lon_raw": "131-144-00",
+    "local": "1943-05-20 1007(I)",
+    "page": "rg38-74856140/p16",
+    "note": "Enemy vessels sighted: Sampan - low silhouette, 060, 4 (the longitude typed \"131-144-00\")",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.4,
+     31.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-20T02:41Z",
+    "lat_raw": "31-13-45",
+    "lon_raw": "131-13-30",
+    "local": "1943-05-20 1141(I)",
+    "page": "rg38-74856140/p16",
+    "note": "Enemy vessels sighted: Sampan, \"Lying to\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.2175,
+     31.2178
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-21T03:56Z",
+    "lat_raw": "31-16",
+    "lon_raw": "132-19",
+    "local": "1943-05-21 1256(I)",
+    "page": "rg38-74856140/p16",
+    "note": "Enemy vessels sighted: Nachi Class C.A., 340, 20, \"Possibly one escort. Making heavy smoke from fwd stack\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.0167,
+     31.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-21T19:28Z",
+    "lat_raw": "32-34",
+    "lon_raw": "132-40.5",
+    "local": "1943-05-22 0428(I)",
+    "page": "rg38-74856140/p16",
+    "note": "Enemy vessels sighted: Sampan (40 ft), 180, 7, \"Showing no light - probably fishing\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.6667,
+     32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-21T20:18Z",
+    "lat_raw": "32-37",
+    "lon_raw": "132-36",
+    "local": "1943-05-22 0518(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sampan - low silhouette, 160, 12, \"No light; many people\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.05,
+     32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-21T22:50Z",
+    "lat_raw": "32-44",
+    "lon_raw": "132-35",
+    "local": "1943-05-22 0750(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Patrol, converted merchantman, abt 200' ... (3\") gun on high forcastle, \"Appeared from NW of Okino Shima\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.05,
+     32.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-21T23:13Z",
+    "lat_raw": "32-41",
+    "lon_raw": "132-35.5",
+    "local": "1943-05-22 0813(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sampan 50', 190, 7, \"Many people, white hats\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.5833,
+     32.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-22T08:23Z",
+    "lat_raw": "32-40",
+    "lon_raw": "132-36",
+    "local": "1943-05-22 1723(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sampan 60', 190, 8",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.05,
+     32.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-22T09:10Z",
+    "lat_raw": "32-39",
+    "lon_raw": "132-37",
+    "local": "1943-05-22 1810(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sampan 40', 040, 7, \"Going home\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.05,
+     32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-24T23:17Z",
+    "lat_raw": "31-40",
+    "lon_raw": "131-58",
+    "local": "1943-05-25 0817(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sampan 100'-2 masts clipper bow, 120, 9",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0833,
+     31.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-25T01:25Z",
+    "lat_raw": "31-41",
+    "lon_raw": "131-59",
+    "local": "1943-05-25 1025(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sampan, \"By sounds only\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0833,
+     31.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 18",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-25T04:00Z",
+    "lat_raw": "32-29",
+    "lon_raw": "131-50",
+    "local": "1943-05-25 1300(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sampan, \"Quickly disappeared\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0833,
+     32.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 19",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-25T05:19Z",
+    "lat_raw": "32-36",
+    "lon_raw": "131-52",
+    "local": "1943-05-25 1419(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sampan, 135, 5, \"Headed away\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0833,
+     32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 20",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-25T05:50Z",
+    "lat_raw": "32-25",
+    "lon_raw": "131-46",
+    "local": "1943-05-25 1450(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: 3 Sailing Sampans",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0667,
+     32.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 21",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-25T07:13Z",
+    "lat_raw": "32-20",
+    "lon_raw": "131-46",
+    "local": "1943-05-25 1613(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sampan 30', 270, 2, \"Headed away\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0667,
+     32.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 22",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-25T20:50Z",
+    "lat_raw": "31-20",
+    "lon_raw": "131-13",
+    "local": "1943-05-26 0550(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: 2 Sampans, \"Appeared to be fishing boats\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0167,
+     31.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 23",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-25T23:02Z",
+    "lat_raw": "31-10-00",
+    "lon_raw": "131-00-00",
+    "local": "1943-05-26 0802(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: 100 Ton Lumber Vessel 2 masts with clipper bow, 240, 5, \"Previously sighted\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0,
+     31.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 24",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-26T05:00Z",
+    "lat_raw": "31-15-00",
+    "lon_raw": "131-10-00",
+    "local": "1943-05-26 1400(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sampan, 310, 5, \"Large\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.1667,
+     31.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 25",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-26T06:36Z",
+    "lat_raw": "31-12",
+    "lon_raw": "131-08",
+    "local": "1943-05-26 1536(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sampan 150', 050, 5",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0,
+     31.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 26",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-26T06:52Z",
+    "lat_raw": "31-16",
+    "lon_raw": "130-09",
+    "local": "1943-05-26 1552(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sampan 150', 5",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0,
+     31.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 27",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-26T08:45Z",
+    "lat_raw": "31-11",
+    "lon_raw": "131-10",
+    "local": "1943-05-26 1745(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sampan 40', 340, 6",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0167,
+     31.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 28",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-27T20:32Z",
+    "lat_raw": "31-36",
+    "lon_raw": "132-20",
+    "local": "1943-05-28 0532(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Unidentified, \"(obviously small) Mast over horizon\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.0333,
+     31.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 29",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-28T20:25Z",
+    "lat_raw": "32-10",
+    "lon_raw": "131-36",
+    "local": "1943-05-29 0525(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: 15 Small Sailing Sampans, \"Regatta?\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.05,
+     32.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 30",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-29T06:57Z",
+    "lat_raw": "32-11",
+    "lon_raw": "131-35",
+    "local": "1943-05-29 1557(I)",
+    "page": "rg38-74856140/p17",
+    "note": "Enemy vessels sighted: Sailing Sampan 100', 350, 3",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.05,
+     32.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 31",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-29T11:42Z",
+    "lat_raw": "32-02.8",
+    "lon_raw": "131-56",
+    "local": "1943-05-29 2042(I)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: Freighter-similar to ONOE MARU, 340, 7.3, \"4\\\" gun fwd & aft. Depth Charge racks aft.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0833,
+     32.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-05-30T00:30Z",
+    "lat_raw": "31-45N",
+    "lon_raw": "132-26E",
+    "typed": "31-45 132-26.5",
+    "local": "1943-05-30 0930(I)",
+    "page": "rg38-74856140/p20",
+    "note": "Aircraft sighted (the submarine's position): Mitsubishi 98, 160, 1000 feet, \"Circling\"",
+    "fix": "typed without N or E; seconds and tenths dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.4333,
+     31.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-05-30T01:55Z",
+    "lat_raw": "31-43N",
+    "lon_raw": "132-23E",
+    "typed": "31-43.5 132-23.5",
+    "local": "1943-05-30 1055(I)",
+    "page": "rg38-74856140/p20",
+    "note": "Aircraft sighted (the submarine's position): Mitsubishi 98, circling, 2000 feet (the time typed \"10557I\")",
+    "fix": "typed without N or E; seconds and tenths dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.3833,
+     31.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-05-30T04:47Z",
+    "lat_raw": "31-41N",
+    "lon_raw": "132-18E",
+    "typed": "31-41-00 132-18-40",
+    "local": "1943-05-30 1347(I)",
+    "page": "rg38-74856140/p20",
+    "note": "Aircraft sighted (the submarine's position): Mitsubishi 98, 180, 2000 feet, \"Probably same one as sighted this morning\"",
+    "fix": "typed without N or E; seconds and tenths dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.3,
+     31.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 32",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-30T06:49Z",
+    "lat_raw": "32-11.5",
+    "lon_raw": "132-40.3",
+    "local": "1943-05-30 1549(I)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: 1 Freighter 800 Tons, 1 Small Merchantman, 160/240, 6-9, \"two patrol vessels\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.6667,
+     32.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 33",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-30T09:02Z",
+    "lat_raw": "32-13.6",
+    "lon_raw": "132-42.7",
+    "local": "1943-05-30 1802(I)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: MOMO Class DD, 135, 11, \"Patrol\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.7,
+     32.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 34",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-05-30T21:07Z",
+    "lat_raw": "32-21.2",
+    "lon_raw": "132-25.9",
+    "local": "1943-05-31 0607(I)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: P.C. Boat 175', 000, 15, \"Had 3 white horizontal bands on stack\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.4167,
+     32.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 35",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-01T02:18Z",
+    "lat_raw": "31-14-00",
+    "lon_raw": "131-23-00",
+    "local": "1943-06-01 1118(I)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: Sampan, 340, \"No masts Going home\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.3833,
+     31.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-01T04:24Z",
+    "lat_raw": "31-24N",
+    "lon_raw": "131-20E",
+    "typed": "31-24 131-20",
+    "local": "1943-06-01 1324(I)",
+    "page": "rg38-74856140/p20",
+    "note": "Aircraft sighted (the submarine's position): Mitsubishi, \"MITSU 104\", 200, 2000 feet, \"12 planes in echelon vee formation\"",
+    "fix": "typed without N or E; seconds and tenths dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.3333,
+     31.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 36",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-01T08:05Z",
+    "lat_raw": "31-13.5",
+    "lon_raw": "131-11",
+    "local": "1943-06-01 1705(I)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: Small Sampan, 055",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0167,
+     31.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 37",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-01T09:30Z",
+    "lat_raw": "31-14.5",
+    "lon_raw": "131-12",
+    "local": "1943-06-01 1830(I)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: Trawler - 125' long, 265, 7, \"Two masts Going home\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0167,
+     31.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-02T00:05Z",
+    "lat_raw": "30-50N",
+    "lon_raw": "130-45E",
+    "typed": "30-50 130-45",
+    "local": "1943-06-02 0905(I)",
+    "page": "rg38-74856140/p20",
+    "note": "Aircraft sighted (the submarine's position): 2 planes, 120, 3000 feet, \"Unidentified - Small\"",
+    "fix": "typed without N or E; seconds and tenths dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.75,
+     30.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 38",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-02T06:50Z",
+    "lat_raw": "30-56",
+    "lon_raw": "130-44",
+    "local": "1943-06-02 1550(I)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: Steam Fishing Sampan, 315, 4, \"No masts 80' length\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0667,
+     30.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 41",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-03T15:07Z",
+    "lat_raw": "30-03",
+    "lon_raw": "127-40",
+    "local": "1943-06-04 0007(I)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: Unidentified, 270, 8, \"Light visible No radar cont\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0667,
+     30.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-04T07:43Z",
+    "lat_raw": "29-15N",
+    "lon_raw": "129-24E",
+    "typed": "29-15 129-24",
+    "local": "1943-06-04 1643(I)",
+    "page": "rg38-74856140/p20",
+    "note": "Aircraft sighted (the submarine's position): Kawanishi 97, 230, 1500 feet, \"Distance 6.5 mi.\"",
+    "fix": "typed without N or E; seconds and tenths dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4,
+     29.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 39",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-04T09:40Z",
+    "lat_raw": "29-10",
+    "lon_raw": "129-12",
+    "local": "1943-06-04 1840(I)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: Small Tug towing dredge or raft, 050",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0167,
+     29.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 43",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-04T21:59Z",
+    "lat_raw": "30-54.1",
+    "lon_raw": "125-42",
+    "local": "1943-06-05 0559(H)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: Submarine, 280, 15, \"Possibly SEAWOLF. SS dove at 0703 at time we sighted convoy.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.0667,
+     30.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 44",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-04T22:03Z",
+    "lat_raw": "30-54.8",
+    "lon_raw": "125-45.9",
+    "local": "1943-06-05 0603(H)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: Convoy 12 Merchant 3,000 to 10,000T, One DD similar to MUTSUKI Class, \"Ship attacked similar HUSIMI MARU\", 042, 9.3, \"4 columns of 3 ships each in line abreast\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.75,
+     30.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 45",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-05T11:06Z",
+    "lat_raw": "31-38",
+    "lon_raw": "126-50",
+    "local": "1943-06-05 1906(H)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: Two Patrol Vessels, \"White running lights on\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.0833,
+     31.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 46",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-05T11:12Z",
+    "lat_raw": "31-40",
+    "lon_raw": "126-46",
+    "local": "1943-06-05 1912(H)",
+    "page": "rg38-74856140/p18",
+    "note": "Enemy vessels sighted: Two Patrol Vessels, \"White running lights on\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.0667,
+     31.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 47",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-05T13:09Z",
+    "lat_raw": "31-40",
+    "lon_raw": "126-26",
+    "local": "1943-06-05 2109(H)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: Four Patrol Boats, 240, 5",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.0333,
+     31.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 48",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-05T16:50Z",
+    "lat_raw": "32-32",
+    "lon_raw": "127-36",
+    "local": "1943-06-06 0050(H)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: One Patrol Boat, 240, 5",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.05,
+     32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 49",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-05T20:10Z",
+    "lat_raw": "33-08",
+    "lon_raw": "128-13",
+    "local": "1943-06-06 0410(H)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: Two Patrol Boats, 240, 5, \"See Sketch\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.0167,
+     33.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 50",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-05T20:51Z",
+    "lat_raw": "32-54",
+    "lon_raw": "127-52",
+    "local": "1943-06-06 0451(H)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: One Patrol Boat, 240, 5",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0833,
+     32.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 51",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-06T00:10Z",
+    "lat_raw": "33-02",
+    "lon_raw": "127-55",
+    "local": "1943-06-06 0810(H)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: One Patrol Boat, 240, 5",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0833,
+     33.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 52",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-06T04:08Z",
+    "lat_raw": "32-50",
+    "lon_raw": "128-10",
+    "local": "1943-06-06 1208(H)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: Two Patrol Boats, 240, 5",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.0167,
+     32.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 53",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-07T14:22Z",
+    "lat_raw": "31-27",
+    "lon_raw": "129-55",
+    "local": "1943-06-07 2322(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: One Sampan, \"Showing light\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0833,
+     31.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 54",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-07T17:55Z",
+    "lat_raw": "31-02",
+    "lon_raw": "130-32",
+    "local": "1943-06-08 0255(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: Small Patrol Boat, \"Showing light\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.05,
+     31.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-07T23:03Z",
+    "lat_raw": "31-05N",
+    "lon_raw": "130-34E",
+    "typed": "31-05 130-34",
+    "local": "1943-06-08 0803(I)",
+    "page": "rg38-74856140/p20",
+    "note": "Aircraft sighted (the submarine's position): Mitsubishi 97, 240, 3000 feet",
+    "fix": "typed without N or E; seconds and tenths dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.5667,
+     31.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-08T00:24Z",
+    "lat_raw": "31-03N",
+    "lon_raw": "130-33E",
+    "typed": "31-03 130-33",
+    "local": "1943-06-08 0924(I)",
+    "page": "rg38-74856140/p20",
+    "note": "Aircraft sighted (the submarine's position): Mitsubishi 97, 060, 300 feet",
+    "fix": "typed without N or E; seconds and tenths dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.55,
+     31.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 55",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-08T03:04Z",
+    "lat_raw": "30-58",
+    "lon_raw": "130-32.7",
+    "local": "1943-06-08 1204(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: Sail Boat, 030, 5, \"150 ft.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.5333,
+     30.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 56",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-08T03:55Z",
+    "lat_raw": "30-59.5",
+    "lon_raw": "130-36.8",
+    "local": "1943-06-08 1255(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: Large Sampan, 220, 7, \"100 ft.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.6,
+     30.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 57",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-08T03:55Z",
+    "lat_raw": "30-54",
+    "lon_raw": "130-20",
+    "local": "1943-06-08 1255(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: Small Sampan, 240, 6, \"50 ft.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0333,
+     30.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 58",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-08T04:29Z",
+    "lat_raw": "31-05",
+    "lon_raw": "130-30",
+    "local": "1943-06-08 1329(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: One Sampan, 350, 6",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.05,
+     31.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 59",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-08T04:40Z",
+    "lat_raw": "30-58.5",
+    "lon_raw": "130-50.5",
+    "local": "1943-06-08 1340(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: Inter Island Passenger Boat, 210, 9, \"200 ft.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.8333,
+     30.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 60",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-08T04:43Z",
+    "lat_raw": "31-00",
+    "lon_raw": "130-20",
+    "local": "1943-06-08 1343(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: One Sampan, 010, 5",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0333,
+     31.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 61",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-08T06:00Z",
+    "lat_raw": "31-03.5",
+    "lon_raw": "130-33.0",
+    "local": "1943-06-08 1500(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: One Fishing Sampan, 170, 6",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.55,
+     31.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 62",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-08T06:04Z",
+    "lat_raw": "31-05.2",
+    "lon_raw": "130-32",
+    "local": "1943-06-08 1504(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: One Fishing Sampan, 220, 5",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.05,
+     31.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-08T06:46Z",
+    "lat_raw": "31-03N",
+    "lon_raw": "130-33E",
+    "typed": "31-03 130-33",
+    "local": "1943-06-08 1546(I)",
+    "page": "rg38-74856140/p21",
+    "note": "Aircraft sighted (the submarine's position): Mitsubishi 97, 000, 500 feet, \"Two engines flying low\"",
+    "fix": "typed without N or E; seconds and tenths dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.55,
+     31.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-09T04:36Z",
+    "lat_raw": "31-15N",
+    "lon_raw": "132-55E",
+    "typed": "31-15 132-55",
+    "local": "1943-06-09 1336(I)",
+    "page": "rg38-74856140/p21",
+    "note": "Aircraft sighted (the submarine's position): Reconnaissance \"DIVINE WIND\" 97, 090, 1500 feet",
+    "fix": "typed without N or E; seconds and tenths dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.9167,
+     31.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 63",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-09T12:34Z",
+    "lat_raw": "31-35.1",
+    "lon_raw": "132-43.6",
+    "local": "1943-06-09 2134(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: Convoy of seven ships, 2 large merchantmen, 2 small merchantmen, 2 or 3 escorts, 177, 9, \"Smoking heavily\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.7167,
+     31.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 64",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-09T13:59Z",
+    "lat_raw": "31-14",
+    "lon_raw": "132-44.1",
+    "local": "1943-06-09 2259(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: MITSUKI Class DD, P.C., 4,000 Freighter towing SHIRETOKO Class Tanker, 316, 5.5, \"Partially loaded\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.7333,
+     31.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 65",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-10T18:15Z",
+    "lat_raw": "31-30",
+    "lon_raw": "134-08",
+    "local": "1943-06-11 0315(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: Small Patrol Vessel, \"75 ft.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.0,
+     31.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 66",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-10T23:58Z",
+    "lat_raw": "32-06",
+    "lon_raw": "136-22",
+    "local": "1943-06-11 0858(I)",
+    "page": "rg38-74856140/p19",
+    "note": "Enemy vessels sighted: Two Masted Patrol Vessel, 090, 10, \"Reversed course and headed for us.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.0333,
+     32.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-11T20:19Z",
+    "lat_raw": "31-40N",
+    "lon_raw": "136-27E",
+    "typed": "31-40 136-27",
+    "local": "1943-06-12 0519(I)",
+    "page": "rg38-74856140/p21",
+    "note": "Aircraft sighted (the submarine's position): Mitsubishi 97, 330, 1000 feet (the narrative p13: \"Sighted plane. Submerged.\"; the main gyro out since the day before)",
+    "fix": "typed without N or E; seconds and tenths dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.45,
+     31.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 67",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-12T04:32Z",
+    "lat_raw": "32-29",
+    "lon_raw": "143-07",
+    "local": "1943-06-12 1332(I)",
+    "page": "rg38-74856140/p20",
+    "note": "Enemy vessels sighted: Convoy - 1 similar SADA MARU, 1 similar ARIMASAN MARU, HIBIKI Class DD, 310, 14, \"DD trailing 3,000 astern\" (the narrative p13 calls it contact #68)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.0,
+     32.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-20T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-06-19 1200(Y)",
+    "page": "rg38-74856140/p13",
+    "note": "\"14-19 June 1943 Return to Midway. Daily trim dives and drills.\" (the report's period ends 19 June; the Second patrol's prologue: \"Arrived Midway on 19 June 1943\")",
+    "fix": "port position, not typed; time placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  }
+ ]
+}

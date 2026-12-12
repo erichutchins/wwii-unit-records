@@ -1,0 +1,14 @@
+# USS HAKE (SS-256). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: HAKE
+hull: SS-256
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class; her sixth war patrol, August and September 1944, off western Luzon with HADDO and HARDER, saw HARDER's periscope on the morning she was lost"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 6, name: Sixth War Patrol, dates: 5 Aug 1944 – 24 Sep 1944 }

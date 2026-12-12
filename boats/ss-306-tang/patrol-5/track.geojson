@@ -1,0 +1,184 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 5,
+    "start": "1944-09-24T22:30Z",
+    "end": "1944-10-22T15:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      121.5333,
+      25.3333
+     ],
+     [
+      121.5,
+      25.6667
+     ],
+     [
+      120.4167,
+      24.95
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1944-09-24T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1944-09-24 1300(VW)",
+    "page": "rg38-74853893/p03",
+    "note": "'1300 Departed for Formosa Strait via Midway, proceeding at full power to this last fueling base.' (no zone typed; port position)",
+    "fix": "port position, not typed; zone assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1944-09-27T19:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-09-27 0700(Y)",
+    "page": "rg38-74853893/p03",
+    "note": "'0700 Moored at Submarine Base, Midway and received their usual good welcome and services.' (port position)",
+    "fix": "port position, not typed; zone assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1944-09-28T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-09-27 1200(Y)",
+    "page": "rg38-74853893/p03",
+    "note": "'With fuel in every available corner, departed at noon for our patrol area. Proceeding at two engine speed.' (port position)",
+    "fix": "port position, not typed; zone assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1944-10-10T19:00Z",
+    "lat_raw": "25-20N",
+    "lon_raw": "121-32E",
+    "typed": " ",
+    "local": "1944-10-11 0400(I)",
+    "page": "rg38-74853893/p04",
+    "note": "'0400 When about four miles west of Puki Kaku made radar contact at 17,000 yards on a ship moving up the coast from Pakusa Point ... a large modern diesel freighter heavily loaded ... dived for one of those never failing crack-of-dawn attacks ... fired three Mark 18 Mod. 1 bow torpedoes ... The first two hit exactly as aimed sinking this overloaded ship immediately.' Form (p14): position 'North of Pakusa Point, Formosa'. JANAC (janac:6/p49): JOSHU GO, 1,658 tons, dated 10 Oct, at 25-20N '1212-32E'",
+    "fix": "placed: no position typed (the form names a place); JANAC's position for JOSHU GO (janac:6/p49), whose longitude is typed 1212-32E, read 121-32E; time is the radar contact, the attack was at dawn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5333,
+     25.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1944-10-11T12:00Z",
+    "lat_raw": "25-40N",
+    "lon_raw": "121-30E",
+    "typed": " ",
+    "local": "1944-10-11 2100(I)",
+    "page": "rg38-74853893/p05",
+    "note": "'2100 With a salvo of three ready to fire with a liberal spread, fired a single Mark 18 Mod. 1 torpedo at his middle with practically zero gyro on a 75 port track ... this one hit with a terrific explosion. Only the first few members of the fire-control party to reach the bridge saw any of the ship before it went down.' (the target tracked submerged 27 miles up the coast from noon) Form (p15): 2100 Item, north of Pakusa Point. JANAC (janac:6/p49): OITA MARU, 711 tons, 11 Oct, 25-40N 121-30E",
+    "fix": "placed: no position typed (the form names a place); JANAC's position for OITA MARU (janac:6/p49)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5,
+     25.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1944-10-22T15:30Z",
+    "lat_raw": "24-57N",
+    "lon_raw": "120-25E",
+    "typed": " ",
+    "local": "1944-10-23 0030(I)",
+    "page": "rg38-74853893/p08",
+    "note": "'0030 On the first trial of the revamped SJ the operator reported land at 14,000 yards where no land ought to be ... The convoy was composed of three large modern tankers in column, a transport on the starboard hand, a freighter on the port hand, flanked by DE's on both beams and quarters ... firing two torpedoes under the stack and engine room space of the nearest tanker, a single torpedo into the protruding stern of the middle tanker and two torpedoes under the stack and engine space of the far tanker ... firing four stern torpedoes spread along their double length' (p08-p09). Form (p16): 'Early Morning', position 'NW of Formosa'. JANAC (janac:6/p49): TOUN MARU, WAKATAKE MARU, TATSUJU MARU, 23 Oct, 24-57N 120-25E",
+    "fix": "placed: no position typed (the form names a place); JANAC's position for the three ships (janac:6/p49)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4167,
+     24.95
+    ]
+   }
+  }
+ ]
+}

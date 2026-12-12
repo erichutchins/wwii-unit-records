@@ -1,0 +1,185 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1942-02-25T09:40Z",
+    "end": "1942-03-05T01:50Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      112.7333,
+      -7.2
+     ],
+     [
+      114.4167,
+      -8.0833
+     ],
+     [
+      114.4667,
+      -8.8333
+     ],
+     [
+      113.0833,
+      -21.1667
+     ],
+     [
+      115.4167,
+      -31.8333
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Soerabaja",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-02-25T09:40Z",
+    "lat_raw": "07-12S",
+    "lon_raw": "112-44E",
+    "typed": " ",
+    "local": "1942-02-25 1740(H)",
+    "page": "rg38-74841801/p03",
+    "note": "'Underway from Submarine Base, Soerabaja, Jave to Exmouth Gulf, in accordance with despatch orders from Commander Submarines, Asiatic Fleet.' (zone: the cover's 'MINUS EIGHT', p02; the passengers' list is not entered). Placed at Surabaya (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.7333,
+     -7.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Bali Strait",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-02-26T12:52Z",
+    "lat_raw": "08-05S",
+    "lon_raw": "114-25E",
+    "typed": " ",
+    "local": "1942-02-26 2052(H)",
+    "page": "rg38-74841801/p04",
+    "note": "'Entered Bali Strait.' (Part D, p08: 'Rode a four knot ebb from Duiven Island at 2030'). Placed at the strait's northern entrance (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4167,
+     -8.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Bali Strait",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-02-26T17:00Z",
+    "lat_raw": "08-50S",
+    "lon_raw": "114-28E",
+    "typed": " ",
+    "local": "1942-02-27 0100(H)",
+    "page": "rg38-74841801/p04",
+    "note": "'Cleared Bali Strait and set course 182\u00b0 true, for Exmouth Gulf, N.W. Australia.' Placed at the strait's southern exit (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.4667,
+     -8.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Periscope sighted",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-02T03:38Z",
+    "lat_raw": "21-10S",
+    "lon_raw": "113-05E",
+    "local": "1942-03-02 1138(H)",
+    "page": "rg38-74841801/p04",
+    "note": "'Sighted a periscope bearing 280\u00b0 relative distant about 2000 yards. Latitude 21\u00b0-10'S. Longitude 113\u00b0-05'E. Maneuvered on surface to avoid' (on 28 February she had been directed to Fremantle instead of Exmouth Gulf)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.0833,
+     -21.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Rottnest Island Light",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-04T19:22Z",
+    "lat_raw": "31-50S",
+    "lon_raw": "115-25E",
+    "typed": " ",
+    "local": "1942-03-05 0322(H)",
+    "page": "rg38-74841801/p05",
+    "note": "'Sighted Rottnest Island Light.' Placed northwest of the island (assumed). The bombing of 4 March, 1340-1355, when 'a second bomb exploded over conning tower', has no position",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.4167,
+     -31.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Fremantle",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-05T01:50Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "local": "1942-03-05 0950(H)",
+    "page": "rg38-74841801/p05",
+    "note": "'Moored in nest alongside HOLLAND, Fremantle, Australia.' Fremantle's standard position (placed, assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,544 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 4,
+    "start": "1944-03-16T20:30Z",
+    "end": "1944-05-03T05:20Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -169.5167,
+      16.7333
+     ],
+     [
+      166.6167,
+      17.2833
+     ],
+     [
+      150.8,
+      13.6667
+     ],
+     [
+      150.0,
+      13.4167
+     ],
+     [
+      147.3333,
+      10.1667
+     ],
+     [
+      143.9167,
+      7.3667
+     ],
+     [
+      144.0,
+      9.0
+     ],
+     [
+      143.9167,
+      7.3667
+     ],
+     [
+      143.9167,
+      7.4
+     ],
+     [
+      143.85,
+      10.2167
+     ],
+     [
+      143.9167,
+      7.3667
+     ],
+     [
+      142.3,
+      9.3667
+     ],
+     [
+      143.85,
+      7.3667
+     ],
+     [
+      143.9,
+      7.3833
+     ],
+     [
+      128.6333,
+      3.6167
+     ],
+     [
+      127.5,
+      -3.25
+     ],
+     [
+      125.5833,
+      -7.8333
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-03-16T20:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1944-03-16 1100(VW)",
+    "page": "rg38-74823440/p04",
+    "note": "\"Departed Pearl Harbor for Johnson Island in company with USS SEAHORSE and escorted by PC-581.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Johnston",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-03-18T23:50Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "local": "1944-03-18 1250(X)",
+    "page": "rg38-74823440/p04",
+    "note": "\"Moored alongside USS SEAHORSE at pier on Johnson Island.\" Departed 1634 (X) (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "south of Wake",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-03-23T21:20Z",
+    "lat_raw": "17-17N",
+    "lon_raw": "166-37E",
+    "typed": " ",
+    "local": "1944-03-24 0920(M)",
+    "page": "rg38-74823440/p05",
+    "note": "\"Passing 120 miles south of Wake Island during the morning.\" (First aircraft contact) \"Heard; then sighted one small airplane high overhead\"; the table (p37) has \"120 Mi. south of Wake\"",
+    "fix": "placed (assumed): 120 miles south of Wake Island (19-17N 166-37E), in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6167,
+     17.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-03-27T01:15Z",
+    "lat_raw": "13-40N",
+    "lon_raw": "150-48E",
+    "local": "1944-03-27 1215(L)",
+    "page": "rg38-74823440/p06",
+    "note": "\"(Third aircraft contact) - J.O.O.D. sighted Mitsubishi medium bomber on port beam distant four miles. (Lat 13-40N Long 150-48E) Made quick dive.\" (the table p37: \"340 Mi. East of Rota\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8,
+     13.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-03-27T05:25Z",
+    "lat_raw": "13-25N",
+    "lon_raw": "150-00E",
+    "local": "1944-03-27 1625(L)",
+    "page": "rg38-74823440/p06",
+    "note": "\"(Fourth aircraft contact) Sighted another medium bomber, five miles on port beam ... (Lat 13-25N Long 150-00E) Made quick dive.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.0,
+     13.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-03-28T02:05Z",
+    "lat_raw": "10-10N",
+    "lon_raw": "147-20E",
+    "local": "1944-03-28 1305(L)",
+    "page": "rg38-74823440/p07",
+    "note": "\"(Fifth aircraft contact) SD radar picked up aircraft at 9 miles closing rapidly. (Lat 10-10N Long 147-20E). Made quick dive.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.3333,
+     10.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Woleai",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-03-28T22:15Z",
+    "lat_raw": "7-22N",
+    "lon_raw": "143-55E",
+    "typed": " ",
+    "local": "1944-03-29 0915(L)",
+    "page": "rg38-74823440/p07",
+    "note": "\"At periscope depth (62 ft.) sighted Woleai at range of 15,000 yds.\" (the reconnaissance of the atoll that day)",
+    "fix": "placed (assumed): Woleai Island; the boat within a few miles of it"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.9167,
+     7.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-03-29T20:30Z",
+    "lat_raw": "9N",
+    "lon_raw": "144E",
+    "local": "1944-03-30 0730(L)",
+    "page": "rg38-74823440/p08",
+    "note": "\"(Twelfth aircraft contact) - Lat 9N Long 144E. Lookout sighted unidentified aircraft at distance of 6 miles ... (General locale: 100 miles north of Woleai.)\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.0,
+     9.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "rescue off Woleai",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-01T00:45Z",
+    "lat_raw": "7-22N",
+    "lon_raw": "143-55E",
+    "typed": " ",
+    "local": "1944-04-01 1145(L)",
+    "page": "rg38-74823440/p11",
+    "note": "\"He was finally sighted on the NW tip of the 2nd island to the west of Woleai ... maneuvered into a spot about 1500 yards off the beach.\" The rescue of a carrier aviator during the strike on Woleai, completed 1304 (L)",
+    "fix": "placed (assumed): Woleai atoll; the island is not named"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.9167,
+     7.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "north of Woleai",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-09T02:40Z",
+    "lat_raw": "7-24N",
+    "lon_raw": "143-55E",
+    "typed": " ",
+    "local": "1944-04-09 1340(L)",
+    "page": "rg38-74823440/p15",
+    "note": "\"Two miles north of Woleai Island. Surfaced in heavy rain squall\"",
+    "fix": "placed (assumed): 2 miles north of Woleai Island, in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.9167,
+     7.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-13T07:59Z",
+    "lat_raw": "10-13N",
+    "lon_raw": "143-51E",
+    "typed": "10-13 N. 143-51 E.",
+    "local": "1944-04-13 1859(L)",
+    "page": "rg38-74823440/p41",
+    "note": "Torpedo attack report form No. 1: \"Single destroyer searching for the HARDER two hours after being forced to dive by aircraft.\" Ship sunk: \"One FUBUKI type destroyer of 1850 tons.\" Course 105, speed 15, range 900 yds (the narrative p18: \"The attack occured in Lat 10-13 N. Long 143-51 E.\")",
+    "fix": "typed with spaces and stops"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.85,
+     10.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Woleai",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-15T21:25Z",
+    "lat_raw": "7-22N",
+    "lon_raw": "143-55E",
+    "typed": " ",
+    "local": "1944-04-16 0825(L)",
+    "page": "rg38-74823440/p21",
+    "note": "\"Sighted merchant vessel which had apparently come out of the lagoon.\" (Ship contact 5, p36: \"Sortie from Woleai\")",
+    "fix": "placed (assumed): off Woleai; the boat submerged near the lagoon entrance"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.9167,
+     7.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-16T16:35Z",
+    "lat_raw": "9-22N",
+    "lon_raw": "142-18E",
+    "typed": "9-22 N. 142-18 E.",
+    "local": "1944-04-17 0335(L)",
+    "page": "rg38-74823440/p43",
+    "note": "Torpedo attack report form No. 2: \"Single small AK. EIHUKU MARU type, 3560 tons ... escorted by two new FUBUKI type DDs. Detected by periscope, leaving Woleai Atoll. Tracked for 20 hours.\" Ship sunk: the AK; damaged or probably sunk: one FUBUKI type DD (the narrative p25: \"The attack occured in Lat 9-22 N. Long 142-18 E.\")",
+    "fix": "typed with spaces and stops"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.3,
+     9.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "west of Woleai",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-19T02:10Z",
+    "lat_raw": "7-22N",
+    "lon_raw": "143-51E",
+    "typed": " ",
+    "local": "1944-04-19 1310(L)",
+    "page": "rg38-74823440/p29",
+    "note": "\"Patroling 4 miles to west of Woleai. Distant aircraft bombing plainly heard.\"",
+    "fix": "placed (assumed): 4 miles west of Woleai, in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.85,
+     7.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Bombardment",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-19T19:27Z",
+    "lat_raw": "7-23N",
+    "lon_raw": "143-54E",
+    "typed": " ",
+    "local": "1944-04-20 0627(L)",
+    "page": "rg38-74823440/p30",
+    "note": "\"Commenced firing with the 4 inch 50 Cal. gun and four 20 MMs. Expended 30 rounds of 4 inch and 1800 rounds of 20 MM.\" from 2000 yds off the air strip, Woleai (sketch p31)",
+    "fix": "placed (assumed): 2000 yards from the air strip on Woleai Island, in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.9,
+     7.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "derelict life-boat",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-24T03:15Z",
+    "lat_raw": "3-37N",
+    "lon_raw": "128-38E",
+    "typed": "3-37 N. 128-38 E.",
+    "local": "1944-04-24 1315(K)",
+    "page": "rg38-74823440/p33",
+    "note": "\"Lat 3-37 N. Long. 128-38 E. Stopped alongside an over-turned life-boat and tried unsuccessfully to right same\"",
+    "fix": "typed with spaces and stops"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.6333,
+     3.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Manipa Strait",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-25T21:45Z",
+    "lat_raw": "3-15S",
+    "lon_raw": "127-30E",
+    "typed": " ",
+    "local": "1944-04-26 0645(I)",
+    "page": "rg38-74823440/p34",
+    "note": "\"Submerged on course 150 patrolling the strait which guards the northern approaches to Ambon.\" Through Manipa Strait by 1900 (I)",
+    "fix": "placed (assumed): Manipa Strait, in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.5,
+     -3.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "west of Wetar",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-27T09:00Z",
+    "lat_raw": "7-50S",
+    "lon_raw": "125-35E",
+    "typed": " ",
+    "local": "1944-04-27 1800(I)",
+    "page": "rg38-74823440/p34",
+    "note": "\"Dived 10 miles west of island of Wetar to insure our start through Ombai Strait would be undetected.\"",
+    "fix": "placed (assumed): 10 miles west of Wetar Island (its west end about 7-50S 125-48E), in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.5833,
+     -7.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fremantle",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-05-03T05:20Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "local": "1944-05-03 1320(H)",
+    "page": "rg38-74823440/p35",
+    "note": "\"Moored alongside USS ORION in Fremantle, W. Australia.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}

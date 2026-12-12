@@ -1,0 +1,1110 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1944-01-06T20:30Z",
+    "end": "1944-02-16T01:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -169.5167,
+      16.7333
+     ],
+     [
+      166.45,
+      15.75
+     ],
+     [
+      150.3167,
+      12.8167
+     ],
+     [
+      147.2833,
+      11.9
+     ],
+     [
+      142.05,
+      10.1667
+     ],
+     [
+      137.0333,
+      3.3167
+     ],
+     [
+      137.0333,
+      3.3167
+     ],
+     [
+      137.0333,
+      3.3167
+     ],
+     [
+      137.0333,
+      3.3167
+     ],
+     [
+      134.7667,
+      6.0333
+     ],
+     [
+      134.75,
+      6.9333
+     ],
+     [
+      134.75,
+      6.9333
+     ],
+     [
+      134.75,
+      6.85
+     ],
+     [
+      134.7833,
+      6.9833
+     ],
+     [
+      136.3167,
+      5.6833
+     ],
+     [
+      134.6667,
+      7.0833
+     ],
+     [
+      134.6167,
+      7.1167
+     ],
+     [
+      136.4167,
+      6.9167
+     ],
+     [
+      136.65,
+      7.0667
+     ],
+     [
+      138.2333,
+      6.1667
+     ],
+     [
+      138.8,
+      5.9
+     ],
+     [
+      138.7667,
+      5.6667
+     ],
+     [
+      141.2667,
+      4.4667
+     ],
+     [
+      142.8167,
+      4.6333
+     ],
+     [
+      143.0333,
+      4.5333
+     ],
+     [
+      143.2667,
+      4.35
+     ],
+     [
+      148.7333,
+      11.6167
+     ],
+     [
+      149.2833,
+      12.0167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-06T20:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-01-06 1100(VW)",
+    "page": "rg38-74844908/p08",
+    "note": "\"Departed Submarine Base PEARL and set course for JOHNSTON Island.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Johnston",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-09T00:52Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "typed": " ",
+    "local": "1944-01-08 1352(X)",
+    "page": "rg38-74844908/p08",
+    "note": "\"Arrived JOHNSTON Island. Received 15,600 gallons of fuel.\" (0906(X)); \"Departed JOHNSTON Island, enroute to area.\" (1352(X); port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-12T21:55Z",
+    "lat_raw": "15-45N",
+    "lon_raw": "166-27E",
+    "local": "1944-01-13 0855(L)",
+    "page": "rg38-74844908/p27",
+    "note": "Aircraft contacts: MAVIS, 8 mi., 100\u00b0 T., SD, dived",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.45,
+     15.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-01-15T23:20Z",
+    "lat_raw": "13-03N",
+    "lon_raw": "149-07E",
+    "local": "1944-01-16 0920(K)",
+    "page": "rg38-74844908/p26",
+    "note": "Ship contacts: 1 Medium AP, 2 PC & 2 Trawler type escorts, 130\u00b0 T. 9 Kts., SP, 20,000; \"Torpedo attack No. 1\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.1167,
+     13.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-16T10:10Z",
+    "lat_raw": "12-49N",
+    "lon_raw": "150-19E",
+    "local": "1944-01-16 2010(K)",
+    "page": "rg38-74844908/p29",
+    "note": "Torpedo Attack No. 1 (zone typed (-10)): 6,500 ton AP, unidentified, \"Lines similar to Liberty ship\", escorted by two PC and two trawlers; \"SHIP(s) SUNK: 1 6,500 ton unidentified AP\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.3167,
+     12.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-16T23:14Z",
+    "lat_raw": "11-54N",
+    "lon_raw": "147-17E",
+    "local": "1944-01-17 0914(K)",
+    "page": "rg38-74844908/p27",
+    "note": "Aircraft contacts: Unknown, 7 mi., R, dived",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.2833,
+     11.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-18T06:45Z",
+    "lat_raw": "10-10N",
+    "lon_raw": "142-03E",
+    "local": "1944-01-18 1645(K)",
+    "page": "rg38-74844908/p27",
+    "note": "Aircraft contacts: Probably MAVIS, 15 mi., SD, observed (date typed \"1-1?-44\", the second digit unclear)",
+    "fix": "date read as 18 January (assumed): between Air 2 (17 January, 147-17E) and Ship 2 (20 January, 135-48E)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.05,
+     10.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-01-20T04:18Z",
+    "lat_raw": "06-09N",
+    "lon_raw": "135-48E",
+    "local": "1944-01-20 1318(I)",
+    "page": "rg38-74844908/p26",
+    "note": "Ship contacts: Trawler type patrol boat, various, SP, 19,000; \"Avoided on surface\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.8,
+     6.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-01-21T03:31Z",
+    "lat_raw": "04-13N",
+    "lon_raw": "135-17E",
+    "local": "1944-01-21 1231(I)",
+    "page": "rg38-74844908/p26",
+    "note": "Ship contacts: 2 AK, 3 Escorts, 133\u00b0 9 Kts., SP, 30,000; \"Torpedo attacks 2,3,4 and 5\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.2833,
+     4.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-21T12:37Z",
+    "lat_raw": "03-19N",
+    "lon_raw": "137-02E",
+    "local": "1944-01-21 2137(I)",
+    "page": "rg38-74844908/p31",
+    "note": "Torpedo Attack No. 2 (zone typed (-9)): 1 AK similar to ATLANTIC MARU and 1 AK similar to MACASSAR MARU with three escorts; \"SHIP(s) SUNK: 1 AK similar to MACASSAR MARU, 4,000 tons.\" (the form types LONG.: 03-19N LAT.: 137-02E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0333,
+     3.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-21T13:28Z",
+    "lat_raw": "03-19N",
+    "lon_raw": "137-02E",
+    "typed": "3-19 N 137-02E",
+    "local": "1944-01-21 2228(I)",
+    "page": "rg38-74844908/p33",
+    "note": "Torpedo Attack No. 3 (zone typed (-9)): the AK similar to ATLANTIC MARU, \"dead in water as a result of damage inflicted by attack #2\"; none sunk",
+    "fix": "spacing as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0333,
+     3.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-21T13:45Z",
+    "lat_raw": "03-19N",
+    "lon_raw": "137-02E",
+    "local": "1944-01-21 2245(I)",
+    "page": "rg38-74844908/p35",
+    "note": "Torpedo Attack No. 4 (zone typed (-9)): same target; none sunk (the form types LAT.: twice)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0333,
+     3.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-21T14:24Z",
+    "lat_raw": "03-19N",
+    "lon_raw": "137-02E",
+    "local": "1944-01-21 2324(I)",
+    "page": "rg38-74844908/p37",
+    "note": "Torpedo Attack No. 5 (zone typed (-9)): same target; \"SHIP(s) SUNK: 1 AK Similar to ATLANTIC MARU, 5,850 tons\", \"Target sank immediately\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0333,
+     3.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-01-22T09:45Z",
+    "lat_raw": "04-34N",
+    "lon_raw": "138-45E",
+    "local": "1944-01-22 1845(I)",
+    "page": "rg38-74844908/p26",
+    "note": "Ship contacts: Unknown (Believed to be small Patrol boat.), 250\u00b0 T 12 Kts., R, 7,700; \"Avoided\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.75,
+     4.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-24T09:06Z",
+    "lat_raw": "06-02N",
+    "lon_raw": "134-46E",
+    "local": "1944-01-24 1806(I)",
+    "page": "rg38-74844908/p27",
+    "note": "Aircraft contacts: BETTY, 3 mi., circling, SP, went deep",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.7667,
+     6.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-01-24T21:07Z",
+    "lat_raw": "06-56N",
+    "lon_raw": "134-47E",
+    "local": "1944-01-25 0607(I)",
+    "page": "rg38-74844908/p26",
+    "note": "Ship contacts: 2 PC type patrol boats, 070\u00b0 T. 7 Kts., SPD, 7,000; \"Avoided\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.7833,
+     6.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-01-25T01:19Z",
+    "lat_raw": "07-05N",
+    "lon_raw": "134-50E",
+    "local": "1944-01-25 1019(I)",
+    "page": "rg38-74844908/p26",
+    "note": "Ship contacts: Smoke - 3 sources, SPD, 30,000; \"Attempted to close track-Unsuccessful Ships not sighted.\"",
+    "fix": "ship-contact positions are the target's; time typed with a leading dash"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.8333,
+     7.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-25T02:27Z",
+    "lat_raw": "06-56N",
+    "lon_raw": "134-45E",
+    "local": "1944-01-25 1127(I)",
+    "page": "rg38-74844908/p27",
+    "note": "Aircraft contacts: 2 engine bomber and float type \"O\", circling, SP, air cover for convoy",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.75,
+     6.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-25T05:15Z",
+    "lat_raw": "06-56N",
+    "lon_raw": "134-45E",
+    "local": "1944-01-25 1415(I)",
+    "page": "rg38-74844908/p27",
+    "note": "Aircraft contacts: Float type Zero, circling, SP, observed",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.75,
+     6.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-01-25T05:15Z",
+    "lat_raw": "06-55N",
+    "lon_raw": "134-45E",
+    "local": "1944-01-25 1415(I)",
+    "page": "rg38-74844908/p26",
+    "note": "Ship contacts: Yacht type patrol boat, 135\u00b0 T 12 Kts., SPD, 12,000; \"Avoided - Worked in conjunction with Zero type float-plane\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.75,
+     6.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-25T06:45Z",
+    "lat_raw": "06-51N",
+    "lon_raw": "134-45E",
+    "local": "1944-01-25 1545(I)",
+    "page": "rg38-74844908/p27",
+    "note": "Aircraft contacts: Float type Zero, circling, SP, observed",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.75,
+     6.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-25T08:50Z",
+    "lat_raw": "06-59N",
+    "lon_raw": "134-47E",
+    "local": "1944-01-25 1750(I)",
+    "page": "rg38-74844908/p27",
+    "note": "Aircraft contacts: Float type Zero, 3 mi., circling, SP, went deep",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.7833,
+     6.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-26T07:58Z",
+    "lat_raw": "05-41N",
+    "lon_raw": "136-19E",
+    "local": "1944-01-26 1658(I)",
+    "page": "rg38-74844908/p27",
+    "note": "Aircraft contacts: Probably MAVIS, 6 Mi., 090\u00b0 T., R & SD, went deep",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3167,
+     5.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-26T22:15Z",
+    "lat_raw": "07-05N",
+    "lon_raw": "134-40E",
+    "local": "1944-01-27 0715(I)",
+    "page": "rg38-74844908/p27",
+    "note": "Aircraft contacts: Unknown, 15 mi., 320\u00b0 T., SP, observed",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6667,
+     7.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-01-27T04:01Z",
+    "lat_raw": "07-08N",
+    "lon_raw": "134-38E",
+    "local": "1944-01-27 1301(I)",
+    "page": "rg38-74844908/p26",
+    "note": "Ship contacts: Hospital Ship, 120\u00b0 T. 10.5 Kts, SPD, 10,000; \"Properly marked\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6333,
+     7.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-01-27T05:52Z",
+    "lat_raw": "07-07N",
+    "lon_raw": "134-37E",
+    "local": "1944-01-27 1452(I)",
+    "page": "rg38-74844908/p26",
+    "note": "Ship contacts: Trawler with Aux. sails fore & aft, 240\u00b0 T. 7 Kts, SPD, 25,000; \"Observed\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6167,
+     7.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-01-28T05:13Z",
+    "lat_raw": "07-10N",
+    "lon_raw": "134-34E",
+    "local": "1944-01-28 1413(I)",
+    "page": "rg38-74844908/p26",
+    "note": "Ship contacts: 3 Trawler type patrol boats, various, SPD, 6,000; \"Observed - all pinging.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5667,
+     7.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-01-28T08:19Z",
+    "lat_raw": "07-07N",
+    "lon_raw": "134-37E",
+    "local": "1944-01-28 1719(I)",
+    "page": "rg38-74844908/p26",
+    "note": "Ship contacts: 3 AK's-5 Escorts, 100\u00b0 T 8 Kts., SPD, 20,000; \"Torpedo attack # 6.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6167,
+     7.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-28T08:55Z",
+    "lat_raw": "07-07N",
+    "lon_raw": "134-37E",
+    "local": "1944-01-28 1755(I)",
+    "page": "rg38-74844908/p27",
+    "note": "Aircraft contacts: Float type Zero, 5 mi., circling over convoy, SP, went to 80'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6167,
+     7.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-28T22:23Z",
+    "lat_raw": "06-55N",
+    "lon_raw": "136-25E",
+    "local": "1944-01-29 0723(I)",
+    "page": "rg38-74844908/p27",
+    "note": "Aircraft contacts: Two engine bomber-THELMA, 6 mi., 150\u00b0 T., SD, dived",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.4167,
+     6.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-29T03:06Z",
+    "lat_raw": "07-04N",
+    "lon_raw": "136-39E",
+    "local": "1944-01-29 1206(I)",
+    "page": "rg38-74844908/p27",
+    "note": "Aircraft contacts: Twin tail 2 eng. bomber, circling, SP, observed",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.65,
+     7.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-29T16:49Z",
+    "lat_raw": "06-10N",
+    "lon_raw": "138-14E",
+    "typed": "06-10 138-14E",
+    "local": "1944-01-30 0149(I)",
+    "page": "rg38-74844908/p39",
+    "note": "Torpedo Attack No. 6 (zone typed (I)): 3 unidentified AK's with five small escorts; \"SHIP(s) SUNK: 1 unidentified 7,500 ton AK\"",
+    "fix": "latitude typed without N"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.2333,
+     6.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-30T00:50Z",
+    "lat_raw": "05-54N",
+    "lon_raw": "138-48E",
+    "local": "1944-01-30 0950(I)",
+    "page": "rg38-74844908/p28",
+    "note": "Aircraft contacts: 2 eng. land based bomber, 10 mi., 150\u00b0 T., SD, dived",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.8,
+     5.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-30T06:25Z",
+    "lat_raw": "05-40N",
+    "lon_raw": "138-46E",
+    "local": "1944-01-30 1525(I)",
+    "page": "rg38-74844908/p28",
+    "note": "Aircraft contacts: THELMA, 10 mi., 090\u00b0 T., SP, air cover for convoy",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.7667,
+     5.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-31T03:55Z",
+    "lat_raw": "04-28N",
+    "lon_raw": "141-16E",
+    "local": "1944-01-31 1255(I)",
+    "page": "rg38-74844908/p28",
+    "note": "Aircraft contacts: MAVIS, 6 mi., 265\u00b0 T., SD, dived",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.2667,
+     4.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-01-31T03:55Z",
+    "lat_raw": "04-28N",
+    "lon_raw": "141-16E",
+    "local": "1944-01-31 1255(I)",
+    "page": "rg38-74844908/p26",
+    "note": "Ship contacts: 1 AK - 2 Escorts (Part of split convoy of contact #11), 110\u00b0 T 8 Kts, LO, 50,000; \"Torpedo attack Nos. 7, 8, and 9\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.2667,
+     4.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-31T15:19Z",
+    "lat_raw": "04-38N",
+    "lon_raw": "142-49E",
+    "local": "1944-02-01 0019(I)",
+    "page": "rg38-74844908/p41",
+    "note": "Torpedo Attack No. 7 (zone typed (I)): 1 unidentified AK with 3 small escorts, part of the convoy of attack #6; none sunk",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.8167,
+     4.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 8",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-31T17:00Z",
+    "lat_raw": "04-32N",
+    "lon_raw": "143-02E",
+    "local": "1944-02-01 0200(I)",
+    "page": "rg38-74844908/p43",
+    "note": "Torpedo Attack No. 8 (zone typed (I)): same as attack #7; none sunk",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.0333,
+     4.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 9",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-31T18:52Z",
+    "lat_raw": "04-21N",
+    "lon_raw": "143-16E",
+    "local": "1944-02-01 0352(I)",
+    "page": "rg38-74844908/p45",
+    "note": "Torpedo Attack No. 9 (zone typed (I)): same as attack #7; \"SHIP(s) SUNK: 1 unidentified 7,000 ton AK\", \"a flaming mass of gasoline on the water\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.2667,
+     4.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 17",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-03T00:34Z",
+    "lat_raw": "11-37N",
+    "lon_raw": "148-44E",
+    "local": "1944-02-03 1034(K)",
+    "page": "rg38-74844908/p28",
+    "note": "Aircraft contacts: Unknown, 14 mi., R, plane closed to 11 mi.-dived",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.7333,
+     11.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 18",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-03T05:40Z",
+    "lat_raw": "12-01N",
+    "lon_raw": "149-17E",
+    "local": "1944-02-03 1540(K)",
+    "page": "rg38-74844908/p28",
+    "note": "Aircraft contacts: Unknown, 4 mi., R, dived",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.2833,
+     12.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-16T01:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-02-16 1230(L)",
+    "page": "rg38-74844908/p25",
+    "note": "\"Arrived PEARL.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,700 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 4,
+    "start": "1943-12-25T22:30Z",
+    "end": "1944-02-24T22:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -160.4167,
+      23.8667
+     ],
+     [
+      -161.3333,
+      24.8167
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      137.55,
+      30.8167
+     ],
+     [
+      137.7333,
+      31.475
+     ],
+     [
+      131.3833,
+      30.6667
+     ],
+     [
+      131.1917,
+      30.2667
+     ],
+     [
+      133.2333,
+      32.7333
+     ],
+     [
+      132.8333,
+      32.2167
+     ],
+     [
+      132.5333,
+      32.6167
+     ],
+     [
+      132.5333,
+      32.7
+     ],
+     [
+      132.1,
+      32.65
+     ],
+     [
+      132.1667,
+      32.3167
+     ],
+     [
+      131.8333,
+      32.1667
+     ],
+     [
+      131.7167,
+      32.1667
+     ],
+     [
+      131.65,
+      32.15
+     ],
+     [
+      131.65,
+      32.0833
+     ],
+     [
+      143.4,
+      31.5
+     ],
+     [
+      142.4167,
+      30.65
+     ],
+     [
+      142.3667,
+      31.1667
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl Harbor",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-12-25T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1943-12-25 1300(VW)",
+    "page": "rg38-74851315/p46",
+    "note": "\"Departed Pearl ... enroute Midway escorted by PC1077.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-12-26T18:45Z",
+    "lat_raw": "23-52N",
+    "lon_raw": "160-25W",
+    "local": "1943-12-26 0745(X)",
+    "page": "rg38-74851315/p46",
+    "note": "Contact 1A: \"Sighted plane on parallel and opposite course\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -160.4167,
+     23.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-12-27T01:52Z",
+    "lat_raw": "24-49N",
+    "lon_raw": "161-20W",
+    "local": "1943-12-26 1452(X)",
+    "page": "rg38-74851315/p46",
+    "note": "Contact 2A: \"Sighted what appeared to be a PB2Y\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -161.3333,
+     24.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-12-29T18:38Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-12-29 0638(Y)",
+    "page": "rg38-74851315/p46",
+    "note": "\"Met air escort on 30 mile circle and headed into Midway.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1943-12-30T04:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-12-29 1600(Y)",
+    "page": "rg38-74851315/p47",
+    "note": "\"Departed Midway under air escort\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-01-09T16:10Z",
+    "lat_raw": "30-49N",
+    "lon_raw": "137-33E",
+    "local": "1944-01-10 0110(I)",
+    "page": "rg38-74851315/p47",
+    "note": "Contact 1: \"Made SJ radar contact ... a convoy consisting of 3 AP or AK's with two escorts\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.55,
+     30.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-01-09T20:28Z",
+    "lat_raw": "31-28.5N",
+    "lon_raw": "137-44E",
+    "local": "1944-01-10 0528(I)",
+    "page": "rg38-74851315/p47",
+    "note": "Torpedo attack, from the narrative: \"Fired four torpedoes from the stern tubes at the first ship in the column ... by radar alone\"; \"Heard and saw 1 hit\" (0529)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.7333,
+     31.475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-01-20T02:30Z",
+    "lat_raw": "30-40N",
+    "lon_raw": "131-23E",
+    "local": "1944-01-20 1130(I)",
+    "page": "rg38-74851315/p49",
+    "note": "\"Sighted TANEGA SHIMA bearing 270 T. distant 20 miles.\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.3833,
+     30.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-01-25T15:55Z",
+    "lat_raw": "30-16N",
+    "lon_raw": "131-11.5E",
+    "local": "1944-01-26 0055(I)",
+    "page": "rg38-74851315/p50",
+    "note": "\"SJ radar contact ... identified as a properly marked hospital ship\" (Contact 2) (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.1917,
+     30.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-01-30T04:52Z",
+    "lat_raw": "32-44N",
+    "lon_raw": "133-14E",
+    "local": "1944-01-30 1352(I)",
+    "page": "rg38-74851315/p50",
+    "note": "Contact 3A: \"Sighted 2 engine bomber\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.2333,
+     32.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-01-31T05:51Z",
+    "lat_raw": "32-13N",
+    "lon_raw": "132-50E",
+    "local": "1944-01-31 1451(I)",
+    "page": "rg38-74851315/p50",
+    "note": "Contact 4A: \"Sighted a single engine low winged monoplane\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.8333,
+     32.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-05T01:44Z",
+    "lat_raw": "32-37N",
+    "lon_raw": "132-32E",
+    "local": "1944-02-05 1044(I)",
+    "page": "rg38-74851315/p51",
+    "note": "Contact 5A: \"Sighted float type biplane\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.5333,
+     32.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-05T02:25Z",
+    "lat_raw": "32-42N",
+    "lon_raw": "132-32E",
+    "local": "1944-02-05 1125(I)",
+    "page": "rg38-74851315/p51",
+    "note": "Contact 6A: \"Sighted four engine bomber\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.5333,
+     32.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-06T04:06Z",
+    "lat_raw": "32-39N",
+    "lon_raw": "132-06E",
+    "local": "1944-02-06 1306(I)",
+    "page": "rg38-74851315/p52",
+    "note": "\"Received one aircraft bomb, not too close\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.1,
+     32.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-06T10:30Z",
+    "lat_raw": "32-19N",
+    "lon_raw": "132-10E",
+    "local": "1944-02-06 1930(I)",
+    "page": "rg38-74851315/p52",
+    "note": "Contact 7A: \"SD radar contact 12 miles moving in.\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.1667,
+     32.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-07T00:13Z",
+    "lat_raw": "32-10N",
+    "lon_raw": "131-50E",
+    "local": "1944-02-07 0913(I)",
+    "page": "rg38-74851315/p52",
+    "note": "Contact 8A: \"While patrolling submerged off factory at TAKANABE ... Sighted monoplane\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.8333,
+     32.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-07T02:05Z",
+    "lat_raw": "32-10N",
+    "lon_raw": "131-43E",
+    "local": "1944-02-07 1105(I)",
+    "page": "rg38-74851315/p52",
+    "note": "Contact 9A: \"Sighted flight of three twin engine bombers\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.7167,
+     32.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-07T05:03Z",
+    "lat_raw": "32-09N",
+    "lon_raw": "131-39E",
+    "local": "1944-02-07 1403(I)",
+    "page": "rg38-74851315/p52",
+    "note": "Contact 10A (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.65,
+     32.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-07T08:33Z",
+    "lat_raw": "32-05N",
+    "lon_raw": "131-39E",
+    "local": "1944-02-07 1733(I)",
+    "page": "rg38-74851315/p52",
+    "note": "Contact 11A: \"Sighted group of three float type biplanes\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.65,
+     32.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-13T19:55Z",
+    "lat_raw": "31-30N",
+    "lon_raw": "143-24E",
+    "local": "1944-02-14 0455(I)",
+    "page": "rg38-74851315/p53",
+    "note": "Contact 3: \"SJ radar contact ... similar to NAGANO MARU\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.4,
+     31.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-14T13:46Z",
+    "lat_raw": "30-39N",
+    "lon_raw": "142-25E",
+    "local": "1944-02-14 2246(I)",
+    "page": "rg38-74851315/p53",
+    "note": "Torpedo attack, from the narrative: \"Fired six torpedoes from bow tubes\" at the vessel \"similar to NAGANO MARU\"; no hits seen",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.4167,
+     30.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-14T19:47Z",
+    "lat_raw": "31-10N",
+    "lon_raw": "142-22E",
+    "local": "1944-02-15 0447(I)",
+    "page": "rg38-74851315/p54",
+    "note": "Torpedo attack, from the narrative: \"Fired four torpedoes from the stern tubes, range 1500 yards ... No hits.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.3667,
+     31.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-20T18:20Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-02-20 0620(Y)",
+    "page": "rg38-74851315/p55",
+    "note": "\"Was joined by air escort and entered Midway.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-21T03:30Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-02-20 1530(Y)",
+    "page": "rg38-74851315/p55",
+    "note": "\"Departed Midway for Pearl\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl Harbor",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-02-24T22:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-02-24 1200(W)",
+    "page": "rg38-74851384/p02",
+    "note": "\"Arrived Pearl Harbor, T.H., 24 February 1944, from fourth war patrol.\" (the Fifth's prologue, folder 74851384; time not typed, noon assumed; port position)",
+    "fix": "port position, not typed; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

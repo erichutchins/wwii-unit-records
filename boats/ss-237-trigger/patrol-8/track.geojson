@@ -1,0 +1,566 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 8,
+    "start": "1944-01-01T20:30Z",
+    "end": "1944-02-23T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      161.3167,
+      19.2333
+     ],
+     [
+      147.7667,
+      10.5833
+     ],
+     [
+      148.0167,
+      6.7333
+     ],
+     [
+      147.2333,
+      10.8833
+     ],
+     [
+      148.1333,
+      12.4667
+     ],
+     [
+      147.1083,
+      9.8333
+     ],
+     [
+      147.0333,
+      9.35
+     ],
+     [
+      146.1667,
+      10.9333
+     ],
+     [
+      147.5667,
+      11.2167
+     ],
+     [
+      147.45,
+      13.4
+     ],
+     [
+      153.85,
+      20.3667
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-01-01T20:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1944-01-01 1100(VW)",
+    "page": "rg38-74857416/p36",
+    "note": "\"Departed Pearl Harbor for EIGHTH WAR PATROL.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-01-05T20:30Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-01-05 0830(Y)",
+    "page": "rg38-74857416/p36",
+    "note": "\"Arrived Midway.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-01-06T23:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-01-06 1100(Y)",
+    "page": "rg38-74857416/p36",
+    "note": "\"Departed Midway.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-01-11T05:05Z",
+    "lat_raw": "19-14N",
+    "lon_raw": "161-19E",
+    "local": "1944-01-11 1605(L)",
+    "page": "rg38-74857416/p45",
+    "note": "Plane contacts table: Patrol bomber; 11 miles; 200, 150 kt; SD. \"Plane painted bright silver\" (faint)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     161.3167,
+     19.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-01-15T20:44Z",
+    "lat_raw": "11-38N",
+    "lon_raw": "147-16E",
+    "local": "1944-01-16 0644(K)",
+    "page": "rg38-74857416/p44",
+    "note": "Ship contacts table: Corvette with 10 sampans; 15,000 yds; 160, 5 kt; SD. \"Escorting a fleet of 10 sampans.\" (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.2667,
+     11.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-01-17T07:36Z",
+    "lat_raw": "10-35N",
+    "lon_raw": "147-46E",
+    "local": "1944-01-17 1736(K)",
+    "page": "rg38-74857416/p45",
+    "note": "Plane contacts table: Medium bomber land-based; 6 miles; 350, 200 kt; SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.7667,
+     10.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-01-22T01:27Z",
+    "lat_raw": "6-44N",
+    "lon_raw": "148-01E",
+    "local": "1944-01-22 1127(K)",
+    "page": "rg38-74857416/p45",
+    "note": "Plane contacts table: Single eng. land plane; 8 miles; 070; SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.0167,
+     6.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Contact 2",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-01-27T02:24Z",
+    "lat_raw": "10-53N",
+    "lon_raw": "147-14E",
+    "local": "1944-01-27 1224(K)",
+    "page": "rg38-74857416/p37",
+    "note": "\"SECOND CONTACT - NO ATTACK \"RO\" CLASS JAP SUBMARINE - APPROACH UNSUCCESSFUL Lat. 10 - 53 N. Long. 147 - 14 E.\" Sighted conning tower of a submarine dead ahead",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.2333,
+     10.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-01-27T02:24Z",
+    "lat_raw": "10-53N",
+    "lon_raw": "147-14E",
+    "local": "1944-01-27 1224(K)",
+    "page": "rg38-74857416/p44",
+    "note": "Ship contacts table: \"RO\" type Jap SS; 14,000 yds; 120, 13 kt; SD (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.2333,
+     10.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-01-27T23:50Z",
+    "lat_raw": "12-28N",
+    "lon_raw": "148-08E",
+    "local": "1944-01-28 0950(K)",
+    "page": "rg38-74857416/p45",
+    "note": "Plane contacts table: Unidentified; 12 miles; R",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.1333,
+     12.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-01-30T15:31Z",
+    "lat_raw": "10-00N",
+    "lon_raw": "147-00E",
+    "local": "1944-01-31 0131(K)",
+    "page": "rg38-74857416/p44",
+    "note": "Ship contacts table: Convoy 3 AP, 2 DD; 22,000 yds; 160, 14 kt; R. \"New high speed ships, probably Naval Auxiliaries. ... DDs of FUBUKI Class. Sank one AP, one DD.\" (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-01-30T16:28Z",
+    "lat_raw": "9-50N",
+    "lon_raw": "147-06.5E",
+    "local": "1944-01-31 0228(K)",
+    "page": "rg38-74857416/p38",
+    "note": "\"THIRD CONTACT - FIRST ATTACK FUBUKI CLASS DESTROYER - 1700 TONS, SUNK Lat. 9 - 50 N. Long. 147 - 06.5 E.\" Fired three torpedoes at the rear FUBUKI (Attack 1-A) and three at the near DD (p39); JANAC: NASAMI",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.1083,
+     9.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-01-30T16:33Z",
+    "lat_raw": "9-50N",
+    "lon_raw": "147-06.5E",
+    "local": "1944-01-31 0233(K)",
+    "page": "rg38-74857416/p40",
+    "note": "\"SECOND ATTACK FUBUKI CLASS DD - MISSED\" Fired four torpedoes aft, range 1500. (At the first attack's position: assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.1083,
+     9.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-01-30T18:57Z",
+    "lat_raw": "9-21N",
+    "lon_raw": "147-02E",
+    "local": "1944-01-31 0457(K)",
+    "page": "rg38-74857416/p40",
+    "note": "\"THIRD ATTACK 10,000 TON AP OR NAVAL AUXILIARY - SUNK Lat. 9 - 21 N. Long. 147 - 02 E.\" Fired five torpedoes forward at the last AP (p41), two hits; JANAC: YASUKUNI MARU",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.0333,
+     9.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-06T02:30Z",
+    "lat_raw": "10-56N",
+    "lon_raw": "146-10E",
+    "local": "1944-02-06 1230(K)",
+    "page": "rg38-74857416/p45",
+    "note": "Plane contacts table: Unidentified; 8 miles; 000, 150 kt; SD (day typed 6; the narrative has \"Dived for a plane\" at 1230 K on February 8)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.1667,
+     10.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-02-06T11:35Z",
+    "lat_raw": "11-15N",
+    "lon_raw": "146-07E",
+    "local": "1944-02-06 2135(K)",
+    "page": "rg38-74857416/p44",
+    "note": "Ship contacts table: Six sampans; 8000 yds; 130, 7 kt; SN. \"Convoy. Escorted by a corvette.\" (target)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.1167,
+     11.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-11T23:40Z",
+    "lat_raw": "11-13N",
+    "lon_raw": "147-34E",
+    "local": "1944-02-12 0940(K)",
+    "page": "rg38-74857416/p45",
+    "note": "Plane contacts table: Unidentified; 25 miles; R",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.5667,
+     11.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-13T01:00Z",
+    "lat_raw": "13-24N",
+    "lon_raw": "147-27E",
+    "local": "1944-02-13 1100(K)",
+    "page": "rg38-74857416/p45",
+    "note": "Plane contacts table: Unidentified; 23 miles; R",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.45,
+     13.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-14T20:00Z",
+    "lat_raw": "20-22N",
+    "lon_raw": "153-51E",
+    "local": "1944-02-15 0600(K)",
+    "page": "rg38-74857416/p45",
+    "note": "Plane contacts table: Unidentified; 18 miles; R",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.85,
+     20.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-20T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-02-19 1200(Y)",
+    "page": "rg38-74857416/p43",
+    "note": "\"Arrived Midway.\" (time assumed; port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-23T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1944-02-23 1200(VW)",
+    "page": "rg38-74857416/p43",
+    "note": "\"Arrived Pearl Harbor.\" (time assumed; port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

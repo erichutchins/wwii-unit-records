@@ -169,6 +169,10 @@
       31.3167
      ],
      [
+      131.9847,
+      31.3681
+     ],
+     [
       132.55,
       30.95
      ],
@@ -183,6 +187,10 @@
      [
       132.5,
       32.4667
+     ],
+     [
+      132.55,
+      32.25
      ],
      [
       131.9,
@@ -1156,6 +1164,29 @@
    "type": "Feature",
    "properties": {
     "kind": "narrative",
+    "ref": "Communications countermeasures",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1945-06-03T19:00Z",
+    "lat_raw": "31-22-5N",
+    "lon_raw": "131-59-5E",
+    "local": "1945-06-03 1900(Z)",
+    "page": "rg38-74824944/p61",
+    "note": "(U) 'On June 3rd when transmitting serial one, deception employed by an enemy station kept receipting for the transmission ... Frequency: 8470 kilocycles' (position typed 31\u00b0-22'-5\" N., 131\u00b0-59'-5\" E.)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.9847,
+     31.3681
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
     "ref": "Position",
     "patrol": 8,
     "on_track": true,
@@ -1264,6 +1295,29 @@
     "coordinates": [
      132.5,
      32.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Communications countermeasures",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1945-06-07T23:00Z",
+    "lat_raw": "32-15N",
+    "lon_raw": "132-33E",
+    "local": "1945-06-07 2300(Z)",
+    "page": "rg38-74824944/p61",
+    "note": "(U) 'Again on June 7th when transmitting special weather report an enemy station with a very loud signal jammed the transmission by sending random letters ... Frequency: 8355 kilocycles'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.55,
+     32.25
     ]
    }
   },

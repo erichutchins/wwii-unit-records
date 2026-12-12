@@ -1,0 +1,588 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1943-06-05T22:30Z",
+    "end": "1943-07-16T00:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      139.8167,
+      34.05
+     ],
+     [
+      139.8667,
+      34.8667
+     ],
+     [
+      140.0,
+      34.95
+     ],
+     [
+      138.9333,
+      33.3667
+     ],
+     [
+      138.9333,
+      33.3667
+     ],
+     [
+      138.9333,
+      33.3667
+     ],
+     [
+      138.9333,
+      33.3667
+     ],
+     [
+      138.5833,
+      34.5167
+     ],
+     [
+      139.0,
+      33.5833
+     ],
+     [
+      141.0833,
+      36.9333
+     ],
+     [
+      -177.3667,
+      28.2167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-05T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-06-05 1300(VW)",
+    "page": "rg38-74824730/p06",
+    "note": "\"Departed Pearl for Midway escorted by P.C. 598 until dark.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-09T19:45Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-06-09 0745(Y)",
+    "page": "rg38-74824730/p06",
+    "note": "\"at 0745 moored alongside SNOOK at Midway ... at 1800 departed Midway. In company with SNOOK\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-19T09:30Z",
+    "lat_raw": "34-41 N",
+    "lon_raw": "139-41 E",
+    "local": "1943-06-19 1930(K)",
+    "page": "rg38-74824730/p13",
+    "note": "Ships sighted: 3 AK 1 Escort, \"Data unreliable Lost after dark.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6833,
+     34.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-19T22:07Z",
+    "lat_raw": "34-05 N",
+    "lon_raw": "139-46 E",
+    "local": "1943-06-20 0807(K)",
+    "page": "rg38-74824730/p13",
+    "note": "Ships sighted: 1500 ton Trawler, 340/3, \"Attack #1\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7667,
+     34.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-19T22:24Z",
+    "lat_raw": "34-03N",
+    "lon_raw": "139-49E",
+    "typed": "34-03. 5 139-49.2",
+    "local": "1943-06-19 2224(Z)",
+    "page": "rg38-74824730/p15",
+    "note": "Summary of submarine attacks (G.C.T., Lat. N, Long E): Attack #1, three Mk XIV-3, 0 hits, \"Large Trawler\", 1000 yards",
+    "fix": "hemispheres from the column headings; tenths of a minute dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8167,
+     34.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-20T09:55Z",
+    "lat_raw": "34-08 N",
+    "lon_raw": "140-03 E",
+    "local": "1943-06-20 1955(K)",
+    "page": "rg38-74824730/p13",
+    "note": "Ships sighted: 3 A/S Vessels, \"Looking for JACK\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.05,
+     34.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-21T00:00Z",
+    "lat_raw": "35-06 N",
+    "lon_raw": "139-36 E",
+    "local": "1943-06-21 1000(K)",
+    "page": "rg38-74824730/p13",
+    "note": "Ships sighted: 75 ton coastal, 230/6, \"Auxiliary with sail forward\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-22T05:45Z",
+    "lat_raw": "34-52N",
+    "lon_raw": "139-52E",
+    "typed": "34-52 N 139-52 E",
+    "local": "1943-06-22 1545(K)",
+    "page": "rg38-74824730/p14",
+    "note": "Aircraft sighted (the submarine's position): Pete, N.W., 1000 ft, \"Probably escort for contact # 5.\"",
+    "fix": "typed with spaces; seconds dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8667,
+     34.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-22T06:00Z",
+    "lat_raw": "34-53 N",
+    "lon_raw": "139-52 E",
+    "local": "1943-06-22 1600(K)",
+    "page": "rg38-74824730/p13",
+    "note": "Ships sighted: MILAN MARU, rounding Nojima Saki, \"Unable to close\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8667,
+     34.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-23T00:00Z",
+    "lat_raw": "34-57N",
+    "lon_raw": "140-00E",
+    "typed": "34-57-30 N 140-00-00 E",
+    "local": "1943-06-23 1000(K)",
+    "page": "rg38-74824730/p14",
+    "note": "Aircraft sighted (the submarine's position): Betty, NNE, 1500 ft, \"Flying from seaward toward Tokyo.\"",
+    "fix": "typed with spaces; seconds dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0,
+     34.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-25T17:45Z",
+    "lat_raw": "33-22 N",
+    "lon_raw": "138-56 E",
+    "local": "1943-06-26 0345(K)",
+    "page": "rg38-74824730/p14",
+    "note": "Ships sighted: Five ship convoy, 190 (base)/9, \"1 MUROTO (8215 T displacement) 1 ANYO MARU (9257 T Gross) and 1 unidentified about 6000 ton sunk.\" (dated 26 June (K); the attacks 1918-1947 GCT 25 June)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.9333,
+     33.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-25T19:18Z",
+    "lat_raw": "33-22N",
+    "lon_raw": "138-56E",
+    "typed": "33-22 138-56",
+    "local": "1943-06-25 1918(Z)",
+    "page": "rg38-74824730/p15",
+    "note": "Summary of submarine attacks (G.C.T., Lat. N, Long E): Attack #2, three, 2 hits, \"HIJMS MUROTO\", sunk 8215 T displacement",
+    "fix": "hemispheres from the column headings; tenths of a minute dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.9333,
+     33.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-25T19:20Z",
+    "lat_raw": "33-22N",
+    "lon_raw": "138-56E",
+    "typed": "33-22 138-56",
+    "local": "1943-06-25 1920(Z)",
+    "page": "rg38-74824730/p15",
+    "note": "Summary of submarine attacks (G.C.T., Lat. N, Long E): Attack #3, three, 2 hits, \"ANYO MARU\", sunk 9257 T gross",
+    "fix": "hemispheres from the column headings; tenths of a minute dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.9333,
+     33.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-25T19:24Z",
+    "lat_raw": "33-22N",
+    "lon_raw": "138-56E",
+    "typed": "33-22 138-56",
+    "local": "1943-06-25 1924(Z)",
+    "page": "rg38-74824730/p15",
+    "note": "Summary of submarine attacks (G.C.T., Lat. N, Long E): Attack #4, four, 1 hit, \"3 Island Fghtr\", damaged 6000 T",
+    "fix": "hemispheres from the column headings; tenths of a minute dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.9333,
+     33.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-06-25T19:47Z",
+    "lat_raw": "33-22N",
+    "lon_raw": "138-56E",
+    "typed": "33-22 138-56",
+    "local": "1943-06-25 1947(Z)",
+    "page": "rg38-74824730/p15",
+    "note": "Summary of submarine attacks (G.C.T., Lat. N, Long E): Attack #5, two, 1 hit, \"ANYO MARU\", \"Killer Shot #3\"",
+    "fix": "hemispheres from the column headings; tenths of a minute dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.9333,
+     33.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-27T17:10Z",
+    "lat_raw": "33-57 N",
+    "lon_raw": "140-07.5 E",
+    "local": "1943-06-28 0310(K)",
+    "page": "rg38-74824730/p14",
+    "note": "Ships sighted: (CL) TENRYU Class, 350/20, \"Got by or purposely evaded contact.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.125,
+     33.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-07-04T05:20Z",
+    "lat_raw": "34-32 N",
+    "lon_raw": "138-35 E",
+    "local": "1943-07-04 1520(K)",
+    "page": "rg38-74824730/p14",
+    "note": "Ships sighted: 2 ship convoy, 260/9, \"Sunk KYOKKO MARU class vessel (6783 ton gross)\" (the attack 0613 GCT)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.5833,
+     34.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-07-04T06:13Z",
+    "lat_raw": "34-31N",
+    "lon_raw": "138-35E",
+    "typed": "34-31 138-35",
+    "local": "1943-07-04 0613(Z)",
+    "page": "rg38-74824730/p15",
+    "note": "Summary of submarine attacks (G.C.T., Lat. N, Long E): Attack #6, three, 3 hits, \"KYOKKO MARU\", sunk 6783 T gross",
+    "fix": "hemispheres from the column headings; tenths of a minute dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.5833,
+     34.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-07-05T00:03Z",
+    "lat_raw": "33-35N",
+    "lon_raw": "139-00E",
+    "typed": "33-35 N 139-00 E",
+    "local": "1943-07-05 1003(K)",
+    "page": "rg38-74824730/p14",
+    "note": "Aircraft sighted (the submarine's position): Betty, W, 2000 ft.",
+    "fix": "typed with spaces; seconds dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.0,
+     33.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-07-08T00:26Z",
+    "lat_raw": "36-56 N",
+    "lon_raw": "141-05 E",
+    "local": "1943-07-08 1026(K)",
+    "page": "rg38-74824730/p14",
+    "note": "Ships sighted: 3 ship convoy, 180/9, \"1 AKAGI MARU, 2 unidentified, one UJI (PG) escort missed.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.0833,
+     36.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-07-08T02:15Z",
+    "lat_raw": "36-56N",
+    "lon_raw": "141-05E",
+    "typed": "36-56 141-05",
+    "local": "1943-07-08 0215(Z)",
+    "page": "rg38-74824730/p15",
+    "note": "Summary of submarine attacks (G.C.T., Lat. N, Long E): Attack #7, three, 0 hits, \"AKAGI MARU\"",
+    "fix": "hemispheres from the column headings; tenths of a minute dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.0833,
+     36.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-07-16T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-07-15 1200(Y)",
+    "page": "rg38-74824730/p12",
+    "note": "\"Arrived Midway.\" (no time typed)",
+    "fix": "port position, not typed; time placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1828 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 9,
+    "start": "1944-02-15T22:42Z",
+    "end": "1944-04-04T20:26Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      178.0,
+      27.0
+     ],
+     [
+      143.95,
+      15.9667
+     ],
+     [
+      141.0167,
+      15.3667
+     ],
+     [
+      143.5,
+      15.25
+     ],
+     [
+      136.1167,
+      9.9333
+     ],
+     [
+      134.5,
+      7.5833
+     ],
+     [
+      134.4667,
+      7.5
+     ],
+     [
+      134.5333,
+      7.1167
+     ],
+     [
+      134.5333,
+      7.1167
+     ],
+     [
+      134.5333,
+      7.1333
+     ],
+     [
+      136.5167,
+      5.3833
+     ],
+     [
+      136.9167,
+      4.5833
+     ],
+     [
+      136.9333,
+      4.4667
+     ],
+     [
+      137.6667,
+      4.8
+     ],
+     [
+      137.5167,
+      4.7833
+     ],
+     [
+      134.7,
+      4.6667
+     ],
+     [
+      135.2167,
+      5.6333
+     ],
+     [
+      135.2167,
+      5.6333
+     ],
+     [
+      135.25,
+      5.75
+     ],
+     [
+      135.2,
+      5.6333
+     ],
+     [
+      135.4167,
+      5.4333
+     ],
+     [
+      135.6,
+      6.3
+     ],
+     [
+      135.6333,
+      5.7833
+     ],
+     [
+      136.3667,
+      6.5167
+     ],
+     [
+      135.8667,
+      6.0333
+     ],
+     [
+      135.85,
+      6.3
+     ],
+     [
+      136.3667,
+      4.95
+     ],
+     [
+      134.3167,
+      -0.8667
+     ],
+     [
+      134.2167,
+      -0.9167
+     ],
+     [
+      134.25,
+      -0.9167
+     ],
+     [
+      134.0333,
+      -0.7667
+     ],
+     [
+      134.8333,
+      -1.0833
+     ],
+     [
+      134.5833,
+      -1.0667
+     ],
+     [
+      134.5,
+      -1.0
+     ],
+     [
+      135.0667,
+      0.2
+     ],
+     [
+      135.2167,
+      0.2333
+     ],
+     [
+      140.7167,
+      -0.3
+     ],
+     [
+      145.0667,
+      -0.8667
+     ],
+     [
+      145.3,
+      -1.0333
+     ],
+     [
+      150.45,
+      -10.3333
+     ],
+     [
+      150.45,
+      -10.3333
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-02-15T22:42Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-02-15 1312(VW)",
+    "page": "rg38-74848422/p229",
+    "note": "\"Underway from Submarine Base, Pearl Harbor, T.H., enroute MIDWAY. Escorted by PC 602 until darkness.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-02-19T22:39Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-02-19 1039(Y)",
+    "page": "rg38-74848422/p229",
+    "note": "\"Moored at Submarine Base, MIDWAY.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-02-21T03:47Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-02-20 1547(Y)",
+    "page": "rg38-74848422/p229",
+    "note": "\"Underway enroute assigned area, escorted by planes until darkness\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-02-22T00:05Z",
+    "lat_raw": "27-00N",
+    "lon_raw": "178-00E",
+    "local": "1944-02-22 1205(M)",
+    "page": "rg38-74848422/p253",
+    "note": "Aircraft contacts (date typed \"Feb.21\"): PV-1, 6 Mi., 070 150, R; \"Friendly. Exchanged recognition signals.\" (the narrative, p229, types the time 1205 with its zone letter faint)",
+    "fix": "the boat left Midway (zone Y) 0347 GMT 21 February; 21 February 1205 M is 0005 GMT, before that. The date is read as kept from the east of the date line: 22 February in zone M, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     178.0,
+     27.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-02-27T01:47Z",
+    "lat_raw": "19-43N",
+    "lon_raw": "152-32E",
+    "local": "1944-02-27 1247(L)",
+    "page": "rg38-74848422/p251",
+    "note": "Ship contacts (date typed \"Feb.27\"): SS, 7 Mi., 080 15, SD; \"Identified as friendly.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.5333,
+     19.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-02-29T06:08Z",
+    "lat_raw": "15-58N",
+    "lon_raw": "143-57E",
+    "local": "1944-02-29 1608(K)",
+    "page": "rg38-74848422/p253",
+    "note": "Aircraft contacts (date typed \"Feb.29\"): EMILY, 16 Mi., 140 120, SD; \"Dove to avoid detection. Not sighted by plane.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.95,
+     15.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-03T02:10Z",
+    "lat_raw": "15-22N",
+    "lon_raw": "141-01E",
+    "local": "1944-03-03 1210(K)",
+    "page": "rg38-74848422/p253",
+    "note": "Aircraft contacts (date typed \"Mar. 3\"): MAVIS, 8 Mi., Various 120, SD; \"Possibly sighted by plane. Air coverage for convoy.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.0167,
+     15.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-03T03:40Z",
+    "lat_raw": "15-13N",
+    "lon_raw": "141-15E",
+    "local": "1944-03-03 1340(K)",
+    "page": "rg38-74848422/p251",
+    "note": "Ship contacts (date typed \"Mar. 3\"): 2 AP 1 DD, 1PC, 10 Mi., 090 10, Sound & P; \"Could not close. Chased but unable to locate.\" (no zone typed; K as the rows after)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.25,
+     15.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-03T22:49Z",
+    "lat_raw": "15-15N",
+    "lon_raw": "143-30E",
+    "local": "1944-03-04 0849(K)",
+    "page": "rg38-74848422/p253",
+    "note": "Aircraft contacts (date typed \"Mar.4\"): MAVIS, 8 Mi., 090 120, SD; \"Dove to avoid detection.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.5,
+     15.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-04T23:10Z",
+    "lat_raw": "13-27N",
+    "lon_raw": "144-38E",
+    "typed": " ",
+    "local": "1944-03-05 0910(K)",
+    "page": "rg38-74848422/p251",
+    "note": "Ship contacts (date typed \"Mar. 5\"): Port Apra, GUAM: 2 AK, 10 Mi., Moored, P; \"Moored behind reef.\"",
+    "fix": "ship-contact positions are the target's; placed at Port Apra, Guam (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6333,
+     13.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-05T07:36Z",
+    "lat_raw": "13-27N",
+    "lon_raw": "144-38E",
+    "typed": " ",
+    "local": "1944-03-05 1736(K)",
+    "page": "rg38-74848422/p251",
+    "note": "Ship contacts (date typed \"Mar. 5\"): Off Port APRA: Trawler, 12 Mi., 270 10, P; \"Too small to shoot. Entered Port Apra.\"",
+    "fix": "ship-contact positions are the target's; placed at Port Apra, Guam (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6333,
+     13.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-05T23:31Z",
+    "lat_raw": "13-04N",
+    "lon_raw": "141-12E",
+    "local": "1944-03-06 0931(K)",
+    "page": "rg38-74848422/p251",
+    "note": "Ship contacts (date typed \"Mar. 6\"): 2 PC, 8 Mi., 050 10, SD; \"Avoided on the surface.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.2,
+     13.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-06T22:13Z",
+    "lat_raw": "9-56N",
+    "lon_raw": "136-07E",
+    "local": "1944-03-07 0813(K)",
+    "page": "rg38-74848422/p253",
+    "note": "Aircraft contacts (date typed \"Mar. 7\"): MAVIS, 5 Mi., 285 120, SD; \"Dove, apparently not sighted.\" (latitude faint)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.1167,
+     9.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-08T02:05Z",
+    "lat_raw": "7-32N",
+    "lon_raw": "134-38E",
+    "typed": " ",
+    "local": "1944-03-08 0805(F)",
+    "page": "rg38-74848422/p251",
+    "note": "Ship contacts (date typed \"Mar.8\"): Off TOAGEL MLUNGUI: AH, 3 Mi., 120 15, P; \"Properly marked hospital ship.\" (zone typed F; the air contacts of the same day are I)",
+    "fix": "ship-contact positions are the target's; placed off Toagel Mlungui, Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6333,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-08T04:07Z",
+    "lat_raw": "7-35N",
+    "lon_raw": "134-30E",
+    "local": "1944-03-08 1307(I)",
+    "page": "rg38-74848422/p253",
+    "note": "Aircraft contacts (date typed \"Mar.8\"): MAVIS, 6 Mi., 180 110, P; \"Over PALAU.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5,
+     7.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-08T22:08Z",
+    "lat_raw": "7-30N",
+    "lon_raw": "134-28E",
+    "local": "1944-03-09 0708(I)",
+    "page": "rg38-74848422/p253",
+    "note": "Aircraft contacts (date typed \"Mar.9\"): MAVIS, 12 Mi., 040 120, P; \"Over PALAU.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.4667,
+     7.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-08T22:26Z",
+    "lat_raw": "7-32N",
+    "lon_raw": "134-38E",
+    "typed": " ",
+    "local": "1944-03-09 0726(I)",
+    "page": "rg38-74848422/p252",
+    "note": "Ship contacts (date typed \"Mar. 9\"): AIWOKAKO PASS: AK, 7 Mi., Various 10, P; \"Proceeding from AIWOKAKO PASS to TOAGEL MLUNGUI.\"",
+    "fix": "ship-contact positions are the target's; placed off Toagel Mlungui, Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6333,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-08T23:28Z",
+    "lat_raw": "7-32N",
+    "lon_raw": "134-38E",
+    "typed": " ",
+    "local": "1944-03-09 0828(I)",
+    "page": "rg38-74848422/p252",
+    "note": "Ship contacts (date typed \"Mar.9\"): Off TOAGEL MLUNGUI: 2CA 3DD, 5 Mi., Various 20-24, P; \"Sortie out of TOAGEL MLUNGUI.\"",
+    "fix": "ship-contact positions are the target's; placed off Toagel Mlungui, Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6333,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-09T00:34Z",
+    "lat_raw": "7-32N",
+    "lon_raw": "134-38E",
+    "typed": " ",
+    "local": "1944-03-09 0934(I)",
+    "page": "rg38-74848422/p253",
+    "note": "Aircraft contacts (date typed \"Mar.9\"): Off TOAGEL MLUNGUI: (2) DAVE, 2 Mi., Various, P; \"Air coverage for cruisers.\"",
+    "fix": "placed off Toagel Mlungui, Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6333,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-09T02:13Z",
+    "lat_raw": "7-32N",
+    "lon_raw": "134-38E",
+    "typed": " ",
+    "local": "1944-03-09 1113(I)",
+    "page": "rg38-74848422/p252",
+    "note": "Ship contacts (date typed \"Mar.9\"): Off TOAGEL MLUNGUI: ITB or AM, 6 Mi., 120 15, P; \"Entering TOAGEL MLUNGUI.\"",
+    "fix": "ship-contact positions are the target's; placed off Toagel Mlungui, Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6333,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-09T03:55Z",
+    "lat_raw": "7-20N",
+    "lon_raw": "134-27E",
+    "typed": " ",
+    "local": "1944-03-09 1255(I)",
+    "page": "rg38-74848422/p253",
+    "note": "Aircraft contacts (date typed \"Mar.9\"): MALAKAL Harbor: (2) RUFE, 6 Mi., Various, P; \"Landed in harbor.\"",
+    "fix": "placed at Malakal Harbor, Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.45,
+     7.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-09T04:20Z",
+    "lat_raw": "7-20N",
+    "lon_raw": "134-30E",
+    "typed": " ",
+    "local": "1944-03-09 1320(I)",
+    "page": "rg38-74848422/p254",
+    "note": "Aircraft contacts (date typed \"Mar.9\"): Over PALAU: MAVIS, 5 Mi., Various, P; \"Landed in harbor.\"",
+    "fix": "placed at Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5,
+     7.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-09T07:05Z",
+    "lat_raw": "7-20N",
+    "lon_raw": "134-27E",
+    "typed": " ",
+    "local": "1944-03-09 1605(I)",
+    "page": "rg38-74848422/p254",
+    "note": "Aircraft contacts (date typed \"Mar.9\"): MALAKAL Harbor: (2) DAVE, 6 Mi., Various, P",
+    "fix": "placed at Malakal Harbor, Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.45,
+     7.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-09T09:13Z",
+    "lat_raw": "7-20N",
+    "lon_raw": "134-15E",
+    "typed": " ",
+    "local": "1944-03-09 1813(I)",
+    "page": "rg38-74848422/p254",
+    "note": "Aircraft contacts (date typed \"Mar.9\"): West of PALAU: RUFE, 4 Mi., 260, P; \"Dusk patrol.\"",
+    "fix": "placed west of Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.25,
+     7.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-10T00:18Z",
+    "lat_raw": "7-32N",
+    "lon_raw": "134-38E",
+    "typed": " ",
+    "local": "1944-03-10 0918(I)",
+    "page": "rg38-74848422/p254",
+    "note": "Aircraft contacts (date typed \"Mar.10\"): Off TOAGEL MLUNGUI: DAVE, 1/2 Mi., 240, P; \"Possibly sighted periscope.\"",
+    "fix": "placed off Toagel Mlungui, Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6333,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-10T01:03Z",
+    "lat_raw": "7-32N",
+    "lon_raw": "134-38E",
+    "typed": " ",
+    "local": "1944-03-10 1003(I)",
+    "page": "rg38-74848422/p252",
+    "note": "Ship contacts (date typed \"Mar.10.\"): OFF TOAGEL MLUNGUI: 2 PC, 6 Mi., 090 10, P; \"Possibly anti submarine patrol.\"",
+    "fix": "ship-contact positions are the target's; placed off Toagel Mlungui, Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6333,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-10T03:17Z",
+    "lat_raw": "7-20N",
+    "lon_raw": "134-30E",
+    "typed": " ",
+    "local": "1944-03-10 1217(I)",
+    "page": "rg38-74848422/p254",
+    "note": "Aircraft contacts (date typed \"Mar.10\"): Over PALAU: MAVIS, 8 Mi., 150, P; \"Landed in harbor.\"",
+    "fix": "placed at Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5,
+     7.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-10T06:10Z",
+    "lat_raw": "7-32N",
+    "lon_raw": "134-38E",
+    "typed": " ",
+    "local": "1944-03-10 1510(I)",
+    "page": "rg38-74848422/p254",
+    "note": "Aircraft contacts (date typed \"Mar.10\"): Off TOAGEL MLUNGUI: RUFE, 4 Mi., 280, P",
+    "fix": "placed off Toagel Mlungui, Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.6333,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 17",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-13T23:38Z",
+    "lat_raw": "7-20N",
+    "lon_raw": "134-27E",
+    "typed": " ",
+    "local": "1944-03-14 0838(I)",
+    "page": "rg38-74848422/p254",
+    "note": "Aircraft contacts (date typed \"Mar.14\"): MALAKAL HARBOR: DAVE, 5 Mi., Various, P",
+    "fix": "placed at Malakal Harbor, Palau (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.45,
+     7.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-14T00:01Z",
+    "lat_raw": "7-18N",
+    "lon_raw": "134-33E",
+    "local": "1944-03-14 0901(I)",
+    "page": "rg38-74848422/p252",
+    "note": "Ship contacts (date typed \"Mar.14\"): 1 AO, 8 Mi., Anchored, P; \"Anchored behind reef.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.55,
+     7.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 18",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-14T03:51Z",
+    "lat_raw": "7-07N",
+    "lon_raw": "134-32E",
+    "local": "1944-03-14 1251(I)",
+    "page": "rg38-74848422/p254",
+    "note": "Aircraft contacts (date typed \"Mar. 14\"): MAVIS, 8 Mi., Various, P; \"Vicinity MALAKAL HARBOR.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5333,
+     7.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 19",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-14T03:51Z",
+    "lat_raw": "7-07N",
+    "lon_raw": "134-32E",
+    "local": "1944-03-14 1251(I)",
+    "page": "rg38-74848422/p254",
+    "note": "Aircraft contacts (date typed \"Mar. 14\"): BETTY, 6 Mi., Various, P; \"Vicinity of MALAKAL HARBOR.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5333,
+     7.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 20",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-14T04:23Z",
+    "lat_raw": "7-08N",
+    "lon_raw": "134-32E",
+    "local": "1944-03-14 1323(I)",
+    "page": "rg38-74848422/p254",
+    "note": "Aircraft contacts (date typed \"Mar.14\"): (12) ZEKE, 4 Mi., Various, P; \"In formation.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5333,
+     7.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-15T03:35Z",
+    "lat_raw": "7-12N",
+    "lon_raw": "134-30E",
+    "local": "1944-03-15 1235(I)",
+    "page": "rg38-74848422/p252",
+    "note": "Ship contacts (date typed \"Mar. 15\"): 3AK, 1TB 3 PC, 7 Mi., Various 9-10, P; \"Sank one AK in Attack #1.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5,
+     7.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 22",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-16T00:38Z",
+    "lat_raw": "5-23N",
+    "lon_raw": "136-31E",
+    "local": "1944-03-16 0938(I)",
+    "page": "rg38-74848422/p255",
+    "note": "Aircraft contacts (date typed \"Mar.16\"): Betty, 9 Mi., 125 150, SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.5167,
+     5.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 23",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-16T04:58Z",
+    "lat_raw": "4-35N",
+    "lon_raw": "136-55E",
+    "local": "1944-03-16 1358(I)",
+    "page": "rg38-74848422/p255",
+    "note": "Aircraft contacts (date typed \"Mar.16\"): DAVE(2), 6 Mi., Various, SD; \"Air escort for SHIP CONTACT # 12.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9167,
+     4.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-16T07:22Z",
+    "lat_raw": "4-28N",
+    "lon_raw": "136-56E",
+    "local": "1944-03-16 1622(I)",
+    "page": "rg38-74848422/p257",
+    "note": "Torpedo attack form: \"Target was the center ship of a convoy ... bound from PALAU to WEWAK or RABAUL\"; sank \"1 AK. Engine aft. Estimated tonnage 4500.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9333,
+     4.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 24",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-17T01:50Z",
+    "lat_raw": "4-48N",
+    "lon_raw": "137-40E",
+    "local": "1944-03-17 1050(I)",
+    "page": "rg38-74848422/p255",
+    "note": "Aircraft contacts (date typed \"Mar.17\"): BETTY, 8 Mi., 150, P; \"Air escort for SHIP CONTACT #12.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.6667,
+     4.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 25",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-17T06:52Z",
+    "lat_raw": "4-47N",
+    "lon_raw": "137-31E",
+    "typed": "4.47N 137-31E",
+    "local": "1944-03-17 1552(I)",
+    "page": "rg38-74848422/p255",
+    "note": "Aircraft contacts (date typed \"Mar. 17\"): BETTY, 15 Mi., 315, SD; \"Remained on surface. Not sighted.\"",
+    "fix": "typed 4.47N"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.5167,
+     4.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 26",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-18T01:22Z",
+    "lat_raw": "4-40N",
+    "lon_raw": "134-42E",
+    "local": "1944-03-18 1022(I)",
+    "page": "rg38-74848422/p255",
+    "note": "Aircraft contacts (date typed \"Mar.18\"): DAVE, 7 Mi., Various, SD; \"Dove to avoid detection.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.7,
+     4.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 27",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-20T07:05Z",
+    "lat_raw": "5-38N",
+    "lon_raw": "135-13E",
+    "local": "1944-03-20 1605(I)",
+    "page": "rg38-74848422/p255",
+    "note": "Aircraft contacts (date typed \"Mar. 20\"): NELL, 12 Mi., 310 150, SD; \"Dove to avoid detection.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.2167,
+     5.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 28",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-20T07:17Z",
+    "lat_raw": "5-38N",
+    "lon_raw": "135-13E",
+    "local": "1944-03-20 1617(I)",
+    "page": "rg38-74848422/p255",
+    "note": "Aircraft contacts (date typed \"Mar.20\"): BETTY, 12 Mi., 340 150, P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.2167,
+     5.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 29",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-21T00:05Z",
+    "lat_raw": "5-45N",
+    "lon_raw": "135-15E",
+    "local": "1944-03-21 0905(I)",
+    "page": "rg38-74848422/p255",
+    "note": "Aircraft contacts (date typed \"Mar.21\"): BETTY, 9 Mi., 145 150, SD; \"Dove to avoid detection.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.25,
+     5.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 30",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-21T07:21Z",
+    "lat_raw": "5-38N",
+    "lon_raw": "135-12E",
+    "local": "1944-03-21 1621(I)",
+    "page": "rg38-74848422/p255",
+    "note": "Aircraft contacts (date typed \"Mar.21\"): BETTY, 12 Mi., 000 150, SD; \"Dove to avoid detection.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.2,
+     5.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 31",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-22T00:20Z",
+    "lat_raw": "5-26N",
+    "lon_raw": "135-25E",
+    "local": "1944-03-22 0920(I)",
+    "page": "rg38-74848422/p255",
+    "note": "Aircraft contacts (date typed \"Mar.22\"): BETTY, 9 Mi., 145 150, SD; \"Dove to avoid detection.\" (latitude digit overtyped, 5 or 6)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.4167,
+     5.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 32",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-22T07:06Z",
+    "lat_raw": "6-18N",
+    "lon_raw": "135-36E",
+    "local": "1944-03-22 1606(I)",
+    "page": "rg38-74848422/p256",
+    "note": "Aircraft contacts (date typed \"Mar.22\"): (2) BETTY, 6 Mi., 305 150, SD; \"Dove to avoid detection.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.6,
+     6.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-22T08:34Z",
+    "lat_raw": "6-16N",
+    "lon_raw": "135-36E",
+    "local": "1944-03-22 1734(I)",
+    "page": "rg38-74848422/p252",
+    "note": "Ship contacts (date typed \"Mar.22\"): Patrol Boat, 5 Mi., 315 3-4, P; \"Too small for torpedo attack.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.6,
+     6.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 33",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-23T07:43Z",
+    "lat_raw": "5-47N",
+    "lon_raw": "135-38E",
+    "local": "1944-03-23 1643(I)",
+    "page": "rg38-74848422/p256",
+    "note": "Aircraft contacts (date typed \"Mar.23\"): BETTY(2), 12 Mi., 340 150, P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.6333,
+     5.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 34",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-24T01:23Z",
+    "lat_raw": "6-31N",
+    "lon_raw": "136-22E",
+    "local": "1944-03-24 1023(I)",
+    "page": "rg38-74848422/p256",
+    "note": "Aircraft contacts (date typed \"Mar.24\"): BETTY, 10 Mi., 155 150, P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3667,
+     6.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 35",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-24T06:25Z",
+    "lat_raw": "6-02N",
+    "lon_raw": "135-52E",
+    "local": "1944-03-24 1525(I)",
+    "page": "rg38-74848422/p256",
+    "note": "Aircraft contacts (date typed \"Mar.24\"): BETTY, 5 Mi., 330 150, SD; \"Dove to avoid detection.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.8667,
+     6.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 36",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-25T00:03Z",
+    "lat_raw": "6-18N",
+    "lon_raw": "135-51E",
+    "local": "1944-03-25 0903(I)",
+    "page": "rg38-74848422/p256",
+    "note": "Aircraft contacts (date typed \"Mar.25\"): BETTY, 10 Mi., 080 150, SD; \"Dove to avoid detection.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.85,
+     6.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 37",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-26T00:40Z",
+    "lat_raw": "4-57N",
+    "lon_raw": "136-22E",
+    "local": "1944-03-26 0940(I)",
+    "page": "rg38-74848422/p256",
+    "note": "Aircraft contacts (date typed \"Mar.26\"): BETTY, 8 Mi., 150 150, SD; \"Dove to avoid detection.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.3667,
+     4.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 38",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-28T01:03Z",
+    "lat_raw": "0-52S",
+    "lon_raw": "134-19E",
+    "local": "1944-03-28 1003(I)",
+    "page": "rg38-74848422/p256",
+    "note": "Aircraft contacts (date typed \"Mar.28\"): MAVIS, 4 Mi., Various 150, P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3167,
+     -0.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-28T03:12Z",
+    "lat_raw": "0-55S",
+    "lon_raw": "134-20E",
+    "local": "1944-03-28 1212(I)",
+    "page": "rg38-74848422/p252",
+    "note": "Ship contacts (date typed \"Mar.28\"): 1 AK or AO-Escort, 10 Mi., 2?0 10, P; \"Sank in Attack #2\" (zone letter faint; I as Attack 2)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3333,
+     -0.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-28T04:10Z",
+    "lat_raw": "00-55S",
+    "lon_raw": "134-13E",
+    "typed": "00-55S 134-13.5E",
+    "local": "1944-03-28 1310(I)",
+    "page": "rg38-74848422/p259",
+    "note": "Torpedo attack form: \"Target was proceeding independently ... approaching MANOKWARI harbor\"; sank \"1 AK or AO ... estimated at 3,000 tons.\"",
+    "fix": "134-13.5E typed; the half minute dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.2167,
+     -0.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-28T04:45Z",
+    "lat_raw": "0-45S",
+    "lon_raw": "134-18E",
+    "local": "1944-03-28 1445(K)",
+    "page": "rg38-74848422/p252",
+    "note": "Ship contacts (date typed \"Mar.28\"): 1 AK 2 PC, 10 Mi., 230 10, P; \"Could not close.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3,
+     -0.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 39",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-28T04:58Z",
+    "lat_raw": "0-55S",
+    "lon_raw": "134-15E",
+    "local": "1944-03-28 1358(I)",
+    "page": "rg38-74848422/p256",
+    "note": "Aircraft contacts (date typed \"Mar.28\"): DAVE, 4 Mi., Various, P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.25,
+     -0.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 40",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-29T00:33Z",
+    "lat_raw": "0-46S",
+    "lon_raw": "134-02E",
+    "local": "1944-03-29 0933(I)",
+    "page": "rg38-74848422/p256",
+    "note": "Aircraft contacts (date typed \"Mar.29\"): DAVE, 8 Mi., Various, P (no zone typed; I as the rows around it)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.0333,
+     -0.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 41",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-30T01:10Z",
+    "lat_raw": "1-05S",
+    "lon_raw": "134-50E",
+    "local": "1944-03-30 1010(I)",
+    "page": "rg38-74848422/p256",
+    "note": "Aircraft contacts (date typed \"Mar.30\"): BETTY, 12 Mi., Various, P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.8333,
+     -1.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-30T04:45Z",
+    "lat_raw": "1-10S",
+    "lon_raw": "134-30E",
+    "local": "1944-03-30 1445(K)",
+    "page": "rg38-74848422/p252",
+    "note": "Ship contacts (date typed \"Mar.30\"): 1 Escort 25 Barges, 6 Mi., 130 9, P; \"Too small for torpedo attack.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5,
+     -1.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 42",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-30T05:07Z",
+    "lat_raw": "1-04S",
+    "lon_raw": "134-35E",
+    "local": "1944-03-30 1407(I)",
+    "page": "rg38-74848422/p256",
+    "note": "Aircraft contacts (date typed \"Mar.30\"): DAVE, 5 Mi., 220, P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5833,
+     -1.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 43",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-30T08:44Z",
+    "lat_raw": "1-00S",
+    "lon_raw": "134-30E",
+    "local": "1944-03-30 1744(I)",
+    "page": "rg38-74848422/p256",
+    "note": "Aircraft contacts (date typed \"Mar.30\"): Unidentified, 8 Mi., Various, P; \"High wing land based monoplane.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5,
+     -1.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 44",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-30T23:52Z",
+    "lat_raw": "00-12N",
+    "lon_raw": "135-04E",
+    "local": "1944-03-31 0852(I)",
+    "page": "rg38-74848422/p257",
+    "note": "Aircraft contacts (date typed \"Mar.31\"): KATE, 4 Mi., 040 200, SD; \"Dove, probably sighted.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.0667,
+     0.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 45",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-31T03:50Z",
+    "lat_raw": "00-14N",
+    "lon_raw": "135-13E",
+    "local": "1944-03-31 1250(I)",
+    "page": "rg38-74848422/p257",
+    "note": "Aircraft contacts (date typed \"Mar.31\"): RUFE, 3 Mi., 190 150, P; \"Probably anti submarine patrol.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.2167,
+     0.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 46",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-01T04:15Z",
+    "lat_raw": "00-18S",
+    "lon_raw": "140-43E",
+    "local": "1944-04-01 1315(I)",
+    "page": "rg38-74848422/p257",
+    "note": "Aircraft contacts (date typed \"April 1\"): Unidentified, 7 Mi., 120 150, SD; \"Dove to avoid detection.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.7167,
+     -0.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-04-01T18:07Z",
+    "lat_raw": "0-48S",
+    "lon_raw": "144-15E",
+    "local": "1944-04-02 0407(K)",
+    "page": "rg38-74848422/p252",
+    "note": "Ship contacts (date typed \"April 2\"): SS, 6 Mi., 280 14, R; \"Probably SCAMP.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.25,
+     -0.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 48",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-01T22:16Z",
+    "lat_raw": "0-52S",
+    "lon_raw": "145-04E",
+    "local": "1944-04-02 0816(K)",
+    "page": "rg38-74848422/p257",
+    "note": "Aircraft contacts (date typed \"April 2\"): Possibly a BETTY, 10 Mi., 350 150, SD; \"Dove to avoid detection.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0667,
+     -0.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 49",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-01T23:24Z",
+    "lat_raw": "1-02S",
+    "lon_raw": "145-18E",
+    "local": "1944-04-02 0924(K)",
+    "page": "rg38-74848422/p257",
+    "note": "Aircraft contacts (date typed \"April 2\"): Unidentified, 8 Mi., Various, SD; \"Dove to avoid detection.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.3,
+     -1.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Milne Bay",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-04T05:10Z",
+    "lat_raw": "10-20S",
+    "lon_raw": "150-27E",
+    "typed": " ",
+    "local": "1944-04-04 1510(K)",
+    "page": "rg38-74848422/p250",
+    "note": "\"Moored alongside U.S.S. EURYALE at MILNE BAY.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.45,
+     -10.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Milne Bay",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-04T20:26Z",
+    "lat_raw": "10-20S",
+    "lon_raw": "150-27E",
+    "typed": " ",
+    "local": "1944-04-05 0626(K)",
+    "page": "rg38-74848422/p250",
+    "note": "\"Underway from alongside U.S.S. EURYALE enroute BRISBANE under escort of PC 1124.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.45,
+     -10.3333
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,716 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 4,
+    "start": "1942-05-29T05:42Z",
+    "end": "1942-07-16T20:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      115.7333,
+      -32.05
+     ],
+     [
+      115.8333,
+      -8.9167
+     ],
+     [
+      115.8333,
+      -8.25
+     ],
+     [
+      115.0417,
+      7.1083
+     ],
+     [
+      109.7167,
+      13.0
+     ],
+     [
+      109.1833,
+      11.375
+     ],
+     [
+      119.7083,
+      5.3583
+     ],
+     [
+      119.5,
+      4.75
+     ],
+     [
+      115.8333,
+      -8.25
+     ],
+     [
+      115.8333,
+      -8.9167
+     ],
+     [
+      115.6667,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fremantle",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-05-29T05:42Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "typed": " ",
+    "local": "1942-05-29 1312(GH)",
+    "page": "rg38-74843486/p40",
+    "note": "'at 1312 got underway from Fremantle, W.A., and proceeded as requisite clearing harbor and approaches. HMAS Stuart and Voyager following.' (the report types no zone; -7\u00bd as on her Second and Third, assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok Strait (south)",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-06-04T14:30Z",
+    "lat_raw": "8-55S",
+    "lon_raw": "115-50E",
+    "typed": " ",
+    "local": "1942-06-04 2200(GH)",
+    "page": "rg38-74843486/p40",
+    "note": "'At 2200 commenced passage of LOMBOK STRAIT, eastern pass.' Placed at the strait's southern entrance (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8333,
+     -8.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok Strait (north)",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-06-04T17:37Z",
+    "lat_raw": "8-15S",
+    "lon_raw": "115-50E",
+    "typed": " ",
+    "local": "1942-06-05 0107(GH)",
+    "page": "rg38-74843486/p40",
+    "note": "'At 0107 completed passage of LOMBOK STRAIT.' Placed at the strait's northern exit (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8333,
+     -8.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-08T09:25Z",
+    "lat_raw": "1-25 N",
+    "lon_raw": "119-15 E",
+    "local": "1942-06-08 1655(GH)",
+    "page": "rg38-74843486/p54",
+    "note": "'Merchant ship about 5000 tons. Two masts (80 ft.) single stack, Length 500 ft.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.25,
+     1.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-08T09:25Z",
+    "lat_raw": "1-25 N",
+    "lon_raw": "119-15 E",
+    "local": "1942-06-08 1655(GH)",
+    "page": "rg38-74843486/p54",
+    "note": "'Destroyer, MUTSUKI or similar class.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.25,
+     1.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-08T15:54Z",
+    "lat_raw": "1-25N",
+    "lon_raw": "119-15E",
+    "local": "1942-06-08 2324(GH)",
+    "page": "rg38-74843486/p58",
+    "note": "'Made in Molukka Sea, south of Tg. Manghalihat ... Fired 3 torpedoes at DD and one at supply ship ... Since no explosions were heard assumed all torpedos missed.' (at the 1655 contact's position, seven hours earlier: off the track)",
+    "fix": "at the contact table's position for the target"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.25,
+     1.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-09T10:10Z",
+    "lat_raw": "01-08 N",
+    "lon_raw": "119-11 E",
+    "local": "1942-06-09 1740(GH)",
+    "page": "rg38-74843486/p54",
+    "note": "'Mine layer or destroyer ... Could not close because of target's high speed and great distance to track. Range at sighting - 10,000 yds.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.1833,
+     1.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-13T07:05Z",
+    "lat_raw": "07-06-30 N",
+    "lon_raw": "115-02-30 E",
+    "local": "1942-06-13 1435(GH)",
+    "page": "rg38-74843486/p54",
+    "note": "'Merchant ship 4000 tons. Single stack - Two stick masts 80 ft. high.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.0417,
+     7.1083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-13T08:23Z",
+    "lat_raw": "07-06-30 N",
+    "lon_raw": "115-02-30 E",
+    "local": "1942-06-13 1553(GH)",
+    "page": "rg38-74843486/p54",
+    "note": "'Tanker, 5000 tons ... Dazzle paint on sides (typed longitude above latitude: '115-02-30 E / 07-06-30 N')'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.0417,
+     7.1083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-13T08:23Z",
+    "lat_raw": "07-06-30 N",
+    "lon_raw": "115-02-30 E",
+    "local": "1942-06-13 1553(GH)",
+    "page": "rg38-74843486/p54",
+    "note": "'Tanker, same as tanker described above.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.0417,
+     7.1083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-06-13T09:00Z",
+    "lat_raw": "07-06-30N",
+    "lon_raw": "115-02-30E",
+    "local": "1942-06-13 1630(GH)",
+    "page": "rg38-74843486/p58",
+    "note": "'Made in southern end of Palawan Passage. Target was 4,000 ton supply ship ... Heard one, possibly two, hits forty five seconds after firing.' (at the 1435 contact's position)",
+    "fix": "at the contact table's position for the target"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.0417,
+     7.1083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-13T18:20Z",
+    "lat_raw": "07-06-30N",
+    "lon_raw": "115-02-30E",
+    "typed": " ",
+    "local": "1942-06-14 0150(GH)",
+    "page": "rg38-74843486/p59",
+    "note": "'Made south of Dangerous Ground, near Palawan Passage. Was an 8,000 ton tanker. Fired 4 torpedoes ... Saw at least one hit.' (no position typed; placed at the 13 June contacts' position, assumed)",
+    "fix": "placed, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.0417,
+     7.1083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-13T23:30Z",
+    "lat_raw": "07-06-30N",
+    "lon_raw": "115-02-30E",
+    "typed": " ",
+    "local": "1942-06-14 0700(GH)",
+    "page": "rg38-74843486/p59",
+    "note": "'Made south of Dangerous Ground, near Palawan Passage. Was an 8,000 ton tanker. Fired 3 torpedoes ... Missed.' (no position typed; placed at the 13 June contacts' position, assumed)",
+    "fix": "placed, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.0417,
+     7.1083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-06-17T19:08Z",
+    "lat_raw": "13-00N",
+    "lon_raw": "109-43E",
+    "local": "1942-06-18 0238(GH)",
+    "page": "rg38-74843486/p59",
+    "note": "'South of Cape Varella, close inshore. Target was a large supply ship. (7000 tons) Fired one torpedo ... The target blew up at 150 seconds.' (p60; at the 2230 contact's position)",
+    "fix": "at the contact table's position for the target"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.7167,
+     13.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-18T15:00Z",
+    "lat_raw": "13-00 N",
+    "lon_raw": "109-43 E",
+    "local": "1942-06-18 2230(GH)",
+    "page": "rg38-74843486/p54",
+    "note": "'Merchant ship about 7000 tons. Resembling RAKUYO MARU.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.7167,
+     13.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-18T15:30Z",
+    "lat_raw": "12-45 N",
+    "lon_raw": "109-35 E",
+    "local": "1942-06-18 2300(GH)",
+    "page": "rg38-74843486/p54",
+    "note": "'Fully lighted and may have been a small hospital ship. Was attacking another ship at time this one sighted.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.5833,
+     12.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-22T11:52Z",
+    "lat_raw": "10-44 N",
+    "lon_raw": "109-24 E",
+    "local": "1942-06-22 1922(GH)",
+    "page": "rg38-74843486/p54",
+    "note": "'1 large tanker, one merchant ship and an unidentified ship ... While closing to attack, dived because of airplane flare. (typed longitude above latitude)'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.4,
+     10.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-25T16:55Z",
+    "lat_raw": "11-22-30 N",
+    "lon_raw": "109-11 E",
+    "local": "1942-06-26 0025(GH)",
+    "page": "rg38-74843486/p55",
+    "note": "merchant ship (abridged from the table)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.1833,
+     11.375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-06-25T18:00Z",
+    "lat_raw": "11-22-30N",
+    "lon_raw": "109-11E",
+    "local": "1942-06-26 0130(GH)",
+    "page": "rg38-74843486/p60",
+    "note": "'South Camranh Bay entrance. Target was a 4,000 ton supply ship. Fired 2 torpedoes from stern tubes ... Missed' (at the 0025 contact's position)",
+    "fix": "at the contact table's position for the target"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.1833,
+     11.375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-06-25T18:50Z",
+    "lat_raw": "11-22-30 N",
+    "lon_raw": "109-11 E",
+    "local": "1942-06-26 0220(GH)",
+    "page": "rg38-74843486/p55",
+    "note": "small destroyer (abridged from the table)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.1833,
+     11.375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-07-07T05:10Z",
+    "lat_raw": "5-21-30 N",
+    "lon_raw": "119-42-30 E",
+    "local": "1942-07-07 1240(GH)",
+    "page": "rg38-74843486/p55",
+    "note": "large tanker resembling TAO MARU (abridged from the table)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7083,
+     5.3583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-07-07T05:10Z",
+    "lat_raw": "5-21-30 N",
+    "lon_raw": "119-42-30 E",
+    "local": "1942-07-07 1240(GH)",
+    "page": "rg38-74843486/p55",
+    "note": "AK-AP (abridged from the table)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7083,
+     5.3583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1942-07-07T05:10Z",
+    "lat_raw": "5-21-30 N",
+    "lon_raw": "119-42-30 E",
+    "local": "1942-07-07 1240(GH)",
+    "page": "rg38-74843486/p55",
+    "note": "destroyer of OKINO SHIMA type (abridged from the table)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7083,
+     5.3583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-07T06:15Z",
+    "lat_raw": "5-21-30N",
+    "lon_raw": "119-42-30E",
+    "local": "1942-07-07 1345(GH)",
+    "page": "rg38-74843486/p60",
+    "note": "'In Sibutu Pass northwest of Tawitawi Islands. Target was a 10,000 ton tanker. Fired 3 torpedoes ... Heard one hit.' (p61; at the 1240 contact's position)",
+    "fix": "at the contact table's position for the target"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7083,
+     5.3583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Sibutu Passage",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-07T12:32Z",
+    "lat_raw": "4-45N",
+    "lon_raw": "119-30E",
+    "typed": " ",
+    "local": "1942-07-07 2002(GH)",
+    "page": "rg38-74843486/p50",
+    "note": "'At 1900 commenced transit of SIBUTU PASSAGE and completed it at 2002 when course was set for MAKASSAR STRAIT.' Placed at the passage's southern end (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.5,
+     4.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok Strait (north)",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-11T14:19Z",
+    "lat_raw": "8-15S",
+    "lon_raw": "115-50E",
+    "typed": " ",
+    "local": "1942-07-11 2149(GH)",
+    "page": "rg38-74843486/p50",
+    "note": "'At 2149 commenced passage of LOMBOK STRAIT and completed it at 2352.' Placed at the northern entrance (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8333,
+     -8.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok Strait (south)",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-11T16:22Z",
+    "lat_raw": "8-55S",
+    "lon_raw": "115-50E",
+    "typed": " ",
+    "local": "1942-07-11 2352(GH)",
+    "page": "rg38-74843486/p50",
+    "note": "Placed at the southern exit (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8333,
+     -8.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fremantle",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-07-16T20:00Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-40E",
+    "typed": " ",
+    "local": "1942-07-17 0330(GH)",
+    "page": "rg38-74843486/p50",
+    "note": "'At 0330 made contact with escort vessel and in company with her stood into Fremantle harbor.' Placed off Fremantle (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.6667,
+     -32.05
+    ]
+   }
+  }
+ ]
+}

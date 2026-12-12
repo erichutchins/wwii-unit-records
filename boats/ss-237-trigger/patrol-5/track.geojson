@@ -1,0 +1,1046 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 5,
+    "start": "1943-05-01T00:30Z",
+    "end": "1943-06-22T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      139.6333,
+      34.6667
+     ],
+     [
+      139.6333,
+      34.65
+     ],
+     [
+      139.6333,
+      34.65
+     ],
+     [
+      139.5167,
+      34.6
+     ],
+     [
+      138.8333,
+      34.55
+     ],
+     [
+      138.7833,
+      34.5333
+     ],
+     [
+      138.6667,
+      34.5833
+     ],
+     [
+      138.6667,
+      34.5833
+     ],
+     [
+      140.2333,
+      35.0333
+     ],
+     [
+      140.2333,
+      35.0333
+     ],
+     [
+      140.2333,
+      35.0333
+     ],
+     [
+      139.8333,
+      33.75
+     ],
+     [
+      139.5833,
+      34.1667
+     ],
+     [
+      139.8333,
+      34.2167
+     ],
+     [
+      -178.1167,
+      28.7167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl Harbor",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-01T00:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-04-30 1500(VW)",
+    "page": "rg38-74857282/p03",
+    "note": "'Departed Pearl Harbor enroute Midway.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-05T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-05-04 1200(Y)",
+    "page": "rg38-74857282/p03",
+    "note": "'Arrived Midway. Topped off fuel.' (no time typed; time assumed noon; port position)",
+    "fix": "port position, not typed; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-05T21:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-05-05 0900(Y)",
+    "page": "rg38-74857282/p03",
+    "note": "'Departed Midway at two engine speed.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-11T22:20Z",
+    "lat_raw": "34-23 N",
+    "lon_raw": "150-15 E",
+    "local": "1943-05-12 0820(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: Fishing Vessel ('1st Contact (No Attack) ... Sighted unidentified vessel's tops over the huge waves', 0820 (K), p03)",
+    "fix": "the table's second digit is illegible; the narrative types 0820 (K) (p03)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.25,
+     34.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-14T13:45Z",
+    "lat_raw": "34-07 N",
+    "lon_raw": "140-44 E",
+    "local": "1943-05-14 2345(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: Convoy of three cargo vessels with one 20 kt escort, base course 110 to 130, 13 knots (2nd Contact, p04)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.7333,
+     34.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-20T00:25Z",
+    "lat_raw": "34-53 N",
+    "lon_raw": "139-57 E",
+    "local": "1943-05-20 1025(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: Two small cargo ships, base course about 250, 10 knots: 'Coming down from INUBO SAKI to enter SAGAMI NADA' (3rd Contact, p04)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.95,
+     34.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-20T02:22Z",
+    "lat_raw": "34-53 N",
+    "lon_raw": "139-57 E",
+    "local": "1943-05-20 1222(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: Destroyer similar to USS ANDERSON, about 230, later 050, probably about 25 (4th Contact; table's zone letter illegible, the narrative's 1222 (K), p05)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.95,
+     34.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-21T00:05Z",
+    "lat_raw": "34-40 N",
+    "lon_raw": "139-38 E",
+    "local": "1943-05-21 1005(K)",
+    "page": "rg38-74857282/p16",
+    "note": "Planes sighted: 4-engine flying boat like MAVIS, southeast, 4000 ft",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6333,
+     34.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-21T02:25Z",
+    "lat_raw": "34-42 N",
+    "lon_raw": "139-34 E",
+    "local": "1943-05-21 1225(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: Two destroyers similar to U.S.S. WILSON, north, 15: 'Possibly also 2 SHOKAKU or RYUJO class carriers' (5th Contact, p05)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.5667,
+     34.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-21T02:25Z",
+    "lat_raw": "34-39 N",
+    "lon_raw": "139-38 E",
+    "local": "1943-05-21 1225(K)",
+    "page": "rg38-74857282/p16",
+    "note": "Planes sighted: Two sections of small fast planes, southerly, 2000 ft: 'Possibly air coverage for carriers.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6333,
+     34.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-21T05:55Z",
+    "lat_raw": "34-39 N",
+    "lon_raw": "139-38 E",
+    "local": "1943-05-21 1555(K)",
+    "page": "rg38-74857282/p16",
+    "note": "Planes sighted: Small, pontoon, bi-plane like PETE, southerly, 4000 ft",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6333,
+     34.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-21T06:05Z",
+    "lat_raw": "34-40 N",
+    "lon_raw": "139-31 E",
+    "local": "1943-05-21 1605(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: NATORI class cruiser, south, probably about 25: 'Out of SAGAMI NADA' (6th Contact, p05)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.5167,
+     34.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-21T08:18Z",
+    "lat_raw": "34-37 N",
+    "lon_raw": "139-32 E",
+    "local": "1943-05-21 1818(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: Convoy of 4 cargo ships with 2 destroyer escorts, north, 12: 'Entered SAGAMI NADA' (7th Contact, p05)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.5333,
+     34.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-21T21:47Z",
+    "lat_raw": "34-38 N",
+    "lon_raw": "139-30 E",
+    "local": "1943-05-22 0747(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: Task Force of 3 BBs, 3 or 4 CAs, 1 CV & several DDs, north, 18: 'Entered SAGAMI NADA' (8th Contact, p06)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.5,
+     34.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-21T21:47Z",
+    "lat_raw": "34-36 N",
+    "lon_raw": "139-31 E",
+    "local": "1943-05-22 0747(K)",
+    "page": "rg38-74857282/p16",
+    "note": "Planes sighted: About 4 sections of small fast planes, patrol, 4000 ft: 'Air coverage for task force.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.5167,
+     34.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-23T14:10Z",
+    "lat_raw": "34-13 N",
+    "lon_raw": "139-58 E",
+    "local": "1943-05-24 0010(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: One small cargo vessel & one 20 knot escort, base course about 120, 10 (9th Contact, p06)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9667,
+     34.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-26T04:00Z",
+    "lat_raw": "34-58 N",
+    "lon_raw": "140-02 E",
+    "local": "1943-05-26 1400(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: One small cargo vessel, base course about 230, 10 (10th Contact, p07)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0333,
+     34.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-26T07:28Z",
+    "lat_raw": "35-00 N",
+    "lon_raw": "140-02 E",
+    "local": "1943-05-26 1728(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: Unknown type; only the masts seen (11th Contact; the narrative types 140-02 E, p07)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0333,
+     35.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 12",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-26T08:40Z",
+    "lat_raw": "34-54 N",
+    "lon_raw": "140-08 E",
+    "local": "1943-05-26 1840(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: Submarine; unknown type, about north-east (12th Contact, p07)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.1333,
+     34.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 13",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-28T04:30Z",
+    "lat_raw": "34-33 N",
+    "lon_raw": "138-50 E",
+    "local": "1943-05-28 1430(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: Two tankers; one 7500 ton, one much smaller: 'The 7500 tonner was damaged.' (13th Contact, Attack I, p07)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.8333,
+     34.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack I",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-28T04:40Z",
+    "lat_raw": "34-33 N",
+    "lon_raw": "138-50 E",
+    "local": "1943-05-28 0440(Z)",
+    "page": "rg38-74857282/p17",
+    "note": "Summary of submarine attacks (GCT): 3 Mk XIV-3a, 1 hit, 1 - 7500 damaged, tanker, range 1100. Narrative: '1440 (K) Fired 3 bow torpedoes at 1100 yards range 110 port track at the leader, a 7500 ton tanker; one hit aft.' (p07)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.8333,
+     34.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-28T05:24Z",
+    "lat_raw": "34-32 N",
+    "lon_raw": "138-47 E",
+    "local": "1943-05-28 1524(K)",
+    "page": "rg38-74857282/p16",
+    "note": "Planes sighted: One small plane like PETE, circling: 'Probably the air coverage for the 2 tankers, one of which we had just hit. Received one aircraft bomb.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.7833,
+     34.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 14",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-28T08:05Z",
+    "lat_raw": "34-30 N",
+    "lon_raw": "138-45 E",
+    "local": "1943-05-28 1805(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: Submarine, about north-east: 'Just seen for a few minutes; type could not be determined.' (14th Contact, p08)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.75,
+     34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 15",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-29T06:48Z",
+    "lat_raw": "34-35 N",
+    "lon_raw": "138-40 E",
+    "local": "1943-05-29 1648(K)",
+    "page": "rg38-74857282/p14",
+    "note": "Vessels sighted: Q-SHIP with appearance of a small cargo ship, 280, 10: 'Made torpedo attack. Severe depth charge attack followed.' (15th Contact, typed 1638 (K) in the narrative, p08)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.6667,
+     34.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack II A",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-29T07:26Z",
+    "lat_raw": "34-35 N",
+    "lon_raw": "138-40 E",
+    "local": "1943-05-29 0726(Z)",
+    "page": "rg38-74857282/p17",
+    "note": "Summary of submarine attacks (GCT): 3 Mk XIV-3a, 0 hits, Q-Ship, range 1900. Narrative: '1726 (K) Fired 3 bow torpedoes at 1900 yard range 110 port track. The first torpedo ... prematured in 15 seconds.' (p08)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.6667,
+     34.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack II B",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-29T07:29Z",
+    "lat_raw": "34-35 N",
+    "lon_raw": "138-40 E",
+    "local": "1943-05-29 0729(Z)",
+    "page": "rg38-74857282/p17",
+    "note": "Summary of submarine attacks (GCT): 1 Mk XIV-3a, 0 hits, Q-Ship, range 850. Narrative: '1729 (K) Fired one torpedo dead ahead zero angle on the bow torpedo run 800 yards ... No detonation.' (p08)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.6667,
+     34.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 16",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-31T23:36Z",
+    "lat_raw": "35-02 N",
+    "lon_raw": "140-14 E",
+    "local": "1943-06-01 0936(K)",
+    "page": "rg38-74857282/p15",
+    "note": "Vessels sighted: Two freighters in company, 250, 11: 'One sunk. Other one successfully entered SAGAMI NADA.' (16th Contact, Attacks III and IV, p09)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2333,
+     35.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack III",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-01T00:32Z",
+    "lat_raw": "35-02 N",
+    "lon_raw": "140-14 E",
+    "local": "1943-06-01 0032(Z)",
+    "page": "rg38-74857282/p17",
+    "note": "Summary of submarine attacks (GCT): 3 Mk XIV-3a, 1 hit, 1 - 8250 sunk, freighter, range 1400. Narrative: '1032 (K) Fired 3 bow torpedoes at the leading target, one hit about one-third of a ship's length inside of the stern.' (p09; JANAC NOBORIKAWA MARU)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2333,
+     35.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack IV A",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-01T00:39Z",
+    "lat_raw": "35-02 N",
+    "lon_raw": "140-14 E",
+    "local": "1943-06-01 0039(Z)",
+    "page": "rg38-74857282/p18",
+    "note": "Summary of submarine attacks (GCT): 3 Mk XIV-3a, 0 hits, freighter, range 1100. Narrative: '1039 (K) Fired 3 stern torpedoes at this rather poor set-up ... The target turned toward us and avoided the torpedoes.' (p09)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2333,
+     35.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack IV B",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-01T00:41Z",
+    "lat_raw": "35-02 N",
+    "lon_raw": "140-14 E",
+    "local": "1943-06-01 0041(Z)",
+    "page": "rg38-74857282/p18",
+    "note": "Summary of submarine attacks (GCT): 1 Mk XIV-3a, 0 hits, freighter, range 700. Narrative: '1041 (K) ... Fired the last stern shot right down his throat ... No detonation.' (p09)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2333,
+     35.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-01T01:49Z",
+    "lat_raw": "34-00 N",
+    "lon_raw": "140-21 E",
+    "local": "1943-06-01 1149(K)",
+    "page": "rg38-74857282/p16",
+    "note": "Planes sighted: Various observation seaplanes, similar to ADAM, KATE & PETE (1149 (K) to 1653 (K)), patrolling looking for us, 4000 ft",
+    "fix": "the planes' patrol area over five hours (1149-1653 K), 62 miles from the 1032 K attack position: not the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.35,
+     34.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-02T23:50Z",
+    "lat_raw": "33-45 N",
+    "lon_raw": "139-50 E",
+    "local": "1943-06-03 0950(K)",
+    "page": "rg38-74857282/p16",
+    "note": "Planes sighted: Single wing landplane like SONIA, southerly, 1000 ft",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8333,
+     33.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-06T03:45Z",
+    "lat_raw": "34-10 N",
+    "lon_raw": "139-35 E",
+    "local": "1943-06-06 1345(K)",
+    "page": "rg38-74857282/p16",
+    "note": "Planes sighted: Single wing landplane like KATE, southerly, 2000 ft",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.5833,
+     34.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 17",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-08T14:40Z",
+    "lat_raw": "31-41 N",
+    "lon_raw": "141-56 E",
+    "local": "1943-06-09 0040(K)",
+    "page": "rg38-74857282/p15",
+    "note": "Vessels sighted: Two carriers with A/S screen, 330, 20 (17th Contact, p10)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.9333,
+     31.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 18",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-09T04:44Z",
+    "lat_raw": "32-32 N",
+    "lon_raw": "140-46 E",
+    "local": "1943-06-09 1444(K)",
+    "page": "rg38-74857282/p15",
+    "note": "Vessels sighted: Hospital Ship, 350, 12: 'Took pictures' (18th Contact, p10)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.7667,
+     32.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 19",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-06-10T09:24Z",
+    "lat_raw": "34-13 N",
+    "lon_raw": "139-50 E",
+    "local": "1943-06-10 1924(K)",
+    "page": "rg38-74857282/p15",
+    "note": "Vessels sighted: Aircraft carrier and 2 DDs, 155, 22: 'Four hits made in the carrier.' (19th Contact, Attack V, p10)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8333,
+     34.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack V",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-10T09:55Z",
+    "lat_raw": "34-13 N",
+    "lon_raw": "139-50 E",
+    "local": "1943-06-10 0955(Z)",
+    "page": "rg38-74857282/p18",
+    "note": "Summary of submarine attacks (GCT): 6 Mk XIV-3a, 4 hits, 1 - 25,000 damaged, CV, range 1200. Narrative: '1955 (K) Fired 6 bow torpedoes at initial range of 1200 yards mean track 75 starboard using speed spread of 1 knot increments.' (p11)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8333,
+     34.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "periscope",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-18T18:00Z",
+    "lat_raw": "28-43 N",
+    "lon_raw": "178-07 W",
+    "local": "1943-06-18 0600(Y)",
+    "page": "rg38-74857282/p12",
+    "note": "'(Date repeated due to crossing International Date Line) ... Sighted possible periscope contact.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -178.1167,
+     28.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-19T01:32Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-06-18 1332(Y)",
+    "page": "rg38-74857282/p12",
+    "note": "'Arrived Midway.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-19T05:08Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-06-18 1708(Y)",
+    "page": "rg38-74857282/p12",
+    "note": "'Departed Midway.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl Harbor",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-06-22T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-06-22 1200(VW)",
+    "page": "rg38-74857282/p12",
+    "note": "'Arrived Pearl Harbor for refit.' (no time typed; time assumed noon; port position)",
+    "fix": "port position, not typed; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

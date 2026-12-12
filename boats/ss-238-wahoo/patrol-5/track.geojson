@@ -1,0 +1,709 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 5,
+    "start": "1943-04-26T03:00Z",
+    "end": "1943-05-21T19:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      153.3667,
+      48.0833
+     ],
+     [
+      149.1333,
+      45.3333
+     ],
+     [
+      141.8833,
+      40.0833
+     ],
+     [
+      141.8833,
+      40.0833
+     ],
+     [
+      141.8833,
+      40.0
+     ],
+     [
+      142.0333,
+      39.0333
+     ],
+     [
+      141.8167,
+      38.95
+     ],
+     [
+      141.8167,
+      38.95
+     ],
+     [
+      142.15,
+      39.3667
+     ],
+     [
+      142.25,
+      39.3667
+     ],
+     [
+      142.8833,
+      38.6667
+     ],
+     [
+      142.8833,
+      38.6667
+     ],
+     [
+      143.0,
+      38.8667
+     ],
+     [
+      143.0,
+      38.8667
+     ],
+     [
+      151.3333,
+      38.7167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-04-26T03:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-04-25 1500(Y)",
+    "page": "rg38-74859085/p37",
+    "note": "'1500Y; Departed MIDWAY under air escort for patrol area via the KURIL ISLANDS.' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Matsuwa",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-02T18:00Z",
+    "lat_raw": "48-05N",
+    "lon_raw": "153-22E",
+    "typed": " ",
+    "local": "1943-05-03 0400(K)",
+    "page": "rg38-74859085/p38",
+    "note": "'0400K; Dived six miles east of MATSUWA and proceeded to reconnoiter the island.'",
+    "fix": "placed (assumed): six miles east of Matsuwa (about 48-05N 153-13E), in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.3667,
+     48.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-03T19:25Z",
+    "lat_raw": "45-20N",
+    "lon_raw": "149-00E",
+    "typed": "45\u00b0 20'N. 149\u00b0 00' E.",
+    "local": "1943-05-04 0525(K)",
+    "page": "rg38-74859085/p44",
+    "note": "Enemy ships sighted: XAV-1 KAMIKAWA MARU CLASS, course 060, 11 knots (Attack 1)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.0,
+     45.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-03T19:58Z",
+    "lat_raw": "45-20N",
+    "lon_raw": "149-08E",
+    "typed": "45 - 20 N. 149 - 08 E.",
+    "local": "1943-05-03 1958(Z)",
+    "page": "rg38-74859085/p45",
+    "note": "Summary of submarine attacks (G.C.T.): 3 torpedoes (1 TNT, 2 TPX), 1 hit, 1 damaged 15,650, XAV-1 KAMIKAWA, stern. Narrative: '0558 L; Fired a divergent spread of the torpedoes using stack, forward goalpost and after goalpost as points of aim, range 1,350 yards, 123 starboard track' (zone typed L, 0558 K is 1958 GCT; p39)",
+    "fix": "spaces and full stops removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.1333,
+     45.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-06T18:20Z",
+    "lat_raw": "40-04N",
+    "lon_raw": "141-54E",
+    "typed": "40\u00b0 04' N. 141\u00b0 54' E.",
+    "local": "1943-05-07 0420(K)",
+    "page": "rg38-74859085/p44",
+    "note": "Enemy ships sighted: 2 FREIGHTERS 1 DESTROYER, course 170, 8 knots ('dived 12 miles from coast off BENTEN ZAKI', p39)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.9,
+     40.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-06T22:32Z",
+    "lat_raw": "39-59N",
+    "lon_raw": "142-04E",
+    "typed": "39\u00b0 59' N. 142\u00b0 04' E.",
+    "local": "1943-05-07 0832(K)",
+    "page": "rg38-74859085/p44",
+    "note": "Enemy ships sighted: 1 FREIGHTER, course 350, 8 knots",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0667,
+     39.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-07T00:39Z",
+    "lat_raw": "40-05N",
+    "lon_raw": "141-53E",
+    "typed": "40\u00b0 05' N. 141\u00b0 53' E.",
+    "local": "1943-05-07 1039(K)",
+    "page": "rg38-74859085/p44",
+    "note": "Enemy ships sighted: YUKI MARU - (YOMEI MARU Gun Mounts) - Escort, course 350, 9 knots (Attacks 2A and 2B)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8833,
+     40.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2A",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-07T01:15Z",
+    "lat_raw": "40-05N",
+    "lon_raw": "141-53E",
+    "typed": "40 - 05 N. 141 - 53 E.",
+    "local": "1943-05-07 0115(Z)",
+    "page": "rg38-74859085/p45",
+    "note": "Summary of submarine attacks (G.C.T.): 2 TPX, 1 hit, 5,704 sunk, AK YUKI MARU. Narrative: '1115 K; Fired spread of two torpedoes at leading ship, range 900 yards, 107 starboard track' (p39-p40; JANAC TAMON MARU NO 5)",
+    "fix": "spaces and full stops removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8833,
+     40.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2B",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-07T01:15Z",
+    "lat_raw": "40-05N",
+    "lon_raw": "141-53E",
+    "typed": "40 -05 N. 141 - 53 E.",
+    "local": "1943-05-07 0115(Z)",
+    "page": "rg38-74859085/p45",
+    "note": "Summary of submarine attacks (G.C.T.): 4 torpedoes (3 TPX, 1 TNT) at the escort (PATROL, 2,500 Convert. AK), 0 hits. Narrative: 'The patrol turned towards and successfully avoided the four torpedoes fired at her' (p40)",
+    "fix": "spaces and full stops removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8833,
+     40.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-07T04:00Z",
+    "lat_raw": "40-00N",
+    "lon_raw": "141-53E",
+    "typed": "40\u00b0 00' N. 141\u00b0 53' E.",
+    "local": "1943-05-07 1400(K)",
+    "page": "rg38-74859085/p45",
+    "note": "Description of planes sighted: Small, circling, medium",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8833,
+     40.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-07T19:12Z",
+    "lat_raw": "39-02N",
+    "lon_raw": "141-58E",
+    "typed": "39\u00b0 02' N. 141\u00b0 58' E.",
+    "local": "1943-05-08 0512(K)",
+    "page": "rg38-74859085/p44",
+    "note": "Enemy ships sighted: SMALL SHIP (1,000 ton), courses various, 8 knots ('too small for torpedo fire', p40)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.9667,
+     39.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-08T04:13Z",
+    "lat_raw": "39-02N",
+    "lon_raw": "142-02E",
+    "typed": "39\u00b0 02' N. 142\u00b0 02' E.",
+    "local": "1943-05-08 1413(K)",
+    "page": "rg38-74859085/p44",
+    "note": "Enemy ships sighted: 2 ESCORT VES. (Convt'd AK's) 1 Nav. AUX. (KINRYU MARU.), course 210, 10 knots (Attack 3)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0333,
+     39.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-08T05:03Z",
+    "lat_raw": "39-02N",
+    "lon_raw": "142-02E",
+    "typed": "39 - 02 N. 142 - 02 E.",
+    "local": "1943-05-08 0503(Z)",
+    "page": "rg38-74859085/p46",
+    "note": "Summary of submarine attacks (G.C.T.): 3 torpedoes (2 TPX, 1 TNT), 0 hits, AK KINRYU MARU; '1 Dud, 1 Premature, 1 erratic run'. Narrative: '1503 K; Fired spread of three torpedoes, range 2,500, 90 port track' (p40)",
+    "fix": "spaces and full stops removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0333,
+     39.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-08T16:45Z",
+    "lat_raw": "38-57N",
+    "lon_raw": "141-49E",
+    "typed": "38\u00b0 57' N. 141\u00b0 49' E.",
+    "local": "1943-05-09 0245(K)",
+    "page": "rg38-74859085/p44",
+    "note": "Enemy ships sighted: TANKER HUZISAN MARU FREIGHT. HAWAII MARU, course 210, 10 knots (Attacks 4A and 4B)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8167,
+     38.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4A",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-08T18:40Z",
+    "lat_raw": "38-57N",
+    "lon_raw": "141-49E",
+    "typed": "38 - 57 N. 141 -49 E.",
+    "local": "1943-05-08 1840(Z)",
+    "page": "rg38-74859085/p46",
+    "note": "Summary of submarine attacks (G.C.T.): 3 torpedoes, 1 hit, 9,527 sunk, AO HUZISAN MARU. Narrative: '0440 K; Fired a spread of three torpedoes at tanker identified as similar to the HUZISAN MARU' (9 May K; p41; JANAC TAKAO MARU or JINMU MARU)",
+    "fix": "spaces and full stops removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8167,
+     38.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4B",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-08T18:40Z",
+    "lat_raw": "38-57N",
+    "lon_raw": "141-49E",
+    "typed": "38 - 57 N. 141- 49 E.",
+    "local": "1943-05-08 1840(Z)",
+    "page": "rg38-74859085/p46",
+    "note": "Summary of submarine attacks (G.C.T.): 3 torpedoes, 2 hits, 9,467 sunk, AK HAWAII MARU. Narrative: 'immediately thereafter a spread of three more torpedoes at the freighter identified as similar to the HAWAII MARU' (p41; JANAC TAKAO MARU or JINMU MARU)",
+    "fix": "spaces and full stops removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8167,
+     38.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-11T05:20Z",
+    "lat_raw": "39-27N",
+    "lon_raw": "143-45E",
+    "typed": "39\u00b027' N 143\u00b0 45' E.",
+    "local": "1943-05-11 1520(K)",
+    "page": "rg38-74859085/p44",
+    "note": "Enemy ships sighted: SMALL PATROL BOAT OR TRAWLER, courses various, slow",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.75,
+     39.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-11T20:36Z",
+    "lat_raw": "39-22N",
+    "lon_raw": "142-09E",
+    "typed": "39\u00b0 22' N. 142\u00b0 09' E.",
+    "local": "1943-05-12 0636(K)",
+    "page": "rg38-74859085/p45",
+    "note": "Description of planes sighted: Light Bomber, 000, medium ('0636 K; Sighted light bomber searching vicinity', p41)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.15,
+     39.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-11T21:30Z",
+    "lat_raw": "39-22N",
+    "lon_raw": "142-15E",
+    "typed": "39\u00b0 22' N. 142\u00b0 15' E.",
+    "local": "1943-05-12 0730(K)",
+    "page": "rg38-74859085/p45",
+    "note": "Description of planes sighted: Light Bomber, various, medium ('0730 K; Sighted another light bomber headed for periscope', p42)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.25,
+     39.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-05-12T07:25Z",
+    "lat_raw": "38-40N",
+    "lon_raw": "142-53E",
+    "typed": "38\u00b0 40' N. 142\u00b0 53' E.",
+    "local": "1943-05-12 1725(K)",
+    "page": "rg38-74859085/p44",
+    "note": "Enemy ships sighted: 2 FREIGHTERS: MYOKEN MARU ANYO MARU, zigzagging 180, 8.5 and 7.5 knots (Attacks 5A-5D)",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.8833,
+     38.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5A",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-12T13:38Z",
+    "lat_raw": "38-40N",
+    "lon_raw": "142-53E",
+    "typed": "38 -40 N. 142 - 53 E.",
+    "local": "1943-05-12 1338(Z)",
+    "page": "rg38-74859085/p47",
+    "note": "Summary of submarine attacks (G.C.T.): 2 torpedoes (1 TPX, 1 TNT), 1 hit, 9,257 damaged, AK ANYO MARU, stern. Narrative: '2338 K; Fired spread of two torpedoes at the ANYO MARU, range 1,200 yards, 95 port track' (p42)",
+    "fix": "spaces and full stops removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.8833,
+     38.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5B",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-12T13:38Z",
+    "lat_raw": "38-40N",
+    "lon_raw": "142-53E",
+    "typed": "38 - 40 N. 142 - 53 E.",
+    "local": "1943-05-12 1338(Z)",
+    "page": "rg38-74859085/p47",
+    "note": "Summary of submarine attacks (G.C.T.): 2 torpedoes, 0 hits, AK MYOKEN MARU, stern (p42)",
+    "fix": "spaces and full stops removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.8833,
+     38.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5C",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-12T15:07Z",
+    "lat_raw": "38-52N",
+    "lon_raw": "143-00E",
+    "typed": "38 - 52 N. 143 - 00 E.",
+    "local": "1943-05-12 1507(Z)",
+    "page": "rg38-74859085/p47",
+    "note": "Summary of submarine attacks (G.C.T.): 1 TPX, 0 hits, AK ANYO MARU, bow, 'Apparently a Dud'. Narrative: '0107K; Fired last remaining bow torpedo at ANYO MARU' (13 May K; p43)",
+    "fix": "spaces and full stops removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.0,
+     38.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5D",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-12T15:11Z",
+    "lat_raw": "38-52N",
+    "lon_raw": "143-00E",
+    "typed": "38 - 52 N. 143 - 00 E.",
+    "local": "1943-05-12 1511(Z)",
+    "page": "rg38-74859085/p47",
+    "note": "Summary of submarine attacks (G.C.T.): 1 TNT, 1 hit, 9,257 damaged, AK ANYO MARU, stern. Narrative: '0111K; Fired last remaining torpedo into the ANYO MARU ... It hit under the bridge with a dull thud' (13 May K; p43)",
+    "fix": "spaces and full stops removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.0,
+     38.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-14T02:18Z",
+    "lat_raw": "38-43N",
+    "lon_raw": "151-20E",
+    "typed": "38\u00b0 43' N. 151\u00b0 20' E.",
+    "local": "1943-05-14 1218(K)",
+    "page": "rg38-74859085/p45",
+    "note": "Description of planes sighted: SD Radar contact 4\u00bd miles",
+    "fix": "degree and minute marks removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.3333,
+     38.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl Harbor",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-05-21T19:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-05-21 1000(VW)",
+    "page": "rg38-74859085/p43",
+    "note": "'1000VW; Arrived Pearl' (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

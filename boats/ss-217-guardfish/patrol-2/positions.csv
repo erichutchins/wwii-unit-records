@@ -1,0 +1,55 @@
+source,ref,date,time,zone,lat_raw,lon_raw,page,note,on_track,lat_fix,lon_fix,date_fix,time_fix,fix_note
+narrative,depart Midway,1942-09-30,1610,Y,28-13N,177-22W,rg38-74818987/p40,'Departed Midway under escort.' (port position),yes,,,,,"port position, not typed"
+narrative,arrive Midway,1942-10-03,0848,Y,28-13N,177-22W,rg38-74818987/p40,"'Moored alongside FULTON.' (back for the radar, pitometer log and TDC; the date is typed October 3 twice, before and after the date change; port position)",yes,,,,,"port position, not typed"
+narrative,depart Midway,1942-10-03,1657,Y,28-13N,177-22W,rg38-74818987/p40,'Stood out of harbor under escort.' (port position),yes,,,,,"port position, not typed"
+air,Air 1,1942-10-07,1253,L,26-13N,1?8-09E,rg38-74818987/p55,"Aircraft sighted (table), contact 1: Not sighted. Picked up on Radar, distant 8 miles",yes,,168-09E,,,"second degree digit overtyped: 168 (the narrative has GUARDFISH inside the 500-mile circle from Wake, p40-p41)"
+air,Air 2,1942-10-10,0910,K,28-30N,153-50E,rg38-74818987/p55,"Aircraft sighted (table), contact 2: Not sighted. Picked up on Radar, distant 9 miles",yes,,,,,
+narrative,Kikai Jima,1942-10-16,0800,I,,,rg38-74818987/p41,'Sighted Kikai Jima bearing 330 distance 30 miles.' (no position typed),no,,,,,no position typed
+ship,Ship 1,1942-10-18,1000,I,27-18N,128-28E,rg38-74818987/p53,"Enemy vessels (table), contact 1: Sampan",no,,,,,the target's position
+ship,Ship 2,1942-10-18,1855,I,27-36N,127-42E,rg38-74818987/p53,"Enemy vessels (table), contact 2: Light (small boat)",no,,,,,the target's position
+ship,Ship 3,1942-10-19,0530,I,27-32N,127-24E,rg38-74818987/p53,"Enemy vessels (table), contact 3: Freighter, similar to Dakar Maru, 7200 tons (Damaged) (#379), 245, 8",no,,,,,the target's position
+air,Air 3,1942-10-19,0920,I,26-46.5N,126-42.5E,rg38-74818987/p55,"Aircraft sighted (table), contact 3: Single plane, Patrol, similar in appearance to Kawanishi 97, Various, 500 ft.",yes,,,,,
+attack,Attack 1A,1942-10-19,1025,I,27-32N,127-24E,rg38-74818987/p42,'fired a two-degree divergent spread of four straight bow shots at 1600 yards range ... No explosions were obtained' at a freighter 'similar to Daker Maru (photograph #379)' (0819: 'Kume Shima bearing 170 distance 30 miles'); placed at ship contact 3 (p53),no,,,,,"placed (assumed): ship contact 3's position (the 0530 sighting, p53); about 60 miles from aircraft contact 3 an hour before the attack (26-46.5N 126-42.5E, p55) and from Kume Shima (0819 bearing 170, 30 miles): off the track"
+attack,Attack 1B,1942-10-19,1029,I,27-32N,127-24E,rg38-74818987/p42,'Re-checked the set-up and fired the two remaining bow tubes at 2000 yards range ... The last torpedo exploded with a bright orange flash at the stern of the target' (contact table: '(Damaged)'); placed at ship contact 3,no,,,,,"placed (assumed): ship contact 3's position (the 0530 sighting, p53); about 60 miles from aircraft contact 3 an hour before the attack (26-46.5N 126-42.5E, p55) and from Kume Shima (0819 bearing 170, 30 miles): off the track"
+air,Air 4,1942-10-19,1308,I,26-24N,126-28E,rg38-74818987/p55,"Aircraft sighted (table), contact 4: Two planes, Bombers, type unknown, 090, 1000 ft",yes,,,,,
+ship,Ship 4,1942-10-21,0910,I,27-03N,122-42E,rg38-74818987/p53,"Enemy vessels (table), contact 4: Freighter, Passenger, similar to Anyo Maru, (#218), painted gray, 046, 8 1/2",no,,,,,the target's position
+ship,Ship 5,1942-10-21,0910,I,27-03N,122-42E,rg38-74818987/p53,"Enemy vessels (table), contact 5: Freighter, similar to Kotoku Maru, #(174), 6700 tons (Sunk), 046, 8 1/2",no,,,,,the target's position
+ship,Ship 6,1942-10-21,0910,I,27-03N,122-42E,rg38-74818987/p53,"Enemy vessels (table), contact 6: Tanker, similar to Eijo Maru, (#396), 8700 tons (Sunk), 046, 8 1/2, Loaded",no,,,,,the target's position
+ship,Ship 7,1942-10-21,0910,I,27-03N,122-42E,rg38-74818987/p53,"Enemy vessels (table), contact 7: Tanker, painted dazzle color, black and gray, not identified, 046, 8 1/2, Loaded",no,,,,,the target's position
+ship,Ship 8,1942-10-21,0910,I,27-03N,122-42E,rg38-74818987/p53,"Enemy vessels (table), contact 8: Three Freighters, not identified, 046, 8 1/2",no,,,,,the target's position
+attack,Attack 2A,1942-10-21,1357,I,27-03N,122-42E,rg38-74818987/p45,"'Fired four torpedoes (natural spread) at the leading four ships ... 1400 I Two of the torpedoes struck one of these ships, a freighter identified as similar to the Kotoku Maru (photograph #174 - 6700 tons) which sank within a few minutes' (placed at ship contacts 4-8, the convoy's 0910 position; JANAC, janac:6/p18: MICHIHO MARU, cargo, 6,363 tons, 21 Oct 1942, 27-03N 122-42E)",yes,,,,,"placed (assumed): the convoy's position at the 0910 sighting (ship contacts 4-8, p53), which JANAC repeats"
+attack,Attack 2B,1942-10-21,1417,I,27-03N,122-42E,rg38-74818987/p45,"'Fired a spread of three torpedoes at 1000 yards range on an 80 degree track. One hit ... The vessel was closely identified as the Eiyo Maru (photograph #396 - 8700 tons). She was fully laden.' (JANAC, janac:6/p18: an UNKNOWN MARU, cargo, about 4,000 tons, 21 Oct 1942)",yes,,,,,"placed (assumed): the convoy's position at the 0910 sighting, p53"
+air,Air 5,1942-10-21,1645,I,27-35N,123-26E,rg38-74818987/p55,"Aircraft sighted (table), contact 5: Two planes, Bombers, type unknown, 060, 1000 ft.",yes,,,,,
+ship,Ship 9,1942-10-25,0241,H,27-10N,122-50E,rg38-74818987/p53,"Enemy vessels (table), contact 9: Sampan (Darkened)",no,,,,,the target's position
+air,Air 6,1942-10-26,0650,H,26-18N,121-25E,rg38-74818987/p55,"Aircraft sighted (table), contact 6: Jap Navy biplane, similar in appearance to Kawanishi 94, 045, 800 ft.",yes,,,,,
+narrative,Tungyung Tao fix,1942-10-26,1831,H,,,rg38-74818987/p46,'Sighted Tungyung Tao light bearing 255 T and was able to fix position accurately for the first time since October 21.' (no position typed),no,,,,,no position typed
+ship,Ship 10,1942-10-28,0605,H,27-08N,122-16E,rg38-74818987/p53,"Enemy vessels (table), contact 10: Fishing boat",no,,,,,the target's position
+ship,Ship 11,1942-10-29,0717,H,27-34N,122-00E,rg38-74818987/p53,"Enemy vessels (table), contact 11: Power Boat, 180, 10",no,,,,,the target's position
+ship,Ship 12,1942-10-29,0825,H,27-26N,122-04E,rg38-74818987/p53,"Enemy vessels (table), contact 12: Two Trawlers, 180, 6",no,,,,,the target's position
+ship,Ship 13,1942-10-31,0911,H,27-04N,124-17E,rg38-74818987/p54,"Enemy vessels (table), contact 13: Sampan",no,,,,,the target's position
+air,Air 7,1942-11-01,0536,H,26-57N,126-13E,rg38-74818987/p55,"Aircraft sighted (table), contact 7: Patrol Plane, similar in appearance to Kawanishi 97, 270, 500 ft.",yes,,,,,
+narrative,Tori Shima,1942-11-02,0725,H,,,rg38-74818987/p47,'Tori Shima bearing 130 distance 20 miles.' (no position typed),no,,,,,no position typed
+ship,Ship 14,1942-11-02,1306,H,27-57N,128-05E,rg38-74818987/p54,"Enemy vessels (table), contact 14: Patrol Vessel, 210, 6",no,,,,,the target's position
+ship,Ship 15,1942-11-03,1706,I,28-16N,128-32E,rg38-74818987/p54,"Enemy vessels (table), contact 15: Fishing boat, 290, 8",no,,,,,the target's position
+ship,Ship 16,1942-11-04,0730,I,28-29N,129-05E,rg38-74818987/p54,"Enemy vessels (table), contact 16: Trawler, 270, 8",no,,,,,the target's position
+ship,Ship 17,1942-11-04,0925,I,28-23N,128-58E,rg38-74818987/p54,"Enemy vessels (table), contact 17: Fishing boat",no,,,,,the target's position
+ship,Ship 18,1942-11-04,1253,I,28-15N,129-05E,rg38-74818987/p54,"Enemy vessels (table), contact 18: Fishing boat",no,,,,,the target's position
+ship,Ship 19,1942-11-04,2125,I,28-31N,129-06E,rg38-74818987/p54,"Enemy vessels (table), contact 19: Fishing boat (Darkened)",no,,,,,the target's position
+ship,Ship 20,1942-11-05,0626,I,28-40N,129-30E,rg38-74818987/p54,"Enemy vessels (table), contact 20: Fishing boat",no,,,,,the target's position
+ship,Ship 21,1942-11-05,0800,I,28-37N,129-31E,rg38-74818987/p54,"Enemy vessels (table), contact 21: Fishing boat",no,,,,,the target's position
+ship,Ship 22,1942-11-05,1035,I,28-27N,129-30E,rg38-74818987/p54,"Enemy vessels (table), contact 22: Fishing boat",no,,,,,the target's position
+ship,Ship 23,1942-11-05,1140,I,28-27N,129-30E,rg38-74818987/p54,"Enemy vessels (table), contact 23: Fishing boat",no,,,,,the target's position
+air,Air 8,1942-11-05,1152,I,26-24N,129-32E,rg38-74818987/p55,"Aircraft sighted (table), contact 8: Large Army bomber 97, 040, 1000 ft.",yes,,,,,
+ship,Ship 24,1942-11-09,0840,I,28-56N,129-15E,rg38-74818987/p54,"Enemy vessels (table), contact 24: Freighter, 4 stick masts, 230, 9",no,,,,,the target's position
+ship,Ship 25,1942-11-10,1038,I,28-59N,1?0-00E,rg38-74818987/p54,"Enemy vessels (table), contact 25: Sailing vessel",no,,130-00E,,,second degree digit faint: 130 from contacts 20-24 (129-15E to 129-31E); the target's position
+narrative,cleared area,1942-11-10,2400,I,,,rg38-74818987/p48,'Cleared the area in accordance with operation order.' (no position typed),no,,,,2359,no position typed; 2400 entered as 2359
+air,Air 9,1942-11-21,0922,L,27-00N,168-41E,rg38-74818987/p55,"Aircraft sighted (table), contact 9: Not sighted. Picked up on radar, distant 7 miles",yes,,,,,
+air,Air 10,1942-11-21,1136,L,27-00N,168-53E,rg38-74818987/p55,"Aircraft sighted (table), contact 10: Not sighted. Picked up on radar, distant 7-8 miles",yes,,,,,
+air,Air 11,1942-11-23,0703,Y,28-11N,177-52W,rg38-74818987/p55,"Aircraft sighted (table), contact 11: Three Torpedo Bombers, 120, 1000 ft.",yes,,,,,
+air,Air 12,1942-11-23,0750,Y,28-12N,177-46W,rg38-74818987/p55,"Aircraft sighted (table), contact 12: Two Torpedo Bombers (Escort), 325, 1000 ft.",yes,,,,,
+narrative,arrive Midway,1942-11-23,0905,Y,28-13N,177-22W,rg38-74818987/p50,'Moored to KINGFISH alongside pier at Midway. Fueled for trip to Pearl.' (port position),yes,,,,,"port position, not typed"
+narrative,depart Midway,1942-11-24,0711,Y,28-13N,177-22W,rg38-74818987/p50,'Cleared Midway lagoon under escort of two planes and PC502.' (port position),yes,,,,,"port position, not typed"
+air,Air 13,1942-11-26,1107,X,23-30N,168-08W,rg38-74818987/p55,"Aircraft sighted (table), contact 13: PBY, 105, 1000 ft.",yes,,,,,
+air,Air 14,1942-11-27,0746,X,22-07N,163-05W,rg38-74818987/p55,"Aircraft sighted (table), contact 14: PBY, 285, 500 ft.",yes,,,,,
+air,Air 15,1942-11-27,1617,W,21-45N,161-23W,rg38-74818987/p55,"Aircraft sighted (table), contact 15: PBY, 500 ft.",yes,,,,,
+narrative,arrive Pearl,1942-11-28,1000,W,21-21N,157-58W,rg38-74818987/p50,'Entered Pearl.' (zone W as typed; port position),yes,,,,,"port position, not typed"

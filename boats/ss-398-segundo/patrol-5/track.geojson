@@ -1,0 +1,980 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 5,
+    "start": "1945-08-11T06:00Z",
+    "end": "1945-09-12T20:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      178.5833,
+      29.5
+     ],
+     [
+      172.4167,
+      31.2167
+     ],
+     [
+      167.25,
+      35.6667
+     ],
+     [
+      163.5,
+      38.9667
+     ],
+     [
+      160.7167,
+      41.7333
+     ],
+     [
+      155.8667,
+      45.5
+     ],
+     [
+      153.1167,
+      47.6667
+     ],
+     [
+      153.15,
+      47.75
+     ],
+     [
+      153.2,
+      47.4833
+     ],
+     [
+      153.1667,
+      47.4667
+     ],
+     [
+      153.9167,
+      47.5
+     ],
+     [
+      153.8833,
+      47.5667
+     ],
+     [
+      153.0833,
+      47.2833
+     ],
+     [
+      150.2833,
+      44.6333
+     ],
+     [
+      147.8333,
+      42.0333
+     ],
+     [
+      144.7333,
+      39.9833
+     ],
+     [
+      144.6333,
+      39.5667
+     ],
+     [
+      143.3,
+      39.6333
+     ],
+     [
+      141.2833,
+      35.85
+     ],
+     [
+      139.3167,
+      35.05
+     ],
+     [
+      139.6667,
+      35.2833
+     ],
+     [
+      139.6667,
+      35.2833
+     ],
+     [
+      146.4,
+      33.4667
+     ],
+     [
+      154.0,
+      32.3
+     ],
+     [
+      160.6667,
+      31.2333
+     ],
+     [
+      167.9,
+      29.9333
+     ],
+     [
+      174.0167,
+      28.7833
+     ],
+     [
+      -178.2167,
+      27.2333
+     ],
+     [
+      -173.8333,
+      24.1167
+     ],
+     [
+      -168.0833,
+      22.25
+     ],
+     [
+      -162.3833,
+      21.0833
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-11T06:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1945-08-10 1800(Y)",
+    "page": "rg38-74847838/p03",
+    "note": "\"Underway from berth S-9, Midway Island in accordance with ComSubPac OpOrd 172-45 dated 1 August 1945.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-12T00:00Z",
+    "lat_raw": "29-30N",
+    "lon_raw": "178-35E",
+    "local": "1945-08-12 1200(M)",
+    "page": "rg38-74847838/p04",
+    "note": "\"Position:- 29-30 N. 178-35 E.\" (the hundreds digit of the longitude is typed over; \"Crossed 180th meridian - lost this day\" on 11 August)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     178.5833,
+     29.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-13T01:00Z",
+    "lat_raw": "31-13N",
+    "lon_raw": "172-25E",
+    "local": "1945-08-13 1200(L)",
+    "page": "rg38-74847838/p04",
+    "note": "\"Position:- 31-13 N. 172-25 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     172.4167,
+     31.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-14T01:00Z",
+    "lat_raw": "35-40N",
+    "lon_raw": "167-15E",
+    "local": "1945-08-14 1200(L)",
+    "page": "rg38-74847838/p04",
+    "note": "\"Position:- 35-40 N. 167-15 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.25,
+     35.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-15T01:00Z",
+    "lat_raw": "38-58N",
+    "lon_raw": "163-30E",
+    "local": "1945-08-15 1200(L)",
+    "page": "rg38-74847838/p04",
+    "note": "\"Position:- 38-58 N. 163-30 E.\" (1305 (L): \"Heard the good word of the surrender\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     163.5,
+     38.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-16T01:00Z",
+    "lat_raw": "41-44N",
+    "lon_raw": "160-43E",
+    "local": "1945-08-16 1200(L)",
+    "page": "rg38-74847838/p05",
+    "note": "\"Position:- 41-44 N. 160-43 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     160.7167,
+     41.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-17T02:00Z",
+    "lat_raw": "45-30N",
+    "lon_raw": "155-52E",
+    "local": "1945-08-17 1200(K)",
+    "page": "rg38-74847838/p05",
+    "note": "\"Position:- 45-30 N. 155-52 E.\" (\"0305(K) Entered the area.\" The latitude is faint)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.8667,
+     45.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-18T02:00Z",
+    "lat_raw": "47-40N",
+    "lon_raw": "153-07E",
+    "typed": "47-4?N 153-07E",
+    "local": "1945-08-18 1200(K)",
+    "page": "rg38-74847838/p05",
+    "note": "\"Position:- 47-4? N. 153-07 E.\" (faint; \"All times hereafter KING\")",
+    "fix": "minutes' second digit too faint to read; 47-40N assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.1167,
+     47.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-19T02:00Z",
+    "lat_raw": "47-45N",
+    "lon_raw": "153-09E",
+    "local": "1945-08-19 1200(K)",
+    "page": "rg38-74847838/p05",
+    "note": "\"Position:- 47-45 N. 153-09 E.\" (closed KETOI TO and MINAMI, \"No sign of life or activity. Took pictures.\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.15,
+     47.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-08-19T12:58Z",
+    "lat_raw": "47-18N",
+    "lon_raw": "152-50E",
+    "local": "1945-08-19 2258(K)",
+    "page": "rg38-74847838/p13",
+    "note": "Ship contacts table: \"Fishing Vessel\", 1800 yds, radar, \"Closed and investigated.\" Narrative (p05-p06) times it 2258: \"Small, standard type fishing vessel of approximately 50 tons with 6 people aboard. Small jap flag painted on the pilot house ... Called it a draw and retired from the scene.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.8333,
+     47.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-08-19T13:38Z",
+    "lat_raw": "47-18N",
+    "lon_raw": "152-50E",
+    "local": "1945-08-19 2338(K)",
+    "page": "rg38-74847838/p13",
+    "note": "Ship contacts table: \"3 Fishing Vessels\", 2000 - 2800 yds, radar, \"Avoided\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.8333,
+     47.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-20T02:00Z",
+    "lat_raw": "47-29N",
+    "lon_raw": "153-12E",
+    "local": "1945-08-20 1200(K)",
+    "page": "rg38-74847838/p06",
+    "note": "\"Position:- 47-29 N. 153-12 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.2,
+     47.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-21T02:00Z",
+    "lat_raw": "47-28N",
+    "lon_raw": "153-10E",
+    "local": "1945-08-21 1200(K)",
+    "page": "rg38-74847838/p06",
+    "note": "\"Position:- 47-28 N. 153-10 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.1667,
+     47.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-22T02:00Z",
+    "lat_raw": "47-30N",
+    "lon_raw": "153-55E",
+    "local": "1945-08-22 1200(K)",
+    "page": "rg38-74847838/p06",
+    "note": "\"Position:- 47-30 N. 153-55 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.9167,
+     47.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-23T03:00Z",
+    "lat_raw": "47-34N",
+    "lon_raw": "153-53E",
+    "local": "1945-08-23 1200(I)",
+    "page": "rg38-74847838/p06",
+    "note": "\"Position:- 47-34 N. 153-53 E.\" (\"All times ITEM unless otherwise specified.\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.8833,
+     47.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-24T03:00Z",
+    "lat_raw": "47-17N",
+    "lon_raw": "153-05E",
+    "local": "1945-08-24 1200(I)",
+    "page": "rg38-74847838/p06",
+    "note": "\"Position:- 47-17 N. 153-05 E.\" (\"1504 Departed area.\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.0833,
+     47.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-25T03:00Z",
+    "lat_raw": "44-38N",
+    "lon_raw": "150-17E",
+    "local": "1945-08-25 1200(I)",
+    "page": "rg38-74847838/p06",
+    "note": "\"Position:- 44-38 N. 150-17 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.2833,
+     44.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-26T03:00Z",
+    "lat_raw": "42-02N",
+    "lon_raw": "147-50E",
+    "local": "1945-08-26 1200(I)",
+    "page": "rg38-74847838/p07",
+    "note": "\"Position:- 42-02 N. 147-50 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.8333,
+     42.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-27T03:00Z",
+    "lat_raw": "39-59N",
+    "lon_raw": "144-44E",
+    "local": "1945-08-27 1200(I)",
+    "page": "rg38-74847838/p07",
+    "note": "\"Position:- 39-59 N. 144-44 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.7333,
+     39.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-28T03:00Z",
+    "lat_raw": "39-34N",
+    "lon_raw": "144-38E",
+    "local": "1945-08-28 1200(I)",
+    "page": "rg38-74847838/p07",
+    "note": "\"Position:- 39-34 N. 144-38 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6333,
+     39.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-08-28T12:53Z",
+    "lat_raw": "39-37N",
+    "lon_raw": "144-22E",
+    "local": "1945-08-28 2253(K)",
+    "page": "rg38-74847838/p13",
+    "note": "Ship contacts table: \"Japanese Submarine\", 5500 yds, 290 18, radar, \"Taken as prize\". Narrative (p07): 28 August \"2253 Radar contact bearing 132(T), range 5500 yards\" ... 29 August \"0007 Identified as large Japanese Submarine\" ... (p08) \"This was the I-401\"",
+    "fix": "ship-contact positions are the target's; the table types 8-23-45, the narrative puts the contact at 2253 on 28 August (zone I by its own heading; the table types K)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.3667,
+     39.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-29T03:00Z",
+    "lat_raw": "39-38N",
+    "lon_raw": "143-18E",
+    "local": "1945-08-29 1200(I)",
+    "page": "rg38-74847838/p08",
+    "note": "\"Position:- 39-38 N. 143-18 E.\" (escorting the surrendered I-401 with the prize crew aboard)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.3,
+     39.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-30T03:00Z",
+    "lat_raw": "35-51N",
+    "lon_raw": "141-17E",
+    "local": "1945-08-30 1200(I)",
+    "page": "rg38-74847838/p09",
+    "note": "\"Position:- 35-51 N. 141-17 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.2833,
+     35.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-31T03:00Z",
+    "lat_raw": "35-03N",
+    "lon_raw": "139-19E",
+    "local": "1945-08-31 1200(I)",
+    "page": "rg38-74847838/p10",
+    "note": "\"Position:- 35-03 N. 139-19 E.\" (\"1125 Arrived SAGAMI WAN ... 1127 Received word from Lieutenant BALSON the formal surrender had been received.\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.3167,
+     35.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Tokyo Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-08-31T09:26Z",
+    "lat_raw": "35-17N",
+    "lon_raw": "139-40E",
+    "local": "1945-08-31 1826(I)",
+    "page": "rg38-74847838/p10",
+    "note": "\"Moored ... to U.S.S. HADDO in nest alongside U.S.S. PROTEUS in [Tokyo Bay].\" (the place is faint; Yokosuka placed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6667,
+     35.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Tokyo Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-09-02T23:00Z",
+    "lat_raw": "35-17N",
+    "lon_raw": "139-40E",
+    "local": "1945-09-03 0800(I)",
+    "page": "rg38-74847838/p11",
+    "note": "\"Underway from U.S.S. PROTEUS.\" (placed as above)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6667,
+     35.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-09-04T02:00Z",
+    "lat_raw": "33-28N",
+    "lon_raw": "146-24E",
+    "local": "1945-09-04 1200(K)",
+    "page": "rg38-74847838/p11",
+    "note": "\"Position:- 33-28 N. 146-24 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.4,
+     33.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-09-05T02:00Z",
+    "lat_raw": "32-18N",
+    "lon_raw": "154-00E",
+    "local": "1945-09-05 1200(K)",
+    "page": "rg38-74847838/p11",
+    "note": "\"Position:- 32-18 N. 154-00 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.0,
+     32.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-09-06T01:00Z",
+    "lat_raw": "31-14N",
+    "lon_raw": "160-40E",
+    "local": "1945-09-06 1200(L)",
+    "page": "rg38-74847838/p11",
+    "note": "\"Position:- 31-14 N. 160-40 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     160.6667,
+     31.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-09-07T01:00Z",
+    "lat_raw": "29-56N",
+    "lon_raw": "167-54E",
+    "local": "1945-09-07 1200(L)",
+    "page": "rg38-74847838/p11",
+    "note": "\"Position:- 29-56 N. 167-54 E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.9,
+     29.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-09-08T00:00Z",
+    "lat_raw": "28-47N",
+    "lon_raw": "174-01E",
+    "local": "1945-09-08 1200(M)",
+    "page": "rg38-74847838/p11",
+    "note": "\"Position:- 28-47 N. 174-01 E.\" (\"2400(M) Crossed the 180th Meridian.\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     174.0167,
+     28.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-09-09T00:00Z",
+    "lat_raw": "27-14N",
+    "lon_raw": "178-13W",
+    "local": "1945-09-08 1200(Y)",
+    "page": "rg38-74847838/p12",
+    "note": "\"Position:- 27-14 N. 178-13 W.\" (the date repeated after the crossing)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -178.2167,
+     27.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-09-10T00:00Z",
+    "lat_raw": "24-07N",
+    "lon_raw": "173-50W",
+    "local": "1945-09-09 1200(Y)",
+    "page": "rg38-74847838/p12",
+    "note": "\"Position:- 24-07 N. 173-50 W.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -173.8333,
+     24.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-09-10T23:00Z",
+    "lat_raw": "22-15N",
+    "lon_raw": "168-05W",
+    "local": "1945-09-10 1200(X)",
+    "page": "rg38-74847838/p12",
+    "note": "\"Position:- 22-15 N. 168-05 W.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -168.0833,
+     22.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "noon",
+    "ref": "Noon",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-09-11T22:00Z",
+    "lat_raw": "21-05N",
+    "lon_raw": "162-23W",
+    "local": "1945-09-11 1200(W)",
+    "page": "rg38-74847838/p12",
+    "note": "\"Position:- 21-05 N. 162-23 W.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -162.3833,
+     21.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-09-12T20:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1945-09-12 1100(VW)",
+    "page": "rg38-74847838/p12",
+    "note": "\"Moored Submarine Base, Pearl Harbor.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

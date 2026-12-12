@@ -1,0 +1,626 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1944-01-22T21:30Z",
+    "end": "1944-02-26T22:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      159.1667,
+      14.8333
+     ],
+     [
+      150.3833,
+      10.4167
+     ],
+     [
+      149.1333,
+      7.7833
+     ],
+     [
+      149.4667,
+      8.0667
+     ],
+     [
+      149.8333,
+      8.5
+     ],
+     [
+      149.0333,
+      9.3
+     ],
+     [
+      147.1,
+      12.4333
+     ],
+     [
+      147.0833,
+      12.4833
+     ],
+     [
+      147.0833,
+      12.5
+     ],
+     [
+      147.0,
+      12.6333
+     ],
+     [
+      145.4167,
+      14.7333
+     ],
+     [
+      144.8333,
+      14.7833
+     ],
+     [
+      144.5333,
+      14.75
+     ],
+     [
+      143.2,
+      15.2667
+     ],
+     [
+      144.35,
+      15.8333
+     ],
+     [
+      143.6667,
+      17.8
+     ],
+     [
+      145.4167,
+      19.1667
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-01-22T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1944-01-22 1200(VW)",
+    "page": "rg38-74853727/p03",
+    "note": "'Left Pearl at noon on the 22nd and proceeded to WAKE Island at one engine speed.' (Zone not typed; Hawaii time assumed. Port position, not typed)",
+    "fix": "port position, not typed; zone assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-07T01:46Z",
+    "lat_raw": "14-50N",
+    "lon_raw": "159-10E",
+    "local": "1944-02-07 1346(M)",
+    "page": "rg38-74853727/p12",
+    "note": "Plane contacts table: Float plane; 6 (miles); SD. Narrative (p03), Feb 6-7 (-12): 'At 1345 on the seventh dived for twenty minutes and avoided an unidentified plane.' (Zone from the narrative's heading)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.1667,
+     14.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-14T02:04Z",
+    "lat_raw": "10-25N",
+    "lon_raw": "150-23E",
+    "local": "1944-02-14 1204(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Plane contacts table: R; range 24. Narrative (p04), Feb 14-15 (-10): 'At 1204 on the fourteenth and at 0925 and 1123 on the fifteenth had plane contacts on the SD at 20, 24, and 28 miles.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.3833,
+     10.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-15T20:29Z",
+    "lat_raw": "7-47N",
+    "lon_raw": "149-08E",
+    "local": "1944-02-16 0629(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Plane contacts table: SD; range 8; course 310",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.1333,
+     7.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-02-16T14:25Z",
+    "lat_raw": "8-10N",
+    "lon_raw": "149-07E",
+    "local": "1944-02-17 0025(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Ship contacts table: 2 AK, 1 DD, 5 Escort; range 30000; course 082; speed 8.5; R. Narrative (p04): 'At 0025 on the morning of the seventeenth, sighted a convoy on the SJ bearing 305T distance 31000 yards ... base course 100\u00b0'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.1167,
+     8.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-16T17:35Z",
+    "lat_raw": "8-04N",
+    "lon_raw": "149-28E",
+    "typed": "8-04 N. 149-28 E.",
+    "local": "1944-02-17 0335(K)",
+    "page": "rg38-74853727/p13",
+    "note": "Torpedo attack sheet No. 1 (p13); narrative (p04-p05): 'at 0335 fired a spread of four straight stern shots at the near AK, range 1500, 80 port track, speed 8\u00bd. The first three hit their points of aim ... Watched the freighter sinking by the stern amidst milling escorts. She was a split superstructure freighter, with details similar to the MANSEI MARU'. Sheet: 'Ship sunk: One AK (MANSEI MARU class) 7770 Gross tons. Damage determined by: Saw three torpedoes hit and observed ship sink.' JANAC (janac:6/p47): GYOTEN MARU, cargo, 6,854 tons, 8-04N 149-28E",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.4667,
+     8.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-19T00:50Z",
+    "lat_raw": "8-30N",
+    "lon_raw": "149-50E",
+    "local": "1944-02-19 1050(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Plane contacts table: SD; range 5. Narrative (p05), Feb 18-19: 'Numerous SD contacts ... We dove for a half hour and apparently avoided detection by the one plane that did close our station inside fifteen miles.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.8333,
+     8.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-20T04:35Z",
+    "lat_raw": "9-18N",
+    "lon_raw": "149-02E",
+    "local": "1944-02-20 1435(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Plane contacts table: SD; range 7",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.0333,
+     9.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-20T23:25Z",
+    "lat_raw": "12-26N",
+    "lon_raw": "147-06E",
+    "local": "1944-02-21 0925(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Plane contacts table: Flying boat; SD; range 17; course 320. Narrative (p06): 'At 0930 the morning of the twenty-first ... commenced submerging for enemy patrol planes ... four dives later in as many hours ... dived for the rest of the day.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.1,
+     12.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-21T00:03Z",
+    "lat_raw": "12-29N",
+    "lon_raw": "147-05E",
+    "local": "1944-02-21 1003(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Plane contacts table: Flying boat; SD & R; range 15; course 240",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.0833,
+     12.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-21T00:50Z",
+    "lat_raw": "12-30N",
+    "lon_raw": "147-05E",
+    "local": "1944-02-21 1050(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Plane contacts table: R; range 9",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.0833,
+     12.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-21T03:09Z",
+    "lat_raw": "12-38N",
+    "lon_raw": "147-00E",
+    "local": "1944-02-21 1309(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Plane contacts table: SD & R; range 16-6",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.0,
+     12.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-22T02:00Z",
+    "lat_raw": "14-44N",
+    "lon_raw": "145-25E",
+    "local": "1944-02-22 1200(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Plane contacts table: Many two-engine bmbrs; range Var; course Var; Per. Time typed ** : 'Planes were sighted taking off or landing on Tinian at almost every periscope observation.' Narrative (p06): 'Bombers continuously passed close over us during the day.' (Time not typed; noon assumed)",
+    "fix": "time not typed; noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.4167,
+     14.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-02-22T12:00Z",
+    "lat_raw": "15-14N",
+    "lon_raw": "145-12E",
+    "local": "1944-02-22 2200(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Ship contacts table: 3 AK, 1 DD, 3 Escort; range 14000; course 270; speed 9; R. Narrative (p06): 'at 2200 the SJ sighted our first ship at 14000 yards'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.2,
+     15.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-22T13:49Z",
+    "lat_raw": "14-47N",
+    "lon_raw": "144-50E",
+    "typed": "14-47 N. 144-50 E.",
+    "local": "1944-02-22 2349(K)",
+    "page": "rg38-74853727/p15",
+    "note": "Torpedo attack sheet No. 2 (p15); narrative (p06): 'at 2349, with range 1500, 90 port track, and TANG dead in the water ... let him have four torpedoes spread his length ... The enemy literally disintegrated under four hits'. Sheet: Time 2349 (-10); 'One AK (KENYO MARU class) 6486 gross tons.' JANAC (janac:6/p47): FUKUYAMA MARU, passenger-cargo, 3,581 tons, 14-47N 144-50E",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.8333,
+     14.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-22T15:20Z",
+    "lat_raw": "14-45N",
+    "lon_raw": "144-32E",
+    "typed": "14-45 N 144-32 E.",
+    "local": "1944-02-23 0120(K)",
+    "page": "rg38-74853727/p17",
+    "note": "Torpedo attack sheet No. 3 (p17); narrative (p07): 'At 0120, with range 1400, 90 port track and gyros around zero, let her have four torpedoes ... the detonation as the third torpedo hit forward of his bridge was terrific ... The TANG was shaken far worse than by any depth charge we could remember'. Sheet: 'One Naval Auxiliary; Ammunition ship (AE), Destroyer tender (AD), or Submarine tender (AS) (ARIMASAN MARU Class) 8663 gross'. JANAC (janac:6/p47): YAMASHIMO MARU, cargo, 6,776 tons, 14-45N 144-32E",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.5333,
+     14.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-02-24T01:09Z",
+    "lat_raw": "15-30N",
+    "lon_raw": "143-00E",
+    "local": "1944-02-24 1109(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Ship contacts table: 1 AK, 1 AO, 1 DD; range 23000; course 270, 165; speed 9; SD. Narrative (p07): 'Patrolled on the surface, 150 miles west of SAIPAN ... At 1109 sighted smoke bearing 015T'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.0,
+     15.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-24T12:30Z",
+    "lat_raw": "15-16N",
+    "lon_raw": "143-12E",
+    "typed": "15-16 N 143-12 E.",
+    "local": "1944-02-24 2230(K)",
+    "page": "rg38-74853727/p19",
+    "note": "Torpedo attack sheet No. 4 (p19); narrative (p08): 'At 2230, when the range was 1400, 95 starboard track, gyros around zero, we cold-cocked him with the first three of our usual four torpedoes ... The ship went to pieces'. Sheet: 'One AK (TATUTAKI MARU Class) 7064 gross tons.' JANAC (janac:6/p47): ECHIZEN MARU, cargo, 2,424 tons, 15-16N 143-12E",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.2,
+     15.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-24T20:39Z",
+    "lat_raw": "15-50N",
+    "lon_raw": "144-21E",
+    "typed": "15-50 N 144-21 E.",
+    "local": "1944-02-25 0639(K)",
+    "page": "rg38-74853727/p21",
+    "note": "Torpedo attack sheet No. 5 (p21); narrative (p09): 'At 0639 ... fired four torpedoes by constant bearings, range 500 yards, 90 starboard track, gyros around 180\u00b0. The first three hit as aimed ... He sank by the stern in four minutes'. Sheet: 'One Naval Tanker (Comparable to USS CIMARRON) 18276 DW tons.' JANAC (janac:6/p47): CHOKO MARU, cargo, 1,794 tons, at '15-50N, 144-021E' (as printed)",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.35,
+     15.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-02-26T05:45Z",
+    "lat_raw": "18-10N",
+    "lon_raw": "143-00E",
+    "local": "1944-02-26 1545(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Ship contacts table: 1 AP, 2 AK, 4 Escort; range 25000; course 160,090; speed 9; SD. Narrative (p10): 'At 1545, when about 180 miles northwest of SAIPAN, sighted smoke which quickly developed into a four ship convoy.'",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.0,
+     18.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-26T12:41Z",
+    "lat_raw": "17-48N",
+    "lon_raw": "143-40E",
+    "typed": "17-48 N 143-40 E.",
+    "local": "1944-02-26 2241(K)",
+    "page": "rg38-74853727/p23",
+    "note": "Torpedo attack sheet No. 6 (p23); narrative (p10-p11): 'fired our usual spread of four torpedoes covering the entire length of the two stacker as he came by, radar range 1600, gyros near zero, 100 starboard track. All torpedoes ... apparently missed astern ... this passenger ship, the HORAI MARU'. Sheet: 'Ship sunk: None. Ship damaged: None.'",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.6667,
+     17.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-02-26T22:30Z",
+    "lat_raw": "19-10N",
+    "lon_raw": "145-25E",
+    "local": "1944-02-27 0830(K)",
+    "page": "rg38-74853727/p12",
+    "note": "Plane contacts table: SD & R; range 10; course 180. (Zone not typed; the narrative's last heading is (-10))",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.4167,
+     19.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-03-04T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1944-03-03 1200(Y)",
+    "page": "rg38-74853727/p11",
+    "note": "Feb 27-Mar 3: 'Enroute Midway.' (Arrival date from the cover letter's 3 March 1944 and the heading; time and zone not typed: noon assumed. Port position, not typed)",
+    "fix": "port position, not typed; noon assumed; date not stated as the arrival"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  }
+ ]
+}

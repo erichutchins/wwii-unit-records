@@ -1,0 +1,521 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1942-11-26T22:00Z",
+    "end": "1943-01-18T22:42Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      138.525,
+      23.7
+     ],
+     [
+      138.7167,
+      23.9833
+     ],
+     [
+      136.0,
+      23.9
+     ],
+     [
+      121.6833,
+      25.45
+     ],
+     [
+      116.0,
+      22.5
+     ],
+     [
+      122.5,
+      25.6667
+     ],
+     [
+      122.5333,
+      25.6667
+     ],
+     [
+      120.6667,
+      24.7667
+     ],
+     [
+      122.25,
+      25.5
+     ],
+     [
+      122.5833,
+      25.6667
+     ],
+     [
+      -177.3667,
+      28.2167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-26T22:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1942-11-26 1000(Y)",
+    "page": "rg38-74825188/p30",
+    "note": "Underway for patrol area with air and surface escort. Seas heavy from West. If heavy seas continue will have to use three engine speed to arrive morning of the fourth in special patrol area. (Prologue: refit at Midway 4-24 November; 'Unable to clear harbor on November 25, 1942, due to heavy seas'. Port position, not typed: Midway)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-12-06T21:45Z",
+    "lat_raw": "25-50N",
+    "lon_raw": "138-00E",
+    "typed": "25-50N. 138-00E",
+    "local": "1942-12-07 0645(I)",
+    "page": "rg38-74825188/p43",
+    "note": "Part V: Freighter; 12,000; course 170\u00b0; speed 11\u00bd; '7000 tons and heavily loaded. Sunk in Lat.2?-59N. Long. 138-43E.' (Attacks 1-3)",
+    "fix": "ship-contact positions are the target's; typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.0,
+     25.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-07T07:11Z",
+    "lat_raw": "23-42N",
+    "lon_raw": "138-31-30E",
+    "typed": "23-42 N 138-31-30E",
+    "local": "1942-12-07 1611(I)",
+    "page": "rg38-74825188/p31",
+    "note": "(0645 I sighted freighter to the south 'similar to TATU KAMI MARU, page 71 ONI 208-J'; 0815 surfaced to gain position ahead; 1510 submerged for attack.) 1611 I - Fired 3 torpedoes at range of 2000 yards, 110 track, gyro angle 4,6, 13\u00b0 right. Depth setting 15 feet. T.D.C. checked good. Saw tracks of two torpedoes appear to pass close to stern of target ... Three misses. Latitude 23-42 N., Longitude 138-31-30 E. 1616 Two torpedo explosions. (The position typed is the boat's)",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.525,
+     23.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "target sank",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-07T14:00Z",
+    "lat_raw": "23-59N",
+    "lon_raw": "138-43E",
+    "typed": "23-59 N. 138-43 E.",
+    "local": "1942-12-07 2300(I)",
+    "page": "rg38-74825188/p32",
+    "note": "2130 - Surfaced and cleared area. 2300 - Flames still visible where target sank. Latitude 23-59 N., Longitude 138-43 E. SJ Radar was invaluable during these two approaches ... Target similar to TATU KIMA MARU, gross tonnage, 7065 tons. (The sinking position, taken as near the boat's)",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.7167,
+     23.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-12-08T07:00Z",
+    "lat_raw": "23-54N",
+    "lon_raw": "136-00E",
+    "typed": "23-54 N. 136-00 E.",
+    "local": "1942-12-08 1600(I)",
+    "page": "rg38-74825188/p43",
+    "note": "Part V: Two Freighters; 10,000; course 180\u00b0; speed 14; 'Two freighters of about 6000 tons with goal post masts. Lightly loaded.'",
+    "fix": "ship-contact positions are the target's; typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.0,
+     23.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-08T07:20Z",
+    "lat_raw": "23-54N",
+    "lon_raw": "136-00E",
+    "typed": "23-54 N. 136-00 E.",
+    "local": "1942-12-08 1620(I)",
+    "page": "rg38-74825188/p32",
+    "note": "Enroute area. 1315 I- Submerged for training and routining of torpedoes. 1600 I - Sighted two freighters on southerly course estimated speed 14 knots. 1620 I - Fired 3 torpedoes, gyro angles 358\u00b0, range 1200 yards, 80\u00b0 port track, at one freighter ... Forty seconds after firing first torpedo, sound man reported a dull thud on bearing of target. Two misses astern ... Went to 150 feet to avoid being rammed ... Surfaced when range was 10,000 yards and gave chase at 20 knots for 2 hours ... 2000 I - Secured from chase ... discovered that angle indicated on forward gyro indicator read 358\u00b0, 4\u00b0, 12\u00b0 at the times of firing ... the other two should have read 355\u00b0 and 348\u00b0 respectively. The narrative continues (p33): 'Latitude 23-54 N., Longitude 136-00 E.' (the same as Part V's for the two freighters at 1600)",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.0,
+     23.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-16T07:43Z",
+    "lat_raw": "25-27N",
+    "lon_raw": "121-41E",
+    "typed": "25-27 N. 121-41 E.",
+    "local": "1942-12-16 1543(H)",
+    "page": "rg38-74825188/p46",
+    "note": "Part VI: Light Bomber; 3 miles; 1500; various; 'Patrolling area'. Narrative (p34): 'Submerged 10 miles north of FUKI KAKU for patrol ... 1543 H Sighted light bomber on northerly course, altitude 1000 feet.'",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.6833,
+     25.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-19T01:00Z",
+    "lat_raw": "22-30N",
+    "lon_raw": "116-00E",
+    "typed": "22-30 N. 116-00E.",
+    "local": "1942-12-19 0900(H)",
+    "page": "rg38-74825188/p46",
+    "note": "Part VI: 'Definite radar contact. Plane not sighted. Weather cloudy. Radar range 5 miles.' Narrative (p35): 'Surface patrol along China coast. 0900 Contact on radar. Range 5 miles and closing. Dived.'",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.0,
+     22.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-12-19T02:00Z",
+    "lat_raw": "23-00N",
+    "lon_raw": "117-20E",
+    "typed": "23-00 N 117-20 E.",
+    "local": "1942-12-19 1000(H)",
+    "page": "rg38-74825188/p43",
+    "note": "Part V: Freighter; 14,000; course 260\u00b0; speed 13 kts; 'Passenger freighter of about 5000 tons standing towards Hong Kong.'",
+    "fix": "ship-contact positions are the target's; typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.3333,
+     23.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-12-21T16:30Z",
+    "lat_raw": "22-05N",
+    "lon_raw": "120-38E",
+    "typed": "22-05 N 120-38 E",
+    "local": "1942-12-22 0030(H)",
+    "page": "rg38-74825188/p44",
+    "note": "Part V: Four Freighters; 6,000; course 350\u00b0; 8 kts; 'Freighters of about 4000 tons. 3 of conventional well deck type. Unable to identify 4th ship.' (Attack 6)",
+    "fix": "ship-contact positions are the target's; typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6333,
+     22.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-12-21T16:35Z",
+    "lat_raw": "22-05N",
+    "lon_raw": "120-38E",
+    "typed": "22-05 N 120-38 E",
+    "local": "1942-12-22 0035(H)",
+    "page": "rg38-74825188/p36",
+    "note": "0005 H - Sighted small lighted vessel to the south distance about 3 miles ... 0035 Sighted 3 ships bearing 138\u00b0T, distance 5000 yards, on a northerly course ... Closed for surface attack. At range of 3000 yards, closest target blinked a light at us ... At radar range of 2400 yards, fired torpedoes from #3 and #4 tubes, 1\u00b0 divergent spread at the second target. Both missed ahead. Swung ship and fired one torpedo from stern tubes at radar range of 3,000 yards, at 3rd and 4th ship which were overlapping ... This torpedo missed astern ... Decided against further attacks, since ... (3) targets would be in TAKOA by morning. (No position typed; the convoy close to the beach, northbound toward Takao. Firing time not typed: 0035 is the entry's)",
+    "fix": "the target's position from the contact table (Ship 13, p44); typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6333,
+     22.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-24T05:07Z",
+    "lat_raw": "25-40N",
+    "lon_raw": "122-30E",
+    "typed": "25-40 N. 122-30 E.",
+    "local": "1942-12-24 1307(H)",
+    "page": "rg38-74825188/p46",
+    "note": "Part VI: Twin Eng. Bomber MITSUBISHI; 4 miles; 1000; various; 'Patrolling area.' Narrative (p37): 'Surface patrol on 100 fathom curve, 15-20 miles east of HOKA SHO ISLAND. 1025 Submerged on radar contact ... 1307 Submerged upon sighting a MITSUBISHI BOMBER (twin engine) altitude 1000 feet, distance 4 miles, course 250\u00b0T.'",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.5,
+     25.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-24T06:00Z",
+    "lat_raw": "25-40N",
+    "lon_raw": "122-32E",
+    "typed": "25-40 N. 122-32 E.",
+    "local": "1942-12-24 1400(H)",
+    "page": "rg38-74825188/p46",
+    "note": "Part VI: do; 3 miles; 750; various. Narrative (p37): '1400 Just prior to surfacing sighted similar bomber circling about three miles from our position. Altitude 750 feet ... Decided to remain submerged for remainder of day.'",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.5333,
+     25.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 8",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-28T14:01Z",
+    "lat_raw": "24-46N",
+    "lon_raw": "120-40E",
+    "typed": "24-46 N. 120-40 E.",
+    "local": "1942-12-28 2201(H)",
+    "page": "rg38-74825188/p38",
+    "note": "2201 Fired 3 torpedoes with 1\u00bd degree divergent spread, from stern tubes, range 1150 yards, target speed 8\u00bd knots, depth setting zero ... Only one explosion heard which hit just aft of bridge. Japs abandoned ship after sending out position on 500 Kcs ... Remained in vicinity on surface until target sank with loud explosion at 2233 H ... Target similar to TAIBUN MARU page 206, ONI 208-J. Gross tonnage 6581 tons (p39) ... Latitude 24-46 N., Longitude 120-40 E. (typed at the end of the entry, p39; JANAC, janac:6/p25, has CHOYO MARU at 24-46N 120-40E)",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6667,
+     24.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-12-30T05:00Z",
+    "lat_raw": "25-30N",
+    "lon_raw": "122-15E",
+    "typed": "25-30 N. 122-15 E.",
+    "local": "1942-12-30 1300(H)",
+    "page": "rg38-74825188/p46",
+    "note": "Part VI: do; 2 miles; 750; various. Narrative (p39): 'Unable to observe target closely after firing as a type 97 heavy bomber was sighted heading towards target shortly after firing ... 1420 H Doubtful plane sighting.' (Part VI's time 1300 kept)",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.25,
+     25.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-01-02T03:50Z",
+    "lat_raw": "25-40N",
+    "lon_raw": "122-35E",
+    "typed": "25-40 N. 122-35 E.",
+    "local": "1943-01-02 1150(H)",
+    "page": "rg38-74825188/p46",
+    "note": "Part VI: OSAKA 75 Bomber; 4 miles; 1000; various. Narrative (p40): 'Jan.2-3 - Surface patrol on 100 fathom curve between MENKA SHO and SENTO SHOSHO ... 1150 H Sighted plane, OSAKA 97, Reconnaissance bomber evidently patrolling area. Submerged for one hour.' (The table types 75, the narrative 97)",
+    "fix": "typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.5833,
+     25.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 19",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-01-06T14:00Z",
+    "lat_raw": "25-21N",
+    "lon_raw": "136-28E",
+    "typed": "25-21N. 136-28 E",
+    "local": "1943-01-06 2200(H)",
+    "page": "rg38-74825188/p45",
+    "note": "Part V: Diesel Trawler; 7,000; various; 0-6 kts; 'Trawler of about 200 ton Large holds and refrigerating space forward and aft.' (Gun Attack 1)",
+    "fix": "ship-contact positions are the target's; typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.4667,
+     25.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 20",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-01-07T09:30Z",
+    "lat_raw": "25-46N",
+    "lon_raw": "138-09E",
+    "typed": "25-46 N. 138-09E",
+    "local": "1943-01-07 1730(H)",
+    "page": "rg38-74825188/p45",
+    "note": "Part V: Diesel Trawler; 7,000; various; 0-6 Kts; 'do' (Gun Attack 2; the narrative types the time 1730 I)",
+    "fix": "ship-contact positions are the target's; typed with a full stop or a space before the letter; the fix only removes them"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.15,
+     25.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-01-18T22:42Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-01-18 1042(Y)",
+    "page": "rg38-74825188/p41",
+    "note": "0844 Y - Sighted plane escort. 1042 Y - Moored outboard of the PORPOISE at Midway. Took aboard 26,581 gallons fuel. Jan. 19 0800 Y - Underway from Midway with air escort. (Port position, not typed: Midway)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  }
+ ]
+}

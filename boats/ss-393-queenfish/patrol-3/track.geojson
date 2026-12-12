@@ -1,0 +1,996 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1945-01-01T01:20Z",
+    "end": "1945-01-18T13:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      135.25,
+      25.1833
+     ],
+     [
+      122.4,
+      28.4333
+     ],
+     [
+      120.6167,
+      24.7
+     ],
+     [
+      120.6167,
+      24.7
+     ],
+     [
+      120.4667,
+      24.4167
+     ],
+     [
+      120.4667,
+      24.4167
+     ],
+     [
+      121.5167,
+      27.2833
+     ],
+     [
+      121.6333,
+      27.4667
+     ],
+     [
+      122.5333,
+      28.3333
+     ],
+     [
+      120.3667,
+      25.3667
+     ],
+     [
+      120.3333,
+      25.3833
+     ],
+     [
+      121.0,
+      25.9333
+     ],
+     [
+      120.2667,
+      25.45
+     ],
+     [
+      120.8333,
+      25.5333
+     ],
+     [
+      120.7,
+      25.0333
+     ],
+     [
+      120.6,
+      25.5667
+     ],
+     [
+      120.1833,
+      25.45
+     ],
+     [
+      120.15,
+      25.5667
+     ],
+     [
+      120.15,
+      25.5667
+     ],
+     [
+      120.8,
+      25.9167
+     ],
+     [
+      120.8333,
+      25.95
+     ],
+     [
+      121.1667,
+      26.35
+     ],
+     [
+      121.6667,
+      26.7667
+     ],
+     [
+      123.95,
+      29.2
+     ],
+     [
+      124.5,
+      29.65
+     ],
+     [
+      124.5667,
+      29.7
+     ],
+     [
+      128.05,
+      31.4667
+     ],
+     [
+      128.3,
+      31.3
+     ],
+     [
+      128.5667,
+      31.1
+     ],
+     [
+      128.6833,
+      31.0
+     ],
+     [
+      129.8333,
+      29.8333
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-12-31T23:30Z",
+    "lat_raw": "25-11N",
+    "lon_raw": "135-15E",
+    "local": "1945-01-01 0830(I)",
+    "page": "rg38-74835203/p14",
+    "note": "Ship contacts (small): 1 Patrol boat, 12,000 yds, various, high periscope; \"Gun Attack\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.25,
+     25.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-01T01:20Z",
+    "lat_raw": "25-11N",
+    "lon_raw": "135-15E",
+    "local": "1945-01-01 1020(I)",
+    "page": "rg38-74835203/p30",
+    "note": "Gun Attack No. 1, with PICUDA, on a patrol vessel (narrative p03: \"Alternated with PICUDA in damaging ship with hits from all calibers, setting it on fire fore and aft.\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.25,
+     25.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-06T05:30Z",
+    "lat_raw": "28-26N",
+    "lon_raw": "122-24E",
+    "local": "1945-01-06 1330(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 10 mi., SD radar, transit",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.4,
+     28.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1945-01-08T09:50Z",
+    "lat_raw": "24-51N",
+    "lon_raw": "120-30E",
+    "local": "1945-01-08 1750(H)",
+    "page": "rg38-74835203/p14",
+    "note": "Ship contacts: 8 ship convoy, approx. 8 escorts, 1 DD, 23,000 yds, 210 10 kts; \"Attacks #1, 2,3,4\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.5,
+     24.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-08T11:10Z",
+    "lat_raw": "24-42N",
+    "lon_raw": "120-37E",
+    "local": "1945-01-08 1910(H)",
+    "page": "rg38-74835203/p16",
+    "note": "Torpedo Attack No. 1 (sheet's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6167,
+     24.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-08T11:15Z",
+    "lat_raw": "24-42N",
+    "lon_raw": "120-37E",
+    "local": "1945-01-08 1915(H)",
+    "page": "rg38-74835203/p18",
+    "note": "Torpedo Attack No. 2 (sheet's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6167,
+     24.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-08T13:50Z",
+    "lat_raw": "24-25N",
+    "lon_raw": "120-28E",
+    "local": "1945-01-08 2150(H)",
+    "page": "rg38-74835203/p20",
+    "note": "Torpedo Attack No. 3 (sheet's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4667,
+     24.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-08T14:19Z",
+    "lat_raw": "24-25N",
+    "lon_raw": "120-28E",
+    "local": "1945-01-08 2219(H)",
+    "page": "rg38-74835203/p22",
+    "note": "Torpedo Attack No. 4 (sheet's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4667,
+     24.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-10T05:42Z",
+    "lat_raw": "27-17N",
+    "lon_raw": "121-31E",
+    "local": "1945-01-10 1342(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 13 mi., SD radar, transit",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5167,
+     27.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-10T08:18Z",
+    "lat_raw": "27-28N",
+    "lon_raw": "121-38E",
+    "local": "1945-01-10 1618(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Nell or Betty, 8 mi., sighted, transit",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.6333,
+     27.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1945-01-10T16:10Z",
+    "lat_raw": "27-53N",
+    "lon_raw": "122-10E",
+    "local": "1945-01-11 0010(H)",
+    "page": "rg38-74835203/p14",
+    "note": "Ship contacts: 1 unidentified ship, 13,000 yds, 030 15-17 kts; \"Unable to close.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.1667,
+     27.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-11T06:51Z",
+    "lat_raw": "28-20N",
+    "lon_raw": "122-32E",
+    "local": "1945-01-11 1451(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Nell or Betty, 10 mi., sighted, transit",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.5333,
+     28.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Small 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1945-01-11T07:20Z",
+    "lat_raw": "28-16N",
+    "lon_raw": "122-30E",
+    "local": "1945-01-11 1520(H)",
+    "page": "rg38-74835203/p14",
+    "note": "Ship contacts: 2 Patrol boats, 12,000 yds, 030 8 kts",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.5,
+     28.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-12T06:35Z",
+    "lat_raw": "25-22N",
+    "lon_raw": "120-22E",
+    "local": "1945-01-12 1435(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 17 - 2 1/2 mi., SD radar",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3667,
+     25.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1945-01-12T06:50Z",
+    "lat_raw": "25-20N",
+    "lon_raw": "120-23E",
+    "local": "1945-01-12 1450(H)",
+    "page": "rg38-74835203/p14",
+    "note": "Ship contacts: 1 CVE; 1 AP; 1 AK; 4 DD, 20,000 yds, 310 14 kts",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3833,
+     25.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-12T07:15Z",
+    "lat_raw": "25-23N",
+    "lon_raw": "120-20E",
+    "local": "1945-01-12 1515(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Sea-plane, 2 mi., periscope, \"Air cover for convoy\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3333,
+     25.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-13T05:40Z",
+    "lat_raw": "25-56N",
+    "lon_raw": "121-00E",
+    "local": "1945-01-13 1340(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 6 mi., SD radar",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.0,
+     25.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-14T01:00Z",
+    "lat_raw": "25-27N",
+    "lon_raw": "120-16E",
+    "local": "1945-01-14 0900(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 2 - Unk, 9 to 20 mi., SD radar",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2667,
+     25.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-14T06:34Z",
+    "lat_raw": "25-32N",
+    "lon_raw": "120-50E",
+    "local": "1945-01-14 1434(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 4 mi., SD radar, patrolling",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8333,
+     25.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-15T00:56Z",
+    "lat_raw": "25-02N",
+    "lon_raw": "120-42E",
+    "local": "1945-01-15 0856(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 8 - Fighters, 12 to 20 mi., SD radar, sight",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7,
+     25.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-15T07:45Z",
+    "lat_raw": "25-34N",
+    "lon_raw": "120-36E",
+    "local": "1945-01-15 1545(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 8 mi., sighted, patrolling",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6,
+     25.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1945-01-15T16:55Z",
+    "lat_raw": "25-15N",
+    "lon_raw": "120-05E",
+    "local": "1945-01-16 0055(H)",
+    "page": "rg38-74835203/p14",
+    "note": "Ship contacts: 1 tanker; 2 escorts, 20,000 yds, 050 7 kts; \"Attacks #5, 6,7\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.0833,
+     25.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-15T19:53Z",
+    "lat_raw": "25-27N",
+    "lon_raw": "120-11E",
+    "local": "1945-01-16 0353(H)",
+    "page": "rg38-74835203/p24",
+    "note": "Torpedo Attack No. 5 (sheet's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.1833,
+     25.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-15T20:56Z",
+    "lat_raw": "25-34N",
+    "lon_raw": "120-09E",
+    "local": "1945-01-16 0456(H)",
+    "page": "rg38-74835203/p26",
+    "note": "Torpedo Attack No. 6 (sheet's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.15,
+     25.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-15T21:00Z",
+    "lat_raw": "25-34N",
+    "lon_raw": "120-09E",
+    "local": "1945-01-16 0500(H)",
+    "page": "rg38-74835203/p28",
+    "note": "Torpedo Attack No. 7 (sheet's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.15,
+     25.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-15T23:51Z",
+    "lat_raw": "25-55N",
+    "lon_raw": "120-48E",
+    "local": "1945-01-16 0751(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 18 mi., SD radar",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8,
+     25.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-16T00:19Z",
+    "lat_raw": "25-57N",
+    "lon_raw": "120-50E",
+    "local": "1945-01-16 0819(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 24 mi., SD radar",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8333,
+     25.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-16T03:27Z",
+    "lat_raw": "26-21N",
+    "lon_raw": "121-10E",
+    "local": "1945-01-16 1127(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Betty, 4 mi., SD radar & sighted, patrolling or transit",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.1667,
+     26.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-16T07:27Z",
+    "lat_raw": "26-46N",
+    "lon_raw": "121-40E",
+    "local": "1945-01-16 1527(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Single Eng., 1-Betty or Nell, 6 mi., SD radar & sighted",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.6667,
+     26.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-17T00:47Z",
+    "lat_raw": "29-12N",
+    "lon_raw": "123-57E",
+    "local": "1945-01-17 0847(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 12 mi., sighted, patrolling",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.95,
+     29.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 17",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-17T04:30Z",
+    "lat_raw": "29-39N",
+    "lon_raw": "124-30E",
+    "local": "1945-01-17 1230(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 15 mi., sighted, patrolling",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.5,
+     29.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 18",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-17T05:08Z",
+    "lat_raw": "29-42N",
+    "lon_raw": "124-34E",
+    "local": "1945-01-17 1308(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 15 mi., sighted, patrolling",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.5667,
+     29.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 19",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-18T01:30Z",
+    "lat_raw": "31-28N",
+    "lon_raw": "128-03E",
+    "local": "1945-01-18 0930(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 8 to 11 mi., SD radar, patrolling (narrative p12: \"A.C. #20\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.05,
+     31.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 20",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-18T02:50Z",
+    "lat_raw": "31-18N",
+    "lon_raw": "128-18E",
+    "local": "1945-01-18 1050(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 7 to 10 mi., SD radar (narrative \"A.C. #21\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.3,
+     31.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 21",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-18T04:30Z",
+    "lat_raw": "31-06N",
+    "lon_raw": "128-34E",
+    "local": "1945-01-18 1230(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 10 mi., SD radar (narrative \"A.C. #22\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.5667,
+     31.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 22",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-18T05:05Z",
+    "lat_raw": "31-00N",
+    "lon_raw": "128-41E",
+    "typed": "31-00 128-41",
+    "local": "1945-01-18 1305(H)",
+    "page": "rg38-74835203/p15",
+    "note": "Aircraft contacts (the boat's position): 1 - Unk, 20 mi., SD radar (narrative \"A.C. #23\"; hemispheres not typed)",
+    "fix": "hemisphere letters not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.6833,
+     31.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Tokara Strait",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1945-01-18T13:00Z",
+    "lat_raw": "29-50N",
+    "lon_raw": "129-50E",
+    "typed": " ",
+    "local": "1945-01-18 2100(H)",
+    "page": "rg38-74835203/p12",
+    "note": "\"Commenced transit Tokara Strait. Set course 270, speed 16 knots, proceeding to Pearl Harbor.\" (placed in the strait, assumed)",
+    "fix": "placed in Tokara Strait, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.8333,
+     29.8333
+    ]
+   }
+  }
+ ]
+}
