@@ -1,0 +1,849 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1944-01-16T22:30Z",
+    "end": "1944-03-13T08:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      150.6167,
+      25.3
+     ],
+     [
+      150.25,
+      24.4583
+     ],
+     [
+      150.0,
+      24.98
+     ],
+     [
+      149.7833,
+      24.9167
+     ],
+     [
+      133.9,
+      21.65
+     ],
+     [
+      121.6667,
+      19.8333
+     ],
+     [
+      120.2667,
+      19.9667
+     ],
+     [
+      120.1667,
+      19.8167
+     ],
+     [
+      114.1167,
+      14.6167
+     ],
+     [
+      114.1833,
+      14.5667
+     ],
+     [
+      115.8,
+      15.6667
+     ],
+     [
+      115.8,
+      15.6667
+     ],
+     [
+      115.65,
+      15.75
+     ],
+     [
+      115.5833,
+      15.9833
+     ],
+     [
+      114.7333,
+      14.7833
+     ],
+     [
+      117.4833,
+      15.0
+     ],
+     [
+      117.8,
+      14.8667
+     ],
+     [
+      117.8,
+      14.8667
+     ],
+     [
+      118.5833,
+      13.4833
+     ],
+     [
+      121.2333,
+      9.0
+     ],
+     [
+      120.7,
+      7.9667
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-16T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-01-16 1300(VW)",
+    "page": "rg38-74824770/p03",
+    "note": "\"Departed Pearl for Midway in company with GUDGEON and escorted by P.C. 570.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-28T21:30Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-01-28 0930(Y)",
+    "page": "rg38-74824770/p04",
+    "note": "\"Departed Midway for area conducting training exercises enroute.\" (left 24 January 1400(Y) and came back 26 January for radar repairs; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-04T21:28Z",
+    "lat_raw": "25-18N",
+    "lon_raw": "150-37E",
+    "typed": "25\u00b0-18\u00b0N 150\u00b0-37\u00b0E",
+    "local": "1944-02-05 0728(K)",
+    "page": "rg38-74824770/p14",
+    "note": "Aircraft contacts: --, 4 miles, radar. Three bombs (one passing 60 ft., the narrative p04)",
+    "fix": "degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.6167,
+     25.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-05T00:48Z",
+    "lat_raw": "24-27.5N",
+    "lon_raw": "150-15E",
+    "typed": "24\u00b0-27.5\u00b0N 150\u00b0-15\u00b0E",
+    "local": "1944-02-05 1048(K)",
+    "page": "rg38-74824770/p14",
+    "note": "Aircraft contacts: Betty or Sally, 15 miles, 090T, sighted",
+    "fix": "degree signs for the minutes; the date typed \"?/5\", read from the narrative p04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.25,
+     24.4583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-05T03:55Z",
+    "lat_raw": "24-58.8N",
+    "lon_raw": "150-00E",
+    "typed": "24\u00b0-58.8\u00b0N 150\u00b0-00\u00b0E",
+    "local": "1944-02-05 1355(K)",
+    "page": "rg38-74824770/p14",
+    "note": "Aircraft contacts: Betty or Sally, 17 miles, 100T, sighted",
+    "fix": "degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.0,
+     24.98
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-05T06:25Z",
+    "lat_raw": "24-55N",
+    "lon_raw": "149-47E",
+    "typed": "24\u00b0-55\u00b0N 149\u00b0-47\u00b0E",
+    "local": "1944-02-05 1625(K)",
+    "page": "rg38-74824770/p14",
+    "note": "Aircraft contacts: Betty or Sally, 15 miles, 290T, sighted. \"Marcus bore about 105\u00b0T, distance 200 miles\" (the narrative p05)",
+    "fix": "degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.7833,
+     24.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "life ring",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-08T06:30Z",
+    "lat_raw": "21-39N",
+    "lon_raw": "133-54E",
+    "typed": "21-39N 133-54",
+    "local": "1944-02-08 1530(I)",
+    "page": "rg38-74824770/p05",
+    "note": "\"Recovered Japanese red and white life ring bearing the numerals 389. It appeared to have been in the water about two weeks. Position: Lat. 21-39N - Long. 133-54.\"",
+    "fix": "longitude typed without E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.9,
+     21.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-02-10T14:48Z",
+    "lat_raw": "19-50N",
+    "lon_raw": "121-40E",
+    "typed": "19\u00b0-50\u00b0N 121\u00b0-40\u00b0E",
+    "local": "1944-02-10 2348(I)",
+    "page": "rg38-74824770/p13",
+    "note": "Ship contacts: fishing patrol (the narrative p05 types 2348 (H))",
+    "fix": "ship-contact positions are the target's; degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.6667,
+     19.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Feb. 10",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-10T15:48Z",
+    "lat_raw": "19-50N",
+    "lon_raw": "121-40E",
+    "local": "1944-02-10 2348(H)",
+    "page": "rg38-74824770/p05",
+    "note": "\"Sighted small fishing or patrol boat. Avoided.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.6667,
+     19.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-02-11T01:17Z",
+    "lat_raw": "19-58N",
+    "lon_raw": "120-16E",
+    "typed": "19\u00b0-58\u00b0N 120\u00b0-16\u00b0E",
+    "local": "1944-02-11 1017(I)",
+    "page": "rg38-74824770/p13",
+    "note": "Ship contacts: four small trawler type vessels, avoided (the narrative p05 types 1017 (H))",
+    "fix": "ship-contact positions are the target's; degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2667,
+     19.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Feb. 11 noon",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-11T04:00Z",
+    "lat_raw": "19-58N",
+    "lon_raw": "120-16E",
+    "local": "1944-02-11 1200(H)",
+    "page": "rg38-74824770/p05",
+    "note": "\"Position: Lat. 19-58N - Long. 120-16E.\" (\"at intersection of Manila-Takao and Singapore-Empire traffic routes\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2667,
+     19.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-12T06:13Z",
+    "lat_raw": "19-49N",
+    "lon_raw": "120-10E",
+    "typed": "19\u00b0-49\u00b0N 120\u00b0-10\u00b0E",
+    "local": "1944-02-12 1413(H)",
+    "page": "rg38-74824770/p14",
+    "note": "Aircraft contacts: --, 12 miles, radar (\"Dove on radar contact with two planes ... Planes not sighted\", the narrative p05, which seems to date it 13 February)",
+    "fix": "degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.1667,
+     19.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-02-18T19:58Z",
+    "lat_raw": "14-57N",
+    "lon_raw": "114-07E",
+    "typed": "14\u00b0-57\u00b0N 114\u00b0-07\u00b0E",
+    "local": "1944-02-19 0358(H)",
+    "page": "rg38-74824770/p13",
+    "note": "Ship contacts: convoy of five tankers (\"Four tankers sunk; one escort class unknown probably sunk\"); the narrative p06 types the position 14-37N",
+    "fix": "ship-contact positions are the target's; degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1167,
+     14.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Feb. 19 0358",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-18T19:58Z",
+    "lat_raw": "14-37N",
+    "lon_raw": "114-07E",
+    "local": "1944-02-19 0358(H)",
+    "page": "rg38-74824770/p06",
+    "note": "\"Made radar contact (#3) with a group of ships, range 25,500 yards. Position: Lat. 14-37N- Long. 114-07E.\" (the contact table p13 types 14\u00b0-57\u00b0N)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1167,
+     14.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-18T20:42Z",
+    "lat_raw": "14-34N",
+    "lon_raw": "114-11E",
+    "typed": "14\u00b0-34\u00b0N 114\u00b0-11\u00b0E",
+    "local": "1944-02-19 0442(H)",
+    "page": "rg38-74824770/p15",
+    "note": "Torpedo Attack No. 1 (time typed \"0442-3 H\"): three bow tubes at the third tanker in the near column and three at the last; \"This latter ship was hit by two torpedoes ... In about two seconds she exploded\" (the narrative p06-p07)",
+    "fix": "degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1833,
+     14.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Feb. 19 1445",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-19T06:45Z",
+    "lat_raw": "15-40N",
+    "lon_raw": "115-48E",
+    "local": "1944-02-19 1445(H)",
+    "page": "rg38-74824770/p07",
+    "note": "\"Submerged 42,000 yards ahead of the convoy ... They were zigging radically. Lat. 15-40N - Long. 115-48E.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8,
+     15.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-19T10:49Z",
+    "lat_raw": "15-40N",
+    "lon_raw": "115-48E",
+    "typed": "15\u00b0-40\u00b0N 115\u00b0-?8\u00b0E",
+    "local": "1944-02-19 1849(H)",
+    "page": "rg38-74824770/p16",
+    "note": "Torpedo Attack No. 2: four stern tubes at the leader of the right hand column and the trailer in the left; \"Got two hits in the near ship and one in the far one. Both of them exploded immediately\" (the narrative p07, 1849 (H))",
+    "fix": "time and longitude from the narrative p07 (1849, and 115-48E at 1445); degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8,
+     15.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-19T12:52Z",
+    "lat_raw": "15-45N",
+    "lon_raw": "115-39E",
+    "local": "1944-02-19 2052(H)",
+    "page": "rg38-74824770/p18",
+    "note": "Torpedo Attack No. 3: three bow tubes at the trailer standing west alone; \"The first aimed at the MOT didn't run, the second ... went ahead, the third was cold and erratic and passed astern\" (the narrative p08)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.65,
+     15.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-19T14:33Z",
+    "lat_raw": "15-59N",
+    "lon_raw": "115-35E",
+    "local": "1944-02-19 2233(H)",
+    "page": "rg38-74824770/p20",
+    "note": "Torpedo Attack No. 4: four torpedoes at the same target, \"got three hits. Like the others he exploded\" (the narrative p08, whose longitude is faint)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.5833,
+     15.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Feb. 29",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-29T05:09Z",
+    "lat_raw": "14-47N",
+    "lon_raw": "114-44E",
+    "local": "1944-02-29 1309(H)",
+    "page": "rg38-74824770/p09",
+    "note": "\"Position: Lat. 14-47N - Long. 114-44E sighted by high periscope the fire control tower of what turned out to be a heavy cruiser of the NACHI class.\" (making 25 knots, could not close below 9,000 yards)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.7333,
+     14.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-02-29T05:09Z",
+    "lat_raw": "14-47N",
+    "lon_raw": "114-44E",
+    "typed": "14\u00b0-47\u00b0N 114\u00b0-44\u00b0E",
+    "local": "1944-02-29 1309(H)",
+    "page": "rg38-74824770/p13",
+    "note": "Ship contacts: CA, 40,000 yds., 040-25 kts., high periscope, \"Nachi class\"",
+    "fix": "ship-contact positions are the target's (here the boat's, as the narrative p09 types it); degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.7333,
+     14.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Mar. 1 0100",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-29T17:00Z",
+    "lat_raw": "15-00N",
+    "lon_raw": "117-29E",
+    "local": "1944-03-01 0100(H)",
+    "page": "rg38-74824770/p09",
+    "note": "\"Lat. 15-00N -Long 117-29E made contact by radar with a convoy at 25,000 yards (contact #5). It consisted of four large ships (1 AO, 3 AK) and two escorts on base course 165\u00b0.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.4833,
+     15.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-02-29T17:00Z",
+    "lat_raw": "15-00N",
+    "lon_raw": "117-29E",
+    "typed": "15\u00b0-00\u00b0N 117\u00b0-29\u00b0E",
+    "local": "1944-03-01 0100(H)",
+    "page": "rg38-74824770/p13",
+    "note": "Ship contacts: convoy, 25,000 yds., 165-11 kts., radar; \"Four large ships and two escorts. Two large ships sunk in attack 5 & 6.\"",
+    "fix": "ship-contact positions are the target's; degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.4833,
+     15.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-29T19:05Z",
+    "lat_raw": "14-52N",
+    "lon_raw": "117-48E",
+    "local": "1944-03-01 0305(H)",
+    "page": "rg38-74824770/p21",
+    "note": "Torpedo Attack No. 5: three torpedoes at the second ship in column, average range 2625 yards; \"Two hits were obtained. After the second hit the target exploded violently\" (the narrative p10)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.8,
+     14.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-29T19:15Z",
+    "lat_raw": "14-52N",
+    "lon_raw": "117-48E",
+    "local": "1944-03-01 0315(H)",
+    "page": "rg38-74824770/p23",
+    "note": "Torpedo Attack No. 6: four stern tubes at \"a modern looking large AK or passenger freighter. Two hits were seen from the bridge and three were heard below\" (the narrative p10); all torpedoes expended, departed for Fremantle",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.8,
+     14.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-03-01T01:00Z",
+    "lat_raw": "13-28N",
+    "lon_raw": "118-30E",
+    "typed": "13\u00b0-28\u00b0N 118\u00b0-30\u00b0E",
+    "local": "1944-03-01 0900(H)",
+    "page": "rg38-74824770/p14",
+    "note": "Ship contacts: convoy, 14,000 yds., 150-10 kts., periscope; \"1 AK, 1 AO, 1 Chidori, 1 P.C. escort. Avoided. out of torpedoes.\"",
+    "fix": "ship-contact positions are the target's; degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.5,
+     13.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-03-01T05:03Z",
+    "lat_raw": "13-29N",
+    "lon_raw": "118-35E",
+    "typed": "13\u00b0-29\u00b0N 118\u00b0-35\u00b0E",
+    "local": "1944-03-01 1303(H)",
+    "page": "rg38-74824770/p14",
+    "note": "Aircraft contacts: single engine, 3 miles, 045T, sighted; three bombs (two at 1318, one at 1353, \"far away\", the narrative p11)",
+    "fix": "degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.5833,
+     13.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-03-01T13:00Z",
+    "lat_raw": "15-00N",
+    "lon_raw": "119-30E",
+    "typed": "15\u00b0-00\u00b0N 119\u00b0-30\u00b0E",
+    "local": "1944-03-01 2100(H)",
+    "page": "rg38-74824770/p14",
+    "note": "Aircraft contacts: --, 9\u00bd miles, radar, night; \"Passed through Mindoro Straits that night with no interception.\" (the narrative p11)",
+    "fix": "degree signs for the minutes; kept off the track: the boat was then heading south for Mindoro Strait from 13-29N at 1303, and 15-00N lies 90 miles north"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.5,
+     15.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-03-02T22:00Z",
+    "lat_raw": "9-00N",
+    "lon_raw": "121-14E",
+    "typed": "9\u00b0-00\u00b0N 121\u00b0-14\u00b0E",
+    "local": "1944-03-03 0600(H)",
+    "page": "rg38-74824770/p14",
+    "note": "Aircraft contacts: two engines, 8 miles, 200\u00b0T, sighted",
+    "fix": "degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.2333,
+     9.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-03-03T04:40Z",
+    "lat_raw": "7-58N",
+    "lon_raw": "120-42E",
+    "typed": "7\u00b0-58\u00b0N 120\u00b0-42\u00b0E",
+    "local": "1944-03-03 1240(H)",
+    "page": "rg38-74824770/p14",
+    "note": "Aircraft contacts: two engines, 15 miles, 050\u00b0T, sighted",
+    "fix": "degree signs for the minutes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7,
+     7.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fremantle",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-03-13T08:00Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "typed": " ",
+    "local": "1944-03-13 1600(H)",
+    "page": "rg38-74824770/p12",
+    "note": "\"Made rendezvous with escort and proceeded to Fremantle.\" (port position)",
+    "fix": "port position, not typed; the rendezvous, not the arrival"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}

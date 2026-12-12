@@ -1,0 +1,469 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1943-10-30T22:30Z",
+    "end": "1943-11-30T20:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -176.8333,
+      28.5
+     ],
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      178.35,
+      27.0
+     ],
+     [
+      160.5833,
+      23.4667
+     ],
+     [
+      144.8333,
+      21.1667
+     ],
+     [
+      144.8333,
+      21.1667
+     ],
+     [
+      142.1667,
+      23.5833
+     ],
+     [
+      147.25,
+      22.45
+     ],
+     [
+      147.1333,
+      22.55
+     ],
+     [
+      147.3333,
+      22.7833
+     ],
+     [
+      162.5833,
+      20.7
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-10-30T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-10-30 1300(VW)",
+    "page": "rg38-74823396/p03",
+    "note": "\"Departed Pearl Harbor for Midway in company with U.S.S. SNOOK and U.S.S. PARGO, and escorted by U.S.S. GREENLET.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-03T17:58Z",
+    "lat_raw": "28-30N",
+    "lon_raw": "176-50W",
+    "local": "1943-11-03 0658(X)",
+    "page": "rg38-74823396/p16",
+    "note": "Aircraft contacts table: 1 patrol, sighted, 2000 feet (the narrative p04: \"Sighted aircraft escort and exchanged recognition signals\"; zone from the narrative)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -176.8333,
+     28.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-03T21:55Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-11-03 1055(X)",
+    "page": "rg38-74823396/p04",
+    "note": "\"Moored alongside U.S.S. PARGO at submarine base, Midway.\" (port position); departed 1630 (X)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-05T03:14Z",
+    "lat_raw": "27-00N",
+    "lon_raw": "178-21E",
+    "local": "1943-11-05 1514(M)",
+    "page": "rg38-74823396/p16",
+    "note": "Aircraft contacts table (the submarine's position): 1 bomber, 2000 feet (the narrative: \"Sighted and exchanged identification signals with Army bomber\") (zone from the narrative's times)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     178.35,
+     27.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-09T02:15Z",
+    "lat_raw": "23-28N",
+    "lon_raw": "160-35E",
+    "local": "1943-11-09 1315(L)",
+    "page": "rg38-74823396/p16",
+    "note": "Aircraft contacts table (the submarine's position): 1 patrol (E), 1000 feet (zone from the narrative's times)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     160.5833,
+     23.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-12T05:26Z",
+    "lat_raw": "21-10N",
+    "lon_raw": "144-50E",
+    "typed": "21-10 N 144-50 E",
+    "local": "1943-11-12 1626(L)",
+    "page": "rg38-74823396/p23",
+    "note": "Torpedo attack report form No. 1: \"Similar to the MACASSAR MARU ... escorted by a 200 ton armed trawler.\" Ships sunk: two. Target course 160, speed 7\u00bd, range 600 (the narrative p06 fires at 1622 (L) on 12 November; the trawler \"blew his own tail off by a faulty depth charge\")",
+    "fix": "the form types 11-11-43; the narrative (p05-p06) and the ship contact table date the attack 12 November"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.8333,
+     21.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-12T07:57Z",
+    "lat_raw": "21-10N",
+    "lon_raw": "144-50E",
+    "local": "1943-11-12 1857(L)",
+    "page": "rg38-74823396/p24",
+    "note": "Gun attack report form No. 1: \"Sunk: One 800 ton armed trawler.\" 360 rounds 20mm, 21 rounds 3\"/50 (the narrative p06: \"Made battle surface 500 yards from floating wreck\")",
+    "fix": "the form types 11-11-43; the narrative dates it 12 November"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.8333,
+     21.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-17T00:20Z",
+    "lat_raw": "23-35N",
+    "lon_raw": "142-10E",
+    "local": "1943-11-17 1120(L)",
+    "page": "rg38-74823396/p16",
+    "note": "Aircraft contacts table (the submarine's position): 1 patrol (E), 1500 feet (zone from the narrative's times)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1667,
+     23.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-11-17T13:49Z",
+    "lat_raw": "22-35N",
+    "lon_raw": "147-05E",
+    "typed": "Lat.22-35N Long.147-05E",
+    "local": "1943-11-18 0049(L)",
+    "page": "rg38-74823396/p16",
+    "note": "Ship contacts table: 7000 yards, 180, 8, sight, \"Patrol Ship\" (zone L from the narrative)",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.0833,
+     22.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-11-18T15:00Z",
+    "lat_raw": "23-15N",
+    "lon_raw": "146-50E",
+    "typed": "Lat.23-15N Long.146-50E",
+    "local": "1943-11-19 0200(L)",
+    "page": "rg38-74823396/p16",
+    "note": "Ship contacts table: 27,000 yards, 320, 9, radar, \"3 AKs or APs and 3 DD\" (zone L from the narrative)",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.8333,
+     23.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-18T18:37Z",
+    "lat_raw": "22-27N",
+    "lon_raw": "147-15E",
+    "typed": "Lat.22-27N Long. 147-15 E",
+    "local": "1943-11-19 0537(L)",
+    "page": "rg38-74823396/p23",
+    "note": "Torpedo attack report form No. 2: \"APs or AK similar to KOGYO MARU and YAMAZATO MARU\". Ship sunk: one; damaged: one. Night, periscope, submerged",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.25,
+     22.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-19T03:28Z",
+    "lat_raw": "22-33N",
+    "lon_raw": "147-08E",
+    "local": "1943-11-19 1428(L)",
+    "page": "rg38-74823396/p16",
+    "note": "Aircraft contacts table (the submarine's position): 1 patrol (E), 2000 feet (zone from the narrative's times)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.1333,
+     22.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-19T14:00Z",
+    "lat_raw": "22-47N",
+    "lon_raw": "147-20E",
+    "typed": "22-47 N 147-20 E",
+    "local": "1943-11-20 0100(L)",
+    "page": "rg38-74823396/p24",
+    "note": "Torpedo attack report form No. 3 (the time's first figure blotted): \"Similar to KOGYO MARU\". Ship damaged: one. \"Radar and periscope night attack in the moonlight.\"",
+    "fix": "typed with spaces"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.3333,
+     22.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-11-19T16:35Z",
+    "lat_raw": "23-12N",
+    "lon_raw": "147-00E",
+    "typed": "Lat.23-12N Long.147-00E",
+    "local": "1943-11-20 0335(L)",
+    "page": "rg38-74823396/p16",
+    "note": "Ship contacts table: 14,000 yards, 270, 20, sight, \"1 DD\" (zone L from the narrative)",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.0,
+     23.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1943-11-19T17:20Z",
+    "lat_raw": "23-05N",
+    "lon_raw": "147-15E",
+    "typed": "Lat.23-05N Long.147-15E",
+    "local": "1943-11-20 0420(L)",
+    "page": "rg38-74823396/p16",
+    "note": "Ship contacts table: 22,000 yards, course and speed \"?\", radar, \"1 DD\" (zone L from the narrative)",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.25,
+     23.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-23T04:10Z",
+    "lat_raw": "20-42N",
+    "lon_raw": "162-35E",
+    "local": "1943-11-23 1510(L)",
+    "page": "rg38-74823396/p16",
+    "note": "Aircraft contacts table (the submarine's position): 1 unidentified, 2000 feet (the narrative p14: \"Sighted aircraft. Dived.\") (zone from the narrative's times)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     162.5833,
+     20.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1943-11-30T20:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1943-11-30 1030(VW)",
+    "page": "rg38-74823396/p14",
+    "note": "\"Arrived Pearl Harbor.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

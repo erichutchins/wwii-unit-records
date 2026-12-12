@@ -1,0 +1,380 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 4,
+    "start": "1942-03-16T10:30Z",
+    "end": "1942-05-07T01:50Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      115.7333,
+      -32.05
+     ],
+     [
+      115.8333,
+      -8.3333
+     ],
+     [
+      119.5833,
+      5.0
+     ],
+     [
+      118.4617,
+      7.3
+     ],
+     [
+      117.25,
+      7.6667
+     ],
+     [
+      109.95,
+      10.5167
+     ],
+     [
+      109.95,
+      10.5167
+     ],
+     [
+      109.4667,
+      11.8833
+     ],
+     [
+      110.0333,
+      11.3667
+     ],
+     [
+      119.5833,
+      5.0
+     ],
+     [
+      115.8333,
+      -8.3333
+     ],
+     [
+      115.75,
+      -8.9167
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Fremantle",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-03-16T10:30Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "local": "1942-03-16 1830(H)",
+    "page": "rg38-74841801/p17",
+    "note": "'Underway at 1830 from Fremantle Harbor in accordance with Commander Submarines, Asiatic Fleet Secret Operation Order No. 3 of March 15, 1942.' Fremantle's standard position (placed, assumed; zone -8 as the attack forms type it, assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok Strait",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-03-26T19:30Z",
+    "lat_raw": "08-20S",
+    "lon_raw": "115-50E",
+    "typed": " ",
+    "local": "1942-03-27 0330(H)",
+    "page": "rg38-74841801/p18",
+    "note": "'Completed passage of Lombok Strait at 0330.' Placed at the strait's northern exit (assumed); the typhoon of 21-22 March left no fix from 20 to 25 March",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8333,
+     -8.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Sibutu Passage",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-04-01T19:00Z",
+    "lat_raw": "05-00N",
+    "lon_raw": "119-35E",
+    "typed": " ",
+    "local": "1942-04-02 0300(H)",
+    "page": "rg38-74841801/p18",
+    "note": "'Passed through Sibutu Passage from 0130 to 0300. Heavy tide rips here. Set course for Cagayan Sulu Island.' Placed in the passage (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.5833,
+     5.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "north of Cagayan Sulu",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-04-03T06:32Z",
+    "lat_raw": "07-18N",
+    "lon_raw": "118-27.7E",
+    "local": "1942-04-03 1432(H)",
+    "page": "rg38-74841801/p19",
+    "note": "'At 1432, while running at 90 feet north of Cagayan Sulu Island, charted depth 50 - 72 fathoms, scraped bottom. Came to periscope depth and determined position exactly by bearings on islands as 07-18N and 118-27.7E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.4617,
+     7.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Balabac Strait",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-04-03T17:15Z",
+    "lat_raw": "07-40N",
+    "lon_raw": "117-15E",
+    "typed": " ",
+    "local": "1942-04-04 0115(H)",
+    "page": "rg38-74841801/p19",
+    "note": "'Sighted Balabac and Comiran Islands at 0115. Proceeded through Balabac Strait using deep channel without incident. Set course 244 for Brunei.' Placed in the strait (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.25,
+     7.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "east of Pulo Cecir de Mer",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-04-13T18:45Z",
+    "lat_raw": "10-31N",
+    "lon_raw": "109-57E",
+    "typed": " ",
+    "local": "1942-04-14 0245(H)",
+    "page": "rg38-74841801/p19",
+    "note": "'At 0245, 60 miles east of Pulo Cecir de Mer, sighted ship, later identified as submarine bearing 265 T.' Placed 60 miles east of the island (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.95,
+     10.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-04-13T23:21Z",
+    "lat_raw": "10-31N",
+    "lon_raw": "109-57E",
+    "typed": " ",
+    "local": "1942-04-14 0721(H)",
+    "page": "rg38-74841801/p29",
+    "note": "'60 miles east of Pulo Cecir de Mer'; 'Armed freighter or auxiliary, about 8000 tons ... and 5000 ton 500 ft. 85 ft. mast freighter'; one torpedo fired, track 102P, range 4400: 'Missed (avoided)'. No. 3 would not shift to low power, Nos. 1 and 2 failed to fire (narrative p19-p20)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.95,
+     10.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-04-15T05:48Z",
+    "lat_raw": "11-53N",
+    "lon_raw": "109-28E",
+    "typed": " ",
+    "local": "1942-04-15 1348(H)",
+    "page": "rg38-74841801/p29",
+    "note": "'14 miles east Camranh Bay'; '4000 ton freighter with French colors'; three torpedoes, track 117P-116P-116P, range 1050: 'Missed'. No. 3 failed to fire, No. 4 misdirected (narrative p20)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.4667,
+     11.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "east of Cape Padaran",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-04-15T15:54Z",
+    "lat_raw": "11-22N",
+    "lon_raw": "110-02E",
+    "typed": " ",
+    "local": "1942-04-15 2354(H)",
+    "page": "rg38-74841801/p20",
+    "note": "'At 2354, when about 60 miles east of Cape Padaran ... sighted vessel distant about 3000 yards on southerly course ... Believe vessel was submarine.' Placed 60 miles east of the cape (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.0333,
+     11.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Sibutu Passage",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-04-23T19:30Z",
+    "lat_raw": "05-00N",
+    "lon_raw": "119-35E",
+    "typed": " ",
+    "local": "1942-04-24 0330(H)",
+    "page": "rg38-74841801/p21",
+    "note": "'Passed through Sibutu Passage 0200 - 0330 again encountering strong tide rips and eddies.' Placed in the passage (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.5833,
+     5.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok Strait",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-04-30T18:19Z",
+    "lat_raw": "08-20S",
+    "lon_raw": "115-50E",
+    "typed": " ",
+    "local": "1942-05-01 0219(H)",
+    "page": "rg38-74841801/p22",
+    "note": "'Entered Lombok Strait at 0219.' Placed at the strait's northern entrance (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8333,
+     -8.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok Strait",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-05-01T05:00Z",
+    "lat_raw": "08-55S",
+    "lon_raw": "115-45E",
+    "typed": " ",
+    "local": "1942-05-01 1300(H)",
+    "page": "rg38-74841801/p22",
+    "note": "'Entered narrows between Lombok Island and Nusa Besar Island at 0800, and fought a 3 - 4 knot flood tide until 1300 before getting clear.' Placed south of the narrows (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.75,
+     -8.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Fremantle",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1942-05-07T01:50Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "local": "1942-05-07 0950(H)",
+    "page": "rg38-74841801/p22",
+    "note": "'Entered Fremantle Harbor at 0950.' Fremantle's standard position (placed, assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}

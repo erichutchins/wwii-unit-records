@@ -1,0 +1,1197 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1943-07-01T01:00Z",
+    "end": "1943-08-16T22:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      175.25,
+      23.4167
+     ],
+     [
+      150.95,
+      10.3667
+     ],
+     [
+      150.8167,
+      10.35
+     ],
+     [
+      150.8667,
+      10.1167
+     ],
+     [
+      150.7667,
+      10.0333
+     ],
+     [
+      150.9833,
+      9.3
+     ],
+     [
+      151.0,
+      9.8
+     ],
+     [
+      153.8,
+      8.8333
+     ],
+     [
+      151.5167,
+      8.5167
+     ],
+     [
+      151.5,
+      8.5167
+     ],
+     [
+      151.5333,
+      8.5
+     ],
+     [
+      151.5,
+      8.3667
+     ],
+     [
+      150.95,
+      8.0833
+     ],
+     [
+      149.9167,
+      7.8333
+     ],
+     [
+      149.9333,
+      7.9333
+     ],
+     [
+      150.1333,
+      8.0667
+     ],
+     [
+      150.1667,
+      8.1333
+     ],
+     [
+      150.2,
+      8.1333
+     ],
+     [
+      150.65,
+      8.0833
+     ],
+     [
+      150.5,
+      7.5
+     ],
+     [
+      151.5,
+      9.8333
+     ],
+     [
+      152.8333,
+      10.2333
+     ],
+     [
+      153.5,
+      11.3333
+     ],
+     [
+      153.5,
+      11.3333
+     ],
+     [
+      152.65,
+      9.4167
+     ],
+     [
+      151.4333,
+      8.7
+     ],
+     [
+      151.4333,
+      8.5
+     ],
+     [
+      149.9,
+      8.2833
+     ],
+     [
+      150.1167,
+      8.25
+     ],
+     [
+      149.9,
+      8.3083
+     ],
+     [
+      151.1667,
+      10.1833
+     ],
+     [
+      159.4167,
+      13.8667
+     ],
+     [
+      -162.3333,
+      20.6333
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-01T01:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-06-30 1300(Y)",
+    "page": "rg38-74851254/p29",
+    "note": "\"Departed Midway ... under air escort\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-02T22:00Z",
+    "lat_raw": "23-25N",
+    "lon_raw": "175-15E",
+    "local": "1943-07-03 1000(M)",
+    "page": "rg38-74851254/p29",
+    "note": "Contact 1A: \"Radar contact 6 miles ... Dove. Plane not sighted.\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     175.25,
+     23.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-10T08:00Z",
+    "lat_raw": "10-22N",
+    "lon_raw": "150-57E",
+    "local": "1943-07-10 1900(L)",
+    "page": "rg38-74851254/p29",
+    "note": "(the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.95,
+     10.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-10T09:16Z",
+    "lat_raw": "10-21N",
+    "lon_raw": "150-49E",
+    "local": "1943-07-10 2016(L)",
+    "page": "rg38-74851254/p29",
+    "note": "Contact 1: \"Sighted two dark objects on the horizon\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8167,
+     10.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-07-10T09:16Z",
+    "lat_raw": "10-21N",
+    "lon_raw": "150-49E",
+    "local": "1943-07-10 2016(L)",
+    "page": "rg38-74851254/p41",
+    "note": "Description of enemy vessels sighted: Convoy - 1 CV or XCV, 1 AP or ACL, 2 DD's, 162T, 16-18 K",
+    "fix": "the table gives the submarine's position, as the narrative; kept off the track as a contact row"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8167,
+     10.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-10T12:15Z",
+    "lat_raw": "10-07N",
+    "lon_raw": "150-52E",
+    "local": "1943-07-10 2315(L)",
+    "page": "rg38-74851254/p30",
+    "note": "\"discovered vessel ... was a CV or XCV\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8667,
+     10.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-10T12:48Z",
+    "lat_raw": "10-02N",
+    "lon_raw": "150-46E",
+    "local": "1943-07-10 2348(L)",
+    "page": "rg38-74851254/p30",
+    "note": "Torpedo attack, from the narrative: \"Fired five torpedoes and turned away. Believe we obtained at least 3 hits.\" (the target a CV or XCV)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.7667,
+     10.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-10T17:50Z",
+    "lat_raw": "09-18N",
+    "lon_raw": "150-59E",
+    "local": "1943-07-11 0450(L)",
+    "page": "rg38-74851254/p31",
+    "note": "\"Dove five miles south of the plotted position\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.9833,
+     9.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-11T08:10Z",
+    "lat_raw": "09-48N",
+    "lon_raw": "151-00E",
+    "local": "1943-07-11 1910(L)",
+    "page": "rg38-74851254/p31",
+    "note": "\"Surfaced and proceeded towards patrol area.\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.0,
+     9.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-12T18:00Z",
+    "lat_raw": "8-50N",
+    "lon_raw": "153-48E",
+    "local": "1943-07-13 0500(L)",
+    "page": "rg38-74851254/p31",
+    "note": "\"Dove and conducted high periscope patrol.\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.8,
+     8.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-07-12T21:38Z",
+    "lat_raw": "8-27N",
+    "lon_raw": "152-19.0E",
+    "local": "1943-07-13 0838(L)",
+    "page": "rg38-74851254/p31",
+    "note": "\"sighted RUO ISLAND bearing 334 T. distance 13.5 miles\" (typed after the 0500 entry; the hour may be another day's) (the submarine's position)",
+    "fix": "off the track: typed under 13 July after the 0500 entry 90 nm east; probably another day"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.3167,
+     8.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-14T23:00Z",
+    "lat_raw": "8-31N",
+    "lon_raw": "151-31E",
+    "local": "1943-07-15 1000(L)",
+    "page": "rg38-74851254/p31",
+    "note": "\"Made 300 foot test dive\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5167,
+     8.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-15T01:51Z",
+    "lat_raw": "8-31N",
+    "lon_raw": "151-30E",
+    "local": "1943-07-15 1251(L)",
+    "page": "rg38-74851254/p31",
+    "note": "Contact 2: \"2 MOGAMI class cruisers\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5,
+     8.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-07-15T01:51Z",
+    "lat_raw": "8-31N",
+    "lon_raw": "151-30E",
+    "local": "1943-07-15 1251(L)",
+    "page": "rg38-74851254/p41",
+    "note": "Description of enemy vessels sighted: Cruisers - MOGAMI Class, 180T, 24 K",
+    "fix": "the table gives the submarine's position, as the narrative; kept off the track as a contact row"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5,
+     8.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-07-15T02:10Z",
+    "lat_raw": "8-30N",
+    "lon_raw": "151-32E",
+    "local": "1943-07-15 1310(L)",
+    "page": "rg38-74851254/p41",
+    "note": "Description of enemy vessels sighted: DD - Class not determined, 000T (the narrative: 1535)",
+    "fix": "the table gives the submarine's position, as the narrative; kept off the track as a contact row"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5333,
+     8.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-15T04:35Z",
+    "lat_raw": "8-30N",
+    "lon_raw": "151-32E",
+    "local": "1943-07-15 1535(L)",
+    "page": "rg38-74851254/p32",
+    "note": "Contact 3: \"Sighted a DD\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5333,
+     8.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-15T07:55Z",
+    "lat_raw": "8-22N",
+    "lon_raw": "151-30E",
+    "local": "1943-07-15 1855(L)",
+    "page": "rg38-74851254/p32",
+    "note": "\"Surfaced; proceeded westward.\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5,
+     8.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-16T11:00Z",
+    "lat_raw": "8-05N",
+    "lon_raw": "150-57E",
+    "local": "1943-07-16 2200(L)",
+    "page": "rg38-74851254/p32",
+    "note": "\"Entered area.\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.95,
+     8.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-19T18:07Z",
+    "lat_raw": "07-50N",
+    "lon_raw": "149-55E",
+    "local": "1943-07-20 0507(L)",
+    "page": "rg38-74851254/p32",
+    "note": "Contact 2A: \"a plane gliding in on us ... He dropped two bombs\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.9167,
+     7.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-19T22:50Z",
+    "lat_raw": "07-56N",
+    "lon_raw": "149-56E",
+    "local": "1943-07-20 0950(L)",
+    "page": "rg38-74851254/p32",
+    "note": "Contact 3A: \"one biplane\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.9333,
+     7.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-20T04:18Z",
+    "lat_raw": "8-04N",
+    "lon_raw": "150-08E",
+    "local": "1943-07-20 1518(L)",
+    "page": "rg38-74851254/p32",
+    "note": "Contact 4A: \"Two MITSUBISHI type torpedo bombers.\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.1333,
+     8.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-07-20T04:35Z",
+    "lat_raw": "8-08N",
+    "lon_raw": "150-10E",
+    "local": "1943-07-20 1535(L)",
+    "page": "rg38-74851254/p41",
+    "note": "Description of enemy vessels sighted: PC Boats - searching and dropped 14 depth charges (the narrative: 1617)",
+    "fix": "the table gives the submarine's position, as the narrative; kept off the track as a contact row"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.1667,
+     8.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-20T05:17Z",
+    "lat_raw": "08-08N",
+    "lon_raw": "150-10E",
+    "local": "1943-07-20 1617(L)",
+    "page": "rg38-74851254/p33",
+    "note": "Contact 4: \"Heard the first of 14 depth charges dropped by two PC boats\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.1667,
+     8.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-20T08:46Z",
+    "lat_raw": "08-08N",
+    "lon_raw": "150-12E",
+    "local": "1943-07-20 1946(L)",
+    "page": "rg38-74851254/p33",
+    "note": "\"Surfaced in a rain squall.\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.2,
+     8.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-07-20T08:46Z",
+    "lat_raw": "8-08N",
+    "lon_raw": "150-12E",
+    "local": "1943-07-20 1946(L)",
+    "page": "rg38-74851254/p41",
+    "note": "Description of enemy vessels sighted: Convoy - 3 AK, one large and 1 escort, 110T, 9-10 K",
+    "fix": "the table gives the submarine's position, as the narrative; kept off the track as a contact row"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.2,
+     8.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-20T12:17Z",
+    "lat_raw": "08-05N",
+    "lon_raw": "150-39E",
+    "local": "1943-07-20 2317(L)",
+    "page": "rg38-74851254/p33",
+    "note": "Contact 5A: \"SD radar contact 3/4 mile ... down we went.\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.65,
+     8.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-21T17:28Z",
+    "lat_raw": "07-30N",
+    "lon_raw": "150-30E",
+    "local": "1943-07-22 0428(L)",
+    "page": "rg38-74851254/p34",
+    "note": "\"Made morning dive\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.5,
+     7.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-22T17:28Z",
+    "lat_raw": "09-50N",
+    "lon_raw": "151-30E",
+    "local": "1943-07-23 0428(L)",
+    "page": "rg38-74851254/p34",
+    "note": "\"Dove and continued investigating possible remedies for starboard shaft.\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5,
+     9.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-31T09:00Z",
+    "lat_raw": "10-14N",
+    "lon_raw": "152-50E",
+    "local": "1943-07-31 2000(L)",
+    "page": "rg38-74851254/p35",
+    "note": "\"Received POGY's contact report\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.8333,
+     10.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-31T18:00Z",
+    "lat_raw": "11-20N",
+    "lon_raw": "153-30E",
+    "local": "1943-08-01 0500(L)",
+    "page": "rg38-74851254/p35",
+    "note": "Contact 6: \"Sighted one AK with PC boat\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.5,
+     11.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-07-31T18:00Z",
+    "lat_raw": "11-20N",
+    "lon_raw": "153-30E",
+    "local": "1943-08-01 0500(L)",
+    "page": "rg38-74851254/p41",
+    "note": "Description of enemy vessels sighted: TAISYO MARU and PC Boat, stopped then 240T",
+    "fix": "the table gives the submarine's position, as the narrative; kept off the track as a contact row"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.5,
+     11.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-31T20:07Z",
+    "lat_raw": "11-20N",
+    "lon_raw": "153-30E",
+    "local": "1943-08-01 0707(L)",
+    "page": "rg38-74851254/p35",
+    "note": "Torpedo attack, from the narrative: \"Fired four torpedoes at a range of 1500 yards\" at the AK (position of 0500, the last typed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.5,
+     11.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-08-02T17:03Z",
+    "lat_raw": "9-25N",
+    "lon_raw": "152-39E",
+    "local": "1943-08-03 0403(L)",
+    "page": "rg38-74851254/p36",
+    "note": "Contact 6A: \"a plane showing running lights and a searchlight\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.65,
+     9.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-08-04T01:52Z",
+    "lat_raw": "08-42N",
+    "lon_raw": "151-26E",
+    "local": "1943-08-04 1252(L)",
+    "page": "rg38-74851254/p36",
+    "note": "\"Sighted EAST FAYU ISLAND ... Obtained land fix.\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.4333,
+     8.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-08-04T08:06Z",
+    "lat_raw": "08-30N",
+    "lon_raw": "151-26E",
+    "local": "1943-08-04 1906(L)",
+    "page": "rg38-74851254/p36",
+    "note": "\"Surfaced and headed westward\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.4333,
+     8.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-08-04T14:32Z",
+    "lat_raw": "08-17N",
+    "lon_raw": "149-54E",
+    "local": "1943-08-05 0132(L)",
+    "page": "rg38-74851254/p37",
+    "note": "Contact 7: \"SJ radar made contact on several ships\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.9,
+     8.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-08-04T14:32Z",
+    "lat_raw": "8-17N",
+    "lon_raw": "149-54E",
+    "local": "1943-08-05 0132(L)",
+    "page": "rg38-74851254/p41",
+    "note": "Description of enemy vessels sighted: 3 Capital Ships (one a large BB) and 1 XCV with 5 DD, 110T, 19-20 knots; \"TOTAL SHIPS - NINE.\"",
+    "fix": "the table gives the submarine's position, as the narrative; kept off the track as a contact row"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.9,
+     8.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-08-04T15:44Z",
+    "lat_raw": "08-15N",
+    "lon_raw": "150-07E",
+    "local": "1943-08-05 0244(L)",
+    "page": "rg38-74851254/p37",
+    "note": "Torpedo attack, from the narrative: \"fired 6 torpedoes at the XCV, then swung right and fired four torpedoes at the BB\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.1167,
+     8.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-08-04T16:30Z",
+    "lat_raw": "08-18.5N",
+    "lon_raw": "149-54E",
+    "local": "1943-08-05 0330(L)",
+    "page": "rg38-74851254/p37",
+    "note": "Contact 8: \"a CL or a large DD\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.9,
+     8.3083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-08-04T16:30Z",
+    "lat_raw": "8-18.5N",
+    "lon_raw": "149-54E",
+    "local": "1943-08-05 0330(L)",
+    "page": "rg38-74851254/p41",
+    "note": "Description of enemy vessels sighted: CL or a DD leader, 110T, about 24 K",
+    "fix": "the table gives the submarine's position, as the narrative; kept off the track as a contact row"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.9,
+     8.3083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-08-06T09:30Z",
+    "lat_raw": "10-11N",
+    "lon_raw": "151-10E",
+    "typed": "10.11N 151-10E",
+    "local": "1943-08-06 2030(L)",
+    "page": "rg38-74851254/p38",
+    "note": "\"Departed area.\" (the submarine's position)",
+    "fix": "latitude typed 10.11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.1667,
+     10.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-08-07T18:16Z",
+    "lat_raw": "13-52N",
+    "lon_raw": "159-25E",
+    "local": "1943-08-08 0516(L)",
+    "page": "rg38-74851254/p38",
+    "note": "\"sighted an American Submarine ... the SWORDFISH\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.4167,
+     13.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-08-12T20:20Z",
+    "lat_raw": "9-25N",
+    "lon_raw": "174-12W",
+    "local": "1943-08-12 0820(Y)",
+    "page": "rg38-74851254/p38",
+    "note": "\"Sighted and exchanged recognition signals with a PBY\" (latitude 9 as typed; on the route from 13-52N 159-25E to 20-38N 162-20W it cannot be 9N) (the submarine's position)",
+    "fix": "off the track: 9-25N lies 300 nm south of the route; probably 19-25N or 29-25N, which cannot be told"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -174.2,
+     9.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "narrative position",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-08-15T22:43Z",
+    "lat_raw": "20-38N",
+    "lon_raw": "162-20W",
+    "local": "1943-08-15 1243(W)",
+    "page": "rg38-74851254/p38",
+    "note": "\"Sighted and exchanged recognition signals with a B-25\" (the submarine's position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -162.3333,
+     20.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl Harbor",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-08-16T22:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1943-08-16 1200(W)",
+    "page": "rg38-74851254/p38",
+    "note": "\"Exchanged recognition signals with U.S.S. POGY and escort PC 596 and Proceeded to Pearl.\" at 0524(W); arrival time not typed, noon assumed (port position)",
+    "fix": "port position, not typed; arrival time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

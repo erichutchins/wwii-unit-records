@@ -1,0 +1,516 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1943-07-08T01:00Z",
+    "end": "1943-08-04T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2167
+     ],
+     [
+      151.45,
+      10.2667
+     ],
+     [
+      144.15,
+      11.1667
+     ],
+     [
+      147.1167,
+      8.9333
+     ],
+     [
+      147.3167,
+      5.1833
+     ],
+     [
+      148.85,
+      6.0833
+     ],
+     [
+      148.8167,
+      6.0667
+     ],
+     [
+      150.5,
+      6.5
+     ],
+     [
+      147.0333,
+      7.4167
+     ],
+     [
+      147.8833,
+      6.9333
+     ],
+     [
+      147.8833,
+      6.9333
+     ],
+     [
+      148.2,
+      11.7333
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-08T01:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "local": "1943-07-07 1300(Y)",
+    "page": "rg38-74856183/p02",
+    "note": "\"Departed Submarine Base, Midway, enroute area, air escort.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-07-14T21:00Z",
+    "lat_raw": "10-20N",
+    "lon_raw": "151-25E",
+    "local": "1943-07-15 0700(K)",
+    "page": "rg38-74856183/p12",
+    "note": "Enemy vessels sighted: \"2CV, 1ACV, 1AV, 2CA, 1CL, Several DD\", course 180, speed 24, \"Formation zigzagging ACV&AV astern\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.4167,
+     10.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-14T22:42Z",
+    "lat_raw": "10-16N",
+    "lon_raw": "151-27E",
+    "local": "1943-07-14 2242(Z)",
+    "page": "rg38-74856183/p14",
+    "note": "Summary of submarine attacks (GCT): Attack 1, 4 Mk 14-3A, 0 hits, on the carrier of the task force (Ship 1). The narrative (p03) times the firing 0742(T) on 15 July",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.45,
+     10.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "posit",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-17T11:00Z",
+    "lat_raw": "11-10N",
+    "lon_raw": "144-09E",
+    "typed": "Lat. 11-10N Long. 144-09E.",
+    "local": "1943-07-17 2100(K)",
+    "page": "rg38-74856183/p03",
+    "note": "\"Position Lat. 11-10N, Long. 144-09E.\" then course 180 \"to route from Borneo to Truk\"",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.15,
+     11.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "buoy",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-19T03:50Z",
+    "lat_raw": "8-56N",
+    "lon_raw": "147-07E",
+    "typed": "Lat. 08-56N Long. 147-07E.",
+    "local": "1943-07-19 1350(K)",
+    "page": "rg38-74856183/p04",
+    "note": "\"Sighted red num buoy, Lat. 08-56N, Long. 147-07E.\"",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.1167,
+     8.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-07-19T21:13Z",
+    "lat_raw": "5-10N",
+    "lon_raw": "147-15E",
+    "local": "1943-07-20 0713(K)",
+    "page": "rg38-74856183/p12",
+    "note": "Enemy vessels sighted: \"Tanker similar NIPPON MARU No. 2\", course 090, speed 13, \"Loaded zig zagging\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.25,
+     5.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-19T22:46Z",
+    "lat_raw": "5-11N",
+    "lon_raw": "147-19E",
+    "local": "1943-07-19 2246(Z)",
+    "page": "rg38-74856183/p14",
+    "note": "Summary of submarine attacks (GCT): Attack 2, four torpedoes, 0 hits, on the tanker (Ship 2) (the narrative p04: 0846(K) 20 July, \"No hits heard or observed\")",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.3167,
+     5.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-20T05:34Z",
+    "lat_raw": "6-05N",
+    "lon_raw": "148-51E",
+    "typed": "Lat. 6\u00b0-05N Long. 148-51E.",
+    "local": "1943-07-20 1534(K)",
+    "page": "rg38-74856183/p05",
+    "note": "\"Sighted two bombers, Type 98, distant five miles ... Lat. 6\u00b0-05N, Long. 148-51E.\" (the aircraft table p13 the same)",
+    "fix": "typed with a degree sign"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.85,
+     6.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-20T06:34Z",
+    "lat_raw": "6-04N",
+    "lon_raw": "148-49E",
+    "local": "1943-07-20 1634(K)",
+    "page": "rg38-74856183/p13",
+    "note": "Aircraft sighted: \"98 Light Bomber\", 270, 500 feet, \"Probably same as above One Plane\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.8167,
+     6.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-07-20T14:43Z",
+    "lat_raw": "6-30N",
+    "lon_raw": "150-30E",
+    "local": "1943-07-21 0043(K)",
+    "page": "rg38-74856183/p12",
+    "note": "Enemy vessels sighted: \"DD, single gun fwd of bridge\", course 050, speed 14, \"Believed to be escorting tanker (cont #2) ... Too dark to identify.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.5,
+     6.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "destroyer",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-20T14:45Z",
+    "lat_raw": "6-30N",
+    "lon_raw": "150-30E",
+    "typed": "Lat. 6\u00b0-30'N Long. 150\u00b0 30'E.",
+    "local": "1943-07-21 0045(K)",
+    "page": "rg38-74856183/p06",
+    "note": "\"Destroyer opened fire. Submerged to 300 feet ... Lat. 6\u00b0-30'N, Long. 150\u00b0 30'E.\" Depth charges 0049-0225",
+    "fix": "typed with degree signs and minute marks"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.5,
+     6.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Satawal",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-22T05:04Z",
+    "lat_raw": "7-25N",
+    "lon_raw": "147-02E",
+    "typed": " ",
+    "local": "1943-07-22 1504(K)",
+    "page": "rg38-74856183/p07",
+    "note": "\"Sighted Satawal Island through low periscope.\" 1509 \"Submerged and approached. Heavily wooded, no signs of activity.\"",
+    "fix": "placed (assumed): off Satawal Island (7-22N 147-02E), in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.0333,
+     7.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-07-23T19:55Z",
+    "lat_raw": "6-55N",
+    "lon_raw": "147-10E",
+    "local": "1943-07-24 0555(K)",
+    "page": "rg38-74856183/p12",
+    "note": "Enemy vessels sighted: \"Tanker - TONAN MARU\", course 073, speed 13, \"Loaded\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.1667,
+     6.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3a",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-23T23:28Z",
+    "lat_raw": "6-56N",
+    "lon_raw": "147-53E",
+    "local": "1943-07-23 2328(Z)",
+    "page": "rg38-74856183/p14",
+    "note": "Summary of submarine attacks (GCT): Attack 3a, 4 TNT Mk 14-3A, 2 hits, on the tanker (Ship 4, \"similar to TONAN MARU No. 2\"); the narrative p07: 0928(K) 24 July \"Fired four torpedoes. At least two hits.\" Attacks 3b-3j (p14-p16) at the \"same\" position, fifteen torpedoes in all, most hitting without effect",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.8833,
+     6.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-07-24T01:20Z",
+    "lat_raw": "6-57N",
+    "lon_raw": "148-00E",
+    "typed": "6-57N 148-ooE",
+    "local": "1943-07-24 1120(K)",
+    "page": "rg38-74856183/p12",
+    "note": "Enemy vessels sighted: \"Destroyer\", course 265, \"High Speed\"",
+    "fix": "ship-contact positions are the target's; the longitude's minutes typed with letters o"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.0,
+     6.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3j",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-24T01:31Z",
+    "lat_raw": "6-56N",
+    "lon_raw": "147-53E",
+    "local": "1943-07-24 0131(Z)",
+    "page": "rg38-74856183/p16",
+    "note": "Summary of submarine attacks (GCT): Attack 3j (\"same\" position), 2 Mk 14-3A; the narrative p08: 1131(K) \"Fired fourteenth torpedo. Hit. No effect.\" and 1132\u00bd(K) the fifteenth, \"No explosion. Had already decided to retain one torpedo for examination by base.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.8833,
+     6.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1943-07-25T07:37Z",
+    "lat_raw": "11-44N",
+    "lon_raw": "148-12E",
+    "local": "1943-07-25 1737(K)",
+    "page": "rg38-74856183/p12",
+    "note": "Enemy vessels sighted: \"Hospital Ship\", course 000, speed 13, \"Similar to BAIKAL MARU.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.2,
+     11.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "hospital ship",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-07-25T07:37Z",
+    "lat_raw": "11-44N",
+    "lon_raw": "148-12E",
+    "typed": "Lat. 11-44N Long. 148-12E.",
+    "local": "1943-07-25 1737(K)",
+    "page": "rg38-74856183/p08",
+    "note": "\"Sighted merchantman ... Own course 010\u00b0T. Lat. 11-44N, Long. 148-12E.\" (identified as a hospital ship; the boat's position)",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.2,
+     11.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-08-04T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1943-08-04 1200(VW)",
+    "page": "rg38-74856183/p08",
+    "note": "\"26 July - 4 August 1943 Enroute Pearl. Daily Dives and drills.\" (the report's period ends 4 August)",
+    "fix": "port position, not typed; time placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

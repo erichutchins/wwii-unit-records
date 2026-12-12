@@ -1,0 +1,182 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1942-05-26T18:30Z",
+    "end": "1942-06-14T15:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.7917,
+      30.5633
+     ],
+     [
+      -177.4333,
+      28.4
+     ],
+     [
+      178.7833,
+      31.4333
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl Harbor",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-05-26T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-05-26 0900(VW)",
+    "page": "rg38-74819779/p54",
+    "note": "\"Underway in accordance with Comtaskfor Seven dispatch 260015 of May 1942. Picked up escort at entrance buoys and proceeded toward Kauai Channel.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Battleships sighted",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-06-04T20:42Z",
+    "lat_raw": "30-33.8N",
+    "lon_raw": "177-47.5W",
+    "typed": "30-33-8N 177-47.5W",
+    "local": "1942-06-04 0842(Y)",
+    "page": "rg38-74819779/p60",
+    "note": "\"In latitude 30-33-8N, longitude 177-47.5W, sighted two vessels believed to be two battleships of Haruna type on course about 250 T.\" (narrative p56 0842 Y: \"Sighted large heavy tops of two vessels bearing 020 T\"; the boat's position)",
+    "fix": "latitude typed \"30-33-8N\", read as 30-33.8"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.7917,
+     30.5633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1942-06-04T20:42Z",
+    "lat_raw": "30-33.8N",
+    "lon_raw": "177-47.5W",
+    "typed": "30-33-8N 177-47.5W",
+    "local": "1942-06-04 0842(Y)",
+    "page": "rg38-74819779/p60",
+    "note": "Description of enemy war vessels sighted: \"two battleships of Haruna type on course about 250 T ... There is some doubt concerning the accuracy of this contact\" (\"Development by periscope approach showed nothing but planes\"); position is the boat's, the vessels bore 020 T hull down",
+    "fix": "the boat's position; the target bore 020 T, range not given"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.7917,
+     30.5633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "station 12 miles 345 from Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-06-06T01:26Z",
+    "lat_raw": "28-24N",
+    "lon_raw": "177-26W",
+    "typed": " ",
+    "local": "1942-06-05 1326(Y)",
+    "page": "rg38-74819779/p57",
+    "note": "\"Surfaced and proceeded to new station, 12 miles bearing 345 from Midway.\" (0730 Y) ... \"dove on new station and patrolled on course 345 - 165 T on a four mile leg.\" (placed from Midway, 28-12N 177-22W)",
+    "fix": "placed 12 nm 345 from Midway, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.4333,
+     28.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "destroyers sighted",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-06-07T17:52Z",
+    "lat_raw": "31-26N",
+    "lon_raw": "178-47E",
+    "local": "1942-06-08 0552(M)",
+    "page": "rg38-74819779/p58",
+    "note": "\"In latitude 31-26N, longitude 178-47E sighted unidentified vessel on horizon bearing 240 T ... Observed two U.S. destroyers of 398 class\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     178.7833,
+     31.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl Harbor",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-06-14T15:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-06-14 0530(VW)",
+    "page": "rg38-74819779/p59",
+    "note": "\"Made contact with escort and proceeded to Pearl Harbor, T.H.\" (port position; the meeting with the escort, off the harbour)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

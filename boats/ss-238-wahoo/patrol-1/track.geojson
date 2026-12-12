@@ -1,0 +1,642 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1942-08-23T18:30Z",
+    "end": "1942-10-17T16:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -159.5,
+      20.8333
+     ],
+     [
+      -159.5833,
+      20.5833
+     ],
+     [
+      170.0833,
+      14.5
+     ],
+     [
+      161.0833,
+      12.75
+     ],
+     [
+      158.0,
+      11.5
+     ],
+     [
+      151.3833,
+      7.45
+     ],
+     [
+      151.0,
+      7.6
+     ],
+     [
+      151.2333,
+      7.3333
+     ],
+     [
+      151.0833,
+      7.8833
+     ],
+     [
+      151.2,
+      7.7667
+     ],
+     [
+      158.8333,
+      12.5833
+     ],
+     [
+      162.5,
+      14.0
+     ],
+     [
+      171.5667,
+      15.8333
+     ],
+     [
+      -168.0,
+      19.3333
+     ],
+     [
+      -161.4,
+      20.5833
+     ],
+     [
+      -161.2667,
+      20.5833
+     ],
+     [
+      -157.9667,
+      21.25
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-23T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-08-23 0900(VW)",
+    "page": "rg38-74859023/p03",
+    "note": "\"Departed Pearl. Made trim dive and received two indoctrinational depth charges from escort.\" (port position)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-24T00:30Z",
+    "lat_raw": "20-50N",
+    "lon_raw": "159-30W",
+    "typed": "Lat.20-50N. Long.159-30 W",
+    "local": "1942-08-23 1500(VW)",
+    "page": "rg38-74859023/p14",
+    "note": "Aircraft table (the submarine's position): USN PBY, course 080, 2000 feet",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -159.5,
+     20.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-24T00:40Z",
+    "lat_raw": "20-35N",
+    "lon_raw": "159-35W",
+    "typed": "Lat.20-35 W Long. 159-35 W",
+    "local": "1942-08-23 1510(VW)",
+    "page": "rg38-74859023/p14",
+    "note": "Aircraft table (the submarine's position): USN PBY, course 080, 2000 feet",
+    "fix": "the latitude is typed W; N meant"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -159.5833,
+     20.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-29T06:30Z",
+    "lat_raw": "14-30N",
+    "lon_raw": "170-05E",
+    "typed": "Lat. 14-30 N Long.170-05 E.",
+    "local": "1942-08-29 1830(M)",
+    "page": "rg38-74859023/p14",
+    "note": "Aircraft table (the submarine's position): \"Radar contact 100 miles east of TAONGI.\" (the narrative p03: \"Position ninety miles East of TAONGI ATOLL\")",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.0833,
+     14.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-30T19:25Z",
+    "lat_raw": "12-45N",
+    "lon_raw": "161-05E",
+    "typed": "Lat.12-45 N Long 161-05 E.",
+    "local": "1942-08-31 0625(L)",
+    "page": "rg38-74859023/p14",
+    "note": "Aircraft table (the submarine's position): large plane, course 000, 3000 feet, \"Sighted at long range. Position 60 miles North of ENIWETOK.\"",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     161.0833,
+     12.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-08-31T19:00Z",
+    "lat_raw": "11-30N",
+    "lon_raw": "158-00E",
+    "typed": "Lat 11-30 N Long 158-00 E",
+    "local": "1942-09-01 0600(L)",
+    "page": "rg38-74859023/p14",
+    "note": "Aircraft table (the submarine's position): \"Radar Contact.\" (the narrative: \"North of PONAPE\")",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.0,
+     11.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-05T19:25Z",
+    "lat_raw": "7-27N",
+    "lon_raw": "151-23E",
+    "typed": " ",
+    "local": "1942-09-06 0525(K)",
+    "page": "rg38-74859023/p14",
+    "note": "Aircraft table: \"15 miles WNW of TRUK\", course east, 2000 feet, \"Sighted while making approach.\" (the attack on the tanker, Ship 1)",
+    "fix": "placed (assumed): 15 miles WNW from Tol Island, Truk (about 7-21N 151-37E), in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.3833,
+     7.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-07T21:50Z",
+    "lat_raw": "7-36N",
+    "lon_raw": "151-00E",
+    "typed": " ",
+    "local": "1942-09-08 0750(K)",
+    "page": "rg38-74859023/p14",
+    "note": "Aircraft table: \"40 miles WNW of TRUK\", reconnaissance bomber type 95 single float biplane, NE, 2000 feet",
+    "fix": "placed (assumed): 40 miles WNW from Tol Island, Truk (about 7-21N 151-37E), in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.0,
+     7.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-14T00:25Z",
+    "lat_raw": "7-20N",
+    "lon_raw": "151-14E",
+    "typed": " ",
+    "local": "1942-09-14 1025(K)",
+    "page": "rg38-74859023/p14",
+    "note": "Aircraft table: \"12 miles W. of PIAANU PASS, TRUK\", reconnaissance bomber type 95, east, 1000 feet, \"Air screen for freighter.\" (Ship 2)",
+    "fix": "placed (assumed): 12 miles W of Piaanu Pass (about 7-20N 151-26E), in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.2333,
+     7.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-20T12:25Z",
+    "lat_raw": "7-43N",
+    "lon_raw": "150-36E",
+    "typed": "Lat. 7-43N Long. 150-36 E.",
+    "local": "1942-09-20 2225(K)",
+    "page": "rg38-74859023/p12",
+    "note": "Ship contacts: course 135, speed 12, \"6500 ton freighter similar to KEIYO MARU\" ... \"Passed about 200 yards abeam during bright moonlight. Sunk.\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.6,
+     7.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-20T14:10Z",
+    "lat_raw": "7-43N",
+    "lon_raw": "150-36E",
+    "typed": "Lat. 7-43N. Long. 150-36 E.",
+    "local": "1942-09-21 0010(K)",
+    "page": "rg38-74859023/p12",
+    "note": "Ship contacts: speed 25, \"Single stackship of about 700 tons oil burning.\" \"This was the escort of above listed ship.\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.6,
+     7.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-24T12:00Z",
+    "lat_raw": "8-03N",
+    "lon_raw": "150-24E",
+    "typed": "Lat. 8-03N. Long. 150-24 E.",
+    "local": "1942-09-24 2200(K)",
+    "page": "rg38-74859023/p12",
+    "note": "Ship contacts: course 270, speed 12, \"Patrol boat similar to our old 110 ft S/M chasers.\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.4,
+     8.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-29T19:20Z",
+    "lat_raw": "7-53N",
+    "lon_raw": "151-05E",
+    "typed": " ",
+    "local": "1942-09-30 0520(K)",
+    "page": "rg38-74859023/p15",
+    "note": "Aircraft table: \"45 miles NW of TRUK\", small fast planes, west, 4000 feet, \"Formation flight observed at long range.\"",
+    "fix": "placed (assumed): 45 miles NW from Tol Island, Truk (about 7-21N 151-37E), in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.0833,
+     7.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-09-29T19:45Z",
+    "lat_raw": "7-58N",
+    "lon_raw": "151-02E",
+    "typed": "Lat. 7-58 N. Long.151-02E.",
+    "local": "1942-09-30 0545(K)",
+    "page": "rg38-74859023/p13",
+    "note": "Ship contacts: course 170-075, speed 18, \"Aircraft tender CHIYODA. No planes on deck.\" \"Unscreened. Headed for NORTH PASS, TRUK.\"",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.0333,
+     7.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-09-30T21:00Z",
+    "lat_raw": "7-46N",
+    "lon_raw": "151-12E",
+    "typed": " ",
+    "local": "1942-10-01 0700(K)",
+    "page": "rg38-74859023/p15",
+    "note": "Aircraft table: \"35 miles NW of TRUK\", small seaplane, east, 2000 feet",
+    "fix": "placed (assumed): 35 miles NW from Tol Island, Truk (about 7-21N 151-37E), in words"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.2,
+     7.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-10-04T20:54Z",
+    "lat_raw": "9-15N",
+    "lon_raw": "149-00E",
+    "typed": "Lat. 9-15 N. Long.149-00E.",
+    "local": "1942-10-05 0654(K)",
+    "page": "rg38-74859023/p13",
+    "note": "Ship contacts: course 345-000, speed 14, \"Aircraft carrier RYUJO and two AMAGIRI class destroyers.\" \"No aircraft on flight deck.\" (the narrative p11: the chase abandoned at 1200; JANAC lists no loss)",
+    "fix": "ship-contact positions are the target's; typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.0,
+     9.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-10-09T02:40Z",
+    "lat_raw": "12-35N",
+    "lon_raw": "158-50E",
+    "typed": "Lat.12-35 N Long.158-50E.",
+    "local": "1942-10-09 1240(K)",
+    "page": "rg38-74859023/p15",
+    "note": "Aircraft table (the submarine's position): unidentified, east, 3000 feet, \"Sighted at long range.\"",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.8333,
+     12.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-10-09T20:00Z",
+    "lat_raw": "14-00N",
+    "lon_raw": "162-30E",
+    "typed": "Lat.14-00 N Long 162-30E.",
+    "local": "1942-10-10 0700(L)",
+    "page": "rg38-74859023/p15",
+    "note": "Aircraft table (the submarine's position): \"Radar contact at two miles.\"",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     162.5,
+     14.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-10-11T01:20Z",
+    "lat_raw": "15-50N",
+    "lon_raw": "171-34E",
+    "typed": "Lat. 15-50 N. Long. 171-34E.",
+    "local": "1942-10-11 1220(L)",
+    "page": "rg38-74859023/p15",
+    "note": "Aircraft table (the submarine's position): two motored bomber similar to Mitsubishi 97 Army heavy bomber, southwest, 3000-4000 feet",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.5667,
+     15.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-10-15T20:45Z",
+    "lat_raw": "19-20N",
+    "lon_raw": "168-00W",
+    "typed": "Lat.19-20N Long.168-00W.",
+    "local": "1942-10-15 0945(X)",
+    "page": "rg38-74859023/p15",
+    "note": "Aircraft table (the submarine's position): USN PBY, west, 2000 feet",
+    "fix": "typed with Lat./Long."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -168.0,
+     19.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 17",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-10-17T00:30Z",
+    "lat_raw": "20-35N",
+    "lon_raw": "161-24W",
+    "typed": "Lat.2035 N Long. 161-24 E.",
+    "local": "1942-10-16 1500(VW)",
+    "page": "rg38-74859023/p15",
+    "note": "Aircraft table (the submarine's position): USN PBY, east, 1200 feet (the zone typed with a blotted first letter)",
+    "fix": "the longitude is typed E; W meant (the boat is a day west of Pearl, crossed from 168W)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -161.4,
+     20.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 18",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-10-17T03:20Z",
+    "lat_raw": "20-35N",
+    "lon_raw": "161-16W",
+    "typed": "Lat.20-35 N. Long.161-16.5 E.",
+    "local": "1942-10-16 1750(VW)",
+    "page": "rg38-74859023/p15",
+    "note": "Aircraft table (the submarine's position): USN PBY, east, 1600 feet (the narrative p10: \"Sighted U.S.N. PBY flying E. altitude 1600 feet.\")",
+    "fix": "the longitude is typed E; W meant (as Air 17); the half minute dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -161.2667,
+     20.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-10-17T16:00Z",
+    "lat_raw": "21-15N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-10-17 0630(VW)",
+    "page": "rg38-74859023/p10",
+    "note": "\"Met escort at rendezvous and proceeded to Pearl.\" (the report's period ends 17 October)",
+    "fix": "placed (assumed): the escort rendezvous off Pearl Harbor, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.25
+    ]
+   }
+  }
+ ]
+}

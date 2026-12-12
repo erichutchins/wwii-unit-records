@@ -1,0 +1,697 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 4,
+    "start": "1944-04-06T05:30Z",
+    "end": "1944-04-27T20:10Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      115.7333,
+      -32.05
+     ],
+     [
+      114.1667,
+      -21.95
+     ],
+     [
+      114.1667,
+      -21.95
+     ],
+     [
+      119.1667,
+      -14.5
+     ],
+     [
+      119.55,
+      -14.0333
+     ],
+     [
+      120.2333,
+      -11.2
+     ],
+     [
+      123.0167,
+      -9.3833
+     ],
+     [
+      124.5,
+      -3.55
+     ],
+     [
+      129.5,
+      6.1167
+     ],
+     [
+      129.4333,
+      6.5333
+     ],
+     [
+      129.5,
+      9.55
+     ],
+     [
+      120.7833,
+      19.7833
+     ],
+     [
+      120.5333,
+      19.8
+     ],
+     [
+      119.8833,
+      18.2333
+     ],
+     [
+      119.7833,
+      18.1
+     ],
+     [
+      119.75,
+      18.0667
+     ],
+     [
+      122.35,
+      19.5333
+     ],
+     [
+      124.1,
+      17.5667
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Fremantle",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-06T05:30Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "typed": " ",
+    "local": "1944-04-06 1330(H)",
+    "page": "rg38-74824805/p03",
+    "note": "\"Underway from Fremantle, W.A. in company with CCD.\" (\"All times Hypo\"; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Exmouth Gulf",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-09T01:50Z",
+    "lat_raw": "21-57S",
+    "lon_raw": "114-10E",
+    "typed": " ",
+    "local": "1944-04-09 0950(H)",
+    "page": "rg38-74824805/p03",
+    "note": "\"Moored to fuel barge at Exmouth.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1667,
+     -21.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Exmouth Gulf",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-09T06:14Z",
+    "lat_raw": "21-57S",
+    "lon_raw": "114-10E",
+    "typed": " ",
+    "local": "1944-04-09 1414(H)",
+    "page": "rg38-74824805/p03",
+    "note": "\"Underway from Exmouth having received 95?? gallons of Diesel oil ... Proceeded toward Ombai Straits\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1667,
+     -21.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-11T05:37Z",
+    "lat_raw": "14-30S",
+    "lon_raw": "119-10E",
+    "local": "1944-04-11 1337(H)",
+    "page": "rg38-74824805/p14",
+    "note": "Aircraft contacts: Betty or Sally, 10 miles, 220, Sight; \"S/M possibly sighted.\"",
+    "fix": "zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.1667,
+     -14.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-11T08:22Z",
+    "lat_raw": "14-02S",
+    "lon_raw": "119-33E",
+    "local": "1944-04-11 1622(H)",
+    "page": "rg38-74824805/p14",
+    "note": "Aircraft contacts: Betty or Sally, ? miles, 040, Sight; \"S/M not sighted\"",
+    "fix": "zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.55,
+     -14.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-11T22:25Z",
+    "lat_raw": "11-12S",
+    "lon_raw": "120-14E",
+    "local": "1944-04-12 0625(H)",
+    "page": "rg38-74824805/p14",
+    "note": "Aircraft contacts: unknown, 12 miles, 130, Sight",
+    "fix": "zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2333,
+     -11.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-12T21:40Z",
+    "lat_raw": "9-23S",
+    "lon_raw": "123-01E",
+    "local": "1944-04-13 0540(H)",
+    "page": "rg38-74824805/p14",
+    "note": "Aircraft contacts: Patrol, 10 miles, 000, Sight",
+    "fix": "zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.0167,
+     -9.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-04-14T06:33Z",
+    "lat_raw": "5-29S",
+    "lon_raw": "125-36E",
+    "typed": "5-?9S 125-36E",
+    "local": "1944-04-14 1433(H)",
+    "page": "rg38-74824805/p14",
+    "note": "Aircraft contacts: Betty, ? miles, 030, Radar; \"S/M not attacked\"",
+    "fix": "second figure of the latitude faint; 2 assumed, kept off the track; zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.6,
+     -5.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-04-14T15:00Z",
+    "lat_raw": "3-26S",
+    "lon_raw": "125-28E",
+    "typed": "3-263 125-28E",
+    "local": "1944-04-14 2300(H)",
+    "page": "rg38-74824805/p13",
+    "note": "Ship contacts: 2 AKs 2 DD 2 PC, 21500, 263-13 1/2, SJ; \"Convoy missed\"",
+    "fix": "ship-contact positions are the target's; zone H as the narrative (\"All times Hypo\"), not typed in the tables; latitude typed 3-263, the S struck as a 3"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.4667,
+     -3.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-14T19:20Z",
+    "lat_raw": "3-33S",
+    "lon_raw": "124-30E",
+    "local": "1944-04-15 0320(H)",
+    "page": "rg38-74824805/p15",
+    "note": "Torpedo attack No. 1 (time typed H): four torpedoes, tubes 3-6",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.5,
+     -3.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-18T01:44Z",
+    "lat_raw": "6-07N",
+    "lon_raw": "129-30E",
+    "local": "1944-04-18 0944(H)",
+    "page": "rg38-74824805/p14",
+    "note": "Aircraft contacts: Mavis, 18 miles, 090, Sight",
+    "fix": "zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5,
+     6.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-18T05:40Z",
+    "lat_raw": "6-32N",
+    "lon_raw": "129-26E",
+    "local": "1944-04-18 1340(H)",
+    "page": "rg38-74824805/p14",
+    "note": "Aircraft contacts: unknown, 18 miles, Radar",
+    "fix": "zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4333,
+     6.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-18T22:52Z",
+    "lat_raw": "9-33N",
+    "lon_raw": "129-30E",
+    "local": "1944-04-19 0652(H)",
+    "page": "rg38-74824805/p14",
+    "note": "Aircraft contacts: 2 unknown, ?&10 miles, Radar; \"S/M not attacked\"",
+    "fix": "zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5,
+     9.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-04-21T21:23Z",
+    "lat_raw": "18-15N",
+    "lon_raw": "126-00E",
+    "typed": "1?-15N 126-00E",
+    "local": "1944-04-22 0523(H)",
+    "page": "rg38-74824805/p14",
+    "note": "Aircraft contacts: Patrol, 15 miles, 330, Sight",
+    "fix": "second figure of the latitude faint; 18 assumed from Ship 2 that night, kept off the track; zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.0,
+     18.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-04-22T15:50Z",
+    "lat_raw": "19-27N",
+    "lon_raw": "122-55E",
+    "local": "1944-04-22 2350(H)",
+    "page": "rg38-74824805/p13",
+    "note": "Ship contacts: Small, 15000, Sighted light; \"Avoided too small\"",
+    "fix": "ship-contact positions are the target's; zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.9167,
+     19.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-04-24T21:37Z",
+    "lat_raw": "19-46N",
+    "lon_raw": "120-46E",
+    "local": "1944-04-25 0537(H)",
+    "page": "rg38-74824805/p13",
+    "note": "Ship contacts: S/M, 1000, Sight; \"Avoided\"",
+    "fix": "ship-contact positions are the target's; zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7667,
+     19.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-24T21:44Z",
+    "lat_raw": "19-47N",
+    "lon_raw": "120-47E",
+    "local": "1944-04-25 0544(H)",
+    "page": "rg38-74824805/p14",
+    "note": "Aircraft contacts: Betty, ? miles, 000, Sight; \"S/m bombed\"",
+    "fix": "zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7833,
+     19.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-04-25T04:47Z",
+    "lat_raw": "19-48N",
+    "lon_raw": "120-32E",
+    "local": "1944-04-25 1247(H)",
+    "page": "rg38-74824805/p13",
+    "note": "Ship contacts: 7 AK 6 escorts, 26000, 190-8, Peris; \"Convoy - four AK or AP sunk, 1 damaged\"",
+    "fix": "ship-contact positions are the target's; zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.5333,
+     19.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-25T04:47Z",
+    "lat_raw": "19-48N",
+    "lon_raw": "120-32E",
+    "local": "1944-04-25 1247(H)",
+    "page": "rg38-74824805/p14",
+    "note": "Aircraft contacts: Patrol, 10 miles, Convoying, Sight (peris); \"Protecting Convoy\"",
+    "fix": "zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.5333,
+     19.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-25T17:33Z",
+    "lat_raw": "18-14N",
+    "lon_raw": "119-53E",
+    "local": "1944-04-26 0133(H)",
+    "page": "rg38-74824805/p17",
+    "note": "Torpedo attack No. 2 (time typed H)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.8833,
+     18.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-25T18:37Z",
+    "lat_raw": "18-06N",
+    "lon_raw": "119-47E",
+    "typed": "18-06N 11?-4?E",
+    "local": "1944-04-26 0237(H)",
+    "page": "rg38-74824805/p19",
+    "note": "Torpedo attack No. 3 (time typed H): \"1 AK or AP of 5,000 tons; 1 AK or AP of 6,000 tons and 1 AK or AP of 7,000 tons\" sunk (p20)",
+    "fix": "longitude faint; 119-47E is JANAC's position for YOSHIDA MARU NO 1 (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7833,
+     18.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-25T19:42Z",
+    "lat_raw": "18-04N",
+    "lon_raw": "119-45E",
+    "typed": "18-04N 119-4?E",
+    "local": "1944-04-26 0342(H)",
+    "page": "rg38-74824805/p22",
+    "note": "Torpedo attack No. 4 (time typed H): ships sunk \"None\" (p23)",
+    "fix": "last figure of the longitude faint; 5 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.75,
+     18.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-04-27T02:30Z",
+    "lat_raw": "19-32N",
+    "lon_raw": "122-21E",
+    "local": "1944-04-27 1030(H)",
+    "page": "rg38-74824805/p13",
+    "note": "Ship contacts: Trawler, 1500, Stopped, Peris; \"Sunk by gunfire\"",
+    "fix": "ship-contact positions are the target's; zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.35,
+     19.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 1",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-27T03:10Z",
+    "lat_raw": "19-32N",
+    "lon_raw": "122-21E",
+    "local": "1944-04-27 1110(H)",
+    "page": "rg38-74824805/p24",
+    "note": "Gun attack No. 1 (time typed H): \"One seventy-five ton fishing trawler\" sunk",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.35,
+     19.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 2",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-04-27T20:10Z",
+    "lat_raw": "17-34N",
+    "lon_raw": "124-06E",
+    "local": "1944-04-28 0410(H)",
+    "page": "rg38-74824805/p25",
+    "note": "Gun attack No. 2 (time typed H): \"One one hundred and twenty five ton steam trawler\" sunk; the narrative puts it before 0628 (p11)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.1,
+     17.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 4,
+    "on_track": false,
+    "utc": "1944-04-28T06:10Z",
+    "lat_raw": "17-34N",
+    "lon_raw": "124-06E",
+    "local": "1944-04-28 1410(H)",
+    "page": "rg38-74824805/p13",
+    "note": "Ship contacts: Trawler, 16000, 090-4, Sight; \"Sunk by gunfire\" (Gun Attack 2, whose sheet and the narrative give 0410)",
+    "fix": "ship-contact positions are the target's; zone H as the narrative (\"All times Hypo\"), not typed in the tables"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.1,
+     17.5667
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1062 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 10,
+    "start": "1944-04-26T03:25Z",
+    "end": "1944-06-11T19:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.0333,
+      -27.4667
+     ],
+     [
+      150.45,
+      -10.3333
+     ],
+     [
+      150.45,
+      -10.3333
+     ],
+     [
+      144.5667,
+      13.55
+     ],
+     [
+      143.7667,
+      11.4333
+     ],
+     [
+      143.6,
+      12.4167
+     ],
+     [
+      144.2833,
+      13.5667
+     ],
+     [
+      144.2833,
+      13.5833
+     ],
+     [
+      144.6,
+      13.5333
+     ],
+     [
+      144.75,
+      15.25
+     ],
+     [
+      144.8833,
+      15.3667
+     ],
+     [
+      144.2833,
+      18.1167
+     ],
+     [
+      144.9833,
+      16.3833
+     ],
+     [
+      141.4333,
+      18.1333
+     ],
+     [
+      152.6667,
+      20.0667
+     ],
+     [
+      152.8,
+      20.1667
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Brisbane",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-04-26T03:25Z",
+    "lat_raw": "27-28S",
+    "lon_raw": "153-02E",
+    "typed": " ",
+    "local": "1944-04-26 1325(K)",
+    "page": "rg38-74848422/p272",
+    "note": "\"Underway from BRISBANE, AUSTRALIA, in accordance with C.T.F. 72 operation order S25-44, en route patrol area in MARIANAS.\" (\"All times (-10) unless otherwise noted\"; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.0333,
+     -27.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Milne Bay",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-01T01:40Z",
+    "lat_raw": "10-20S",
+    "lon_raw": "150-27E",
+    "typed": " ",
+    "local": "1944-05-01 1140(K)",
+    "page": "rg38-74848422/p272",
+    "note": "\"Moored alongside U.S.S. EURYALE. Fueled to capacity.\" (the tender at Milne Bay, as the prologue's \"en route MILNE BAY\"; port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.45,
+     -10.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Milne Bay",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-02T05:18Z",
+    "lat_raw": "10-20S",
+    "lon_raw": "150-27E",
+    "typed": " ",
+    "local": "1944-05-02 1518(K)",
+    "page": "rg38-74848422/p272",
+    "note": "\"Underway en route patrol area, escorted by H.M.A.S. SWAN, proceeding up safety lane.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.45,
+     -10.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-07T21:30Z",
+    "lat_raw": "13-27N",
+    "lon_raw": "144-38E",
+    "typed": " ",
+    "local": "1944-05-08 0730(K)",
+    "page": "rg38-74848422/p292",
+    "note": "Ship contacts (date typed \"May 8\"): In PORT APRA: 7 AK, 5 Mi., Anchored, P; \"Behind reef in PORT APRA.\"",
+    "fix": "ship-contact positions are the target's; placed at Port Apra, Guam (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6333,
+     13.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-08T03:05Z",
+    "lat_raw": "13-42N",
+    "lon_raw": "144-22E",
+    "local": "1944-05-08 1305(K)",
+    "page": "rg38-74848422/p292",
+    "note": "Ship contacts (date typed \"May 8\"): 6 or 7 AK 3 TB, 1PC, 1PG, 10 Mi., 185 - 8, P; \"Attack # 1.\" (latitude overtyped)",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.3667,
+     13.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-08T04:32Z",
+    "lat_raw": "13-33N",
+    "lon_raw": "144-34E",
+    "typed": "13-33N 144-34.5E",
+    "local": "1944-05-08 1432(K)",
+    "page": "rg38-74848422/p295",
+    "note": "Torpedo attack form, time typed (-10): \"Convoy of six or seven ships standing in to PORT APRA from the northwest\"; damaged \"1 AK 5,000 tons\"",
+    "fix": "144-34.5 E typed; the half minute dropped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.5667,
+     13.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-08T18:56Z",
+    "lat_raw": "13-27N",
+    "lon_raw": "144-38E",
+    "typed": " ",
+    "local": "1944-05-09 0456(K)",
+    "page": "rg38-74848422/p294",
+    "note": "Aircraft contacts (date typed \"May 9\"): Off PORT APRA: Unknown, 6 Mi., SN; \"Pre-dawn sweep - sighted exhausts.\"",
+    "fix": "placed at Port Apra, Guam (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6333,
+     13.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-08T22:05Z",
+    "lat_raw": "13-27N",
+    "lon_raw": "144-38E",
+    "typed": " ",
+    "local": "1944-05-09 0805(K)",
+    "page": "rg38-74848422/p292",
+    "note": "Ship contacts (date typed \"May 9\"): Standing out of PORT APRA: 1 AP 6 AK and 5 escorts, 6 Mi., Various, P; \"Attack # 2.\"",
+    "fix": "ship-contact positions are the target's; placed at Port Apra, Guam (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6333,
+     13.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-09T19:40Z",
+    "lat_raw": "11-26N",
+    "lon_raw": "143-46E",
+    "local": "1944-05-10 0540(K)",
+    "page": "rg38-74848422/p296",
+    "note": "Torpedo attack form, time typed (-10): the convoy that left Port Apra on 9 May; sank \"1 AP similar TATUTAKU MARU\" and \"1 AP identified as MIKAGE MARU #18\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.7667,
+     11.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-10T03:35Z",
+    "lat_raw": "12-25N",
+    "lon_raw": "143-36E",
+    "local": "1944-05-10 1335(K)",
+    "page": "rg38-74848422/p294",
+    "note": "Aircraft contacts (date typed \"May 10\"): BETTY, 2 Mi., Various, P; \"Near crippled ship\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.6,
+     12.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-11T10:36Z",
+    "lat_raw": "13-34N",
+    "lon_raw": "144-17E",
+    "local": "1944-05-11 2036(K)",
+    "page": "rg38-74848422/p294",
+    "note": "Aircraft contacts (date typed \"May 11\"): Unknown, 2300 yds, R(SJ); \"Night plane off GUAM\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.2833,
+     13.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-11T10:38Z",
+    "lat_raw": "13-35N",
+    "lon_raw": "144-17E",
+    "local": "1944-05-11 2038(K)",
+    "page": "rg38-74848422/p294",
+    "note": "Aircraft contacts (date typed \"May 11\"): Unknown, 1 Mi., SN; \"Night plane, burning running lights.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.2833,
+     13.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-11T19:49Z",
+    "lat_raw": "15-16N",
+    "lon_raw": "145-30E",
+    "local": "1944-05-12 0549(K)",
+    "page": "rg38-74848422/p292",
+    "note": "Ship contacts (date typed \"May 12\"): 1 DD and 1 PC, 6 Mi., Various, SN and P; \"Could not close. Probably dawn A/S Sweep.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5,
+     15.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-12T02:00Z",
+    "lat_raw": "15-23N",
+    "lon_raw": "143-36E",
+    "local": "1944-05-12 1200(K)",
+    "page": "rg38-74848422/p292",
+    "note": "Ship contacts (date typed \"May 12\"): 1 PC and 1 A/S vessel, 7 Mi., Various, P; \"A/S sweep off SAIPAN. Assisted by planes, together they dropped 51 depth charges or bombs.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.6,
+     15.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-13T17:50Z",
+    "lat_raw": "15-38N",
+    "lon_raw": "154-48E",
+    "local": "1944-05-14 0350(K)",
+    "page": "rg38-74848422/p294",
+    "note": "Aircraft contacts (date typed \"May 14\"): Unknown, 5 Mi., SN; \"Burning running lights.\" (faint; longitude reads 154, east of the area)",
+    "fix": "time digit faint, 0 assumed for the sort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.8,
+     15.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-16T15:30Z",
+    "lat_raw": "14-09N",
+    "lon_raw": "145-58E",
+    "local": "1944-05-17 0130(K)",
+    "page": "rg38-74848422/p292",
+    "note": "Ship contacts (date typed \"May 17\"): 1 AK, 2DE, 1 PC, 1 PG, 8 Mi., 000 8, R",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.9667,
+     14.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-19T09:54Z",
+    "lat_raw": "12-08N",
+    "lon_raw": "144-28E",
+    "local": "1944-05-19 1954(K)",
+    "page": "rg38-74848422/p292",
+    "note": "Ship contacts (date typed \"May 19\"): 1 SS, 10 Mi., Various, R; \"Probably SANDLANCE\" (time's third digit overtyped)",
+    "fix": "ship-contact positions are the target's; time overtyped, 1954 or 1944"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.4667,
+     12.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-20T04:43Z",
+    "lat_raw": "13-42N",
+    "lon_raw": "144-39E",
+    "local": "1944-05-20 1443(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"May 20\"): 1 AP, 3 PC 1 PG., 9 Mi., 190 10, P; \"Attack # 3.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.65,
+     13.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-20T05:52Z",
+    "lat_raw": "13-32N",
+    "lon_raw": "144-36E",
+    "local": "1944-05-20 1552(K)",
+    "page": "rg38-74848422/p297",
+    "note": "Torpedo attack form, time typed (-10): \"sighted target headed for PORT APRA standing in from northwest\"; damaged \"1 AP, similar to ATUTA MARU\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6,
+     13.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-21T04:00Z",
+    "lat_raw": "13-30N",
+    "lon_raw": "144-36E",
+    "local": "1944-05-21 1400(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"May 21\"): 1 DD, 10 Mi., Various 12, P; \"On A/S sweep. Made approach but could not close.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6,
+     13.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-22T03:48Z",
+    "lat_raw": "16-09N",
+    "lon_raw": "141-02E",
+    "local": "1944-05-22 1348(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"May 22\"): 1 SS, 12 Mi., Various, SD; \"Probably friendly\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.0333,
+     16.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-22T06:24Z",
+    "lat_raw": "16-24N",
+    "lon_raw": "140-30E",
+    "local": "1944-05-22 1624(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"May22\"): 1 SS, 10 Mi., Various, SD; \"Probably friendly.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.5,
+     16.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-22T10:03Z",
+    "lat_raw": "16-10N",
+    "lon_raw": "140-58E",
+    "local": "1944-05-22 2003(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"May 22\"): 1 SS, 7 Mi, Various, R; \"Probably friendly.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.9667,
+     16.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-23T09:52Z",
+    "lat_raw": "15-05N",
+    "lon_raw": "144-11E",
+    "local": "1944-05-23 1952(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"May 23\"): 1 SS, 3 Mi, Various, R; \"Probably friendly.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.1833,
+     15.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-23T21:05Z",
+    "lat_raw": "13-42N",
+    "lon_raw": "144-44E",
+    "local": "1944-05-24 0705(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"May 24\"): 1 AP, 1 AK and escorts, 10 Mi., 030 8, P; \"Could not close.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.7333,
+     13.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-24T16:04Z",
+    "lat_raw": "15-15N",
+    "lon_raw": "144-45E",
+    "local": "1944-05-25 0204(K)",
+    "page": "rg38-74848422/p294",
+    "note": "Aircraft contacts (date typed \"May 25\"): Unknown, 5 Mi., R(SJ); \"Night plane off SAIPAN, unlighted.\" (faint)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.75,
+     15.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-24T17:03Z",
+    "lat_raw": "15-22N",
+    "lon_raw": "144-53E",
+    "local": "1944-05-25 0303(K)",
+    "page": "rg38-74848422/p294",
+    "note": "Aircraft contacts (date typed \"May 25\"): Unknown, 4 Mi., R(SJ); \"Night plane off SAIPAN, unlighted.\" (faint)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.8833,
+     15.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-24T17:40Z",
+    "lat_raw": "15-23N",
+    "lon_raw": "145-06E",
+    "local": "1944-05-25 0340(K)",
+    "page": "rg38-74848422/p294",
+    "note": "Aircraft contacts (date typed \"May 25\"): Unknown, 6 Mi., R(SJ); \"Night plane off SAIPAN, unlighted.\" (faint)",
+    "fix": "time digit faint, 0 assumed for the sort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.1,
+     15.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-24T23:15Z",
+    "lat_raw": "15-20N",
+    "lon_raw": "145-31E",
+    "local": "1944-05-25 0915(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"May 25\"): 1 AP, 1 DD 1 AK, 3 PC, 10 Mi., 285 10, P; \"Closed, trailed and searched but lost contact.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5167,
+     15.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-26T03:47Z",
+    "lat_raw": "16-04N",
+    "lon_raw": "140-28E",
+    "local": "1944-05-26 1347(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"May 26\"): 1 SS, 15 Mi., Various, SD; \"Probably friendly.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4667,
+     16.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-27T19:54Z",
+    "lat_raw": "18-07N",
+    "lon_raw": "144-17E",
+    "local": "1944-05-28 0554(K)",
+    "page": "rg38-74848422/p294",
+    "note": "Aircraft contacts (date typed \"May 28\"): MAVIS, 8 Mi., Various, SD; \"Air escort for convoy.\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.2833,
+     18.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-27T21:26Z",
+    "lat_raw": "18-03N",
+    "lon_raw": "144-05E",
+    "local": "1944-05-28 0726(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"May 28\"): 2 AK, 1 TB 2 PC, 1 PG, 1? Mi., 150 7, SD; \"Attack # 4\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.0833,
+     18.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-28T15:34Z",
+    "lat_raw": "16-23N",
+    "lon_raw": "144-59E",
+    "local": "1944-05-29 0134(K)",
+    "page": "rg38-74848422/p298",
+    "note": "Torpedo attack form, typed \"16\u00b0-23' N ... 144\u00b0 59' E\", no zone (K as the narrative): a convoy \"on ENTIRE-SAIPAN route headed SAIPAN\"; sank \"1 - 5,000 Ton AK 1 - 3,000 Ton AK\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.9833,
+     16.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 18",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-29T23:03Z",
+    "lat_raw": "15-33N",
+    "lon_raw": "145-23E",
+    "local": "1944-05-30 0903(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"May 30\"): 3 AK, 3 PC 1 PG, 20 Mi., 315 8, P; \"Attack # 5\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.3833,
+     15.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 19",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-31T11:27Z",
+    "lat_raw": "17-08N",
+    "lon_raw": "141-29E",
+    "local": "1944-05-31 2127(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"May 31\"): 1 SS, 3 Mi., Various, R; \"Friendly, probably SHARK.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.4833,
+     17.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-31T17:33Z",
+    "lat_raw": "18-08N",
+    "lon_raw": "141-26E",
+    "local": "1944-06-01 0333(K)",
+    "page": "rg38-74848422/p299",
+    "note": "Torpedo attack form, typed \"18\u00b0 08' N ... 141\u00b0 26' E\", no zone (K as the narrative): a convoy \"on SAIPAN-EMPIRE route\"; four stern torpedoes missed",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.4333,
+     18.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 20",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-06-01T00:57Z",
+    "lat_raw": "18-00N",
+    "lon_raw": "143-11E",
+    "local": "1944-06-01 1057(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"June 1\"): Large Convoy, 25 Mi, 320 8, SD; \"No torpedoes, trailed and sent contact report.\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.1833,
+     18.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 21",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-06-01T07:30Z",
+    "lat_raw": "18-49N",
+    "lon_raw": "142-06E",
+    "local": "1944-06-01 1730(K)",
+    "page": "rg38-74848422/p293",
+    "note": "Ship contacts (date typed \"June 1\"): 1 SS, 12 Mi., Various, SD; \"USS PILOTFISH\"",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1,
+     18.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-06-03T00:00Z",
+    "lat_raw": "19-50N",
+    "lon_raw": "152-25E",
+    "local": "1944-06-03 1000(K)",
+    "page": "rg38-74848422/p294",
+    "note": "Aircraft contacts (date typed \"June 3\"): MAVIS, 15 Mi., 020, SD; \"Dove\" (time overtyped)",
+    "fix": "time digit faint, 0 assumed for the sort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.4167,
+     19.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-06-03T02:46Z",
+    "lat_raw": "20-04N",
+    "lon_raw": "152-40E",
+    "local": "1944-06-03 1246(K)",
+    "page": "rg38-74848422/p294",
+    "note": "Aircraft contacts (date typed \"June 3\"): MAVIS, 10 Mi., 310, SD; \"Dove\"",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.6667,
+     20.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-06-03T04:20Z",
+    "lat_raw": "20-10N",
+    "lon_raw": "152-48E",
+    "typed": "20-10N 152-48N",
+    "local": "1944-06-03 1420(K)",
+    "page": "rg38-74848422/p294",
+    "note": "Aircraft contacts (date typed \"June 3\"): EMILY, 10 Mi., 190, SD; \"Dove\" (longitude typed with N)",
+    "fix": "longitude typed 152-48N"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.8,
+     20.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-06-11T19:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-06-11 0930(VW)",
+    "page": "rg38-74848422/p291",
+    "note": "\"Arrived Submarine Base, PEARL HARBOR, T.H.\" (port position)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

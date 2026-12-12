@@ -1,0 +1,372 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 8,
+    "start": "1943-07-25T17:30Z",
+    "end": "1943-09-17T18:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      122.1917,
+      24.85
+     ],
+     [
+      120.1083,
+      25.7917
+     ],
+     [
+      123.6167,
+      24.7333
+     ],
+     [
+      124.8542,
+      25.2583
+     ],
+     [
+      153.9167,
+      24.25
+     ],
+     [
+      -177.3667,
+      28.2
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-07-25T17:30Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-07-25 0530(Y)",
+    "page": "rg38-74843681/p04",
+    "note": "'Repairs completed, got underway and stood out to sea.' (the first start, 22 July, and the second, 23 July, each returned to Midway with the after battery hatch leaking, p03)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-08-08T20:34Z",
+    "lat_raw": "24-51 N",
+    "lon_raw": "122-11-30 E",
+    "local": "1943-08-09 0534(I)",
+    "page": "rg38-74843681/p18",
+    "note": "'Similar to KISO MARU. Approx 4000 tons, lightly loaded. Merchant flag painted on side. Escort large trawler' (Part V; faint carbon, read where legible; the table types no zone, the narrative's I assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.1917,
+     24.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-08-08T21:33Z",
+    "lat_raw": "24-51N",
+    "lon_raw": "122-11-30E",
+    "local": "1943-08-08 2133(Z)",
+    "page": "rg38-74843681/p22",
+    "note": "Summary of submarine attacks (G.C.T.): AK, three torpedoes, 1 hit, 4500 tons sunk (JANAC SEKKO MARU, 9 August, 24-51N 122-12E)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.1917,
+     24.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-08-14T10:50Z",
+    "lat_raw": "25-45 N",
+    "lon_raw": "121-50 E",
+    "local": "1943-08-14 1950(I)",
+    "page": "rg38-74843681/p19",
+    "note": "'Small trawler type patrol.' (Part V; faint carbon, read where legible; the table types no zone, the narrative's I assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.8333,
+     25.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-08-16T22:55Z",
+    "lat_raw": "25-47-30 N",
+    "lon_raw": "120-06-30 E",
+    "local": "1943-08-17 0755(I)",
+    "page": "rg38-74843681/p19",
+    "note": "'1 AK similar to ... About 2000 tons.' (Part V; faint carbon, read where legible; the table types no zone, the narrative's I assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.1083,
+     25.7917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-08-17T00:04Z",
+    "lat_raw": "25-47-30N",
+    "lon_raw": "120-06-30E",
+    "local": "1943-08-17 0004(Z)",
+    "page": "rg38-74843681/p22",
+    "note": "Summary of submarine attacks (G.C.T.): AK, four torpedoes, no hits",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.1083,
+     25.7917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-08-17T12:30Z",
+    "lat_raw": "25-16 N",
+    "lon_raw": "120-11-30 E",
+    "local": "1943-08-17 2130(I)",
+    "page": "rg38-74843681/p19",
+    "note": "'1 PC ... tracking ahead.' (Part V; faint carbon, read where legible; the table types no zone, the narrative's I assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.1917,
+     25.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-08-17T13:40Z",
+    "lat_raw": "25-36-30 N",
+    "lon_raw": "120-12 E",
+    "local": "1943-08-17 2240(I)",
+    "page": "rg38-74843681/p19",
+    "note": "'1 PC. Could have been similar to ... type Mine Layer.' (Part V; faint carbon, read where legible; the table types no zone, the narrative's I assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2,
+     25.6083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-08-21T01:45Z",
+    "lat_raw": "24-44 N",
+    "lon_raw": "123-37 E",
+    "local": "1943-08-21 1045(I)",
+    "page": "rg38-74843681/p19",
+    "note": "'1 AK acting as escort of another ship ... In company with 30 fishing vessels of various types.' (Part V; faint carbon, read where legible; the table types no zone, the narrative's I assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.6167,
+     24.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-08-21T02:49Z",
+    "lat_raw": "24-44N",
+    "lon_raw": "123-37E",
+    "local": "1943-08-21 0249(Z)",
+    "page": "rg38-74843681/p22",
+    "note": "Summary of submarine attacks (G.C.T.): AK, three torpedoes, no hits",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.6167,
+     24.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1943-08-26T21:40Z",
+    "lat_raw": "24-37 N",
+    "lon_raw": "120-29 E",
+    "local": "1943-08-27 0640(I)",
+    "page": "rg38-74843681/p19",
+    "note": "'1 A/S, fish boat type ... (0640 to 0650)' (Part V; faint carbon, read where legible; the table types no zone, the narrative's I assumed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4833,
+     24.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-09-01T01:33Z",
+    "lat_raw": "25-15-30N",
+    "lon_raw": "124-51-15E",
+    "local": "1943-09-01 0133(Z)",
+    "page": "rg38-74843681/p22",
+    "note": "Summary of submarine attacks (G.C.T.): AK, three torpedoes, no hits: 'Appeared that torpedoes hit target and failed to explode.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.8542,
+     25.2583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Marcus Island",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-09-11T18:46Z",
+    "lat_raw": "24-15N",
+    "lon_raw": "153-55E",
+    "typed": " ",
+    "local": "1943-09-12 0446(K)",
+    "page": "rg38-74843681/p17",
+    "note": "'Submerged and circumnavigated MARCUS ISLAND at periscope depth. The installation there shows unmistakable signs of the recent raid.' Placed off Marcus (assumed)",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.9167,
+     24.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1943-09-17T18:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-09-17 0600(Y)",
+    "page": "rg38-74843681/p17",
+    "note": "'Made contact with air escort and proceeded to MIDWAY lagoon in company with SNAPPER.' (arrival not timed)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  }
+ ]
+}

@@ -4,11 +4,12 @@ hull: SS-279
 class: Gato
 silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
 kind: submarine
-plain: "a fleet submarine of the Gato class, on her eighth war patrol, in the Kurils and the Okhotsk Sea"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Gato class, on her seventh war patrol in the Luzon Strait and her eighth in the Kurils and the Okhotsk Sea"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao) / 21 (Gato); the check allows 30 nm of DR on top
 dives: false
 
 map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
+    - { n: 7, name: Seventh War Patrol, dates: 6 Sep 1944 – 18 Nov 1944 }
     - { n: 8, name: Eighth War Patrol, dates: 10 Jan 1945 – 8 Feb 1945 }

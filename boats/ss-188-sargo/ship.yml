@@ -1,0 +1,16 @@
+# USS SARGO (SS-188). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: SARGO
+hull: SS-188
+class: Sargo         # the lead boat of the class (SS-188 to SS-199), as boats/ss-191-sculpin
+# no silhouette yet: silhouettes/silhouettes.yml has no Sargo profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Sargo class: her third to fifth war patrols, from Surabaya to Fremantle as Java fell in February 1942, then from Fremantle in March and June 1942 by the Makassar Strait and Balabac to the southern South China Sea, the Gulf of Siam and the Borneo coast"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Sargo class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 3, name: Third War Patrol, dates: 25 Feb 1942 – 5 Mar 1942, area: "Surabaya to Fremantle by Bali Strait" }
+    - { n: 4, name: Fourth War Patrol, dates: 16 Mar 1942 – 7 May 1942, area: "Indochina coast and northwest Borneo" }
+    - { n: 5, name: Fifth War Patrol, dates: 8 Jun 1942 – 3 Aug 1942, area: "southern South China Sea and the Gulf of Siam" }
