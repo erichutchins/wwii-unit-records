@@ -650,6 +650,23 @@ lastampa:
     the Axis side's claims, not facts. Under the Salò Republic from September 1943. The OCR runs the
     columns together: find the bulletin by its number, then read it on the page image.
 
+lwoffz:
+  title: Career Summaries – Luftwaffe Officers 1935–1945 (four PDFs, A–F, G–K, L–R, S–Z; version of April 2024)
+  by: Michael Holm (ww2.dk)
+  kind: secondary
+  of: de
+  held: ww2.dk, The Luftwaffe, 1933–45
+  url: http://www.ww2.dk/lwoffz.html
+  rights: Free to view
+  cite: lwoffz:<SURNAME>, e.g. lwoffz:STAHL (the entry under the officer's surname, as the list spells it)
+  match: '^lwoffz:([A-ZÄÖÜ-]+)$'
+  link: http://www.ww2.dk/lwoffz.html
+  used_for: engagements/algiers-1943/claims.yml (the officers lost on the raids on Algiers, May and June 1943)
+  note: >-
+    A compilation of officers' careers and losses, officers only, with no source given entry by entry (the losses
+    read as though from the Quartermaster-General's returns). An NCO crew member does not appear. Each loss is a lead
+    to the return itself (BA-MA RL 2 III) until a primary record is read.
+
 skl-ktb:
   title: War Diary, German Naval Staff Operations Division (Kriegstagebuch der Seekriegsleitung, Teil A), 1943
   by: Seekriegsleitung; translated by the US Office of Naval Intelligence

@@ -63,10 +63,41 @@
   ref: skl:45/p163
   note: 'Possible: the diary sometimes revises a raid''s numbers a day later.'
 - question: Which German units flew these raids?
-  answer: Not yet known
-  weight: record
-  source: German Naval Staff war diary, May-June 1943 (numbers, no units), vol. 45, pp. 152 and 163, vol. 46, p. 38
-  ref: skl:45/p152; skl:45/p163; skl:46/p38
+  answer: 'On 4 June: III./KG 30 and III./KG 54 (an officer of each lost "vic Algiers")'
+  weight: secondary
+  source: Holm, Luftwaffe officers' careers (ww2.dk), entries STAHL and THOMASCHEWSKI
+  ref: lwoffz:STAHL; lwoffz:THOMASCHEWSKI
   note: >-
-    The war diary gives numbers, not units. Candidates are the Ju 88 Kampfgeschwader of Luftflotte 2 in Sardinia
-    and Italy (KG 76, KG 54 and others): a lead (L45).
+    "04.06.43 Oblt., 8./KG 30 MIA - Ju 88 A-4 (4D+ES) lost vic Algiers harbor to unknown cause" and "04/05.06.43
+    Lt., 9./KG 54 WIA - Ju 88 A-4 (B3+CT) hit by AA then ran out of fuel in area of Algiers. [Version 2: hit by AA
+    and bailed out vic Sardinia.]" A compilation, officers only, no source given per entry: two Gruppen named, not
+    every unit on the raid.
+- question: Which German units flew these raids?
+  answer: In May, I./KG 54 (an officer lost "vic Algiers harbor" on 13 May)
+  weight: secondary
+  source: Holm, Luftwaffe officers' careers (ww2.dk), entry BOPP
+  ref: lwoffz:BOPP
+  note: >-
+    "13.05.43 Lt., 1./KG 54 MIA - Ju 88 A-4 trop (B3+PH) lost to unknown cause vic Algiers harbor." Dated 13 May,
+    so the night of 12/13 or of 13/14 May: the date alone does not say which.
+- question: How many raiders were lost on 4 June?
+  answer: Two Ju 88s did not get back to base, 4D+ES of 8./KG 30 (missing) and B3+CT of 9./KG 54 (hit by AA, out of fuel)
+  weight: secondary
+  source: Holm, Luftwaffe officers' careers (ww2.dk), entries STAHL and THOMASCHEWSKI
+  ref: lwoffz:STAHL; lwoffz:THOMASCHEWSKI
+  note: >-
+    Agrees with the war diary's "two planes are missing". Which of them, if either, the Beaufighter's claim 15 miles
+    north of Algiers accounts for is not recorded; B3+CT's crew may have come down near Sardinia (the entry's second
+    version), far from Algiers.
+- question: Did the German High Command report a loss over Algiers on 4/5 June?
+  answer: No. "Die Hafenanlagen von Algier wurden in der Nacht zum 5. Juni bombardiert"; its two aircraft that did not return were over England
+  weight: record
+  source: OKW report of 5 June 1943, Hamburger Fremdenblatt, A1-Abendausgabe, 5 June 1943, p. 1
+  ref: ddbzp:X5N4RJFSCVN4DJ4CCJ3AKFY2IQAJ4PEA/p1
+  note: The communiqué, not the Luftwaffe's own count; the loss returns say otherwise (above).
+- question: Did the German side announce the May raids on Algiers?
+  answer: Only in passing; Djidjelli and Algiers "in den vergangenen Nächten ... mehrmals wirksam ... bombardiert"
+  weight: record
+  source: DNB, Berlin, 15 May 1943, "Bomben auf Bone", Hamburger Fremdenblatt, Abendausgabe, 15 May 1943, p. 1
+  ref: ddbzp:U5BIH6C2TMHGLZWAPCD7TQSQL6VD2UTJ/p1
+  note: The OKW reports of 13-15 May do not name Algiers; the Italian bulletin of 14 May names Bône, Bougie and Sfax.
