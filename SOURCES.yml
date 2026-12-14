@@ -97,6 +97,26 @@ nara-morning-reports:
   used_for: army/stations.csv (source mr, regt, div)
   series_of: nara-catalog
 
+fold3-mr-1945:
+  title: US, Morning Reports, 1945 (Army companies, batteries and detachments)
+  by: Adjutant General's Office
+  kind: record
+  of: us
+  short: Fold3, Morning Reports 1945
+  held: Fold3 (Ancestry), from the microfilm of the 1945 morning reports (Record Group 64, National Personnel Records
+    Center, St. Louis); not in the National Archives Catalog
+  url: https://www.fold3.com/
+  rights: Public domain (records of the U.S. government); the scans are behind Fold3's subscription
+  cite: fold3-<image ID>      # e.g. fold3-754025378, the number in the scan's fold3.com/image/ address
+  match: '^fold3-(\d+)$'
+  link: https://www.fold3.com/image/{1}
+  used_for: army/stations.csv (source mr) for 1945, after the Catalog's run ends
+  note: >-
+    Fold3 groups the 1945 reports by month and reel (the reel numbers start again each month; March 1945 for the 19th
+    Tank Battalion is reel 317) and numbers each reel's images as pages; a row gives the reel and page in its note,
+    and the image ID links the scan. Fold3's name index holds only the men a report names, so a unit's run is found by
+    its reel, not by a man's serial number.
+
 nara-muster-rolls:
   title: Muster Rolls of U.S. Navy Ships, Stations, and Other Naval Activities, 1939–1949
   by: Bureau of Naval Personnel
