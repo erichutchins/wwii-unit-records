@@ -415,6 +415,33 @@ pairings with one record share their entries through a YAML anchor (`- &tosei {.
 the Sources view, a postwar assessment beside the records. The pairing's `note` keeps the argument (where JANAC
 disagrees with the records, and why); the credit itself is in `janac`, not repeated in the note.
 
+## A patrol's awards (awards.yml)
+
+The decorations a patrol earned, as their citations give them: the Navy's own assessment of the patrol when it was
+awarded, beside the claims (`claims.yml`) and JANAC's postwar credit. A citation's tonnage is what was claimed then.
+The file is about the patrol, not the people: the commanding officer is named as the citation names him, as the
+records name captains elsewhere; every other award is kept by its kind and the holder's duty aboard, with no name,
+and a name inside a quoted claim is replaced by `(the recipient)`. Read from the Hall of Valor's transcriptions
+(`hov` in SOURCES.yml), every entry naming the boat's hull.
+
+### awards.yml fields (a list, one entry per award)
+
+| Field | Meaning |
+|---|---|
+| `award` | `Medal of Honor`, `Navy Cross`, `Distinguished Service Cross`, `Navy Distinguished Service Medal`, `Silver Star`, `Legion of Merit`, `Bronze Star Medal`, `Navy and Marine Corps Medal` |
+| `award_no` | Which award of that decoration it was for its holder (`2` for "a Gold Star in lieu of a Second Award") |
+| `role` | The holder's duty as the citation words it (`Commanding Officer`, `Diving Officer`, `Torpedo Data Computer Operator`); blank where it gives none |
+| `name` | The commanding officer only, rank and name as the citation gives them |
+| `patrol_by` | How the award was placed in this patrol: `number` (the citation names the patrol: "the FIRST War Patrol") or `dates` (its period falls on this patrol's) |
+| `start`, `end` | The period the citation gives, as dates; blank where it gives none or one date |
+| `claim` | The citation's words on what the patrol sank or damaged, abridged with `...` |
+| `synopsis` | `true` where the source holds the site's summary, not the citation's words |
+| `source` | `hov:<entry id>` |
+
+A citation that names neither the patrol nor dates that fall on one is not placed. The dates can disagree with the
+patrol report's by days (a citation counts from the patrol's start in another port) or name the wrong patrol; where
+the number and the dates disagree, the dates place it.
+
 ## A convoy (convoys/<id>/convoy.md)
 
 The convoy as a whole, in YAML front matter, and in the body which values are reported, secondary or inferred. An

@@ -126,7 +126,9 @@ labelled UTC.
   observations in the 1940s western Pacific, and today's coastline shows harbour works built since. Harbour
   positions are standard coordinates, not the records', and say so.
 - **Claims are kept as claims.** A sinking a submarine claimed and a loss the Japanese recorded are separate rows,
-  paired in `claims.yml` with the strength of the match in words.
+  paired in `claims.yml` with the strength of the match in words. A patrol's decorations (`awards.yml`) keep their
+  citations' claims as written: the Navy's assessment when the award was made, not JANAC's later credit. They name the
+  commanding officer only; every other award is kept by its kind and the holder's duty aboard.
 
 ## Layout
 
@@ -134,7 +136,7 @@ Hand-edited, the source of truth:
 
 | Folder | What |
 |---|---|
-| `boats/<hull>-<name>/` | A submarine: `ship.yml`, and one `patrol-N/` per war patrol (positions, attack sheets, the Japanese record of her attacks, claims; for BANG also depths, density layers and the FRUPAC radio-intelligence maps) |
+| `boats/<hull>-<name>/` | A submarine: `ship.yml`, and one `patrol-N/` per war patrol (positions, attack sheets, the Japanese record of her attacks, claims, the awards its citations give; for BANG also depths, density layers and the FRUPAC radio-intelligence maps) |
 | `ships/<hull>-<name>/` | A surface ship: `ship.yml`, `positions.csv` from her war diaries, a README |
 | `commands/comsubpac/` | The submarine force's war diary for October 1944 |
 | `convoys/<id>/` | A Japanese convoy: `convoy.md` |
