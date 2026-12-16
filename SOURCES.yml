@@ -810,6 +810,23 @@ wolborsky:
   link: https://archive.org/details/DTIC_ADA425684
   used_for: convoys/hi-67 (why the tankers mattered); the oil blockade's context
 
+hov:
+  title: Hall of Valor
+  by: Military Times (Sightline Media Group)
+  kind: assessment
+  of: us
+  held: >-
+    The Hall of Valor's transcriptions of US award citations, each with the board or bulletin it was read from
+    (Pacific Fleet Board Awards serials, the Bureau of Naval Personnel Information Bulletin); an entry marked
+    "(Citation Needed) - SYNOPSIS" holds a summary written by the site, not the citation's words. A citation is the
+    Navy's own assessment of a patrol when it was awarded, and its tonnage is what was claimed then, not what JANAC
+    later credited
+  url: https://valor.militarytimes.com/
+  cite: hov:<entry id> (the site's post number for one award)
+  match: '^hov:(\d+)$'
+  link: https://valor.militarytimes.com/?p={1}
+  used_for: boats/*/patrol-N/awards.yml (each award's citation); secondary transcription of the official citations
+
 janac:
   title: "Japanese Naval and Merchant Shipping Losses During World War II by All Causes"
   by: The Joint Army-Navy Assessment Committee (JANAC), February 1947
