@@ -1,0 +1,707 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1941-12-18T18:30Z",
+    "end": "1942-02-01T00:51Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -165.0333,
+      20.3167
+     ],
+     [
+      170.0833,
+      18.7
+     ],
+     [
+      166.75,
+      18.5
+     ],
+     [
+      166.4333,
+      19.2833
+     ],
+     [
+      166.5333,
+      19.2833
+     ],
+     [
+      168.95,
+      14.6333
+     ],
+     [
+      170.2667,
+      12.1667
+     ],
+     [
+      169.9167,
+      10.15
+     ],
+     [
+      170.6167,
+      9.5
+     ],
+     [
+      170.3,
+      9.3833
+     ],
+     [
+      170.2,
+      9.4
+     ],
+     [
+      170.2,
+      9.4
+     ],
+     [
+      171.2667,
+      8.7
+     ],
+     [
+      170.9333,
+      8.4333
+     ],
+     [
+      170.9667,
+      8.6
+     ],
+     [
+      171.2667,
+      8.5
+     ],
+     [
+      171.2667,
+      8.7
+     ],
+     [
+      176.8,
+      13.1167
+     ],
+     [
+      -177.8333,
+      16.8333
+     ],
+     [
+      -173.0,
+      17.25
+     ],
+     [
+      -163.8667,
+      20.0667
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1941-12-18T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1941-12-18 0900(VW)",
+    "page": "rg38-74834011/p06",
+    "note": "'0900 departed Pearl Harbor' (zone time plus 10 1/2)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "400 miles from Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1941-12-20T18:05Z",
+    "lat_raw": "20-19N",
+    "lon_raw": "165-02W",
+    "typed": " ",
+    "local": "1941-12-20 0705(X)",
+    "page": "rg38-74834011/p07",
+    "note": "Quick dive, bombed just after submerging; '400 miles, 261 true, from Pearl Harbor'",
+    "fix": "placed 400 nm on 261 true from Pearl Harbor (21-21N 157-58W), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -165.0333,
+     20.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "200 miles from Wake",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1941-12-30T07:25Z",
+    "lat_raw": "18-42N",
+    "lon_raw": "170-05E",
+    "typed": " ",
+    "local": "1941-12-30 1825(L)",
+    "page": "rg38-74834011/p13",
+    "note": "Surfaced 1825; 'Wake bearing 280 true, distance 200 miles'",
+    "fix": "placed 200 nm on 100 true from Wake (19-17N 166-37E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.0833,
+     18.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "station off Wake",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1941-12-31T15:00Z",
+    "lat_raw": "18-30N",
+    "lon_raw": "166-45E",
+    "local": "1942-01-01 0200(L)",
+    "page": "rg38-74834011/p14",
+    "note": "'0200 arrived' on station, 'Lat. 18-30 N, Long. 166-45 E'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.75,
+     18.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "10 miles from Wake",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-02T19:00Z",
+    "lat_raw": "19-17N",
+    "lon_raw": "166-26E",
+    "typed": " ",
+    "local": "1942-01-03 0600(L)",
+    "page": "rg38-74834011/p14",
+    "note": "0422 submerged about 10 miles from Wake on course 090; Wake bore 087-092 at 0600",
+    "fix": "placed 10 nm west of Wake from the bearings, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.4333,
+     19.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-03T23:59Z",
+    "lat_raw": "19-17N",
+    "lon_raw": "166-32E",
+    "typed": " ",
+    "local": "1942-01-04 1059(L)",
+    "page": "rg38-74834011/p15",
+    "note": "Seaplane, '4 miles off Western side of Wake Island'; went deep",
+    "fix": "placed 4 nm off the western side of Wake, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.5333,
+     19.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Taongi abeam",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-06T12:59Z",
+    "lat_raw": "14-38N",
+    "lon_raw": "168-57E",
+    "typed": " ",
+    "local": "1942-01-06 2359(L)",
+    "page": "rg38-74834011/p16",
+    "note": "Passed Taongi abeam at midnight (distance not typed)",
+    "fix": "placed at Taongi (Bokak) Atoll, assumed; 2400 entered as 2359"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     168.95,
+     14.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Bikar",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-07T18:10Z",
+    "lat_raw": "12-10N",
+    "lon_raw": "170-16E",
+    "typed": " ",
+    "local": "1942-01-08 0510(L)",
+    "page": "rg38-74834011/p16",
+    "note": "'0510 sighted Bikar' bearing 300 true; 0530 submerged",
+    "fix": "placed 10 nm on 120 true from Bikar Atoll (12-14N 170-07E), distance assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.2667,
+     12.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Ailuk",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-08T22:52Z",
+    "lat_raw": "10-09N",
+    "lon_raw": "169-55E",
+    "typed": " ",
+    "local": "1942-01-09 0952(L)",
+    "page": "rg38-74834011/p17",
+    "note": "Ailuk Atoll; closed to within 3 miles from the south",
+    "fix": "placed from the words, assumed (3 nm south of Ailuk Atoll)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.9167,
+     10.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "east of Wotje",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-09T15:26Z",
+    "lat_raw": "9-30N",
+    "lon_raw": "170-37E",
+    "typed": " ",
+    "local": "1942-01-10 0226(L)",
+    "page": "rg38-74834011/p17",
+    "note": "Sighted the north-east part of Wotje, believed 20-25 miles east",
+    "fix": "placed from the words, assumed (about 22 nm east of Wotje Atoll)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.6167,
+     9.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-01-11T00:50Z",
+    "lat_raw": "9-27.6N",
+    "lon_raw": "170-13.3E",
+    "typed": " ",
+    "local": "1942-01-11 1150(L)",
+    "page": "rg38-74834011/p19",
+    "note": "KAMAKURA/YAWATA Maru class merchantman at anchor off Wotje Island, 2200 yards 273 from the observation point typed 'Lat. 9-27-31 N, Long. 170-14-32 E' (p19); POMPANO was 'two miles off Egmedio Island' (p18)",
+    "fix": "the target's position, from the bearing and range typed; time of the observation approximate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.2217,
+     9.46
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "SE of Wotje",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-11T18:14Z",
+    "lat_raw": "9-23N",
+    "lon_raw": "170-18E",
+    "typed": " ",
+    "local": "1942-01-12 0514(L)",
+    "page": "rg38-74834011/p19",
+    "note": "'0514 submerged 5 miles SE of Wotje Atoll'",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.3,
+     9.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-12T00:23Z",
+    "lat_raw": "9-24N",
+    "lon_raw": "170-12E",
+    "typed": " ",
+    "local": "1942-01-12 1123(L)",
+    "page": "rg38-74834011/p20",
+    "note": "Off Schischmarev Strait, 3 miles from the reef: fired four at a YAWATA class ship standing out of the channel, two hits claimed; 15 minutes later the target lay 3 miles away settling. ComSubPac credited an auxiliary of 16,500 tons (p04); JANAC credits nothing",
+    "fix": "placed from the words, assumed (about 3 nm off the reef south of Wotje Island)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.2,
+     9.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-17T04:14Z",
+    "lat_raw": "9-24N",
+    "lon_raw": "170-12E",
+    "typed": " ",
+    "local": "1942-01-17 1514(L)",
+    "page": "rg38-74834011/p23",
+    "note": "At the entrance to Schischmarev Strait: fired two at a gunboat (premature explosions), then two more at 1000 yards; went to 250 feet and was depth-charged 12 times",
+    "fix": "placed from the words, assumed (the entrance to Schischmarev Strait, south of Wotje Island)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.2,
+     9.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Taroa",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-19T06:00Z",
+    "lat_raw": "8-42N",
+    "lon_raw": "171-16E",
+    "typed": " ",
+    "local": "1942-01-19 1700(L)",
+    "page": "rg38-74834011/p26",
+    "note": "Two miles off Taroa Island (NITTA Maru class ship at anchor)",
+    "fix": "placed from the words, assumed (2 nm east of Taroa, Maloelap)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.2667,
+     8.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "west of Airik",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-19T19:00Z",
+    "lat_raw": "8-26N",
+    "lon_raw": "170-56E",
+    "typed": " ",
+    "local": "1942-01-20 0600(L)",
+    "page": "rg38-74834011/p27",
+    "note": "Submerged at dawn at an estimated position with Airik Island bearing 077 true, distance 15 miles",
+    "fix": "placed 15 nm on 257 true from Airik Island (8-30N 171-11E), assumed; dawn, time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.9333,
+     8.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-01-21T06:11Z",
+    "lat_raw": "8-36N",
+    "lon_raw": "171-00E",
+    "typed": " ",
+    "local": "1942-01-21 1711(L)",
+    "page": "rg38-74834011/p27",
+    "note": "West side of Maloelap, Enijun Channel: small ship about 2500 yards; a patrol ship came out",
+    "fix": "placed from the words, assumed (off Enijun Channel)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.0,
+     8.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Enijun Channel",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-22T01:35Z",
+    "lat_raw": "8-36N",
+    "lon_raw": "170-58E",
+    "typed": " ",
+    "local": "1942-01-22 1235(L)",
+    "page": "rg38-74834011/p28",
+    "note": "'Patrolling west side of Maloelap Atoll'; patrol ship steamed up and down 'about 4 miles off Enijun Channel until 1433'; 1811 surfaced",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.9667,
+     8.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "east of Airik",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-23T03:00Z",
+    "lat_raw": "8-30N",
+    "lon_raw": "171-16E",
+    "typed": " ",
+    "local": "1942-01-23 1400(L)",
+    "page": "rg38-74834011/p28",
+    "note": "'1400 obtained fix on land which showed submarine to be 5 miles due east of Airik Island'",
+    "fix": "placed 5 nm east of Airik Island (8-30N 171-11E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.2667,
+     8.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Taroa",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-23T05:30Z",
+    "lat_raw": "8-42N",
+    "lon_raw": "171-16E",
+    "typed": " ",
+    "local": "1942-01-23 1630(L)",
+    "page": "rg38-74834011/p28",
+    "note": "'1630 two miles off Reuter and Taroa Islands'; three ships at the Taroa anchorage",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.2667,
+     8.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-26T06:06Z",
+    "lat_raw": "13-07N",
+    "lon_raw": "176-48E",
+    "local": "1942-01-26 1806(M)",
+    "page": "rg38-74834011/p30",
+    "note": "'Light colored plane... at elevation of about 10,000 feet... Position Lat. 13-07 N, Long. 176-48 E, Maloelap 420 miles bearing 231 true'",
+    "fix": "the page omits this day's heading (between 25 and 27 January); 26 January assumed from the sequence"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     176.8,
+     13.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-27T20:08Z",
+    "lat_raw": "16-50N",
+    "lon_raw": "177-50W",
+    "local": "1942-01-27 0808(Y)",
+    "page": "rg38-74834011/p31",
+    "note": "'Unidentified sea plane broke through low clouds only a few thousand yards from the submarine. Position Lat. 16-50N, Long. 177-50 W' (under 'January 27, 1942, Zone Time Plus 12', the repeated date after the date line)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.8333,
+     16.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-29T03:33Z",
+    "lat_raw": "17-15N",
+    "lon_raw": "173W",
+    "local": "1942-01-28 1533(Y)",
+    "page": "rg38-74834011/p31",
+    "note": "Two-motor plane on course 030 'heading toward submarine. Position Lat. 17-15 N, Long. 173 W'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -173.0,
+     17.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-01-30T20:50Z",
+    "lat_raw": "20-04N",
+    "lon_raw": "163-52W",
+    "typed": " ",
+    "local": "1942-01-30 0950(X)",
+    "page": "rg38-74834011/p32",
+    "note": "West-bound two-motor patrol plane about 10 miles; did not dive. 'Pearl Harbor 340 miles bearing 077 at this time'",
+    "fix": "placed 340 nm on 257 true from Pearl Harbor (21-21N 157-58W), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -163.8667,
+     20.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-01T00:51Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-01-31 1351(X)",
+    "page": "rg38-74834011/p32",
+    "note": "'1351 moored at Submarine Base, Pearl Harbor'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

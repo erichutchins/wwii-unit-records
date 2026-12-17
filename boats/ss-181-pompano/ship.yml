@@ -1,0 +1,14 @@
+# USS POMPANO (SS-181). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: POMPANO
+hull: SS-181
+class: Perch         # the report doesn't name her class; DANFS, "Pompano I (SS-181)", and the hull numbers SS-176 to SS-181 (Perch class)
+# no silhouette yet: silhouettes/silhouettes.yml has no Perch profile (gato and balao only)
+kind: submarine
+plain: "a submarine of the Perch class: her first war patrol, by Wake to the eastern Marshall Islands in December 1941 and January 1942, where she scouted Wotje and Maloelap before the carrier raid of 1 February, torpedoed a large ship off Wotje on 12 January and was depth-charged there on 17 January"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 19          # surfaced maximum, about 19 kn (Perch class); the report gives 7.4 to 14 kn on passage; the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 18 Dec 1941 – 31 Jan 1942 }
