@@ -1,0 +1,14 @@
+# USS CAVALLA (SS-244). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: CAVALLA
+hull: SS-244
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class, on her first war patrol, which sank the carrier Shōkaku in the Battle of the Philippine Sea and then patrolled off San Bernardino Strait (May-Aug 1944)"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 31 May 1944 – 3 Aug 1944 }
