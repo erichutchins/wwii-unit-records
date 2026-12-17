@@ -1,0 +1,29 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# CREVALLE's report names no zone (H, -8, assumed); the Japanese records are in zone I (-9).
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    CREVALLE fired six torpedoes at 1245 H (1345 I) at a freighter she took for LIMA MARU type off Balambangan Island,
+    saw the bow sink and claimed her sunk. The Navy General Staff's table has the Army's Kashiwa Maru (970 t) torpedoed
+    and sunk NE of Borneo at 1330 I on the 25th; JANAC credits CREVALLE with KASHIWA MARU, an ex-net tender of 976 tons,
+    at the form's position. The quarter hour between the two times is within the zone assumption
+  janac:
+    - {ship: KASHIWA MARU, date: 1944-04-25, type: Converted Net Tender, tons: "976", lat_raw: 7-09N, lon_raw: 116-48E,
+       agent: CREVALLE, probable: false, ref: janac:4/p58, appendix: janac:6/p11}
+- attack: Attack 4
+  record: J02
+  relation: hit
+  note: >-
+    CREVALLE fired four torpedoes at 0701 H (0801 I) at the largest ship of a convoy off Balambangan Island, a
+    two-stack whale-factory tanker she identified as TONAN MARU #2, and saw two hits; the summary has Nisshin Maru
+    (16,801 t, a whale-factory tanker) sunk at 0803 I, two minutes later, at 7-19.5N 116-25.5E. JANAC credits CREVALLE
+    at 7-17N 116-51E. The 61 depth charges that followed are in depths.csv
+  janac:
+    - &nisshin {ship: NISSHIN MARU, date: 1944-05-06, type: Tanker, tons: "16,801", lat_raw: 7-17N, lon_raw: 116-51E,
+       agent: CREVALLE, probable: false, ref: janac:4/p59, appendix: janac:6/p11}
+- attack: Attack 4
+  record: J03
+  relation: hit
+  note: The MI-02 chart's mark for the same loss, at 0810 I
+  janac: [*nisshin]
