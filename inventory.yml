@@ -19,6 +19,11 @@
 # Keys follow the hull numbers, as in other patrol datasets (SS-385 patrol 1 = SS-385-P01).
 
 boats:
+  SS-171:   # CUTTLEFISH, Cachalot class
+    folder: boats/ss-171-cuttlefish
+    note: "Other folders: 74813022 (Jan - Jun 1942); war diaries' copies 133888306 (1st), 133925536 (2nd)"
+    patrols:
+      3: { status: mapped, nara: [74813067], first_fix: 1942-07-23, last_fix: 1942-09-20, files: [positions, depths, japanese, claims, awards], antisub: "aircraft contacts p30-p31 (table), narrative p04-p25", note: "Third War Patrol, Pearl 23 July by Midway to the south coast of Kyushu, Bungo Suido approaches and Van Diemen Strait (Ōsumi Strait), Midway 15 September, Pearl 20 September 1942. Entered: the narrative's typed positions, the aircraft contacts (25) and ship contacts (45, the contacts' positions, off the track), the five attacks (1, 3 and 4 at the targets' sighting positions; 5 placed off the mouth of Ariake Wan from the words, assumed), the 29 depth charges of 18 August and the bomb of 14 August. The area narrative types (H); the tables type no zone. The torpedo data in the narrative not entered: attacks.csv not written. JANAC credits nothing. Attack 2 is paired as possible with the Army transport Nichiro Maru, slightly damaged east of Yakushima on 21 August (the Navy General Staff's summary, jacar:C16120657200 p08). Attack 5's TONAN MARU No. 3 (claimed sunk 5 September; the endorsement credits a tanker of 19,600 tons) is not in the summary for 4-6 September, and that ship was torpedoed again in 1943 (attacked-ships.csv)" }
   SS-182:   # SALMON, Salmon class
     folder: boats/ss-182-salmon
     note: "Other folders: 74841230 (Dec 1941 - Mar 1942), 74841301 (May - Sep 1942), 74841363 (Oct 1942 - Jun 1943), 74841424 (Jul - Nov 1943), 74841474 (Dec 1943 - May 1944); war diaries' copies 78709768 (eleventh), 78567607 (tenth), 78334745 (ninth), 135935528 (seventh), 134361807 (third). Not checked"

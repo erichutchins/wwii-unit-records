@@ -1,0 +1,14 @@
+# USS CUTTLEFISH (SS-171). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: CUTTLEFISH
+hull: SS-171
+class: Cachalot      # the second of the two Cachalot-class boats (SS-170, SS-171)
+# no silhouette yet: silhouettes/silhouettes.yml has no Cachalot profile (gato and balao only)
+kind: submarine
+plain: "a submarine of the Cachalot class: her third war patrol, off the south coast of Kyushu and in Van Diemen Strait in August and September 1942, where she was depth-charged 29 times on 18 August and fired on a large tanker at the mouth of Ariake Wan on 5 September"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 17          # surfaced maximum, about 17 kn (Cachalot class; the report gives 11.4 kn at full power); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 3, name: Third War Patrol, dates: 23 Jul 1942 – 20 Sep 1942 }
