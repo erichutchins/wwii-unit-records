@@ -1,0 +1,14 @@
+# USS RASHER (SS-269). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: RASHER
+hull: SS-269
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class, on her fifth war patrol, in a coordinated attack group with BLUEFISH off western Luzon, who attacked convoy HI-71 on the night of 18 August 1944 (Jul-Sep 1944)"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 5, name: Fifth War Patrol, dates: 22 Jul 1944 – 3 Sep 1944 }
