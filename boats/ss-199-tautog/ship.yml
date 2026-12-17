@@ -1,0 +1,14 @@
+# USS TAUTOG (SS-199). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: TAUTOG
+hull: SS-199
+class: Tambor        # the report doesn't name her class; the hull numbers SS-198 to SS-203 (Tambor class), as boats/ss-200-thresher
+# no silhouette yet: silhouettes/silhouettes.yml has no Tambor profile (gato and balao only)
+kind: submarine
+plain: "a submarine of the Tambor class: her second war patrol, from Pearl Harbor by Maloelap to the southern approaches of Truk and on to Fremantle in April-June 1942, when she claimed two submarines and a freighter off Truk"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20          # surfaced maximum, about 20 kn (Tambor class); the report gives 17-18 kn on passage; the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 2, name: Second War Patrol, dates: 24 Apr 1942 – 11 Jun 1942 }

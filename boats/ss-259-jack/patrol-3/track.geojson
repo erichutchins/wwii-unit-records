@@ -21,6 +21,10 @@
       28.2167
      ],
      [
+      -177.3667,
+      28.2167
+     ],
+     [
       150.6167,
       25.3
      ],
@@ -53,6 +57,10 @@
       19.8167
      ],
      [
+      119.5,
+      17.0667
+     ],
+     [
       114.1167,
       14.6167
      ],
@@ -75,6 +83,14 @@
      [
       115.5833,
       15.9833
+     ],
+     [
+      115.25,
+      17.3333
+     ],
+     [
+      117.3667,
+      15.0
      ],
      [
       114.7333,
@@ -106,6 +122,10 @@
      ],
      [
       115.7333,
+      -8.7667
+     ],
+     [
+      115.7333,
       -32.05
      ]
     ]
@@ -132,6 +152,30 @@
     "coordinates": [
      -157.9667,
      21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-22T00:00Z",
+    "lat_raw": "28-13N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-01-21 1200(Y)",
+    "page": "rg38-74824770/p04",
+    "note": "\"Entered Midway - topped off with fuel ... and commenced repairs to broken radar power drive.\" (arrived 20 January, unable to enter for weather; no time typed; port position)",
+    "fix": "port position, not typed; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2167
     ]
    }
   },
@@ -400,6 +444,29 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "narrative",
+    "ref": "green flares",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-15T10:30Z",
+    "lat_raw": "17-04N",
+    "lon_raw": "119-30E",
+    "local": "1944-02-15 1830(H)",
+    "page": "rg38-74824770/p06",
+    "note": "\"Just at dusk in Lat. 17-04N - Long 119-30E saw two green flares up ahead.\" (radar pips found to be atmospheric)",
+    "fix": "time assumed (dusk)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.5,
+     17.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "ship",
     "ref": "Ship 3",
     "patrol": 3,
@@ -558,6 +625,53 @@
     "coordinates": [
      115.5833,
      15.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Macclesfield",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-20T04:00Z",
+    "lat_raw": "17-20N",
+    "lon_raw": "115-15E",
+    "typed": " ",
+    "local": "1944-02-20 1200(H)",
+    "page": "rg38-74824770/p09",
+    "note": "\"Proceed to the vicinity of Lat. 17-20N - Long. 115-15E in an attempt to intercept traffic north of Macclesfield Bank.\" (a destination; no time typed)",
+    "fix": "placed (assumed): the destination named for 20 February"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.25,
+     17.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Feb. 22-23",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-22T04:00Z",
+    "lat_raw": "15-00N",
+    "lon_raw": "117-22E",
+    "local": "1944-02-22 1200(H)",
+    "page": "rg38-74824770/p09",
+    "note": "\"Position: Lat. 15-00N - Long. 117-22E.\" (22-23 February, off Scarborough Shoal; no time typed)",
+    "fix": "time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.3667,
+     15.0
     ]
    }
   },
@@ -818,6 +932,30 @@
     "coordinates": [
      120.7,
      7.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok Strait",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-03-06T10:00Z",
+    "lat_raw": "8-46S",
+    "lon_raw": "115-44E",
+    "typed": " ",
+    "local": "1944-03-06 1800(H)",
+    "page": "rg38-74824770/p12",
+    "note": "\"Made uneventful passage of Sibutu, Makassar and Lombok Straits without air or surface interception.\" (4-6 March; no position typed)",
+    "fix": "placed (assumed): Lombok Strait on the last day the narrative gives for the passage; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -8.7667
     ]
    }
   },

@@ -1567,6 +1567,29 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-10-30T03:00Z",
+    "lat_raw": "30-21N",
+    "lon_raw": "132-55E",
+    "local": "1944-10-30 1200(I)",
+    "page": "rg38-74848422/p324",
+    "note": "Ship contacts (zone I): Six or More PC, Various; \"Additional escorts for damaged AO\" (no time typed; the time column repeats the latitude)",
+    "fix": "ship-contact positions are the target's; time not typed, noon assumed for the sort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.9167,
+     30.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "bt",
     "ref": "BT 16",
     "patrol": 11,

@@ -1278,6 +1278,54 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1945-01-06T03:00Z",
+    "lat_raw": "27-00N",
+    "lon_raw": "127-24E",
+    "typed": "27-00 N 127-24 E",
+    "local": "1945-01-06 1200(I)",
+    "page": "rg38-139859301/p28",
+    "note": "APR contacts table, No. 26 (the submarine's position; no zone typed, I as the narrative)",
+    "fix": "spaces typed in the position, or no E; no time typed; off the track (the land station's day, not an hour)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4,
+     27.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "radar",
+    "ref": "APR",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1945-01-06T03:00Z",
+    "lat_raw": "26-54N",
+    "lon_raw": "127-33E",
+    "typed": "26-54 N 127-33E",
+    "local": "1945-01-06 1200(I)",
+    "page": "rg38-139859301/p28",
+    "note": "APR contacts table, No. 27 (the submarine's position; no zone typed, I as the narrative)",
+    "fix": "spaces typed in the position, or no E; no time typed; off the track (the land station's day, not an hour)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.55,
+     26.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "air",
     "ref": "Air 13",
     "patrol": 8,

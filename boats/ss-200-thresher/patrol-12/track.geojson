@@ -7,7 +7,7 @@
     "kind": "track",
     "patrol": 12,
     "start": "1944-03-18T21:45Z",
-    "end": "1944-04-29T02:25Z"
+    "end": "1944-05-06T21:30Z"
    },
    "geometry": {
     "type": "LineString",
@@ -355,6 +355,10 @@
      [
       158.4,
       12.0167
+     ],
+     [
+      -157.9667,
+      21.35
      ]
     ]
    }
@@ -2432,6 +2436,30 @@
     "coordinates": [
      158.4,
      12.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl Harbor",
+    "patrol": 12,
+    "on_track": true,
+    "utc": "1944-05-06T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-05-06 1200(VW)",
+    "page": "rg38-74855459/p13",
+    "note": "\"April 30 - May 6, 1944. Surface cruising enroute PEARL\" (port position; the endorsement p24 gives fifty days from 18 March)",
+    "fix": "port position; arrival time not typed, assumed noon (zone VW); zone not typed, VW (Pearl Harbor) assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
     ]
    }
   }

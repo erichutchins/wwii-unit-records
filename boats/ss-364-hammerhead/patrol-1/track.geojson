@@ -1463,6 +1463,29 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-07-19T00:13Z",
+    "lat_raw": "18-13N",
+    "lon_raw": "117-42E",
+    "local": "1944-07-19 0913(I)",
+    "page": "rg38-74822943/p23",
+    "note": "Ship contacts (F) 7: Four large vessels type unknown 30000 yds; 215 15 kts.; SJ radar; no time typed, date faint (19 J?ly)",
+    "fix": "time from the narrative's Contact #7 (p10), the same position; ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.7,
+     18.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "air",
     "ref": "Air 10",
     "patrol": 1,

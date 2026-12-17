@@ -1,0 +1,29 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# TAUTOG's narrative types "J" off Truk (entered as K, -10); the Japanese summary is in zone I (-9).
+- attack: Attack 2
+  record: J01
+  relation: probable
+  note: >-
+    TAUTOG fired two torpedoes at 1321 on 16 May west of Royalist Atoll, just south of Truk, at a large freighter
+    standing toward Truk; one hit, and she saw the ship on Royalist Reef, stern under, and later only her masts. The
+    summary has the Navy tanker Goyō Maru torpedoed outside Truk's south pass and heavily damaged, under the 15th with
+    no time, her abandoned hull later found and towed into Truk. The place agrees; the day is one off, and the ship
+    survived
+- attack: Attack 5
+  record: J02
+  relation: possible
+  note: >-
+    TAUTOG made a sound attack at 2343 on 22 May (typed J; 2243 I if K) on the larger of two freighters she had
+    trailed south from Truk since 1800, heard a hit and a second explosion, and believed her sunk. The summary has the
+    transport Mikawa Maru torpedoed at 2200 I 80 nm south-west of Truk, flooded but able to steam. The times are about
+    40 minutes apart; TAUTOG's position is not typed
+- attack: Attack 6
+  record: J03
+  relation: hit
+  note: >-
+    TAUTOG's second torpedo hit a three-island freighter at 1930 on 25 May and she sank six minutes later. The summary
+    has the auxiliary transport Shōka Maru sunk by a submarine south of Woleai; JANAC credits TAUTOG with SHOKA MARU
+    at the position TAUTOG gives for her sighting
+  janac:
+    - {ship: Shoka Maru, date: 1942-05-25, type: Cargo, tons: "4,467", lat_raw: 4-07N, lon_raw: 143-32E,
+       agent: TAUTOG, probable: false, ref: janac:4/p31, appendix: janac:6/p49}
