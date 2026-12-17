@@ -1,0 +1,38 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# Attacks 6A and 6B/6C (Quelpart, 14 April) are paired with the 1st Kaibōkan Division's battle report. JANAC
+# (janac:6/p51) also credits TIRANTE with FUJI MARU (25 March, Attack 1), NASE MARU (28 March, Attack 2) and NIKKO MARU
+# (9 April, Attack 5A) at the forms' positions; no Japanese record of those is entered yet.
+- attack: Attack 6A
+  record: J02
+  relation: hit
+  note: >-
+    TIRANTE fired a sighting-in shot at 0355-30 I that hit the beach, then two torpedoes at 0359 and 0359-22 at "the
+    largest target", and at 0401-05 saw "A tremendous beautiful explosion" (narrative, rg38-74856625/p17), a ship she
+    took for an 8,000-10,000-ton ammunition ship or tanker. The division's report has Juzan Maru, the convoy's only
+    transport (3,943 tons), torpedoed at 0407 I: two to six minutes after TIRANTE's times, about what clocks and a
+    report written after the sinking allow. Same anchorage: the form's 33-25N 126-15E and JANAC's are one position
+  janac:
+    - {ship: JUZAN MARU, date: 1945-04-14, type: Passenger-Cargo, tons: "3,943", lat_raw: 33-25N, lon_raw: 126-15E,
+       agent: TIRANTE, probable: false, ref: janac:4/p86, appendix: janac:6/p51}
+- attack: Attack 6B and 6C
+  record: J03
+  relation: hit
+  note: >-
+    Two torpedoes at the left-hand frigate (0402, 0402-16) and one at the right (0403); "One beautiful hit in the
+    left hand frigate. The ship literally exploded" at 0404-20, and a hit on the other at 0404-40 (p17). Nōmi was
+    torpedoed below the bridge at 0408 I, four minutes later by her clocks, and the bridge was blown away (J03).
+    TIRANTE took both escorts for MIKURA class; Nōmi was one, and Miyake, the third she saw stand out, was another
+  janac:
+    - &nomi {ship: NOMI, date: 1945-04-14, type: Frigate, tons: 900e, lat_raw: 33-25N, lon_raw: 126-15E,
+       agent: TIRANTE, probable: false, ref: janac:3/p24, appendix: janac:6/p51}
+- attack: Attack 6B and 6C
+  record: J04
+  relation: hit
+  note: >-
+    Nōmi sank about 0430 I. The second frigate TIRANTE claimed is JANAC's COAST DEFENSE VESSEL NO 31, sunk at the same
+    place; the division's report, written by Nōmi's survivors, does not mention her, and no Japanese record of her
+    loss is entered
+  janac:
+    - *nomi
+    - {ship: COAST DEFENSE VESSEL NO 31, date: 1945-04-14, type: Frigate, tons: 800e, lat_raw: 33-25N, lon_raw: 126-15E,
+       agent: TIRANTE, probable: false, ref: janac:3/p24, appendix: janac:6/p51}

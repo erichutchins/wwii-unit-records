@@ -231,6 +231,11 @@ boats:
     patrols:
       1: { status: mapped, nara: [74828582], first_fix: 1944-03-30, last_fix: 1944-05-23, files: [positions, depths, japanese, claims, attacks], antisub: "aircraft contacts p17 (table), A/S section p24, narrative p03-p15", note: "position tables, attack sheets and narrative fixes; depth log: charges and bombs only" }
       2: { status: mapped, nara: [74828617], first_fix: 1944-06-24, last_fix: 1944-08-06, files: [positions, depths, japanese, claims, attacks], antisub: "aircraft contacts p20-p22 (table), A/S section p36, narrative p03-p18", note: "no position table: aircraft and ship contacts and attack sheets (the narrative types no positions); depth log: charges and bombs only. Ramage's Medal of Honor action, 31 July 1944" }
+  SS-420:   # TIRANTE, Tench class
+    folder: boats/ss-420-tirante
+    note: "Patrol folders from nara.py find: 74856625 (Mar - Apr 1945), 74856686 (May - Aug 1945); war diaries' copies 140000349 (first), 101779208 (second), 83570180 (third)"
+    patrols:
+      1: { status: mapped, nara: [74856625], first_fix: 1945-03-03, last_fix: 1945-04-25, files: [positions, depths, japanese, claims], antisub: "aircraft contacts p21-p22 (prose; the narrative's sightings, p05-p20), narrative p05-p20", note: "First War Patrol, Pearl 3 Mar by Saipan to the west coast of Kyushu, the Korean archipelago, the Yellow Sea and Quelpart with TINOSA and SPADEFISH, Midway 25 Apr 1945; narrative p05-p20 (zone I on station). Entered: the ports, every noon position (p06-p18), the ship contacts (p20, 13), the aircraft sightings, the seven torpedo attack forms' and the gun attack's positions (p25-p33), every depth charge and bomb. Street's Medal of Honor action, the Hiyang-do anchorage on Quelpart, 14 April (Attacks 6A-6C), paired with the 1st Kaibokan Division's battle report (jacar:C08030151200). Not entered: the forms' torpedo data (no attacks.csv). The 16 April rescue of two Japanese airmen has no position" }
   SS-389:   # PIRANHA, Balao class
     folder: boats/ss-389-piranha
     patrols:
