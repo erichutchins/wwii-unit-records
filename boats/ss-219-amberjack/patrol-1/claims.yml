@@ -1,0 +1,36 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# AMBERJACK kept zone K (-10); the Navy General Staff's summary keeps zone I (-9). JANAC (janac:6/p1) credits AMBERJACK
+# with SHIROGANE MARU and SENKAI MARU on this patrol. SENKAI MARU (passenger-cargo, 2,095 tons, 7 October 1942, 1-55N
+# 153-42E, janac:4/p34) is the freighter of Attacks 5, 6 and 7 (one hit at 1636 K, a miss at 1942 K, a hit at 1958 K,
+# and she stood on end and sank at 2035 K, p17-p18, p32-p33): the summary has nothing for 7 October in these waters, so
+# no record is paired. Attacks 3 and 4 (30 September, a cruiser and a battleship in Bougainville Strait, no hits) are
+# not in the summary either.
+- attack: Attack 1
+  record: J01
+  relation: possible
+  note: >-
+    AMBERJACK fired four stern torpedoes on the surface at night at 0159 K (0059 I) on 18 September at a very large ship
+    5 miles north of Cape Henpan, Buka (04-50S 154-37E in the summary of attacks, p32), and claimed one hit (p07). The
+    summary has one Army transport attacked by a submarine north of Buka Island in the forenoon of the 18th, with no
+    damage. Place and day agree; the summary gives no hour
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    AMBERJACK fired two torpedoes at 1101 K (1001 I) on 19 September at a 5,000-ton freighter escorted by YUBARI at
+    06-33S 156-05E and saw two hits and the bow break upwards (p09, p32). The summary has Shirogane Maru (3,000 tons)
+    torpedoed at 1000 I, 40 miles 030 degrees from Shortland, one hit in the engine room, taken in tow by a destroyer,
+    and beached at Buin on the 21st (J04). JANAC credits AMBERJACK with her sinking at AMBERJACK's position
+  janac:
+    - {ship: SHIROGANE MARU, date: 1942-09-19, type: Passenger-Cargo, tons: "3,130", lat_raw: 6-33S, lon_raw: 156-05E,
+       agent: Submarine, probable: false, ref: janac:4/p33, appendix: janac:6/p1}
+- attack: Attack 8
+  record: J05
+  relation: hit
+  note: >-
+    AMBERJACK fired four torpedoes down Nissel Pass at 1202 K (1102 I) on 10 October at the whale factory ship she took
+    for the No. 3 TONAN MARU and a 5,000-6,000-ton freighter moored to her port side (2-36S 150-48E), and saw one hit on
+    the freighter and two on the factory ship, whose stern settled to the bottom (p19-p20, p33). The summary has No. 2
+    Tonan Maru (19,260 tons) and Tenryu Maru (4,860 tons) hit at 1100 I while unloading alongside each other in the
+    Kavieng anchorage, one torpedo each, both in danger of sinking. JANAC credits no ship here: No. 2 Tonan Maru was
+    raised, and JANAC's TONAN MARU NO 2 is a later sinking in the East China Sea (janac:4/p65)
