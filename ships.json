@@ -1230,11 +1230,16 @@
   "class": "Balao",
   "silhouette": "balao",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Balao class, on her seventh war patrol, in the Sea of Japan with TUNNY and BONEFISH in Operation Barney",
+  "plain": "a fleet submarine of the Balao class: lifeguard off Wake on her first war patrol (1943), and in the Sea of Japan with TUNNY and BONEFISH in Operation Barney on her seventh (1945)",
   "max_kts": 20.5,
   "dives": false,
   "geojson": "boats/ss-305-skate/tracks.geojson",
   "periods": [
+   {
+    "n": 1,
+    "name": "First War Patrol",
+    "dates": "25 Sep 1943 – 28 Oct 1943"
+   },
    {
     "n": 7,
     "name": "Seventh War Patrol",
