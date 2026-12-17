@@ -1,0 +1,15 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# Attack 1 is paired with the Navy General Staff's summary; JANAC (janac:6/p53) credits TROUT with CHUWA MARU at the
+# report's own position. Attack 2's patrol vessel (credited 200 tons in the force commander's endorsement, p01) has
+# neither a Japanese entry nor a JANAC credit.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    TROUT's second and third torpedoes hit a "typical single-stack freighter of 4,000 - 5,000 tons" at about 1600
+    H on the 10th (1700 I) and she heard four explosions 25 minutes later (rg38-133888150/p04-p07). The summary has
+    Chūwa Maru, 2,700 tons, sunk by a submarine's torpedoes the same day off Keelung, her crew of 40 saved. The only
+    submarine loss it gives off Formosa that day
+  janac:
+    - {ship: CHUWA MARU, date: 1942-02-10, type: Cargo, tons: "2,719", lat_raw: 25-30N, lon_raw: 122-38E,
+       agent: TROUT, probable: false, ref: janac:4/p30, appendix: janac:6/p53}
