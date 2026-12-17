@@ -1,0 +1,30 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# COBIA kept zone I (-9), as the Japanese records do, in her area. JANAC (janac:6/p10) credits her with three ships,
+# all at her own ship-contact positions (p22): TAISHI MARU (cargo, 2,800 tons, 13 July, 27-23N 140-33E, janac:4/p63),
+# UNKAI MARU NO 10 and NISSHU MARU (both 18 July). TAISHI MARU (Attack 2: three torpedoes at the leading one of two
+# AFs with three escorts, two hits, the target sunk, then 45 depth charges, p07-p08, p33) has no entry in the Navy
+# General Staff's July summary, so no record is paired. Nor have Attack 1 (9 July, a CM and a FUBUKI-class destroyer
+# off Iwo Jima, a miss), the two gun attacks (6 July, a converted trawler; 20 July, a patrol vessel and two trawlers,
+# all claimed sunk) or Attack 6 (5 August, a patrol vessel, one hit, during the carrier strike on Chichi Jima).
+# The Navy Cross citation (hov:184955) credits four ships sunk by torpedo, 22,800 tons, and four by gunfire, 1,450 tons.
+- attack: Attack 3
+  record: J01
+  relation: probable
+  note: >-
+    COBIA fired four torpedoes at 0205 I on 18 July at a three-island AK escorted by two others, making 6.5 knots, saw
+    two hits and the ship sink in about five minutes (p11, p35); Ship Contact 10's position is 29-12N 139-10E. The
+    summary's ship was missing north-west of Chichi Jima on the night of the 17th, suspected torpedoed. Time and place
+    fit, but the summary names Daiichi (No. 1), not No. 10, Unkai Maru, and gives no hour
+  janac:
+    - {ship: UNKAI MARU NO 10, date: 1944-07-18, type: Converted Gunboat, tons: "855", lat_raw: 29-12N, lon_raw: 139-10E,
+       agent: COBIA, probable: false, ref: janac:4/p63, appendix: janac:6/p10}
+- attack: Attack 4
+  record: J02
+  relation: hit
+  note: >-
+    Six bow torpedoes at 0700 I and four stern at 0704 I at a large AP/AK of two AKs with three escorts, one a
+    CHIDORI-class torpedo boat (p12, p36); Ship Contact 11 claims one AK sunk at 28-43N 139-24E. The summary has Nisshū
+    Maru torpedoed at 0705 I about 150 nm north-west of Chichi Jima, the distance of COBIA's position
+  janac:
+    - {ship: NISSHU MARU, date: 1944-07-18, type: Cargo, tons: "7,785", lat_raw: 28-43N, lon_raw: 139-24E,
+       agent: COBIA, probable: false, ref: janac:4/p63, appendix: janac:6/p10}
