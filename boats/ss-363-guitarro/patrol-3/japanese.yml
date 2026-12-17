@@ -1,0 +1,56 @@
+# The Japanese record of GUITARRO's Third War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120660200 for November
+# 1944; convoys/attacked-ships.csv). Zone I (Tokyo time), one hour later on the clock than GUITARRO's zone H.
+- id: J01
+  source: jacar:C16120660200
+  page: p01
+  ship: Pacific Maru (ぱしふぃっく丸), A-class cargo ship, 5,800 tons; passengers, coal, ammunition, supplies
+  event: torpedoed by a submarine; sunk
+  date: 1944-10-31
+  time: '0950'
+  zone: I
+  place: about 80 nm WNW of Manila
+  original: 0950 ✓ぱしふぃっく丸（A貨5800t 便乗者 石炭 弾薬 需品）広明丸（B貨2857t 部隊同附属品）｜ マニラノWNW80′附近 潜∞ 沈没
+  translation: >-
+    0950: Pacific Maru (A cargo, 5,800 t, passengers, coal, ammunition, supplies) and Komei Maru (B cargo, 2,857 t,
+    troops and their equipment) torpedoed by a submarine about 80 nm WNW of Manila. / Sunk
+  note: >-
+    The day is not written: the line stands above the 1 November mark in the margin, after October's last page
+    (C16120660100 p09) ends with the 31st, so it is read as 31 October (convoys/attacked-ships.csv)
+- id: J02
+  source: jacar:C16120660200
+  page: p01
+  ship: Komei Maru (広明丸), B-class cargo ship, 2,857 tons; troops and their equipment
+  event: torpedoed by a submarine; sunk
+  date: 1944-10-31
+  time: '0950'
+  zone: I
+  place: about 80 nm WNW of Manila
+  original: 0950 ✓ぱしふぃっく丸（A貨5800t 便乗者 石炭 弾薬 需品）広明丸（B貨2857t 部隊同附属品）｜ マニラノWNW80′附近 潜∞ 沈没
+  translation: The same line as J01
+- id: J03
+  source: jacar:C16120660200
+  page: p02
+  ship: Kagu Maru (香久丸), B-class cargo ship, 8,417 tons; 1,820 troops; Takao to Manila
+  event: torpedoed and set on fire; sank at 2010
+  date: 1944-11-04
+  time: '1745'
+  zone: I
+  place: off the west coast of Luzon
+  original: 1745 ✓香久丸（B貨8417t 部隊1820）ルソン島西岸ニテ被雷炎上（高雄→マニラ）｜ 2010沈没
+  translation: >-
+    1745: Kagu Maru (B cargo, 8,417 t, 1,820 troops) torpedoed and set on fire off the west coast of Luzon (Takao to
+    Manila). / Sank 2010
+- id: J04
+  source: jacar:C16120660200
+  page: p02
+  ship: Kumano (熊野), heavy cruiser
+  event: torpedoed; unable to steam
+  date: 1944-11-06
+  time: '1105'
+  zone: I
+  place: west of Lingayen
+  original: 1105 ✓熊野 船団部隊ト共ニ「ルソン」島西岸北上中 リンガエン西方ニ於テ被雷航行不能
+  translation: >-
+    1105: Kumano, steaming north along the west coast of Luzon with a convoy, torpedoed west of Lingayen; unable to
+    steam

@@ -1,0 +1,15 @@
+# USS GUITARRO (SS-363). Hand-edited; see boats/ss-385-bang/ship.yml.
+# Class: the report doesn't name it; SS-363 was one of the Manitowoc-built boats of the Gato class, as boats/ss-364-hammerhead.
+name: GUITARRO
+hull: SS-363
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class: her third war patrol, from Fremantle by Lombok and the Sibutu Passage to Mindoro Strait and the west coast of Luzon in October-November 1944, in a coordinated attack group with BREAM and RATON, when she sank an ammunition ship and a troop transport and torpedoed the heavy cruiser Kumano"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 3, name: Third War Patrol, dates: 8 Oct 1944 – 16 Nov 1944, area: "Fremantle by Exmouth Gulf, Lombok and Makassar Strait, the Sibutu Passage and the Sulu Sea to Mindoro Strait, Cape Calavite and Lubang, then the west coast of Luzon (Bolinao, Dasol Bay, the Capones Islands); back by the Sulu Sea, the Sibutu Passage, Makassar Strait and Lombok" }

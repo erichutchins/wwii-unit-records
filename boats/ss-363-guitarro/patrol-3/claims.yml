@@ -1,0 +1,40 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GUITARRO's narrative and attack reports are in zone H (-8); the Navy General Staff's summary is in zone I (-9). She
+# was in a coordinated attack group with BREAM (group commander) and RATON off the west coast of Luzon; BREAM fired at
+# the 4 November group at 1631 H, eleven minutes before GUITARRO (narrative p15).
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    GUITARRO fired four stern torpedoes at 0849 H at a TAMON MARU type AK and four bow tubes at 0850:42 H at two large
+    AKs; she timed hits from 0851:54 to 0853:31 H (0951-0953 I), saw an ammunition ship blow up, and at 0935 H 'All
+    three ships sank' (narrative p11, p13). The summary has Pacific Maru, carrying ammunition, and Komei Maru sunk by a
+    submarine at 0950 I about 80 nm WNW of Manila; JANAC credits both to GUITARRO at her report's position
+  janac:
+    - {ship: PACIFIC MARU, date: 1944-10-31, type: Passenger-Cargo, tons: "5,872", lat_raw: 15-17N, lon_raw: 119-49E,
+       agent: GUITARRO, probable: false, ref: janac:4/p74, appendix: janac:6/p19}
+- attack: Attack 1
+  record: J02
+  relation: hit
+  note: >-
+    The second ship of the same line; GUITARRO counted three sunk, the summary two
+  janac:
+    - {ship: KOMEI MARU, date: 1944-10-31, type: Cargo, tons: "2,857", lat_raw: 15-17N, lon_raw: 119-49E,
+       agent: GUITARRO, probable: false, ref: janac:4/p74, appendix: janac:6/p19}
+- attack: Attack 2
+  record: J03
+  relation: hit
+  note: >-
+    GUITARRO fired four bow tubes at 1642 H at a large AP and watched one torpedo hit it in the engine room at
+    1645:28 H (1745 I); at about 1900 H (2000 I) the ship broke up and sank close aboard (narrative p15). The summary
+    has Kagu Maru, with 1,820 troops, torpedoed at 1745 I off the west coast of Luzon and sunk at 2010 I. JANAC's
+    merchant list has KAGU MARU sunk by a United States submarine on 4 November at 15-54N 119-45E (janac:4/p74); the
+    by-submarine appendix as transcribed here (janac:6/p19) gives GUITARRO no credit that day
+- attack: Attack 3
+  record: J04
+  relation: possible
+  note: >-
+    GUITARRO fired nine torpedoes at 0805 H at an ATAGO class heavy cruiser and timed hits at 0808:56 and 0809:10 H
+    (0909 I), then several loud explosions at 0817 H (narrative p18). The summary has Kumano torpedoed west of Lingayen
+    and unable to steam at 1105 I, two hours after GUITARRO's hits; it gives one torpedoing that day, so it may be a
+    later attack by another boat. JANAC credits no boat with this attack
