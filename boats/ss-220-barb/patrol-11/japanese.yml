@@ -1,0 +1,76 @@
+# The Japanese record of BARB's Eleventh War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the 1st Escort Fleet's war diary for January 1945 (第一護衛艦隊戦時日誌, jacar:C08030142000), its list of ships
+# lost or damaged in the month (別表第一別紙, p50), read on the scan. Convoy モタ30 (MOTA-30, Moji to Takao, 1-12 January)
+# lost 辰洋丸 and 安洋丸 to submarines on the 8th in the Formosa Strait, with 久川丸 and 満珠丸 lightly damaged; モタ32
+# lost 大恭丸 on the 23rd off the Chekiang coast, listed as a marine accident. The diary's times are taken as Tokyo
+# time (zone I), an hour ahead of BARB's zone H; the page does not say. The same diary's convoy chart (p53) repeats the
+# モタ30 losses with the same times and marks 大恭丸 自爆 (blew up) on the モタ32 line (as entered in convoys/marks.csv).
+# Not found: anything for Attack 5 (29 January off Lam Yit); the only submarine loss of the 29th in the list is くらいど丸
+# (Clyde Maru, convoy タモ33) at 0650 N25-20 E121-06, off Keelung, which JANAC gives to PICUDA. Nothing for Gun Attack 1
+# (1 January, the patrol vessel south of Japan): not this diary's waters.
+- id: J01
+  source: jacar:C08030142000
+  page: p50
+  ship: Shin'yō Maru (辰洋丸)
+  convoy: MOTA-30
+  event: sank
+  date: 1945-01-08
+  time: '1830'
+  zone: I
+  lat_raw: 24-50N
+  lon_raw: 120-35E
+  original: 辰洋丸 6600 沈没 8日 1830 N24-50 E120-35 モタ30
+  translation: 'Shin''yō Maru, 6,600 tons, sunk, 8th 1830, N 24°50′ E 120°35′; convoy MOTA-30'
+  note: >-
+    The list's first section, ships sunk by submarine (敵潜ニ依ル被害, 4 ships, 28,253 tons). The Navy General Staff's
+    daily summary has her as a tanker carrying passengers, weapons and stores that "blew up and sank from an unknown
+    cause" 60 nm south-west of Taihoku (convoys/attacked-ships.csv, jacar:C16120660400 p06). The name 辰洋 reads
+    Shin'yō or Tatsuyō
+- id: J02
+  source: jacar:C08030142000
+  page: p50
+  ship: Hisakawa Maru (久川丸)
+  convoy: MOTA-30
+  event: damaged
+  date: 1945-01-08
+  time: '1830'
+  zone: I
+  lat_raw: 24-59N
+  lon_raw: 120-25E
+  original: 久川丸 〃（小破） 8日 1830 N24-59 E120-25 モタ30
+  translation: 'Hisakawa Maru, ditto (light damage), 8th 1830, N 24°59′ E 120°25′; convoy MOTA-30'
+  note: >-
+    Under 被害船舶名 (敵潜ニ依ル被害): damaged by submarine. The same list's air section has her sunk by aircraft the
+    next day, 9th 1255, at N23-04 E120-35 (6,886 tons)
+- id: J03
+  source: jacar:C08030142000
+  page: p50
+  ship: An'yō Maru (安洋丸)
+  convoy: MOTA-30
+  event: sank
+  date: 1945-01-08
+  time: '2132'
+  zone: I
+  lat_raw: 24-34N
+  lon_raw: 120-37E
+  original: 安洋丸 9256 〃 8日 2132 N24-34 E120-37 モタ30
+  translation: 'An''yō Maru, 9,256 tons, ditto (sunk), 8th 2132, N 24°34′ E 120°37′; convoy MOTA-30'
+  note: >-
+    Sunk by submarine. Her tonnage is JANAC's ANYO MARU's
+- id: J04
+  source: jacar:C08030142000
+  page: p50
+  ship: Taikyō Maru (大恭丸?)
+  convoy: MOTA-32
+  event: sank
+  date: 1945-01-23
+  time: '0530'
+  zone: I
+  lat_raw: 27-03.5N
+  lon_raw: 120-28.8E
+  original: （海難ニ依ル被害） 大恭丸 沈没 23日 0530 N27-03.5 E120-28.8 モタ32
+  translation: '(Losses by marine accident) Taikyō Maru, sunk, 23rd 0530, N 27°03.5′ E 120°28.8′; convoy MOTA-32'
+  note: >-
+    The list's last line, under losses by marine accident, not by submarine. The middle character is written in
+    a cursive hand and read 恭, which makes the name JANAC's TAIKYO MARU; ATULE's notes (ss-403-atule/patrol-2)
+    read it 大泰. The position is a mile and a half from BARB's form (27-04N 120-27E) and inside NAMKWAN HARBOR
