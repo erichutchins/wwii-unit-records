@@ -1,0 +1,1078 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1942-04-20T18:30Z",
+    "end": "1942-06-18T20:21Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      155.5,
+      25.2333
+     ],
+     [
+      122.9333,
+      26.7167
+     ],
+     [
+      122.9167,
+      26.5833
+     ],
+     [
+      120.8833,
+      25.8333
+     ],
+     [
+      121.8333,
+      25.9167
+     ],
+     [
+      120.8333,
+      25.8333
+     ],
+     [
+      122.6833,
+      25.275
+     ],
+     [
+      127.0333,
+      27.075
+     ],
+     [
+      127.0583,
+      27.0583
+     ],
+     [
+      127.0583,
+      27.0583
+     ],
+     [
+      129.1,
+      26.1167
+     ],
+     [
+      141.2,
+      25.5833
+     ],
+     [
+      141.1667,
+      25.55
+     ],
+     [
+      143.0333,
+      25.0667
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-04-20T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-04-20 0900(VW)",
+    "page": "rg38-74834011/p38",
+    "note": "'Underway enroute Pearl Harbor to area ( ).'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-04-25T00:07Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1942-04-24 1307(X)",
+    "page": "rg38-74834011/p38",
+    "note": "'Arrived Midway. Received fuel and water from station, lube oil from THRESHER.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-04-25T06:13Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1942-04-24 1913(X)",
+    "page": "rg38-74834011/p38",
+    "note": "'Departed 1913.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-02T02:25Z",
+    "lat_raw": "25-14N",
+    "lon_raw": "155-30E",
+    "local": "1942-05-02 1225(K)",
+    "page": "rg38-74834011/p43",
+    "note": "'Land or carrier biplane... Not detected by radar; flying low' (narrative p38: '98 miles from Marcus')",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.5,
+     25.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-05T09:00Z",
+    "lat_raw": "25-10N",
+    "lon_raw": "140-30E",
+    "local": "1942-05-05 1900(K)",
+    "page": "rg38-74834011/p41",
+    "note": "'Sampan... Sighted 19000 yds. angle bow 140 stb'd'; course 345, speed 9",
+    "fix": "zone not typed in the table; K, the narrative's last (2 May), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.5,
+     25.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-06T11:15Z",
+    "lat_raw": "25-35N",
+    "lon_raw": "137-40E",
+    "local": "1942-05-06 2115(K)",
+    "page": "rg38-74834011/p41",
+    "note": "'Fishing vessel... Lighted'",
+    "fix": "zone not typed in the table; K, the narrative's last (2 May), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.6667,
+     25.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-07T09:13Z",
+    "lat_raw": "26-08N",
+    "lon_raw": "133-59E",
+    "local": "1942-05-07 1813(I)",
+    "page": "rg38-74834011/p41",
+    "note": "'Fishing vessel... Lighted'; course 150, speed 9",
+    "fix": "zone not typed in the table; I, the narrative's from 1200 on 7 May, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.9833,
+     26.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-09T16:47Z",
+    "lat_raw": "25-47N",
+    "lon_raw": "126-00E",
+    "local": "1942-05-10 0147(I)",
+    "page": "rg38-74834011/p41",
+    "note": "'Sampan... Disappeared in dark'",
+    "fix": "zone not typed in the table; I, the narrative's from 7 May, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.0,
+     25.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-10T22:46Z",
+    "lat_raw": "26-43N",
+    "lon_raw": "122-56E",
+    "local": "1942-05-11 0746(I)",
+    "page": "rg38-74834011/p43",
+    "note": "'Large bomber or seaplane... Radar Inoperative'",
+    "fix": "zone not typed in the table; I, the narrative's from 7 May, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.9333,
+     26.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-11T04:04Z",
+    "lat_raw": "26-35N",
+    "lon_raw": "122-55E",
+    "local": "1942-05-11 1304(I)",
+    "page": "rg38-74834011/p43",
+    "note": "'2 bombers'",
+    "fix": "zone not typed in the table; I, the narrative's from 7 May, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.9167,
+     26.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-12T00:30Z",
+    "lat_raw": "26-26N",
+    "lon_raw": "121-26E",
+    "local": "1942-05-12 0930(I)",
+    "page": "rg38-74834011/p41",
+    "note": "'Only Masts & stack seen... Disappeared in fog.'; course 040 (narrative p38: 'Sighted smoke May 12. Ship disappeared into fog after sighting masts and top of stack.')",
+    "fix": "zone not typed in the table; I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4333,
+     26.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-12T11:00Z",
+    "lat_raw": "26-44N",
+    "lon_raw": "121-17E",
+    "local": "1942-05-12 2000(I)",
+    "page": "rg38-74834011/p41",
+    "note": "'2 sampans Lighted'",
+    "fix": "zone not typed in the table; I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.2833,
+     26.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-13T20:53Z",
+    "lat_raw": "26-22N",
+    "lon_raw": "120-34E",
+    "typed": " ",
+    "local": "1942-05-14 0553(I)",
+    "page": "rg38-74834011/p41",
+    "note": "Position '3 Mi. E. Tungyung Lt.'; 'Trawler'; course 215, speed 10",
+    "fix": "placed 3 nm east of Tungyung Tao light (26-22N 120-31E), assumed; zone not typed, I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.5667,
+     26.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-14T13:45Z",
+    "lat_raw": "26-22N",
+    "lon_raw": "120-41E",
+    "typed": " ",
+    "local": "1942-05-14 2245(I)",
+    "page": "rg38-74834011/p41",
+    "note": "Position '9 Mi. E. Tungyung Lt.'; 'Sampan... Lighted'",
+    "fix": "placed 9 nm east of Tungyung Tao light (26-22N 120-31E), assumed; zone not typed, I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6833,
+     26.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-14T21:03Z",
+    "lat_raw": "26-22N",
+    "lon_raw": "120-33E",
+    "typed": " ",
+    "local": "1942-05-15 0603(I)",
+    "page": "rg38-74834011/p41",
+    "note": "Position '2 Mi. E. Tungyung Lt.'; 'Sampan... Chinese type'; course East, 'Sailing'",
+    "fix": "placed 2 nm east of Tungyung Tao light (26-22N 120-31E), assumed; zone not typed, I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.55,
+     26.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-15T05:14Z",
+    "lat_raw": "25-50N",
+    "lon_raw": "120-53E",
+    "local": "1942-05-15 1414(I)",
+    "page": "rg38-74834011/p43",
+    "note": "'Bomber... SE course at high speed'",
+    "fix": "zone not typed in the table; I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8833,
+     25.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-15T07:37Z",
+    "lat_raw": "26-22N",
+    "lon_raw": "120-44E",
+    "typed": " ",
+    "local": "1942-05-15 1637(I)",
+    "page": "rg38-74834011/p41",
+    "note": "Position '12 Mi. E. Tungyung Lt.'; '4 sampans Japanese type'; speed 0; on the next line, the same: 'Subchaser Modern design', speed 0",
+    "fix": "placed 12 nm east of Tungyung Tao light (26-22N 120-31E), assumed; zone not typed, I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7333,
+     26.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-15T21:35Z",
+    "lat_raw": "25-55N",
+    "lon_raw": "120-55E",
+    "local": "1942-05-16 0635(I)",
+    "page": "rg38-74834011/p41",
+    "note": "'2 sampans Range 12,000 yds.'",
+    "fix": "zone not typed in the table; I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9167,
+     25.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-18T03:07Z",
+    "lat_raw": "25-52.5N",
+    "lon_raw": "122-20E",
+    "local": "1942-05-18 1207(I)",
+    "page": "rg38-74834011/p41",
+    "note": "'Patrol boat, sampan, & 5 row boats... Patrol boat Lying to, others fishing'; speed 0",
+    "fix": "zone not typed in the table; I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.3333,
+     25.875
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-19T04:04Z",
+    "lat_raw": "25-54N",
+    "lon_raw": "122-00E",
+    "local": "1942-05-19 1304(I)",
+    "page": "rg38-74834011/p41",
+    "note": "'2 small DD or PG'; course 050, speed 15",
+    "fix": "zone not typed in the table; I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.0,
+     25.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-19T05:53Z",
+    "lat_raw": "25-55N",
+    "lon_raw": "121-50E",
+    "typed": "24-55N 121-50E",
+    "local": "1942-05-19 1453(I)",
+    "page": "rg38-74834011/p43",
+    "note": "'Bomber... Course 200'",
+    "fix": "typed 24-55N, which is on the coast of Formosa and 60 nm from the ship contact 1 h 49 min before; 25-55N assumed; zone not typed, I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.8333,
+     25.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-19T20:16Z",
+    "lat_raw": "25-50N",
+    "lon_raw": "120-50E",
+    "local": "1942-05-20 0516(I)",
+    "page": "rg38-74834011/p43",
+    "note": "'Picked up by radar; not seen due heavy clouds... Distance 4 miles'",
+    "fix": "zone not typed in the table; I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8333,
+     25.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-19T23:08Z",
+    "lat_raw": "25-50N",
+    "lon_raw": "120-51E",
+    "local": "1942-05-20 0808(I)",
+    "page": "rg38-74834011/p42",
+    "note": "'Patrol boat or subchaser... Same vessel or similar type seen May 15'; course 030, speed 2",
+    "fix": "zone not typed in the table; I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.85,
+     25.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-20T19:32Z",
+    "lat_raw": "25-36N",
+    "lon_raw": "120-21E",
+    "local": "1942-05-21 0432(I)",
+    "page": "rg38-74834011/p42",
+    "note": "'2 sampans... Probably Chinese'; course 'Fishing'",
+    "fix": "zone not typed in the table; I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.35,
+     25.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-20T22:08Z",
+    "lat_raw": "25-36N",
+    "lon_raw": "120-21E",
+    "local": "1942-05-21 0708(I)",
+    "page": "rg38-74834011/p42",
+    "note": "'Small junk... Chinese type'; course 'Northerly', speed 4",
+    "fix": "zone not typed in the table; I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.35,
+     25.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-23T15:13Z",
+    "lat_raw": "25-16-30N",
+    "lon_raw": "122-41E",
+    "local": "1942-05-24 0013(I)",
+    "page": "rg38-74834011/p42",
+    "note": "'Large sampan... Burned - No survivors'; course 110, speed 9 (narrative p38: 'Sank sampan May 24.')",
+    "fix": "zone not typed in the table; I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.6833,
+     25.275
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Gun Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-23T15:13Z",
+    "lat_raw": "25-16-30N",
+    "lon_raw": "122-41E",
+    "local": "1942-05-24 0013(I)",
+    "page": "rg38-74834011/p42",
+    "note": "'Large sampan... Burned - No survivors' (narrative p38: 'Sank sampan May 24.'); the report doesn't say how it was sunk; at the contact's position",
+    "fix": "zone not typed in the table; I assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.6833,
+     25.275
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 18",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-24T22:17Z",
+    "lat_raw": "25-56-15N",
+    "lon_raw": "125-21-30E",
+    "local": "1942-05-25 0617(H)",
+    "page": "rg38-74834011/p42",
+    "note": "'Tanker... Sank at 1601 27-03-30N 127-03-30E'; course 050, speed 11 (narrative p38: 'Sighted tanker. Submerged. Unable to close to firing range.')",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.3583,
+     25.9375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-25T06:47Z",
+    "lat_raw": "27-04-30N",
+    "lon_raw": "127-02E",
+    "local": "1942-05-25 1447(H)",
+    "page": "rg38-74834011/p43",
+    "note": "'Biplane' (narrative p38: '1447 Airplane - submerged.')",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0333,
+     27.075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-25T08:01Z",
+    "lat_raw": "27-03-30N",
+    "lon_raw": "127-03-30E",
+    "local": "1942-05-25 1601(H)",
+    "page": "rg38-74834011/p42",
+    "note": "'Sank at 1601' (narrative p38: '1601 Sank tanker - violent explosion. 1612 Surfaced among survivors.'); the tanker's position in the ship table",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0583,
+     27.0583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-25T08:14Z",
+    "lat_raw": "27-03-30N",
+    "lon_raw": "127-03-30E",
+    "local": "1942-05-25 1614(H)",
+    "page": "rg38-74834011/p43",
+    "note": "'Biplane' (narrative p38: '1614 Airplane - submerged.')",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0583,
+     27.0583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 19",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-30T08:25Z",
+    "lat_raw": "26-07N",
+    "lon_raw": "129-06E",
+    "local": "1942-05-30 1725(I)",
+    "page": "rg38-74834011/p42",
+    "note": "'Transport... Sank - 2 hits'; course 220, speed 10",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.1,
+     26.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-30T08:25Z",
+    "lat_raw": "26-07N",
+    "lon_raw": "129-06E",
+    "local": "1942-05-30 1725(I)",
+    "page": "rg38-74834011/p39",
+    "note": "'Fired two torpedoes at large transport, destroyer escorted, range 750 yards, both hit, sank 2-1/2 hours later. Received 22 depth charges. Target similar to Husimi Maru Class of about 13,000 tons.'; position from the ship table p42 (the target's, at 750 yards)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.1,
+     26.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 20",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-06-02T05:17Z",
+    "lat_raw": "26-00N",
+    "lon_raw": "139-00E",
+    "typed": "26N 139E",
+    "local": "1942-06-02 1417(I)",
+    "page": "rg38-74834011/p42",
+    "note": "'Fishing vessel... Unsuccessful surface pursuit'; course 335, speed 13 (narrative p39: 'pursued it unsuccessfully on the surface for two hours.')",
+    "fix": "typed in whole degrees; zone not typed, I (the narrative's on 3 June) assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.0,
+     26.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 21",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-06-02T23:48Z",
+    "lat_raw": "25-35N",
+    "lon_raw": "141-12E",
+    "local": "1942-06-03 0848(I)",
+    "page": "rg38-74834011/p42",
+    "note": "'Small inter island vessel... Destroyed by gunfire'; course 330, speed 10",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.2,
+     25.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Gun Attack 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-02T23:48Z",
+    "lat_raw": "25-35N",
+    "lon_raw": "141-12E",
+    "local": "1942-06-03 0848(I)",
+    "page": "rg38-74834011/p39",
+    "note": "'Surfaced and opened fire with deck gun, .30 and .50 cal. M.G.'s on small interisland vessel. Projectile jammed in bore of deck gun after few hits and Japs refused abandon ship so fired torpedo at 500 yards which ran deep and passed under. Closed and resumed fire with M.G. until target set afire.' (0848 to 1040); position from the ship table p42",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.2,
+     25.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "survivors rescued",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-03T03:45Z",
+    "lat_raw": "25-33N",
+    "lon_raw": "141-10E",
+    "typed": " ",
+    "local": "1942-06-03 1245(I)",
+    "page": "rg38-74834011/p39",
+    "note": "'24 Japs in water, one prisoner, 20 lost. 1245 Survivors rescued by boat from Kita Iwo Jima, 9-1/2 miles to southeast.'",
+    "fix": "placed 9.5 nm northwest of Kita Iwo Jima (25-26N 141-17E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.1667,
+     25.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 22",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-06-04T18:41Z",
+    "lat_raw": "25-04N",
+    "lon_raw": "143-02E",
+    "local": "1942-06-05 0441(K)",
+    "page": "rg38-74834011/p42",
+    "note": "'Trawler... Destroyed by gunfire'; course 180, speed 5",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.0333,
+     25.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Gun Attack 3",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-04T18:41Z",
+    "lat_raw": "25-04N",
+    "lon_raw": "143-02E",
+    "local": "1942-06-05 0441(K)",
+    "page": "rg38-74834011/p39",
+    "note": "'Sighted ship, took position ahead and submerged. Identified as Jap trawler. Surfaced, shelled and sank it. It tried to escape. No survivors.' (0441-0812); position from the ship table p42",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.0333,
+     25.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-14T02:57Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1942-06-13 1457(Y)",
+    "page": "rg38-74834011/p40",
+    "note": "'Arrived Midway. Received fuel, lube and water.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-14T07:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1942-06-13 1900(Y)",
+    "page": "rg38-74834011/p40",
+    "note": "'Departed Midway.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-18T20:21Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-06-18 1051(VW)",
+    "page": "rg38-74834011/p40",
+    "note": "'Arrived Pearl Harbor.'",
+    "fix": "port position, not typed; zone not typed, VW (Pearl's, as on departure) assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

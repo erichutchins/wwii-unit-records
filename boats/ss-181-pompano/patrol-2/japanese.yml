@@ -1,0 +1,40 @@
+# The Japanese record of POMPANO's Second War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary of escort and anti-submarine events, May 1942
+# (jacar:C16120656900; its rows in convoys/attacked-ships.csv). Zone I (Tokyo time). POMPANO typed zone H (-8) on
+# 25 May and I (-9) on 30 May. The summary has nothing for the sampan of 24 May east of Formosa, the inter-island
+# vessel off Kita Iwo Jima on 3 June or the trawler of 5 June (its May pages run to the 31st and carry no row near
+# the Volcano Islands in June).
+- id: J01
+  source: jacar:C16120656900
+  page: p11
+  ship: Tokyo Maru (東京丸), 900 tons
+  event: sank
+  date: 1942-05-25
+  time: '1650'
+  zone: I
+  place: 50 nm 300° from Naha (那覇ノ300° 50′)
+  original: 那覇ノ300° 50′ニテ東京丸(900t)敵潜ノ雷撃ヲ受ク 大島Bg掃蕩 / 東京丸沈没
+  translation: >-
+    Tokyo Maru (900 tons) was torpedoed by an enemy submarine 50 miles 300° from Naha; the Ōshima Base Unit swept
+    for the submarine. Result column: Tokyo Maru sank
+  note: >-
+    Area column 内地 (home waters). The place, 50 nm 300° from Naha (26-13N 127-40E), is about 26-38N 126-52E, some
+    27 nm from POMPANO's 27-03-30N 127-03-30E
+- id: J02
+  source: jacar:C16120656900
+  page: p12
+  ship: Atsuta Maru (熱田丸), Army transport
+  event: torpedoed
+  date: 1942-05-30
+  time: '1730'
+  zone: I
+  place: 65 nm 85° from Okinawa (沖縄ノ85° 65′)
+  original: 陸軍 熱田丸ハ沖縄ノ85° 65′ニテ敵潜ノ雷撃ヲウク 大島Bgノ艦艇現場ニ急行 / 浸水 漸次増加 航行不能トナル 乗員ノ大部ハ護衛ch呉竹ニ収容ス
+  translation: >-
+    The Army's Atsuta Maru was torpedoed by an enemy submarine 65 miles 85° from Okinawa; the Ōshima Base Unit's
+    ships hurried to the scene. Result column: flooding increased gradually and she could not steam; most of those
+    aboard were taken off by her escort, Kuretake
+  note: >-
+    Area column 内地. The next day's row (p12, 31 May, 1500頃) reports her state: still afloat, 823 rescued, not
+    expected to sink if the sea stayed calm (as convoys/attacked-ships.csv summarises it). The summary records no
+    sinking; JANAC credits POMPANO with her (janac:4/p32)
