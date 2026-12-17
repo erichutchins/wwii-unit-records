@@ -1,0 +1,42 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# The 4 December convoy is the tanker Hakko Maru with the destroyer Kishinami and kaibōkan, Manila for Singapore.
+# FLASHER's forms are in zone H; the summary's times are taken as zone I, one hour later on the clock.
+# JANAC (janac:6/p13) credits FLASHER with two destroyers, KISHINAMI and IWANAMI, and HAKKO MARU at the forms' position;
+# the Japanese summary names one destroyer, Kishinami, hit twice. The 22 December tankers (OMUROSAN, OTOWASAN and ARITA
+# MARU in JANAC) have no Japanese entry yet.
+- attack: Attack 1
+  record: J02
+  relation: probable
+  note: >-
+    FLASHER fired at an ASASHIO class destroyer at 0915 H (1015 I) and claimed her probably sunk; the summary has the
+    convoy attacked "from 1030" and Kishinami hit before 1405, when she was "torpedoed again" under tow. At 1053 H
+    FLASHER saw a destroyer "standing by" the burning tanker (rg38-74815119/p09)
+  janac:
+    - {ship: KISHINAMI, date: 1944-12-04, type: Destroyer, tons: "2,100", lat_raw: 13-12N, lon_raw: 116-37E,
+       agent: FLASHER, probable: false, ref: janac:3/p19, appendix: janac:6/p13}
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    Two hits heard on the large AO at about 0919 H (1019 I), "identified as TEIYO MARU" from the recognition manual; the
+    summary has Hakko Maru torpedoed twice in the attacks that began at 1030 I
+  janac:
+    - {ship: HAKKO MARU, date: 1944-12-04, type: Tanker, tons: "10,022", lat_raw: 13-12N, lon_raw: 116-37E,
+       agent: FLASHER, probable: false, ref: janac:4/p77, appendix: janac:6/p13}
+- attack: Attack 3
+  record: J02
+  relation: hit
+  note: >-
+    Four torpedoes at 1251 H (1351 I) at a destroyer "lying to", "two hits on destroyer followed by two more"
+    (rg38-74815119/p10). Her commanding officer took her for another ship than the morning's, since she showed no
+    damage; the summary's Kishinami, under tow and "torpedoed again" at 1405 I, 14 minutes later on the clock, is one
+    ship hit twice. JANAC's second destroyer, IWANAMI, has no entry in the summary
+  janac:
+    - {ship: IWANAMI, date: 1944-12-04, type: Destroyer, tons: "2,100", lat_raw: 13-12N, lon_raw: 116-37E,
+       agent: FLASHER, probable: false, ref: janac:3/p19, appendix: janac:6/p13}
+- attack: Attack 4
+  record: J01
+  relation: hit
+  note: >-
+    At 1921 H one torpedo into the abandoned, burning tanker, which broke in two and sank (rg38-74815119/p12). The
+    summary has Hakko Maru scuttled (処分) as beyond saving, without saying by whom

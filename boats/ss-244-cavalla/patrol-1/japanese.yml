@@ -1,0 +1,35 @@
+# The Japanese record of CAVALLA's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the First Mobile Fleet headquarters' action report for Operation A-Go, 13-22 June 1944 (第一機動艦隊司令部
+# あ号作戦戦闘詳報, jacar:C08030711400), and the Navy General Staff's day-by-day summary of escort and anti-submarine
+# events (jacar:C16120659700; convoys/attacked-ships.csv). Zone I (Tokyo time), the same as CAVALLA's on 19 June.
+- id: J01
+  source: jacar:C08030711400
+  page: p27
+  ship: Shōkaku (翔鶴)
+  event: sank
+  date: 1944-06-19
+  time: '1401'
+  zone: I
+  lat_raw: 11-?0N
+  lon_raw: 137-46E
+  original: 翔鶴ハ同日一一二〇敵潜ノ雷撃ヲ受ケ（四本命中）大火災トナリ一四〇一沈没セリ（位置 十一—?〇北 一三七—四六東）
+  translation: >-
+    Shōkaku, at 1120 the same day (the 19th), was torpedoed by an enemy submarine (four hits), caught fire badly
+    and sank at 1401 (position 11-?0N 137-46E)
+  note: >-
+    Under the heading 翔鶴ノ沈没 (the loss of Shōkaku), after Taihō's in the report's account of the battle's results.
+    The handwritten minutes of latitude are unclear (?0). The report gives one time for the torpedoing (1120) and
+    one for the sinking (1401), and the position in brackets after the sinking
+- id: J02
+  source: jacar:C16120659700
+  page: p13
+  ship: Shōkaku (翔鶴)
+  event: torpedoed
+  date: 1944-06-19
+  time: '1330'
+  zone: I
+  original: 翔鶴(1S?)ハ敵潜ノ雷撃ヲ受ク … 沈没ノ虞アリ
+  translation: 'Shōkaku was torpedoed by an enemy submarine … in danger of sinking'
+  note: >-
+    The Navy General Staff's daily summary (convoys/attacked-ships.csv), with no place; its June table of ships sunk
+    (p20) counts her sunk at 1330. Both give 1330, two hours after the fleet's own report and CAVALLA's attack

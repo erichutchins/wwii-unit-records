@@ -1,0 +1,723 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1943-09-06T22:45Z",
+    "end": "1943-10-18T06:21Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      130.8333,
+      -12.4667
+     ],
+     [
+      127.9167,
+      -8.95
+     ],
+     [
+      127.5333,
+      -3.7167
+     ],
+     [
+      127.9833,
+      -3.8333
+     ],
+     [
+      127.9833,
+      -3.8333
+     ],
+     [
+      128.8667,
+      -4.05
+     ],
+     [
+      127.9333,
+      -3.8333
+     ],
+     [
+      127.15,
+      -4.2333
+     ],
+     [
+      126.2667,
+      -2.7
+     ],
+     [
+      118.7333,
+      4.175
+     ],
+     [
+      119.5167,
+      1.1333
+     ],
+     [
+      125.5333,
+      -4.6167
+     ],
+     [
+      130.8333,
+      -12.4667
+     ],
+     [
+      130.8333,
+      -12.4667
+     ],
+     [
+      128.9833,
+      -12.1
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Darwin",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-09-06T22:45Z",
+    "lat_raw": "12-28S",
+    "lon_raw": "130-50E",
+    "local": "1943-09-07 0745(I)",
+    "page": "rg38-74834622/p03",
+    "note": "Underway for Patrol Area in accordance with ComTaskFor 71 OpOrd No.27-43 of Sep.2,1943.",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.8333,
+     -12.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Ship Contact No.1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-09-07T19:35Z",
+    "lat_raw": "8-57S",
+    "lon_raw": "127-55E",
+    "local": "1943-09-08 0435(I)",
+    "page": "rg38-74834622/p03",
+    "note": "(Ship Contact No.1) In Lat.8-57S Long.127-55E radar reported target bearing 302\u00b0T range 3700 yards.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.9167,
+     -8.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-09-10T05:15Z",
+    "lat_raw": "04-08S",
+    "lon_raw": "127-39E",
+    "local": "1943-09-10 1415(I)",
+    "page": "rg38-74834622/p17",
+    "note": "Patrol Boat, 7,000 yds, 160\u00b0T-060\u00b0T 3 kts, P. Small (500 ton) ship ... Jap flag painted on side ... Vessel appeared to be patrolling at slow speed, then stopping to listen.",
+    "fix": "ship-contact positions are the target, not PUFFER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.65,
+     -4.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-09-11T01:30Z",
+    "lat_raw": "03-43S",
+    "lon_raw": "127-32E",
+    "local": "1943-09-11 1030(I)",
+    "page": "rg38-74834622/p20",
+    "note": "Aircraft Contact #1: DAVE, 4 miles, northerly 120 kts",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.5333,
+     -3.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-09-12T00:40Z",
+    "lat_raw": "03-50 S",
+    "lon_raw": "127-59 E",
+    "local": "1943-09-12 0940(I)",
+    "page": "rg38-74834622/p20",
+    "note": "Aircraft Contact #2: Fokker transport, 5 miles, westerly. Taking off from Ambon Island. Gaining altitude back of Tg. Alang.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.9833,
+     -3.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-09-12T01:14Z",
+    "lat_raw": "03-50S",
+    "lon_raw": "127-59E",
+    "local": "1943-09-12 1014(I)",
+    "page": "rg38-74834622/p20",
+    "note": "Aircraft Contact #3: 3 NELL(S), 5 miles, easterly. Formation breaking up for landing on Ambon back of Tg. Alang.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.9833,
+     -3.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-09-12T21:16Z",
+    "lat_raw": "03-49S",
+    "lon_raw": "128-23E",
+    "local": "1943-09-13 0616(I)",
+    "page": "rg38-74834622/p17",
+    "note": "Inter-island steamer, 6,500 yds, 275\u00b0T 10 kts, P. Small (500 ton) ship ... Ship on direct line from Ambon to Sorong Islands.",
+    "fix": "ship-contact positions are the target, not PUFFER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.3833,
+     -3.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-09-13T14:30Z",
+    "lat_raw": "04-03S",
+    "lon_raw": "128-52E",
+    "local": "1943-09-13 2330(I)",
+    "page": "rg38-74834622/p20",
+    "note": "Aircraft Contact #4: Unknown, 6 miles, R(SN). Flashing white light and then later flashing red light ... SD Radar picked up plane on sweep a few seconds later at 6 miles range closing.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.8667,
+     -4.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-09-14T12:19Z",
+    "lat_raw": "04-08S",
+    "lon_raw": "130-18E",
+    "local": "1943-09-14 2119(I)",
+    "page": "rg38-74834622/p17",
+    "note": "Inter-island steamer & tow, 14,000 yds, 275\u00b0T 9 kts, SN. ... towing what appeared to be small tug or possibly M.T.B. or cabin cruiser ... Target identified at 3000 yds through periscope and attack abandoned.",
+    "fix": "ship-contact positions are the target, not PUFFER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.3,
+     -4.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-09-16T05:45Z",
+    "lat_raw": "03-50S",
+    "lon_raw": "127-58E",
+    "local": "1943-09-16 1445(I)",
+    "page": "rg38-74834622/p18",
+    "note": "Camouflaged Tug, 4,500 yds, 195\u00b0T 9 kts, P. Tug about size of Bird class minesweep ... bow and stern built up of slats, etc. to give impression of large size",
+    "fix": "ship-contact positions are the target, not PUFFER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.9667,
+     -3.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-09-16T07:05Z",
+    "lat_raw": "03-50S",
+    "lon_raw": "127-56E",
+    "local": "1943-09-16 1605(I)",
+    "page": "rg38-74834622/p20",
+    "note": "Aircraft Contact #5: NELL, 3 miles, northerly. Over Ambon Tg. Alang.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.9333,
+     -3.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-09-16T15:50Z",
+    "lat_raw": "04-12.5S",
+    "lon_raw": "127-11E",
+    "local": "1943-09-17 0050(I)",
+    "page": "rg38-74834622/p18",
+    "note": "Small escort vessel, 7,000 yds, 240\u00b0T 15 kts (est), SN. First thought to be submarine, later proved to be escort vessel with lines similar to our old sub. chaser.",
+    "fix": "ship-contact positions are the target, not PUFFER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.1833,
+     -4.2083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-09-16T17:27Z",
+    "lat_raw": "04-14.5S",
+    "lon_raw": "127-09E",
+    "local": "1943-09-17 0227(I)",
+    "page": "rg38-74834622/p18",
+    "note": "Transport (lines similar to CHAUMONT), 5,000 yds, 024\u00b0T 7.75 kts, PN. Could not be identified in ONI 208J. Probably Naval Aux. transport. Bright moonlight.",
+    "fix": "ship-contact positions are the target, not PUFFER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.15,
+     -4.2417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-09-16T17:27Z",
+    "lat_raw": "04-14.5S",
+    "lon_raw": "127-09E",
+    "local": "1943-09-17 0227(I)",
+    "page": "rg38-74834622/p18",
+    "note": "Freighter similar to HEIAN MARU, P.215, ONI 208J, 5,000 yds, 035\u00b0T 7.75 kts, PN. In company astern of Contact #7. (Position typed \"Same as #7\".)",
+    "fix": "ship-contact positions are the target, not PUFFER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.15,
+     -4.2417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-09-16T17:40Z",
+    "lat_raw": "04-14S",
+    "lon_raw": "127-09E",
+    "local": "1943-09-17 0240(I)",
+    "page": "rg38-74834622/p21",
+    "note": "Torpedo attack form: 'This attack was made on a convoy consisting of two ships and a small escort.' Ships sunk: 'One freighter similar to HEIAN MARU'; damaged: 'One Naval Auxiliary or transport'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.15,
+     -4.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-09-16T17:58Z",
+    "lat_raw": "04-15S",
+    "lon_raw": "127-10E",
+    "local": "1943-09-17 0258(I)",
+    "page": "rg38-74834622/p18",
+    "note": "Escort, 4,000 yds, 270\u00b0T 5 kts, PN. After firing sighted escort (same as Contact #6) dead ahead.",
+    "fix": "ship-contact positions are the target, not PUFFER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.1667,
+     -4.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "blinker challenge",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-09-18T12:50Z",
+    "lat_raw": "02-42S",
+    "lon_raw": "126-16E",
+    "local": "1943-09-18 2150(I)",
+    "page": "rg38-74834622/p07",
+    "note": "(Ship Contact No.10) O.O.D. sighted blinker light close aboard challenging ... Position Lat.02-42S Long. 126-16E.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.2667,
+     -2.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-09-18T12:50Z",
+    "lat_raw": "02-42S",
+    "lon_raw": "126-16E",
+    "local": "1943-09-18 2150(I)",
+    "page": "rg38-74834622/p18",
+    "note": "Unidentified, 1,000 yds, unknown, S. Probably a small boat. Never seen. Challenge only was seen.",
+    "fix": "ship-contact positions are the target, not PUFFER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.2667,
+     -2.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-03T22:46Z",
+    "lat_raw": "03-09N",
+    "lon_raw": "118-40E",
+    "local": "1943-10-04 0646(H)",
+    "page": "rg38-74834622/p18",
+    "note": "Large AP about 7000 tons, 18,000 yds, 000\u00b0T to 285\u00b0T 10 kts, P. Initial course 000\u00b0T, closed range to 9000 yds, target turned in to enter Tarakan.",
+    "fix": "ship-contact positions are the target, not PUFFER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.6667,
+     3.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "struck reef",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-05T16:48Z",
+    "lat_raw": "04-10.5N",
+    "lon_raw": "118-44E",
+    "local": "1943-10-06 0048(H)",
+    "page": "rg38-74834622/p09",
+    "note": "Struck reef with the ship going ahead at 9 knots in position later determined to be Lat.04-10.5N Long.118-44E.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.7333,
+     4.175
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-09T00:38Z",
+    "lat_raw": "01-08N",
+    "lon_raw": "119-31E",
+    "local": "1943-10-09 0838(H)",
+    "page": "rg38-74834622/p19",
+    "note": "CHIDORI Class Torpedo Boat, 30,000 yds, 210\u00b0T 14 kts, P. First heard pinging on long scale then sighted smoke ... after attack on Contact #13, returned and conducted depth charge attack.",
+    "fix": "ship-contact positions are the target, not PUFFER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.5167,
+     1.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-09T02:40Z",
+    "lat_raw": "01-08N",
+    "lon_raw": "119-31E",
+    "local": "1943-10-09 1040(H)",
+    "page": "rg38-74834622/p19",
+    "note": "Large AK similar to KINRYU MARU (P.44, ONI 208J), 1?,000 yds, 233\u00b0T 12 kts, P. Freighter zig zagging with no escort in sight.",
+    "fix": "ship-contact positions are the target, not PUFFER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.5167,
+     1.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-09T03:10Z",
+    "lat_raw": "01-08N",
+    "lon_raw": "119-31E",
+    "local": "1943-10-09 1110(H)",
+    "page": "rg38-74834622/p23",
+    "note": "Torpedo attack form (time typed 11?0H; the narrative, p11, has 1110): 'a single unloaded vessel of the KINRYU MARU class.' Ships sunk: 'None actually witnessed.' Damaged and possibly sunk: 'One freighter of the KINRYU MARU class'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.5167,
+     1.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-10T11:25Z",
+    "lat_raw": "01-13N",
+    "lon_raw": "119-40E",
+    "local": "1943-10-10 1925(H)",
+    "page": "rg38-74834622/p19",
+    "note": "Small patrol boat, 18,000 yds, 225\u00b0T 8 kts, SN. Apparently proceeding to Makassar Straits.",
+    "fix": "ship-contact positions are the target, not PUFFER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.6667,
+     1.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-15T03:18Z",
+    "lat_raw": "04-37S",
+    "lon_raw": "125-32E",
+    "local": "1943-10-15 1118(H)",
+    "page": "rg38-74834622/p20",
+    "note": "Aircraft Contact #6: Unknown, 11 miles, R. SD picked up target at 11 miles closing. Submerged, plane never sighted.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.5333,
+     -4.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Darwin",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-17T07:43Z",
+    "lat_raw": "12-28S",
+    "lon_raw": "130-50E",
+    "local": "1943-10-17 1543(H)",
+    "page": "rg38-74834622/p15",
+    "note": "Moored to Fuel Dock, Darwin, Australia.",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.8333,
+     -12.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Darwin",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-17T22:53Z",
+    "lat_raw": "12-28S",
+    "lon_raw": "130-50E",
+    "local": "1943-10-18 0653(H)",
+    "page": "rg38-74834622/p15",
+    "note": "Underway proceeding on surface to Freemantle, Australia.",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.8333,
+     -12.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-18T06:21Z",
+    "lat_raw": "12-06S",
+    "lon_raw": "128-59E",
+    "local": "1943-10-18 1421(H)",
+    "page": "rg38-74834622/p20",
+    "note": "Aircraft Contact #7: Liberator, 11 miles, easterly, SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.9833,
+     -12.1
+    ]
+   }
+  }
+ ]
+}

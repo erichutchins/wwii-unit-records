@@ -1,0 +1,803 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1943-09-25T22:30Z",
+    "end": "1943-10-28T19:09Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      166.8,
+      19.4667
+     ],
+     [
+      166.6,
+      19.35
+     ],
+     [
+      166.5167,
+      19.2833
+     ],
+     [
+      166.5167,
+      19.2833
+     ],
+     [
+      166.6167,
+      19.3833
+     ],
+     [
+      166.4,
+      19.2833
+     ],
+     [
+      166.45,
+      19.2833
+     ],
+     [
+      166.4833,
+      19.2833
+     ],
+     [
+      166.4833,
+      19.2833
+     ],
+     [
+      166.35,
+      19.2833
+     ],
+     [
+      166.6667,
+      19.2333
+     ],
+     [
+      166.7167,
+      19.1833
+     ],
+     [
+      166.6833,
+      19.2167
+     ],
+     [
+      166.8,
+      19.2833
+     ],
+     [
+      166.8667,
+      19.5167
+     ],
+     [
+      166.1833,
+      19.2833
+     ],
+     [
+      166.6167,
+      18.7
+     ],
+     [
+      166.6167,
+      18.7833
+     ],
+     [
+      166.6167,
+      18.8167
+     ],
+     [
+      166.6167,
+      18.85
+     ],
+     [
+      166.6167,
+      18.8667
+     ],
+     [
+      166.6167,
+      18.8667
+     ],
+     [
+      151.7833,
+      13.25
+     ],
+     [
+      151.7833,
+      13.25
+     ],
+     [
+      -177.3667,
+      28.2
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-09-25T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1943-09-25 1300(VW)",
+    "page": "rg38-74848894/p03",
+    "note": "'Underway from Pearl in company with escort SC1271.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-09-29T19:57Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-09-29 0857(X)",
+    "page": "rg38-74848894/p03",
+    "note": "'Picked up pilot, stood into midway and moored alongside U.S.S. SEAHORSE, north side submarine pier.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-09-30T05:10Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-09-29 1710(Y)",
+    "page": "rg38-74848894/p03",
+    "note": "'Underway standing out of Midway enroute to patrol stations.' (1 October: 'Crossed International Date Line and changed date.')",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Wake searchlights",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-03T17:45Z",
+    "lat_raw": "19-28N",
+    "lon_raw": "166-48E",
+    "typed": " ",
+    "local": "1943-10-04 0445(L)",
+    "page": "rg38-74848894/p03",
+    "note": "'Sighted loom of several searchlights on Wake bearing 220\u00b0T distant about 15 miles. Made quick dive closing Wake submerged to reconnoiter and take pictures.'",
+    "fix": "placed 15 miles from Wake on the reciprocal of 220\u00b0T, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.8,
+     19.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Wake photographs",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-03T23:50Z",
+    "lat_raw": "19-21N",
+    "lon_raw": "166-36E",
+    "typed": " ",
+    "local": "1943-10-04 1050(L)",
+    "page": "rg38-74848894/p03",
+    "note": "'With water tower bearing 176\u00b0T distant about 3 miles took several pictures through the periscope.' (the water tower on Peale Island, p12)",
+    "fix": "placed 3 miles from Peale Island's water tower (about 19-18N 166-36E) on the reciprocal of 176\u00b0T, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6,
+     19.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-04T03:05Z",
+    "lat_raw": "19-17N",
+    "lon_raw": "166-31E",
+    "typed": " ",
+    "local": "1943-10-04 1405(L)",
+    "page": "rg38-74848894/p13",
+    "note": "Aircraft contacts table: \"6mi.W. Wake\" 1 Mitsu 96 Bomber, 1 mi., 090\u00b0T 150 MPH, periscope, submerged. Narrative: 'Went deep as he banked toward us.'",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.5167,
+     19.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-04T05:06Z",
+    "lat_raw": "19-17N",
+    "lon_raw": "166-31E",
+    "typed": " ",
+    "local": "1943-10-04 1606(L)",
+    "page": "rg38-74848894/p13",
+    "note": "Aircraft contacts table: \"6mi.?. Wake\" 12 Bombers in Formation, 6 mi., North 150 MPH, periscope, submerged. (The direction letter is illegible; W, as two hours before, assumed)",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.5167,
+     19.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-05T06:23Z",
+    "lat_raw": "19-23N",
+    "lon_raw": "166-37E",
+    "typed": " ",
+    "local": "1943-10-05 1723(L)",
+    "page": "rg38-74848894/p13",
+    "note": "Aircraft contacts table: \"6mi.N. Wake\" 5 Bombers in Formation, 6 mi., North 150 MPH, periscope, submerged",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6167,
+     19.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "assigned position",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-05T17:48Z",
+    "lat_raw": "19-17N",
+    "lon_raw": "166-24E",
+    "typed": " ",
+    "local": "1943-10-06 0448(L)",
+    "page": "rg38-74848894/p04",
+    "note": "'Assumed assigned position about 12 miles west of Wake.' 0448: 'Sighted much flak and anti aircraft fire from Wake.' (Air 4, p13: 'Many planes over Wake during attack.')",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.4,
+     19.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4a",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-05T19:30Z",
+    "lat_raw": "19-17N",
+    "lon_raw": "166-27E",
+    "typed": " ",
+    "local": "1943-10-06 0630(L)",
+    "page": "rg38-74848894/p13",
+    "note": "Aircraft contacts table: \"9mi.W. Wake\" 1 Zero Fighter, 1 mi., West 350 MPH, sight, 'Strafed on Surface' (the strafing of 0545, narrative p04); and 1 large Bomber, 2 mi., 'Evading 2 US Planes' (contact 4's second and third rows)",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.45,
+     19.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4b",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-05T21:08Z",
+    "lat_raw": "19-17N",
+    "lon_raw": "166-29E",
+    "typed": " ",
+    "local": "1943-10-06 0808(L)",
+    "page": "rg38-74848894/p13",
+    "note": "Aircraft contacts table: \"8mi.W. Wake\" 2 Zero Fighters, 2 mi., 330\u00b0T 350 MPH, S.D. and sight, 'Strafed at 50 Feet.' (contact 4's fourth row)",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.4833,
+     19.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4c",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-05T22:55Z",
+    "lat_raw": "19-17N",
+    "lon_raw": "166-29E",
+    "typed": " ",
+    "local": "1943-10-06 0955(L)",
+    "page": "rg38-74848894/p13",
+    "note": "Aircraft contacts table: \"8mi.W. Wake\" S.D., 'Not Sighted' (contact 4's fifth row)",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.4833,
+     19.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-06T07:50Z",
+    "lat_raw": "19-17N",
+    "lon_raw": "166-21E",
+    "typed": " ",
+    "local": "1943-10-06 1850(L)",
+    "page": "rg38-74848894/p13",
+    "note": "Aircraft contacts table: \"15mi.?. Wake\" Unknown, 5 mi., 090\u00b0T 150 MPH, sight. Narrative: 'Sighted plane bearing North distant about 5 miles definitely enemy.' (The direction letter is illegible; W, the side of the assigned position, assumed)",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.35,
+     19.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-07T02:30Z",
+    "lat_raw": "19-14N",
+    "lon_raw": "166-40E",
+    "typed": " ",
+    "local": "1943-10-07 1330(L)",
+    "page": "rg38-74848894/p13",
+    "note": "Aircraft contacts table: \"4mi.SE. Wake\" 3 Bombers \"Vals\", 6 mi., 090\u00b0T 150 MPH, sight, 'Had wheels' (the bombs of 1459, narrative p07; Air 6, 'Many planes over Wake', not placed)",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6667,
+     19.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-07T05:40Z",
+    "lat_raw": "19-11N",
+    "lon_raw": "166-43E",
+    "typed": " ",
+    "local": "1943-10-07 1640(L)",
+    "page": "rg38-74848894/p13",
+    "note": "Aircraft contacts table: \"8mi.SE Wake\" 1 Biplane, 2 mi., South 150 MPH, periscope, submerged (narrative 1620, p07)",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.7167,
+     19.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-07T06:20Z",
+    "lat_raw": "19-13N",
+    "lon_raw": "166-41E",
+    "typed": " ",
+    "local": "1943-10-07 1720(L)",
+    "page": "rg38-74848894/p13",
+    "note": "Aircraft contacts table: \"5mi.SE Wake\" 2 Bombers, 5 mi., 070\u00b0T 150 MPH, periscope, submerged. Repeats the search area of Air 7-8",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6833,
+     19.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-07T07:42Z",
+    "lat_raw": "19-17N",
+    "lon_raw": "166-48E",
+    "typed": " ",
+    "local": "1943-10-07 1842(L)",
+    "page": "rg38-74848894/p14",
+    "note": "Aircraft contacts table: \"10mi.E. Wake\" 6 mi., sight, 'Saw only lights on plane'",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.8,
+     19.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-07T11:10Z",
+    "lat_raw": "19-31N",
+    "lon_raw": "166-52E",
+    "typed": " ",
+    "local": "1943-10-07 2210(L)",
+    "page": "rg38-74848894/p14",
+    "note": "Aircraft contacts table: \"20mi.NE Wake\" 3 mi., sight and S.D., 'Sighted Exhaust'",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.8667,
+     19.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-09T00:00Z",
+    "lat_raw": "19-17N",
+    "lon_raw": "166-11E",
+    "typed": " ",
+    "local": "1943-10-09 1100(L)",
+    "page": "rg38-74848894/p14",
+    "note": "Aircraft contacts table: \"25mi.W. Wake\" 1 Bomber, 4 mi., 090\u00b0T 150 MPH, sight. Narrative 1131: 'Rescued Lieutenant (jg) Richard G. Johnson' from a life raft",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.1833,
+     19.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-12T21:47Z",
+    "lat_raw": "18-42N",
+    "lon_raw": "166-37E",
+    "typed": " ",
+    "local": "1943-10-13 0847(L)",
+    "page": "rg38-74848894/p14",
+    "note": "Aircraft contacts table: \"35mi.S. Wake\" 4 engine Bomber, 2 mi., 180\u00b0T 150 MPH, sight, 'At about 8000 ft.'",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6167,
+     18.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-13T19:08Z",
+    "lat_raw": "18-47N",
+    "lon_raw": "166-37E",
+    "typed": " ",
+    "local": "1943-10-14 0608(L)",
+    "page": "rg38-74848894/p14",
+    "note": "Aircraft contacts table: \"30mi.S. Wake\" 1 Bomber, 9 mi., 180\u00b0T 150 MPH, sight",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6167,
+     18.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-13T20:10Z",
+    "lat_raw": "18-49N",
+    "lon_raw": "166-37E",
+    "typed": " ",
+    "local": "1943-10-14 0710(L)",
+    "page": "rg38-74848894/p14",
+    "note": "Aircraft contacts table: \"28mi.S. Wake\" 2 Bombers, 6 mi., North 150 MPH, sight",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6167,
+     18.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-13T23:18Z",
+    "lat_raw": "18-51N",
+    "lon_raw": "166-37E",
+    "typed": " ",
+    "local": "1943-10-14 1018(L)",
+    "page": "rg38-74848894/p14",
+    "note": "Aircraft contacts table: \"26mi.S. Wake\" 1 Bomber, 6 mi., South 159 MPH, sight",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6167,
+     18.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16a",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-14T01:48Z",
+    "lat_raw": "18-52N",
+    "lon_raw": "166-37E",
+    "typed": " ",
+    "local": "1943-10-14 1248(L)",
+    "page": "rg38-74848894/p14",
+    "note": "Aircraft contacts table: \"25mi.S. Wake\" 2 planes, 5 1/2 Miles, S.D., 'Not Sighted'",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6167,
+     18.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 17",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-14T06:50Z",
+    "lat_raw": "18-52N",
+    "lon_raw": "166-37E",
+    "typed": " ",
+    "local": "1943-10-14 1750(L)",
+    "page": "rg38-74848894/p14",
+    "note": "Aircraft contacts table: \"25mi.S. Wake\" 1 Bomber \"Val\", 3 mi., South 150 MPH, S.D. and sight, 'Bombed.' Narrative: 'received one bom close aboard as we passed 110 feet.'",
+    "fix": "placed from the words, assumed: measured from the atoll's centre, 19-17N 166-37E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6167,
+     18.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "SAURY sighted",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-17T21:50Z",
+    "lat_raw": "13-15N",
+    "lon_raw": "151-47E",
+    "typed": " ",
+    "local": "1943-10-18 0750(K)",
+    "page": "rg38-74848894/p11",
+    "note": "'Submarine surfaced bearing 090\u00b0T distant 7000 yards. Identified SAURY and were informed we were in their \"Art Gallery\".' (the new station, 15-23 October, types no position)",
+    "fix": "placed from Part D's 'In the area about 350 miles North of Truk' (p12), measured from Truk lagoon (7-25N 151-47E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.7833,
+     13.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "departed area",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-23T11:54Z",
+    "lat_raw": "13-15N",
+    "lon_raw": "151-47E",
+    "typed": " ",
+    "local": "1943-10-23 2154(K)",
+    "page": "rg38-74848894/p12",
+    "note": "'Departed area.' (placed where the station was placed: assumed)",
+    "fix": "placed from Part D's 'In the area about 350 miles North of Truk' (p12), measured from Truk lagoon (7-25N 151-47E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.7833,
+     13.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-28T19:09Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-10-28 0709(Y)",
+    "page": "rg38-74848894/p12",
+    "note": "'Picked up pilot, stood into Midway and moored starboard side to U.S.S. SPERRY.' (2307 M the day before: 'Crossed International Date Line and repeated date.' This is the second 28 October)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  }
+ ]
+}

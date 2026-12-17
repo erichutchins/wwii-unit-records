@@ -1,0 +1,41 @@
+# The Japanese record of FLASHER's Fifth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary of escort and anti-submarine events (大東亜戦争経過概要（護衛対潜関係）),
+# December 1944 (jacar:C16120660300), as already transcribed in convoys/attacked-ships.csv. Its 4th and 5th carry the
+# 4 December attack; its 21st-31st (p09-p11) have no tanker loss off Indochina, so the 22 December attacks have no
+# Japanese entry here. The 1st Surface Escort Division's December 1944 diary, which might, has not been found.
+- id: J01
+  source: jacar:C16120660300
+  page: p02
+  ship: Hakko Maru (八紘丸)
+  event: scuttled
+  date: 1944-12-04
+  time: '1030'
+  zone: I
+  original: マニラヨリ昭南ニ向ケ航行中ノ八紘丸及護衛艦?岸波ハパラワン島ノNW 200′附近ニ於テ連続敵潜ノ攻撃ヲ受ク | 八紘丸 被雷2回ニ及ビ遂ニ救助ノ見込ナキニ至リタルヲ以テ処分セリ
+  translation: 'Hakko Maru and her escort Kishinami, bound from Manila for Shōnan, attacked repeatedly by enemy submarines about 200 nm north-west of Palawan | Hakko Maru, torpedoed twice, was beyond saving and was scuttled'
+  note: >-
+    "1030ヨリ" (from 1030). The line begins under the 4th (p02) and runs onto p03, where Hakko Maru's fate is written
+    under the 5th. Kind and tonnage not written
+- id: J02
+  source: jacar:C16120660300
+  page: p02
+  ship: Kishinami (岸波)
+  event: sank
+  date: 1944-12-04
+  time: '1405'
+  zone: I
+  original: 岸波ハCDニ曳航中1405再度被雷轟沈
+  translation: 'Kishinami, under tow by a kaibōkan, torpedoed again at 1405 and blew up'
+  note: >-
+    The same line as J01. "再度" (again): she had been hit earlier that day. The name is in a cursive hand, read 岸波
+- id: J03
+  source: jacar:C16120660300
+  page: p03
+  convoy: Hakko Maru and Kishinami
+  event: claim
+  date: 1944-12-05
+  zone: I
+  original: 同上護衛中ノ由利島ハ来襲セル敵潜×1ヲ確実ニ撃沈セリト報ズ
+  translation: 'Yurishima, escorting the same, reports that she certainly sank one attacking enemy submarine'
+  note: >-
+    Written under the 5th, no time. FLASHER, BECUNA and HAWKBILL all came home

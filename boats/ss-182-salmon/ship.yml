@@ -1,0 +1,14 @@
+# USS SALMON (SS-182). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: SALMON
+hull: SS-182
+class: Salmon        # the lead boat of the class (SS-182 to SS-187)
+# no silhouette yet: silhouettes/silhouettes.yml has no Salmon profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Salmon class: her eleventh war patrol, with SILVERSIDES and TRIGGER, off Yonakuni and Ishigaki Jima and then south of Kyushu, where on 30 October 1944 she was depth-charged to about 500 feet after attacking a tanker and fought her escorts on the surface"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Salmon class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 11, name: Eleventh War Patrol, dates: 24 Sep 1944 – 3 Nov 1944 }

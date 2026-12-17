@@ -1,0 +1,76 @@
+# The Japanese record of TIRANTE's First War Patrol. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# The attack in the Hiyang-do (飛揚島) anchorage off Cheju (Quelpart), 14 April 1945, is in the battle report of the
+# 1st Kaibōkan Division (flagship Nōmi), written by Nōmi's survivors and filed with the division's diary
+# (jacar:C08030151200 pp44-50; her war diary of 1-14 April is pp26-43, not read). Convoy MOSHI-02 (モシ〇二), Moji to
+# the Yangtze, one transport (Juzan Maru) and four escorts. Its times are Tokyo time (zone I), as TIRANTE kept.
+# Not searched: the Japanese record of Attacks 1, 2, 4 and 5 (JANAC's FUJI MARU, NASE MARU, NIKKO MARU, janac:6/p51).
+# The Naval General Staff's daily summaries for 21 March - 15 April (jacar:C16120651600-C16120652400) list enemy
+# forces and raids in these weeks, not merchant losses (pages 4-7 of the 11-15 April part read).
+- id: J01
+  source: jacar:C08030151200
+  page: p47
+  ship: Nōmi
+  convoy: MOSHI-02
+  event: status
+  date: 1945-04-11
+  zone: I
+  original: >-
+    「モシ〇二」船團護衛ノ命ヲ受ケ十一日〇六〇〇門司發十五日一二〇〇揚子江「ベルブイ」着ノ如ク予定ス … 船團 壽山丸 …
+    護衛隊 ①能美 ②海三一 ③三宅 ④海二一三 … 正午位置 十二日（三四－一八北 一二八－〇七東）十三日（三三－四〇北 一二六－…）
+    十四日（三二－五五北 一二五－一五東） 飛揚島錨地ハ從來敵潜ノ出現ヲ見ズ兄弟島城山浦等ト共ニAS三作戰部隊ノ假泊地タリ
+  translation: >-
+    Ordered to escort convoy MOSHI-02: planned to leave Moji 0600 on the 11th and reach the Yangtze bell buoy 1200 on
+    the 15th … Convoy: Juzan Maru … Escort: (1) Nōmi, (2) Kaibōkan No. 31, (3) Miyake, (4) Kaibōkan No. 213 … Noon
+    positions: 12th (34-18N 128-07E), 13th (33-40N 126-…), 14th (32-55N 125-15E). The Hiyang-do anchorage has never
+    seen an enemy submarine; with Hyeongje-do, Seongsan-po and others it is a night anchorage of the AS3 operation's force
+  note: >-
+    The plan (section 2). The noon positions are the plan's, not fixes; the 13th's longitude minutes are cut off at
+    the page's edge. The battle report's own heading (p46) dates the action 14 April 1945
+- id: J02
+  source: jacar:C08030151200
+  page: p49
+  ship: Juzan Maru
+  convoy: MOSHI-02
+  event: torpedoed
+  date: 1945-04-14
+  time: "0407"
+  zone: I
+  original: 艦内哨戒第三配備中（一〇節一五分間待機中）〇四〇七 壽山丸被雷
+  translation: "At third-degree cruising readiness (on 15 minutes' notice for 10 knots). 0407: Juzan Maru torpedoed"
+  note: >-
+    At anchor off Hiyang-do; the report gives no position for the anchorage. The orders of the 13th (p49, 1313) put
+    the first ship's anchor berth by bearing and 1,500 metres from Hiyang-do. JANAC's 33-25N 126-15E is the island's
+    position to a few miles
+- id: J03
+  source: jacar:C08030151200
+  page: p49
+  ship: Nōmi
+  convoy: MOSHI-02
+  event: torpedoed
+  date: 1945-04-14
+  time: "0408"
+  zone: I
+  original: >-
+    配置ニツク 錨鎖縮メ方 〇四〇八 艦橋直下被雷二番砲附近ニ艦橋吹キ飛バサル 瞬時ニシテ冷蔵機室浸水 機械室右舷重油重力タンク
+    下方防水隔壁亀裂破口（長サ二米幅五〇糎）ヨリ浸水防水
+  translation: >-
+    Went to stations; shortening in the anchor cable. 0408: torpedoed directly below the bridge, near No. 2 gun; the
+    bridge was blown away. The refrigerating machinery room flooded at once; water came into the engine room through
+    a crack (2 m long, 50 cm wide) in the watertight bulkhead below the starboard fuel-oil gravity tank; damage control
+- id: J04
+  source: jacar:C08030151200
+  page: p49
+  ship: Nōmi
+  convoy: MOSHI-02
+  event: sank
+  date: 1945-04-14
+  time: "0430"
+  zone: I
+  original: 〇四一〇頃 機械室床板上ニテ浸水 前部ハ傾斜甚シ 〇四二〇頃 前部ハ大傾斜推進器露出總員退去 〇四三〇頃 全沒
+  translation: >-
+    About 0410: water above the engine room floor plates; heavy list forward. About 0420: down by the head, the
+    propellers out of the water; all hands abandon ship. About 0430: sank completely
+  note: >-
+    The report's losses (p50): killed and missing in figures partly overwritten (not transcribed); survivors, 6
+    officers and warrant officers, 22 petty officers, 60 men. Its results against the submarine: none.
+    It says nothing of Kaibōkan No. 31, which JANAC lists sunk at the same place (janac:3/p24)

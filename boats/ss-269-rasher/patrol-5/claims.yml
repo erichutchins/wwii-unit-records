@@ -1,0 +1,66 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# RASHER's forms are in zone H; the Japanese times are zone I, one hour later on the clock. On the night of 18-19
+# August BLUEFISH, SPADEFISH and RASHER all attacked convoy HI-71; RASHER's attacks were the first, between 2122 and
+# 2335 H. JANAC (janac:6/p33) also credits her with EISHIN MARU (542 tons, at Attack 2's position), which no Japanese
+# record read here names.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    RASHER fired at 0210-54 H (0310 I) and timed five hits; the summary has a ship torpedoed and sunk west of Luzon
+    at 0313 I, the only submarine loss it gives there that night. RASHER named her KOSEI MARU from the recognition
+    manual (form p29)
+  janac:
+    - {ship: SHIROGANESAN MARU, date: 1944-08-06, type: Cargo, tons: "4,739", lat_raw: 14-14N, lon_raw: 117-16E,
+       agent: RASHER, probable: false, ref: janac:4/p64, appendix: janac:6/p33}
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    RASHER fired four stern torpedoes at 2122-28 H (2222 I) at what she took for 'a huge tanker, apparently gasoline
+    laden' and saw a column of flame 1,000 feet high at 2124 H (narrative p13). The diary has the escort carrier Taiyō
+    sunk at 2225 I, 4 nm south-east of RASHER's form
+  janac:
+    - {ship: OTAKA, date: 1944-08-18, type: Escort Aircraft Carrier, tons: "20,000", lat_raw: 18-16N, lon_raw: 120-20E,
+       agent: RASHER, probable: false, ref: janac:3/p14, appendix: janac:6/p33}
+    - {ship: EISHIN MARU, date: 1944-08-18, type: Cargo, tons: "542", lat_raw: 18-16N, lon_raw: 120-20E,
+       agent: RASHER, probable: false, ref: janac:4/p65, appendix: janac:6/p33}
+- attack: Attack 3
+  record: J03
+  relation: hit
+  note: >-
+    Six bow torpedoes at 2211 H (2311 I) at 'a large three deck AP', three hits at 2212 H; the diary has Teia Maru,
+    a 17,537-ton transport, sunk at 2310 I
+  janac:
+    - {ship: TEIA MARU, date: 1944-08-19, type: Transport, tons: "17,537", lat_raw: 18-09N, lon_raw: 119-56E,
+       agent: RASHER, probable: false, ref: janac:4/p65, appendix: janac:6/p33}
+- attack: Attack 4
+  record: J06
+  relation: no_loss
+  note: >-
+    RASHER claims a large AO sunk at 2214-2217 H (2314-2317 I), plotted stopped four miles from the attack. The diary
+    has no tanker hit near that time; JANAC credits RASHER with TEIYO MARU at Attacks 5-6's position, but the diary
+    and the summary have Teiyō Maru hit at 0510 I on the 19th, five hours after RASHER's last torpedo
+  janac:
+    - {ship: TEIYO MARU, date: 1944-08-18, type: Tanker, tons: "9,849", lat_raw: 18-09N, lon_raw: 119-56E,
+       agent: RASHER, probable: false, ref: janac:4/p65, appendix: janac:6/p33}
+- attack: Attack 5
+  record: J04
+  relation: probable
+  note: >-
+    Four bow torpedoes at 2330-28 H (0030 I) at 'a large munitions loaded AK', hits at 2332 H; the diary has Noshiro
+    Maru damaged at 0032 I at N18-10 E119-55, 1 nm from the form. RASHER followed 'two cripples' toward Port Currimao
+    (p19-p20), and the summary has Noshiro Maru perhaps aground and reaching Manila. Attack 6's hits came three
+    minutes later on the next ship, so which attack hit her is not certain
+- attack: Attack 5
+  record: J05
+  relation: possible
+  note: >-
+    A stray torpedo of Attack 5 hit 'a second ship beyond and on the leading target's starboard quarter' at 2333 H
+    (0033 I); the diary has Awa Maru slightly damaged at 0033 I
+- attack: Attack 6
+  record: J04
+  relation: possible
+  note: >-
+    Two stern torpedoes at 2333-25 H at 'a large two stack AP', two hits timed at 2335 H (0035 I); RASHER saw her
+    later 'very low in the water' near Port Currimao. Noshiro Maru (J04) or Awa Maru (J05)

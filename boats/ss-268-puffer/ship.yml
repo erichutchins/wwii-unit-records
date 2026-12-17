@@ -1,0 +1,14 @@
+# USS PUFFER (SS-268). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: PUFFER
+hull: SS-268
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class, on her first war patrol off Ambon and the northern entrance to Makassar Strait, where she stayed submerged for nearly 38 hours while escorts hunted her (Sep-Oct 1943)"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 7 Sep 1943 – 18 Oct 1943 }

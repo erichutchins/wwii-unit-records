@@ -1,0 +1,14 @@
+# USS TIRANTE (SS-420). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: TIRANTE
+hull: SS-420
+class: Tench
+silhouette: balao     # the Tench class shared the Balao's profile; no Tench plate in silhouettes/silhouettes.yml yet
+kind: submarine
+plain: "a fleet submarine of the Tench class, on her first war patrol in the East China and Yellow Seas, when she torpedoed ships anchored in the harbour on Quelpart Island's north shore, 14 April 1945"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 20.25 kn (Tench, as Balao); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 3 Mar 1945 – 25 Apr 1945 }

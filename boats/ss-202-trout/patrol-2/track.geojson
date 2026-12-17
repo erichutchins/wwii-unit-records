@@ -1,0 +1,389 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1942-01-12T18:30Z",
+    "end": "1942-03-03T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      139.75,
+      25.8333
+     ],
+     [
+      120.5833,
+      14.3833
+     ],
+     [
+      120.5833,
+      14.3833
+     ],
+     [
+      121.95,
+      21.1167
+     ],
+     [
+      122.6333,
+      25.5
+     ],
+     [
+      135.0,
+      29.0
+     ],
+     [
+      140.0,
+      29.0
+     ],
+     [
+      142.6833,
+      28.725
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-12T18:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-01-12 0900(VW)",
+    "page": "rg38-133888150/p03",
+    "note": "'Departed Pearl for Corregidor with 3500 rounds of AA ammunition at 0900, January 12.' (port position; zone assumed)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-16T19:30Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "local": "1942-01-16 0730(Y)",
+    "page": "rg38-133888150/p03",
+    "note": "'we were unable to reach MIDWAY until 0730 on January 16, 1942. Took 20,000 gallons of fuel and effected minor repairs' (port position; zone Y assumed)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-16T23:30Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "local": "1942-01-16 1130(Y)",
+    "page": "rg38-133888150/p03",
+    "note": "'departing MIDWAY for CORREGIDOR at 1130, January 16, 1942. Set standard speed at 13 knots' (port position; zone Y assumed)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "light off the Bonins",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-26T17:30Z",
+    "lat_raw": "25-50 N",
+    "lon_raw": "139-45E",
+    "local": "1942-01-27 0230(I)",
+    "page": "rg38-133888150/p03",
+    "note": "'While on the surface during the evening of January 27, at about 0230 (Zone -9 time), sighted a light ... Our position at this time was about 150 miles southwest of Chichi-Jima Retto in the Bonins' (the date may be the 26th's night; as typed)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75,
+     25.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-01-26T17:30Z",
+    "lat_raw": "25-50 N",
+    "lon_raw": "139-45E",
+    "local": "1942-01-27 0230(I)",
+    "page": "rg38-133888150/p03",
+    "note": "A subchaser showing four lights; one stern torpedo fired at an estimated 1500 yards on a 130 starboard track, missed; at about 0400 'he closed in on us while we were making 17\u00bd knots, we dove' (p04). (TROUT's own position, given for the sighting)",
+    "fix": "ship-contact positions are the target, not TROUT"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75,
+     25.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-01-31T19:23Z",
+    "lat_raw": "19-54 N",
+    "lon_raw": "121-10 E",
+    "local": "1942-02-01 0323(H)",
+    "page": "rg38-133888150/p07",
+    "note": "'Low, fast ship believed to be a destroyer patrolling Balintang Channel and approaches to APARRI ... Course and speed not known.' (Ships Sighted (c); zone -8)",
+    "fix": "ship-contact positions are the target, not TROUT"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.1667,
+     19.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Corregidor",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-03T10:30Z",
+    "lat_raw": "14-23N",
+    "lon_raw": "120-35E",
+    "local": "1942-02-03 1830(H)",
+    "page": "rg38-133888150/p04",
+    "note": "'On February 3 we effected a rendezvous with a motor torpedo boat off CORREGIDOR at 1830 and were escorted in around the north of the Island to South Dock where we unloaded the ammunition, fueled, obtained two torpedoes and 20 tons of gold and silver, mail, securities, and State Department mail.' (port position; zone H assumed)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.5833,
+     14.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Corregidor",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-04T12:00Z",
+    "lat_raw": "14-23N",
+    "lon_raw": "120-35E",
+    "local": "1942-02-04 2000(H)",
+    "page": "rg38-133888150/p04",
+    "note": "'At 0400, cleared the dock and bottomed in Manila Bay until the next evening when more mail and securities were brought out to us and we were escorted clear of the mine field.' (port position; no time typed, 2000 assumed for 'evening')",
+    "fix": "port position and time, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.5833,
+     14.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Y'Ami and North Islands",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-08T18:00Z",
+    "lat_raw": "21-07N",
+    "lon_raw": "121-57E",
+    "local": "1942-02-09 0200(H)",
+    "page": "rg38-133888150/p04",
+    "note": "'At about 0200 on February 9 at the eastern approach to the BASHI CHANNEL, two objects were sighted ... they turned out to be Y'Ami and North Islands at a distance of 10 miles.' (placed at Y'Ami Island; zone H assumed, the -8 of the next day's entry)",
+    "fix": "placed from the islands named, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.95,
+     21.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-10T08:00Z",
+    "lat_raw": "25-30 N",
+    "lon_raw": "122-38 E",
+    "local": "1942-02-10 1600(H)",
+    "page": "rg38-133888150/p05",
+    "note": "'about 1600 (Zone -8 time), the sound watch picked up ... a 4 or 5 thousand ton freighter on course 070\u00b0 True, distant 2000 yards - three torpedoes were fired at her' (p04); two hits, four explosions 25 minutes later. 'Position of the attack - Lat. 25\u00b0 30' N, Long. 122\u00b0 38' E, 53 miles bearing 066\u00b0 T. from KEELUNG (Kirun Ko).' 'From February 9th until February 17th we had no navigational fix'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.6333,
+     25.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lat. 29, Long 135",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-17T00:00Z",
+    "lat_raw": "29N",
+    "lon_raw": "135E",
+    "local": "1942-02-17 0900(I)",
+    "page": "rg38-133888150/p05",
+    "note": "'we started back out the above-named passage and patrolled up to Lat. 29 then east to Long 135, arriving here at 0900 (zone -9 time), February 17.' (no fix since 9 February)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.0,
+     29.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "departure point",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-18T03:00Z",
+    "lat_raw": "29N",
+    "lon_raw": "140E",
+    "local": "1942-02-18 1200(I)",
+    "page": "rg38-133888150/p05",
+    "note": "'From the point Lat. 29, Long 135, set course 090\u00b0 T. to pass through assigned departure point, Lat. 29, Long. 140, about 50 miles south of Lot's Wife' (no time or date typed; the 18th at noon assumed, 300 nm at the patrol's speeds)",
+    "fix": "date and time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0,
+     29.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-19T13:00Z",
+    "lat_raw": "28-43-30 N",
+    "lon_raw": "142-41E",
+    "local": "1942-02-19 2100(H)",
+    "page": "rg38-133888150/p05",
+    "note": "'At about 2100 (zone -8 time) on the evening of February 10th while returning through the BONINS ... one white light was sighted'; two torpedoes missed (5 ft, 50\u00b0 starboard track, about 1000 yards), two torpedoes passed TROUT; the third, on a 160-180\u00b0 track, hit 'some type of patrol vessel' (p05-p06). The date is typed 10th, but she was then off Keelung: after 17 Feb by the narrative's order. The Navy Cross citation (hov:186245) repeats 'on the same date'",
+    "fix": "typed 'February 10th', impossible (Attack 1 off Keelung that day); the 19th assumed, one day east of the departure point at 29N 140E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.6833,
+     28.725
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-03-03T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1942-03-03 1200(VW)",
+    "page": "rg38-133888150/p14",
+    "note": "Arrival on 3 March: the report gives 'Prospective arrival PEARL HARBOR - March 3, 1942' (p06) and the squadron endorsement is dated 4 March 1942 (p14). (port position; no time typed, noon assumed)",
+    "fix": "port position and time, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

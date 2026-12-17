@@ -1,0 +1,14 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# HALIBUT's form and the Japanese record are both in zone I.
+- attack: Attack 1
+  record: J01
+  relation: no_loss
+  note: >-
+    HALIBUT fired six bow torpedoes at 1843-36 I at what she took for a battleship (YAMASHIRO or ISE) off Cape Engaño,
+    timed five hits and heard heavy explosions, and claimed her sunk. JANAC credits HALIBUT with the destroyer
+    AKITSUKI at HALIBUT's own position. The 4th Carrier Division's report has Akitsuki sunk at 0857, in the
+    morning's air attack, nearly ten hours before HALIBUT fired, and records no ship lost or torpedoed that evening;
+    the loss HALIBUT claimed has no matching entry in the record read
+  janac:
+    - {ship: AKITSUKI, date: 1944-10-25, type: Destroyer, tons: "1,900", lat_raw: 20-29N, lon_raw: 126-36E,
+       agent: HALIBUT, probable: false, ref: janac:3/p17, appendix: janac:6/p21}
