@@ -1,0 +1,77 @@
+# The Japanese record of BARB's Ninth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources, both already transcribed in convoys/: the 1st Surface Escort Division's diaries for August and September
+# 1944, whose convoy charts mark each loss with its time and position and whose lists give the escorts' kill claims
+# (jacar:C08030141400, jacar:C08030141500; convoys/marks.csv), and the Navy General Staff's day-by-day summary of
+# escort and anti-submarine events (jacar:C16120659900, jacar:C16120660000; convoys/attacked-ships.csv).
+# Zone I (Tokyo time) throughout, one hour later on the clock than BARB's zone H.
+- id: J01
+  source: jacar:C08030141400
+  page: p52
+  ship: Ōkuni Maru (大國丸)
+  convoy: MI-15
+  event: sank
+  date: 1944-08-31
+  time: '0740'
+  zone: I
+  lat_raw: 20-55N
+  lon_raw: 121-17E
+  original: 31日0740 N20-55 E121-17 大國丸(沈没)
+  translation: '31st 0740, Ōkuni Maru (sunk)'
+  note: >-
+    On the chart of convoy MI-15 (ミ15), which also marks Rikkō Maru damaged at 0135?, the minelayer Shirataka sunk
+    at 0730 and Chiyoda Maru sunk at 0?30 the same morning. The Navy General Staff's summary (jacar:C16120659900
+    p06) has the ten-ship convoy southbound from Takao torpedoed by submarines one after another between 0400 and
+    0800, and 大国丸 (5,638 t, civil-requisitioned, cement and steel?) sunk. The name can be read Daikoku or Ōkuni;
+    JANAC prints OKUNI MARU
+- id: J02
+  source: jacar:C08030141500
+  page: p44
+  ship: Minesweeper No. 39 (掃39)
+  event: claim
+  date: 1944-09-14
+  time: '0450'
+  zone: I
+  lat_raw: 20-47N
+  lon_raw: 121-23E
+  original: 10. 掃39 14日0450 N20-47 E121-23
+  translation: '10. Minesweeper No. 39, 14th 0450'
+  note: >-
+    One of the division's list of submarines claimed sunk in September 1944. No submarine was lost there that day.
+    BARB took two escorts working together for Chidori-class torpedo boats; QUEENFISH was attacking the same pair
+    and BARB heard her depth-charged from 0353 H (0453 I). BARB's own three strings of charges fell at 0404-0415 H
+    (0504-0515 I), 12 nm north-west of the claim's position
+- id: J03
+  source: jacar:C08030141500
+  page: p45
+  ship: Azusa Maru (あづさ丸)
+  convoy: HI-74
+  event: sank
+  date: 1944-09-17
+  time: '0035'
+  zone: I
+  lat_raw: 1?-11N
+  lon_raw: 111-33E
+  original: 17日0035 N1?-11 E111-33 あづさ丸(沈没)
+  translation: '17th 0035, Azusa Maru (sunk)'
+  note: >-
+    The tanker. The longitude as written is about 290 nm west of BARB's attack (116-26E) and of the carrier's mark
+    beside it, so one of its figures is probably a slip. The Navy General Staff's summary (jacar:C16120660000 p06)
+    has Azusa Maru (10,022 t, fuel oil 13,137 kl, 100 passengers) and Un'yō torpedoed one after the other by
+    submarines 85 nm ES (east-south-east?) of Pratas at 0030; Azusa Maru sunk
+- id: J04
+  source: jacar:C08030141500
+  page: p45
+  ship: Un'yō (雲鷹)
+  convoy: HI-74
+  event: sank
+  date: 1944-09-17
+  time: '0715'
+  zone: I
+  lat_raw: 19-?4N
+  lon_raw: 111-31E
+  original: 17日0715 N19-?4 E111-31 雲鷹(沈没)
+  translation: "17th 0715, Un'yō (sunk)"
+  note: >-
+    The escort carrier. The Navy General Staff's summary (jacar:C16120660000 p06) has her badly damaged at 0030 and
+    sunk at 0755, with 561 rescued by Kaibōkan No. 21 and No. 27, 103 of them wounded. BARB heard breaking-up noises
+    from 2337 H (0037 I) and took them for both ships sinking; the carrier stayed afloat for another seven hours

@@ -1,0 +1,42 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# BARB's forms are in zone H; the Japanese times are zone I, one hour later on the clock. BARB, TUNNY and QUEENFISH
+# (Ed's Eradicators) attacked convoy MI-15 on 31 August with SEALION, GROWLER and PAMPANITO nearby, and BARB and
+# QUEENFISH attacked HI-74 on the night of 16-17 September.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    BARB fired three stern torpedoes at 0634-05 H (0734 I) at the leading ship of the convoy's centre column, timed
+    two hits at 0635 and saw her sink stern first; the chart has Ōkuni Maru sunk at 0740 I, about 20 nm south of
+    BARB's form. The tanker she claims damaged by the third torpedo is not identified: the chart's Rikkō Maru was damaged
+    at 0135?, five hours before
+  janac:
+    - {ship: OKUNI MARU, date: 1944-08-31, type: Cargo, tons: "5,633", lat_raw: 21-14N, lon_raw: 121-22E,
+       agent: BARB, probable: false, ref: janac:4/p65, appendix: janac:6/p3}
+- attack: Attack 5
+  record: J02
+  relation: possible
+  note: >-
+    No loss: BARB's three torpedoes at 0400 H missed and the escort turned on her. The claim at 0450 I (0350 H)
+    is 10 minutes before this attack and fits the charges QUEENFISH took from 0353 H as well as BARB's own
+- attack: Attack 6
+  record: J03
+  relation: hit
+  note: >-
+    BARB fired all six bow torpedoes at 2332-15 H (0032 I on the 17th) at the bow of a large tanker overlapping the
+    carrier beyond her, and timed two hits in the tanker at 2334-16 and -24; QUEENFISH saw a tanker explode at 2336
+    and disappear at 2355. The chart has Azusa Maru sunk at 0035 I. QUEENFISH had attacked the convoy's other
+    side an hour before (BARB heard explosions at 2237 and 2243 H); neither record gives a loss for it
+  janac:
+    - {ship: AZUSA MARU, date: 1944-09-16, type: Tanker, tons: "11,177", lat_raw: 19-18N, lon_raw: 116-26E,
+       agent: BARB, probable: false, ref: janac:4/p67, appendix: janac:6/p3}
+- attack: Attack 7
+  record: J04
+  relation: hit
+  note: >-
+    The same salvo's last torpedoes, which passed the tanker: three hits in the carrier at 2334-53, 2335-01 and
+    2335-10 H. Un'yō did not sink at once, as BARB believed; she went down at 0715 I by the chart, 0755 by the
+    Navy General Staff's summary
+  janac:
+    - {ship: UNYO, date: 1944-09-16, type: Escort Aircraft Carrier, tons: "20,000", lat_raw: 19-18N, lon_raw: 116-26E,
+       agent: BARB, probable: false, ref: janac:3/p15, appendix: janac:6/p3}
