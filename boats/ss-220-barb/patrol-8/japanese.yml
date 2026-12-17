@@ -1,0 +1,62 @@
+# The Japanese record of BARB's Eighth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary of escort and anti-submarine events, May and June 1944
+# (jacar:C16120659600, C16120659700; ship rows in convoys/attacked-ships.csv). Zone I (Tokyo time); BARB's narrative
+# keeps zone K ('All times KING unless otherwise noted'), an hour ahead. The summary's other Kuril losses of 31 May
+# and 1 June are HERRING's (coast defence ship Ishigaki, 31 May 1130, about 70 nm W of Matsuwa, C16120659600 p12;
+# Iwaki Maru and Hiburi Maru at Matsuwa, 1 June 0746, p14), which BARB's prisoner confirms ('Herring had sunk escort',
+# p07). It has no line for Attack 2's ship (31 May, 1743 K), the missed Chidori-class torpedo boat (Attack 3, 2 June)
+# or the two trawlers sunk by gunfire on 11 June.
+- id: J01
+  source: jacar:C16120659700
+  page: p03
+  ship: Madras Maru (まどらす丸), Army
+  event: sank
+  date: 1944-05-31
+  time: '1205'
+  zone: I
+  place: sea west of Matsuwa (松輪島西方海面)
+  original: 31 1205 松輪島西方海面 まどらす丸 〃 陸軍 3802 〃
+  translation: 31st, 1205, sea west of Matsuwa, Madras Maru, Army, 3,802 t, sunk
+  note: >-
+    May's table of ships sunk (第三段作戦 船舶被害「沈没」之部), filed in the June part. The daily line (C16120659600
+    p14) adds that she was returning from a transport run to Matsuwa: まどらす丸(A 3802)松輪島方面輸送ノ帰途松輪島西方海面ニ於テ
+    敵潜ノ雷撃ヲ受ク
+- id: J02
+  source: jacar:C16120659700
+  page: p20
+  ship: Toten Maru (東天丸), civil
+  event: sank
+  date: 1944-06-11
+  zone: I
+  place: SE coast of Karafuto (樺太SE岸)
+  original: 11 樺太SE岸 東天丸 内地 民間 3823 敵潜ノ雷撃
+  translation: 11th, SE coast of Karafuto, Toten Maru, home waters, civil, 3,823 t, enemy submarine torpedo
+  note: >-
+    June's table of ships sunk; no time. The daily line (p08) names both ships together: 樺太南東岸ニ於テ東天丸(C 3823t)及
+    千早丸(C 1160t)ハ敵潜ノ雷撃ヲ受ク
+- id: J03
+  source: jacar:C16120659700
+  page: p20
+  ship: Chihaya Maru (千早丸), civil
+  event: sank
+  date: 1944-06-11
+  zone: I
+  place: SE coast of Karafuto (樺太SE岸)
+  original: 11 樺太SE岸 千早丸 内地 民間 1160 敵潜ノ雷撃
+  translation: 11th, SE coast of Karafuto, Chihaya Maru, home waters, civil, 1,160 t, enemy submarine torpedo
+  note: June's table of ships sunk; no time
+- id: J04
+  source: jacar:C16120659700
+  page: p21
+  ship: Takashima Maru (高島丸), Army passenger-cargo
+  event: torpedoed
+  date: 1944-06-13
+  time: '2135'
+  zone: I
+  place: about 150 nm W of Paramushiro (幌筵島W約150′)
+  original: 13 2135 幌筵島W約150′ 高島丸 北東 陸軍 5633 初春 敵潜ノ雷撃
+  translation: 13th, 2135, about 150 nm W of Paramushiro, Takashima Maru, north-east area, Army, 5,633 t, escort Hatsuharu, enemy submarine torpedo
+  note: >-
+    June's table of ships damaged (船舶被害(損傷)), not sunk. The daily line (p09) has her bound from Paramushiro for
+    Otaru and the remark 相当ノ損害 (considerable damage); it writes the name 南島丸(?), the same ship. JANAC
+    (janac:6/p3) credits BARB with sinking TAKASHIMA MARU at 50-47N 151-20E that day
