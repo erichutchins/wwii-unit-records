@@ -1,0 +1,28 @@
+# The Japanese record of SEAL's Eleventh War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120659900 for August and
+# jacar:C16120660000 for September 1944; convoys/attacked-ships.csv). Zone I (Tokyo time), one hour behind SEAL's zone K.
+- id: J01
+  source: jacar:C16120659900
+  page: p05
+  ship: Tosei Maru(?) (東征丸), civil requisitioned C-class ship, 531 tons
+  event: torpedoed by an enemy submarine; sunk
+  date: 1944-08-24
+  time: '0600'
+  zone: I
+  place: about 35 nm NE of Cape Erimo, Hokkaido
+  original: 東征丸(C徴傭531t)北海道襟裳岬NE約35′ニテ敵潜ノ雷撃ヲウケ沈没
+  translation: Tosei Maru (civil requisitioned, 531 t) torpedoed and sunk by an enemy submarine about 35 nm NE of Cape Erimo, Hokkaido
+  note: >-
+    The name is not clearly written (東征? 東佳?), and the day is read as the 24th or the 25th (convoys/attacked-ships.csv,
+    which files it under the 25th); the 24th is taken here, with JANAC's TOSEI MARU of 531 tons, sunk on the 24th
+- id: J02
+  source: jacar:C16120660000
+  page: p04
+  ship: Namikaze (波風), destroyer
+  event: torpedoed by a submarine while escorting a convoy; unable to steam
+  date: 1944-09-08
+  time: '1950'
+  zone: I
+  place: 130 nm N of Etorofu
+  original: 1950 ✓波風 船団護衛中 択捉島N130′ニテ潜ノ∞ヲ受ケ航行不能
+  translation: '1950: Namikaze, escorting a convoy, torpedoed by a submarine 130 nm N of Etorofu; unable to steam'

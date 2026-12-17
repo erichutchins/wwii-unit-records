@@ -1,0 +1,14 @@
+# USS SEAL (SS-183). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: SEAL
+hull: SS-183
+class: Salmon        # the report doesn't name her class; SS-182 to SS-187 are the Salmon class, as boats/ss-182-salmon
+# no silhouette yet: silhouettes/silhouettes.yml has no Salmon profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Salmon class: her eleventh war patrol, from Pearl Harbor by Midway to the coast of Hokkaido and the southern Kurils in August-September 1944, when she torpedoed the destroyer Namikaze escorting a convoy north of Etorofu and was bombed through the next day"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Salmon class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 11, name: Eleventh War Patrol, dates: 8 Aug 1944 – 17 Sep 1944, area: "Pearl Harbor by Midway to the approaches of Tsugaru Kaikyo (Shiriya Saki, Esan Saki), the Hokkaido coast to Erimo Saki and Kushiro, Shikotan, Etorofu Kaikyo and the Sea of Okhotsk to the coast of Sakhalin; back to Midway" }
