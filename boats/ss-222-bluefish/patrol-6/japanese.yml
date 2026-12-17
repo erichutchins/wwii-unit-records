@@ -1,0 +1,62 @@
+# The Japanese record of BLUEFISH's Sixth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources, both already transcribed in convoys/: the Navy General Staff's day-by-day summary of escort and
+# anti-submarine events, August 1944 (jacar:C16120659900; convoys/attacked-ships.csv), and the 1st Surface Escort
+# Division's August 1944 diary, whose convoy chart for HI-71 marks each loss with its time and position
+# (jacar:C08030141400 p45; convoys/marks.csv). Zone I (Tokyo time) throughout; BLUEFISH kept zone H (-8), an hour behind.
+- id: J01
+  source: jacar:C16120659900
+  page: p03
+  ship: Hayasui (速吸), fleet oiler (給油艦)
+  convoy: HI-71
+  event: torpedoed
+  date: 1944-08-19
+  time: '0320'
+  zone: I
+  place: HI-71's route off the west coast of Luzon (the convoy's line, ルソン西岸)
+  original: … 0320/19 速吸 魚雷2本命中 爆発
+  translation: '… 0320 on the 19th Hayasui hit by two torpedoes, exploded'
+  note: >-
+    The summary's convoy table on the next page (p04) counts Hayasui, 20,029 tons, sunk
+- id: J02
+  source: jacar:C08030141400
+  page: p45
+  ship: Hayasui (速吸)
+  convoy: HI-71
+  event: sank
+  date: 1944-08-19
+  time: '0320'
+  zone: I
+  lat_raw: 17-40N
+  lon_raw: 119-30E
+  original: 19日0320 N17-40 E119-30 速吸(沈没)
+  translation: '19th 0320, Hayasui (sunk)'
+- id: J03
+  source: jacar:C16120659900
+  page: p03
+  ship: Teiyō Maru (帝洋丸), tanker, 9,849 tons
+  convoy: HI-71
+  event: torpedoed
+  date: 1944-08-19
+  time: '0510'
+  zone: I
+  place: HI-71's route off the west coast of Luzon
+  original: … 0510/19 帝洋丸 被雷3本
+  translation: '… 0510 on the 19th Teiyō Maru hit by three torpedoes'
+  note: >-
+    No outcome on the line; the convoy table (p04) counts her, 9,849 tons, sunk
+- id: J04
+  source: jacar:C08030141400
+  page: p45
+  ship: Teiyō Maru (帝洋丸)
+  convoy: HI-71
+  event: sank
+  date: 1944-08-19
+  time: '0510'
+  zone: I
+  lat_raw: 17-?0N
+  lon_raw: 11?-30E
+  original: 19日0510 N17-?0 E11?-30 帝洋丸(沈没)
+  translation: '19th 0510, Teiyō Maru (sunk)'
+  note: >-
+    The tens of the minutes of latitude and the third figure of the longitude are unclear in the pencil (N17-30 or
+    17-50, E119-30 read most likely); E119-30 would put her 6 nm east of BLUEFISH's Attacks 3 and 4
