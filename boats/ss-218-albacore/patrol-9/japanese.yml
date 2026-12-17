@@ -1,0 +1,39 @@
+# The Japanese record of ALBACORE's Ninth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the First Mobile Fleet headquarters' action report for Operation A-Go, 13-22 June 1944 (第一機動艦隊司令部
+# あ号作戦戦闘詳報, jacar:C08030711400), and the Navy General Staff's day-by-day summary of escort and anti-submarine
+# events (jacar:C16120659700; convoys/attacked-ships.csv). Zone I (Tokyo time), the same as ALBACORE's on 19 June.
+- id: J01
+  source: jacar:C08030711400
+  page: p27
+  ship: Taihō (大鳳)
+  event: torpedoed
+  date: 1944-06-19
+  time: '0810'
+  zone: I
+  lat_raw: 12-24N
+  lon_raw: 137-?0E
+  original: 大鳳ハ十九日〇八一〇（位置 一二—二四北 一三七—?〇東）第一次攻撃隊発進終了直後敵潜ノ雷撃ヲ受ク（一本命中）
+  translation: >-
+    Taihō, at 0810 on the 19th (position 12-24N 137-?0E), just after she had finished launching the first strike,
+    was torpedoed by an enemy submarine (one hit)
+  note: >-
+    Under the heading 大鳳ノ爆沈 (the loss of Taihō by explosion), in the report's account of the battle's results.
+    The handwritten minutes of longitude are unclear (?0); the degrees and the latitude are clear. The same
+    paragraph goes on to Shōkaku, torpedoed at 1120 (four hits) and sunk at 1401
+- id: J02
+  source: jacar:C08030711400
+  page: p27
+  ship: Taihō (大鳳)
+  event: sank
+  date: 1944-06-19
+  time: '1628'
+  zone: I
+  lat_raw: 12-?5N
+  lon_raw: 138-1?E
+  original: （一四三二）突然大爆発ヲ起シ（一六二八）沈没セリ（位置 一二—?五北 一三八—一?東）
+  translation: '(1432) suddenly blew up, and (1628) sank (position 12-?5N 138-1?E)'
+  note: >-
+    The bracketed position is written small in two lines beside the explosion and is partly unreadable on the scan.
+    The Navy General Staff's summary (jacar:C16120659700 p13, and its June table of losses p20) has Taihō, flagship
+    of the Mobile Fleet, torpedoed at 0813 after launching the first strike and sunk at 1432 about 250 nm north of
+    Yap: it gives the explosion's time as the sinking's
