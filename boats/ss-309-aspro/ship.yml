@@ -1,0 +1,14 @@
+# USS ASPRO (SS-309). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: ASPRO
+hull: SS-309
+class: Balao         # the report doesn't name her class; the hull numbers SS-285 to SS-416 (Balao class), as boats/ss-308-apogon
+silhouette: balao
+kind: submarine
+plain: "a fleet submarine of the Balao class: her first war patrol, from Pearl Harbor by Midway to the east coast of Formosa and the Sakishima Gunto in November 1943 - January 1944, when she attacked a fifteen-ship convoy by night"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Balao class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 24 Nov 1943 – 1 Jan 1944, area: "Pearl Harbor and Midway to the east coast of Formosa (Karenko to Suo Wan, Hoka Sho, the approaches to Kiirun) and the Sakishima Gunto, back to Midway" }
