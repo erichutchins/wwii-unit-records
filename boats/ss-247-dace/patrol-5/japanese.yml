@@ -1,0 +1,51 @@
+# The Japanese record of DACE's Fifth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the heavy cruiser Maya's own action report for the Philippine Sea battle, 22-26 October 1944 (軍艦摩耶比律賓沖海戦
+# 戦闘詳報, jacar:C08030568800), written after she sank, and the Navy General Staff's day-by-day summary for October 1944
+# (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120660100; convoys/attacked-ships.csv). Zone I (Tokyo time), one hour later on
+# the clock than DACE's zone H.
+- id: J01
+  source: jacar:C16120660100
+  page: p04
+  ship: Nichi? Maru (日?丸), B' class tanker, 5,993 tons
+  event: torpedoed by enemy submarines; sunk
+  date: 1944-10-14
+  time: '0200'
+  zone: I
+  place: off the north-west coast of Borneo
+  original: 0200 ✓日?丸（B'油5993t）ボルネオNW岸 ｜ 敵潜∞ヲ受ケ沈没
+  translation: '0200: Nichi? Maru (B'' tanker, 5,993 t), north-west coast of Borneo. / Torpedoed by enemy submarines and sunk'
+  note: >-
+    The name's second character is not read (convoys/attacked-ships.csv). The tonnage is JANAC's for NITTETSU MARU
+    (日鉄丸), which JANAC lists as a cargo ship
+- id: J02
+  source: jacar:C08030568800
+  page: p03
+  ship: Maya (摩耶), heavy cruiser, 4th Cruiser Division, First Striking Force
+  event: attacked by an enemy submarine; four torpedoes hit on the port side; heavy list to port
+  date: 1944-10-23
+  time: '0657'
+  zone: I
+  place: 9-27N 117-23E, near the southern entrance of Palawan Passage
+  lat_raw: 9-27N
+  lon_raw: 117-23E
+  original: >-
+    北緯九度二十七分東経一一七度二十三分（パラワン水道南口附近）ニ於テ敵潜水艦ノ攻撃ヲ受ケ錨鎖庫、一番砲塔、七罐室、後部機械室、
+    各左舷ニ魚雷計四本命中 左舷ニ大傾斜ス
+  translation: >-
+    At 9-27N 117-23E (near the southern entrance of Palawan Passage) attacked by an enemy submarine; four torpedoes in
+    all hit, each on the port side: the cable locker, No. 1 turret, No. 7 boiler room and the after engine room.
+    Heavy list to port
+  note: Section 2 (経過, the course of events), the entry dated 10.23 at 0657; the ship sailed from Brunei at 0800 on the 22nd
+- id: J03
+  source: jacar:C08030568800
+  page: p03
+  ship: Maya (摩耶), heavy cruiser
+  event: sank; the executive officer and 769 men picked up by the destroyer Akishimo
+  date: 1944-10-23
+  time: '0705'
+  zone: I
+  place: 9-27N 117-23E
+  original: 〇七〇五 摩耶沈没 ／ 〇九〇〇 副長以下七六九名駆逐艦秋霜ニ収容サル ／ 一五四五 副長以下七六九名軍艦武蔵ニ移乗
+  translation: >-
+    0705 Maya sank. / 0900 The executive officer and 769 men picked up by the destroyer Akishimo. / 1545 The executive
+    officer and 769 men transferred to the battleship Musashi

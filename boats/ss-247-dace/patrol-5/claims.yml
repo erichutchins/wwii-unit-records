@@ -1,0 +1,34 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# DACE's narrative and forms are in zone H (-8); the Japanese records are in zone I (-9). DARTER attacked the same
+# convoy on 12 October and the same force at 0532 H on 23 October (Atago and Takao); her own report is not entered.
+# Attack 2 (two destroyers, 19 October) missed. Attack 4 and the gun attack were on DARTER, aground and abandoned on
+# Bombay Shoal. The Navy General Staff's summary does not have the second ship JANAC credits on 14 October, EIKYO MARU.
+- attack: Attack 1B
+  record: J01
+  relation: hit
+  note: >-
+    DACE fired six bow tubes at 0102-15 H and four stern tubes at 0105-55 H into a seven-ship convoy off north-west
+    Borneo, heard hits from 0104-55 to 0111-47 H (0204-0211 I) and a very heavy explosion at 0119 H; she claimed a
+    large AK sunk and a large AO probably sunk (forms p55-p57). The summary has a 5,993-ton tanker torpedoed and sunk
+    off the north-west coast of Borneo at 0200 I. Which of DACE's salvoes hit her is not certain
+  janac:
+    - {ship: NITTETSU MARU, date: 1944-10-14, type: Cargo, tons: "5,993", lat_raw: 6-05N, lon_raw: 115-55E,
+       agent: DACE, probable: false, ref: janac:4/p72, appendix: janac:6/p11}
+    - {ship: EIKYO MARU, date: 1944-10-14, type: Cargo, tons: "6,948", lat_raw: 6-05N, lon_raw: 115-55E,
+       agent: DACE, probable: false, ref: janac:4/p72, appendix: janac:6/p11}
+- attack: Attack 3
+  record: J02
+  relation: hit
+  note: >-
+    DACE fired six bow torpedoes from 0554-41 to 0555-31 H and timed four hits at 0556-04, 0556-16, 0556-25 and
+    0556-43 H (0656 I) on what she took for a KONGO class battleship (narrative p37). Maya's action report has four
+    torpedoes hit her port side at 0657 I at 9-27N 117-23E, a mile from DACE's form position (09-28N 117-20E)
+  janac:
+    - {ship: MAYA, date: 1944-10-23, type: Heavy Cruiser, tons: "12,200", lat_raw: 9-29N, lon_raw: 117-20E,
+       agent: DACE, probable: false, ref: janac:3/p16, appendix: janac:6/p11}
+- attack: Attack 3
+  record: J03
+  relation: hit
+  note: >-
+    DACE heard two tremendous explosions at 0601 and 0602-30 H and from 0603 H 'tremendous breaking up noises'
+    (p37-p39); Maya's report has her sunk at 0705 I (0605 H)

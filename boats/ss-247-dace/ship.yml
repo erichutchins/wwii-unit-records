@@ -1,0 +1,15 @@
+# USS DACE (SS-247). Hand-edited; see boats/ss-385-bang/ship.yml.
+# Class: the report doesn't name it; the hull numbers SS-212 to SS-284 are the Gato class, as boats/ss-249-flasher.
+name: DACE
+hull: SS-247
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class: her fifth war patrol, with DARTER, from Brisbane by Darwin to the Celebes Sea and from Mios Woendi to Palawan Passage in September-November 1944, when she sank the heavy cruiser Maya on 23 October and took off DARTER's crew when DARTER ran aground on Bombay Shoal"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 5, name: Fifth War Patrol, dates: 1 Sep 1944 – 6 Nov 1944, area: "Brisbane by Darwin, Timor and Leti and the Banka Passage to a scouting line in the Celebes Sea; Mios Woendi (27 Sep - 3 Oct); Morotai, the Sibutu Passage and the East Apo Pass to Palawan Passage and Balabac Strait (with DARTER); back by Karimata Strait and Lombok to Fremantle" }
