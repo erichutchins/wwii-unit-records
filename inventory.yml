@@ -19,6 +19,11 @@
 # Keys follow the hull numbers, as in other patrol datasets (SS-385 patrol 1 = SS-385-P01).
 
 boats:
+  SS-182:   # SALMON, Salmon class
+    folder: boats/ss-182-salmon
+    note: "Other folders: 74841230 (Dec 1941 - Mar 1942), 74841301 (May - Sep 1942), 74841363 (Oct 1942 - Jun 1943), 74841424 (Jul - Nov 1943), 74841474 (Dec 1943 - May 1944); war diaries' copies 78709768 (eleventh), 78567607 (tenth), 78334745 (ninth), 135935528 (seventh), 134361807 (third). Not checked"
+    patrols:
+      11: { status: mapped, nara: [74841537, 78709768], first_fix: 1944-09-24, last_fix: 1944-11-03, files: [positions, depths, japanese, claims, awards], antisub: "aircraft contacts p19-p21 (table, 18 contacts), narrative p04-p17", note: "Eleventh War Patrol, 24 Sep - 3 Nov 1944, in a coordinated attack group with SILVERSIDES (group commander) and TRIGGER: Pearl - Saipan (3-4 Oct) - along 25N off Yonakuni, Iriomote and Ishigaki Jima (10-27 Oct; 21 Oct a sick officer transferred to BARBEL) - the sweep north of the Nansei Shoto - south of Kyushu, where on 30 Oct she attacked a stopped tanker (Attack 1, 2001 I), was depth-charged to about 500 feet, surfaced unable to dive and fought the four escorts with her guns (Gun Attack 1, 2118-2400 I) - Saipan (3 Nov). The track is the aircraft contacts table (p19-p21, zone -9), five positions the narrative types, and the ports (Pearl, Tanapag placed; arrival times there not typed, noon assumed). Ship contacts p18 (targets). Both attack forms (p23-p24) give the tanker's 1722 position, so they are kept off the track. Not entered: the torpedo table (p22, no attacks.csv) and the APR radar table (p31). Paired with the Navy General Staff's summary (jacar:C16120660100 p09: a 10,000-ton tanker attacked three times and sunk, 1630-0030); JANAC's TAKANE MARU credits no boat. Crew named in the narrative are not entered. 78709768 is the war diaries' copy (not checked)" }
   SS-188:   # SARGO, Sargo class
     folder: boats/ss-188-sargo
     note: "Folder 74841801 (57 pp) holds three reports: Feb-Mar 1942 ('War Patrol Number Three', p02-p15), 16 March - 7 May 1942 (its letter calls it the third, p16-p33) and 8 June - 3 August 1942 (its letter calls it the fourth, p35-p48), with endorsements to p57. They are numbered here 3, 4 and 5 in sequence. The narratives name places, not positions"
