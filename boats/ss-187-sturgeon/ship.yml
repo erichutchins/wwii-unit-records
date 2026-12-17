@@ -1,0 +1,14 @@
+# USS STURGEON (SS-187). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: STURGEON
+hull: SS-187
+class: Salmon        # the report doesn't name her class; SS-182 to SS-187 are the Salmon class, as boats/ss-182-salmon
+# no silhouette yet: silhouettes/silhouettes.yml has no Salmon profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Salmon class in the Asiatic Fleet: her second war patrol, from Mariveles to the South China Sea and by the Sulu Sea to Tarakan, Makassar Strait and the Salayar Strait in December 1941 - February 1942, during the Japanese landings at Balikpapan and Makassar"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Salmon class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 2, name: Second War Patrol, dates: 29 Dec 1941 – 10 Feb 1942, area: "Mariveles to a station in the South China Sea (assumed off Hong Kong), then by the West Apo Pass, the Sulu Sea and the Sibutu Passage to Tarakan, Makassar Strait off Balikpapan, and south of Pulasi Island; to Soerabaja (13 February)" }
