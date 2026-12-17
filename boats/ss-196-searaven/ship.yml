@@ -1,0 +1,14 @@
+# USS SEARAVEN (SS-196). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: SEARAVEN
+hull: SS-196
+class: Sargo         # the report doesn't name her class; the hull numbers SS-188 to SS-199 (Sargo class), as boats/ss-188-sargo
+# no silhouette yet: silhouettes/silhouettes.yml has no Sargo profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Sargo class: her third war patrol, from Fremantle to Timor in April 1942, when she took off thirty-three Australian airmen stranded near Koepang and was towed home after a fire in her main power cubicle"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Sargo class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 3, name: Third War Patrol, dates: 2 Apr 1942 – 24 Apr 1942, area: "Fremantle to Timor (Ombai Strait, then the west coast near Koepang: the rescue of the Australian airmen at Point Kurus, 13-19 April), back toward Fremantle until the fire of 23 April, then towed by SNAPPER and HMAS Maryborough" }
