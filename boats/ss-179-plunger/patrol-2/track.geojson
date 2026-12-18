@@ -1,0 +1,736 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1942-06-10T06:00Z",
+    "end": "1942-07-16T00:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      179.0833,
+      28.0333
+     ],
+     [
+      174.6667,
+      28.0333
+     ],
+     [
+      170.0833,
+      28.0167
+     ],
+     [
+      140.6333,
+      30.5
+     ],
+     [
+      140.3,
+      30.65
+     ],
+     [
+      137.6667,
+      30.5667
+     ],
+     [
+      131.0667,
+      30.1833
+     ],
+     [
+      130.75,
+      30.1333
+     ],
+     [
+      130.0,
+      30.3
+     ],
+     [
+      129.5667,
+      30.6667
+     ],
+     [
+      129.3667,
+      30.6333
+     ],
+     [
+      128.5,
+      31.9167
+     ],
+     [
+      127.4,
+      32.8333
+     ],
+     [
+      125.8833,
+      32.15
+     ],
+     [
+      125.6667,
+      32.0167
+     ],
+     [
+      122.9,
+      30.0667
+     ],
+     [
+      123.2667,
+      30.1333
+     ],
+     [
+      123.6333,
+      30.5667
+     ],
+     [
+      123.75,
+      31.35
+     ],
+     [
+      122.4167,
+      30.5
+     ],
+     [
+      122.4167,
+      30.5
+     ],
+     [
+      122.4167,
+      30.5
+     ],
+     [
+      130.0,
+      30.25
+     ],
+     [
+      157.0833,
+      30.3333
+     ],
+     [
+      -177.3667,
+      28.2
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "departed Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-10T06:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1942-06-09 1800(Y)",
+    "page": "rg38-133951429/p03",
+    "note": "'Departed N.A.S. Midway for Patrol Areas via points ____. Proceeding at 80% on two generators, 11.5 knots.'",
+    "fix": "placed at Midway (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "TUNA sighted",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-11T02:50Z",
+    "lat_raw": "28-02N",
+    "lon_raw": "179-05E",
+    "local": "1942-06-11 1450(M)",
+    "page": "rg38-133951429/p03",
+    "note": "'Sighted U.S.S. TUNA in position 28-02N, 179-05E, headed east.' (TUNA's position, taken as the boat's)",
+    "fix": "typed 10 June with zone M (-12), which falls before the Midway departure (1800 Y, 9 June); the date is the one kept east of the date line (12 hours of zone Y), so in zone M it is 11 June: 21 hours and 188 nm out of Midway"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     179.0833,
+     28.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "plane, quick dive",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-11T23:28Z",
+    "lat_raw": "28-02N",
+    "lon_raw": "174-40E",
+    "local": "1942-06-12 1128(M)",
+    "page": "rg38-133951429/p03",
+    "note": "'Sighted unidentified plane on port quarter, fired recognition flare which exploded violently... Made quick dive to 150 feet. Position 28-02N, 174-40E.' (aircraft table p11: 'Appeared to be Navy PBY patrol plane')",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     174.6667,
+     28.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "plane, quick dive",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-13T00:15Z",
+    "lat_raw": "28-01N",
+    "lon_raw": "170-05E",
+    "local": "1942-06-13 1145(LM)",
+    "page": "rg38-133951429/p03",
+    "note": "'Sighted unidentified plane and made quick dive to 150 feet. Position 28-01N, 170-05E.' (aircraft table p11: 'Similar to Army B-17 but appeared to be painted silver color.')",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.0833,
+     28.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Tori Shima sighted",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-19T08:40Z",
+    "lat_raw": "30-30N",
+    "lon_raw": "140-38E",
+    "typed": " ",
+    "local": "1942-06-19 1740(I)",
+    "page": "rg38-133951429/p04",
+    "note": "'Sighted Tori Shima bearing 265\u00b0 T distant 17 miles. Made quick dive.' (zone typed '(IK)')",
+    "fix": "placed 17 miles 085\u00b0 from Tori Shima (30-29N 140-18E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.6333,
+     30.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "sampan sighted north of Tori Shima",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-19T11:48Z",
+    "lat_raw": "30-39N",
+    "lon_raw": "140-18E",
+    "typed": " ",
+    "local": "1942-06-19 2048(I)",
+    "page": "rg38-133951429/p04",
+    "note": "'Sighted a lighted fishing boat(sampan) bearing 305\u00b0 T distant 6 miles. Position 10 miles north of Tori Shima.'",
+    "fix": "placed 10 miles north of Tori Shima (30-29N 140-18E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3,
+     30.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "sampan, quick dive",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-20T01:30Z",
+    "lat_raw": "30-34N",
+    "lon_raw": "137-40E",
+    "local": "1942-06-20 1030(I)",
+    "page": "rg38-133951429/p04",
+    "note": "'Sighted a ship 1 point forward of port beam, distant 7 miles... Made quick dive. Identified vessel as fishing sampan with sails. Position 30-34N, 137-40E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.6667,
+     30.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Yaku Shima sighted",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-21T21:43Z",
+    "lat_raw": "30-11N",
+    "lon_raw": "131-04E",
+    "typed": " ",
+    "local": "1942-06-22 0643(I)",
+    "page": "rg38-133951429/p04",
+    "note": "'Sighted Tanega Shima and Yoku Shima. Yoku Shima bearing 288\u00b0 T, distant 30 miles. Piloting through Colnett Strait.'",
+    "fix": "placed 30 miles 108\u00b0 from Yaku Shima (30-20N 130-31E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.0667,
+     30.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "fishing boat sighted off Yaku Shima",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-22T09:14Z",
+    "lat_raw": "30-08N",
+    "lon_raw": "130-45E",
+    "typed": " ",
+    "local": "1942-06-22 1814(I)",
+    "page": "rg38-133951429/p04",
+    "note": "'Sighted small fishing boat position bearing 135\u00b0 T distant 17 miles from Yoku Shima.' (read as the boat's position)",
+    "fix": "placed 17 miles 135\u00b0 from Yaku Shima (30-20N 130-31E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.75,
+     30.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "entered patrol area",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-22T15:30Z",
+    "lat_raw": "30-18N",
+    "lon_raw": "130-00E",
+    "local": "1942-06-23 0030(I)",
+    "page": "rg38-133951429/p04",
+    "note": "'Entered Patrol Area ---- at 30-18N, 130-00E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0,
+     30.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Kusakaki Shima sighted",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-22T19:44Z",
+    "lat_raw": "30-40N",
+    "lon_raw": "129-34E",
+    "typed": " ",
+    "local": "1942-06-23 0444(I)",
+    "page": "rg38-133951429/p04",
+    "note": "'Sighted Kusakaki Shima bearing 330\u00b0 T, distant 12 miles.'",
+    "fix": "placed 12 miles 150\u00b0 from Kusakaki Shima (30-50N 129-27E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5667,
+     30.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "sailing sampan sighted",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-23T04:55Z",
+    "lat_raw": "30-38N",
+    "lon_raw": "129-22E",
+    "typed": " ",
+    "local": "1942-06-23 1355(I)",
+    "page": "rg38-133951429/p04",
+    "note": "'Sighted a ship hull down bearing 315\u00b0 T. Position bearing 200\u00b0 T distant 13 miles from Kusakaki Shima.'",
+    "fix": "placed 13 miles 200\u00b0 from Kusakaki Shima (30-50N 129-27E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.3667,
+     30.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Danjo Gunto",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-24T03:00Z",
+    "lat_raw": "31-55N",
+    "lon_raw": "128-30E",
+    "typed": " ",
+    "local": "1942-06-24 1200(I)",
+    "page": "rg38-133951429/p04",
+    "note": "'Patrolling off Danjo Gunto.' (no time typed; noon assumed)",
+    "fix": "placed off Danjo Gunto (31-59N 128-21E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.5,
+     31.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Saishu To sighted",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-26T10:04Z",
+    "lat_raw": "32-50N",
+    "lon_raw": "127-24E",
+    "typed": " ",
+    "local": "1942-06-26 1904(I)",
+    "page": "rg38-133951429/p05",
+    "note": "'Sighted Saishu To bearing 307\u00b0 T, distant 55 miles.'",
+    "fix": "placed 55 miles 127\u00b0 from Saishu To (Jeju, 33-23N 126-32E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4,
+     32.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-27T00:30Z",
+    "lat_raw": "32-09N",
+    "lon_raw": "125-53E",
+    "local": "1942-06-27 0930(I)",
+    "page": "rg38-133951429/p05",
+    "note": "'In position 32-09N, 125-53E, sighted two ships bearing 262\u00b0 T, distant 7 miles... Conducted approach to firing position and fired one torpedo at second ship. Range 800 yards, 80 track. Torpedo missed, probably due to over-estimate of target speed.' Particulars of Attacks p12: one torpedo, 'small tramp steamer', miss. Time and position are the sighting's; the firing time is not typed",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.8833,
+     32.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "junks sighted",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-27T06:24Z",
+    "lat_raw": "32-01N",
+    "lon_raw": "125-40E",
+    "local": "1942-06-27 1524(I)",
+    "page": "rg38-133951429/p05",
+    "note": "'Sighted two small fishing boats resembling Chinese junks bearing 170\u00b0 T distant 6 miles. Position 32-01N, 125-40E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.6667,
+     32.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-29T17:00Z",
+    "lat_raw": "30-04N",
+    "lon_raw": "122-54E",
+    "typed": " ",
+    "local": "1942-06-30 0200(I)",
+    "page": "rg38-133951429/p05",
+    "note": "'Sighted a large freighter bearing 350\u00b0 T, distant 7 miles. Approximate position of freighter bearing 170\u00b0 T, distant 3 miles from the Brothers Islands.' (p06: 'Fired four bow tubes at ranges between 2500 and 1500 yards... Torpedoes missed... Fired 1 bow tube at range of 400 yards, 170 track... Hit under after mast... It sank in about 5 minutes. It was identified as a freighter of Africa Maru class, 9500 tons gross.') Time is the sighting's; the firing time is not typed",
+    "fix": "placed at JANAC's position for UNKAI MARU NO 5 (janac:6/p30), which fits 'the Brothers Islands'; assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.9,
+     30.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "CONTE VERDE passed",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-29T22:00Z",
+    "lat_raw": "30-08N",
+    "lon_raw": "123-16E",
+    "local": "1942-06-30 0700(I)",
+    "page": "rg38-133951429/p06",
+    "note": "'Sighted S.S. CONTE VERDE bearing 012\u00b0 T, on course 180\u00b0 T, distant 7000 yards... As this vessel had been granted safe conduct it was not attacked. Made photograph. Passed abeam to starboard 800 yards. Position 30-08N, 123-16E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.2667,
+     30.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "fishing boats sighted",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-30T13:12Z",
+    "lat_raw": "30-34N",
+    "lon_raw": "123-38E",
+    "local": "1942-06-30 2212(I)",
+    "page": "rg38-133951429/p06",
+    "note": "'Sighted two fishing boats. Position 30-34N, 123-38E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.6333,
+     30.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "passenger freighter sighted, dawn dive",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-30T20:07Z",
+    "lat_raw": "31-21N",
+    "lon_raw": "123-45E",
+    "local": "1942-07-01 0507(I)",
+    "page": "rg38-133951429/p06",
+    "note": "'Made routine dive at dawn. At 0510 sound reported screws... It was a passenger freighter of about 7000 tons, headed for Shanghai probably from Nagasaki. Position 31-21N, 123-45E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.75,
+     31.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-07-02T13:16Z",
+    "lat_raw": "30-30N",
+    "lon_raw": "122-25E",
+    "typed": " ",
+    "local": "1942-07-02 2216(I)",
+    "page": "rg38-133951429/p07",
+    "note": "'At 2216 fired two torpedoes at trailing ship 180-170 track. First missed, second hit... Target swung hard left with jammed rudder. Fired stern shot which hit amidships. Target sank by the stern in about 5 minutes.' Particulars p12: 'Rakuyo Maru Class', seen to sink. Ships sighted p10: four ships 'Bearing 090 10 miles from Barren Island', course 150\u00b0",
+    "fix": "Barren Island not identified; placed at JANAC's position for UNYO MARU NO 3 (janac:6/p30) with its longitude 120-25E, which falls ashore at the head of Hangzhou Bay, read as 122-25E; assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.4167,
+     30.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-07-02T13:45Z",
+    "lat_raw": "30-30N",
+    "lon_raw": "122-25E",
+    "typed": " ",
+    "local": "1942-07-02 2245(I)",
+    "page": "rg38-133951429/p07",
+    "note": "'After closing to 500 yards fired 1 torpedo at 4000 ton freighter. Miss. Fired 2 torpedoes at 6000 ton freighter. Both missed.' (2254: 'Fired 1 torpedo at 6000 ton vessel, 180 track, range 600 yards. Erratic run, missed.' p08, 2332: 'fired 1 torpedo at 6000 ton freighter... Torpedo explosion felt below decks.') Particulars p12: four shots at a '6000-7000 ton Frtr.', one hit",
+    "fix": "placed with Attack 3 (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.4167,
+     30.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-07-02T14:34Z",
+    "lat_raw": "30-30N",
+    "lon_raw": "122-25E",
+    "typed": " ",
+    "local": "1942-07-02 2334(I)",
+    "page": "rg38-133951429/p08",
+    "note": "'At 2334 swung hard left and fired 2 stern shots at 4000 ton freighter 140 port track, range 1500 yards. One hit. All torpedoes expended.' Particulars p12: 'Myoken Maru Class'; p08: 'one 4000 ton freighter probably sunk'",
+    "fix": "placed with Attack 3 (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.4167,
+     30.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "departed area, Colnett Strait",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-07-04T20:00Z",
+    "lat_raw": "30-15N",
+    "lon_raw": "130-00E",
+    "typed": " ",
+    "local": "1942-07-05 0500(I)",
+    "page": "rg38-133951429/p08",
+    "note": "'Departed from Area ____ at latitude 30-15N. Piloting submerged through Colnett Strait.'",
+    "fix": "the latitude as typed, on the area's eastern edge at 130E (where she entered it on 23 June), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0,
+     30.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "seaplane, dive",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-07-10T20:10Z",
+    "lat_raw": "30-20N",
+    "lon_raw": "157-05E",
+    "local": "1942-07-11 0610(K)",
+    "page": "rg38-133951429/p11",
+    "note": "Aircraft sighted: 'Small scout seaplane. Silver color. Beleived to be from enemy submarine. Made dive to 100 feet.' (narrative p08: 'Sighted a plane, distant 4 miles.')",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     157.0833,
+     30.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrived Midway",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-07-16T00:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1942-07-15 1200(Y)",
+    "page": "rg38-133951429/p08",
+    "note": "'Arrived at Midway.' (no time typed; noon assumed)",
+    "fix": "placed at Midway (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  }
+ ]
+}
