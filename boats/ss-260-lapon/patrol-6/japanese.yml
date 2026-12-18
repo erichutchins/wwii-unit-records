@@ -1,0 +1,113 @@
+# The Japanese record of LAPON's Sixth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources, all already transcribed in convoys/: the 1st Surface Escort Division's September and October 1944 diaries,
+# whose convoy charts and loss lists mark each loss with its time and position (jacar:C08030141500, C08030141600;
+# convoys/marks.csv), and the Navy General Staff's day-by-day summary of escort and anti-submarine events, September and
+# October 1944 (jacar:C16120660000, C16120660100; convoys/attacked-ships.csv). Zone I (Tokyo time) throughout; LAPON
+# kept zone H (-8), an hour behind ("All time is Zone HOW", p02).
+- id: J01
+  source: jacar:C08030141500
+  page: p50
+  ship: Jungen-gō (順源号)
+  convoy: MATA-27B?
+  event: sank
+  date: 1944-09-22
+  time: '0508'
+  zone: I
+  lat_raw: N15-28
+  lon_raw: E11?-??
+  original: 22日0508 N15-28 E11?-?? 順源号(沈没)
+  translation: 22nd 0508, Jungen-gō (sunk)
+  note: >-
+    On the Manila–Takao chart, after the air raids of the 21st on convoy MATA-27 off Masinloc; the convoy's name is read
+    with doubt and the longitude's last figures are illegible. JANAC's SHUN YUAN (1,610 tons) is the same name read in
+    Chinese
+- id: J02
+  source: jacar:C08030141500
+  page: p54
+  ship: Hokuon Maru? (北音丸?)
+  convoy: MIMA-11
+  event: sank
+  date: 1944-09-27
+  time: '1257'
+  zone: I
+  lat_raw: N15-18
+  lon_raw: E117-17
+  original: 27日1257 N15-18 E117-17 北音丸(沈没)?
+  translation: 27th 1257, Hokuon Maru? (sunk)
+  note: >-
+    On the MIMA-11 (ミマ11) line, Miri to Manila, with FLASHER's Ural Maru at 0425 I (FLASHER patrol 4, J02). The name is
+    small and read with doubt; 北喜丸, JANAC's HOKKI MARU, is a close shape
+- id: J03
+  source: jacar:C16120660000
+  page: p10
+  ship: Ural Maru (うらる丸), Army A, passenger-cargo, 6,400 tons; Tachibana Maru (たちばな丸), A', tanker, 6,500 tons;
+    Kita? Maru (北?丸), A', tanker, 5,600 tons
+  event: damaged
+  date: 1944-09-27
+  time: '0930'
+  zone: I
+  place: the sea west of Luzon (ルソン島西方海面)
+  original: 0930 うらる丸（A貨客6400t）たちばな丸（A'油6500t）北?丸（A'油5600t）ルソン島西方海面ニ於テ潜ノ∞ ｜ 沈没 ／ 大小破
+  translation: 0930, Ural Maru (Army, passenger-cargo, 6,400 t), Tachibana Maru (tanker, 6,500 t), Kita? Maru (tanker,
+    5,600 t) torpedoed by a submarine in the sea west of Luzon; sunk / heavily and slightly damaged
+  note: >-
+    One entry for the day's attacks on the convoy, the same as FLASHER patrol 4's J03. Kita? Maru's 5,600 tons is HOKKI
+    MARU's 5,599; the summary has her damaged, not sunk
+- id: J04
+  source: jacar:C08030141600
+  page: p60
+  ship: Ejiri Maru (江尻丸)
+  convoy: MATA-29
+  event: sank
+  date: 1944-10-10
+  time: '1453'
+  zone: I
+  lat_raw: N16-52
+  lon_raw: E119-44
+  original: 10日1453 N16-52 E119-44 江尻丸(沈没)
+  translation: 10th 1453, Ejiri Maru (sunk)
+  note: >-
+    On the MATA-29 (マタ29) line, Manila to Takao. The latitude is 42 minutes north of LAPON's 16-10N; the summary (J06)
+    puts her 30 nm west of Lingayen, which fits LAPON's position off Agno Bay
+- id: J05
+  source: jacar:C08030141600
+  page: p52
+  ship: Ejiri Maru (江尻丸), 6,600 tons
+  convoy: MATA-29
+  event: sank
+  date: 1944-10-10
+  time: '1453'
+  zone: I
+  lat_raw: N16-52
+  lon_raw: E119-46
+  original: 江尻丸(6600) 10日1453 N16-52 E119-46 マタ29
+  translation: Ejiri Maru (6,600 tons), 10th 1453, N16-52 E119-46, MATA-29
+  note: In the division's list of ships sunk by submarines in October (被害船舶名及日時並ニ場所船団名)
+- id: J06
+  source: jacar:C16120660100
+  page: p03
+  ship: E? Maru (江?丸), A', 6,968 tons
+  event: sank
+  date: 1944-10-10
+  time: '1330'
+  zone: I
+  place: 30 nm west of Lingayen (リンガエン西方30′)
+  original: 1330 江?丸（A' 6968t）リンガエン西方30′ニ於テ潜∞ 海岸坐礁 ｜ 1800爆発沈没
+  translation: 1330, E? Maru (A', 6,968 t) torpedoed by a submarine 30 nm west of Lingayen; beached on the coast / exploded
+    and sank 1800
+  note: The tonnage is JANAC's EJIRI MARU's to the ton
+- id: J07
+  source: jacar:C08030141600
+  page: p51
+  ship: Kaibokan No. 16 (海16)
+  event: claim
+  date: 1944-10-10
+  time: '1410'
+  zone: I
+  lat_raw: N16-09
+  lon_raw: E119-42
+  original: (6) 海16(確實) 10日1410 N16-09 E119-42
+  translation: (6) Kaibokan No. 16 (certain), 10th 1410, N16-09 E119-42
+  note: >-
+    A claim to have sunk a submarine, in the diary's list of kills (敵潜撃沈数); the TAMA-28 chart (p59) has the same
+    claim at 1410, its position's figures partly illegible (N16-?9 E119-?2)

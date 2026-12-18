@@ -1,0 +1,61 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# LAPON kept zone H (-8); the Japanese records keep zone I (-9), an hour ahead. All three attacks have a loss in the
+# Japanese record within minutes of her firing. Her claims beyond them (Attack 1's second ship probably damaged; Attack
+# 3's destroyer escort sunk) have no Japanese entry: the escort that came at her (J07) reported a submarine sunk instead.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    Torpedoes at 0405 H (0505 I) on 22 September at 15-22N 119-17E at the after starboard flanker of a convoy of three
+    large ships, which she took for a large tanker and saw sink seventeen minutes after the hits (p38-p41). The chart
+    marks Jungen-gō sunk at 0508 I at N15-28, three minutes after her firing; JANAC credits LAPON at her own position
+  janac:
+    - {ship: SHUN YUAN, date: 1944-09-22, type: Cargo, tons: "1,610", lat_raw: 15-22N, lon_raw: 119-17E,
+       agent: LAPON, probable: false, ref: janac:4/p69, appendix: janac:6/p25}
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    Six bow torpedoes at 1154 H (1254 I) on 27 September at 15-45N 117-48E at the fifth ship of the convoy FLASHER had
+    reported, a large AK, which overlapped the fourth; two hits on the fifth, one on the fourth, and the first target
+    seen breaking in the middle (p13-p14, p42-p45; the narrative times the firing 1156). The chart marks Hokuon Maru?
+    sunk at 1257 I at N15-18 E117-17, three minutes after her firing
+  janac:
+    - &hokki {ship: HOKKI MARU, date: 1944-09-27, type: Tanker, tons: "5,599", lat_raw: 15-45N, lon_raw: 117-48E,
+       agent: LAPON, probable: false, ref: janac:4/p70, appendix: janac:6/p25}
+- attack: Attack 2
+  record: J03
+  relation: probable
+  note: >-
+    The summary's one entry for the convoy's day has Kita? Maru, a 5,600-ton tanker, damaged; her tonnage is HOKKI
+    MARU's. LAPON's second endorsement credits a HOKKI MARU type of 5,600 tons (p64). FLASHER's morning attack may
+    have damaged her first
+  janac: [*hokki]
+- attack: Attack 3
+  record: J06
+  relation: hit
+  note: >-
+    Four bow torpedoes at 1228 H (1328 I) on 10 October off Agno Bay, 16-10N 119-44E (the attack sheet's time, 1231 H),
+    at the leading ship of the inshore column, a heavily laden AK with aircraft on deck; two hits timed at 1230 H. At
+    1635 H she saw the ship burning, and explosions on her until 2057 H (p21-p23, p46-p48). The summary has E? Maru,
+    6,968 tons, torpedoed at 1330 I 30 nm west of Lingayen, beached, exploding and sinking at 1800
+  janac:
+    - &ejiri {ship: EJIRI MARU, date: 1944-10-10, type: Cargo, tons: "6,968", lat_raw: 16-10N, lon_raw: 119-44E,
+       agent: LAPON, probable: false, ref: janac:4/p71, appendix: janac:6/p25}
+- attack: Attack 3
+  record: J04
+  relation: hit
+  note: The MATA-29 chart marks Ejiri Maru sunk at 1453 I, 42 minutes of latitude north of LAPON
+  janac: [*ejiri]
+- attack: Attack 3
+  record: J05
+  relation: hit
+  note: The division's October loss list, Ejiri Maru, 6,600 tons, at the chart's time
+  janac: [*ejiri]
+- attack: Attack 3
+  record: J07
+  relation: probable
+  note: >-
+    Kaibokan No. 16 claimed a submarine sunk at 1410 I at N16-09 E119-42, two miles from LAPON's attack position. She
+    counted 28 depth charges, none too close, from 1234 to 1326 H (1334-1426 I) (p22). The destroyer escort she
+    claimed sunk at 1229 H is not in the Japanese lists
