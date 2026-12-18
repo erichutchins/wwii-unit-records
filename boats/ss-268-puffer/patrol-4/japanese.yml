@@ -1,0 +1,39 @@
+# The Japanese record of PUFFER's Fourth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary of escort and anti-submarine events and its June 1944 table of ships
+# sunk (jacar:C16120659700; in convoys/attacked-ships.csv). Zone I (Tokyo time); PUFFER kept zone H (-8), one hour behind it.
+# Nothing was found for Attacks 1-3 (18 May, Madoera Strait; JANAC's SHINRYU MARU): the summary's May pages and its May table
+# of ships sunk (C16120659600 p09, C16120659700 p02-p03) have no loss off Java that day. Nothing for Attack 4 (22 May, the
+# carrier south of Tawi Tawi, no hit claimed but a "probable" one).
+- id: J01
+  source: jacar:C16120659700
+  page: p06
+  ship: Ashizuri (足摺) and Takasaki (高崎), Combined Fleet gasoline carriers
+  event: sank
+  date: 1944-06-05
+  time: '1042'
+  zone: I
+  original: GF揮発油運搬艦足摺(8400t空艦)高崎(4700t空艦)ハ3隻船団ニ加入 駆逐艦水無月 CD三宅及千珠護衛ノ下ニ「パラオ」ヨリ「バリクパパン」ニ向ケ航行中「タウイタウイ」島ノNE約60′ニテ雷撃ヲ受ク
+  translation: Combined Fleet gasoline carriers Ashizuri (8,400 t, empty) and Takasaki (4,700 t, empty), in a three-ship convoy escorted by destroyer Minazuki, coast defence ship Miyake and Senju, from Palau to Balikpapan, were torpedoed about 60 nm NE of Tawi-Tawi
+  note: The result column has both sunk about 1315
+- id: J02
+  source: jacar:C16120659700
+  page: p19
+  ship: Ashizuri (足摺), 8,400 tons
+  event: sank
+  date: 1944-06-05
+  time: '1042'
+  zone: I
+  original: 5 1042 「タウイタウイ」島ノNE約60′ 足摺 菲島蘭印 GF揮発油運搬艦 8400 水無月 三宅 千珠 パラオヨリタラカンニ向ケ航行中(三隻船団)敵潜ノ雷撃ヲ受ケ1315頃両艦沈没
+  translation: 5th, 1042, about 60 nm NE of Tawi-Tawi, Ashizuri, Philippines-Netherlands Indies area, Combined Fleet gasoline carrier, 8,400 t, escorts Minazuki, Miyake, Senju; bound from Palau for Tarakan (convoy of three), torpedoed by an enemy submarine, both ships sank about 1315
+  note: June's table of ships sunk
+- id: J03
+  source: jacar:C16120659700
+  page: p19
+  ship: Takasaki (高崎), 4,700 tons
+  event: sank
+  date: 1944-06-05
+  time: '1042'
+  zone: I
+  original: 5 1042 仝上 高崎 仝上 4700 水無月 三宅 千珠 〃
+  translation: 5th, 1042, same place, Takasaki, same, 4,700 t, escorts Minazuki, Miyake, Senju; ditto
+  note: June's table of ships sunk
