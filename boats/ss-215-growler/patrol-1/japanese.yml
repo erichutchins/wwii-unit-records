@@ -1,0 +1,40 @@
+# The Japanese record of GROWLER's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's daily summary for July 1942 (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120657100
+# p02; convoys/attacked-ships.csv), handwritten, the day in the left margin. Its time, 0300前 (before 0300), is taken as
+# zone I (-9); GROWLER's 0555-0600 M (-12) is 0255-0300 I.
+- id: J01
+  source: jacar:C16120657100
+  page: p02
+  ship: Arare (霰), destroyer, 18th Destroyer Division
+  event: sunk
+  date: 1942-07-05
+  time: 0300前
+  zone: I
+  place: Kiska harbour entrance (キスカ湾口)
+  original: 18dg キスカ湾口ニテ仮泊中潜ノ雷撃ヲ受ク 霰沈没 戦死104
+  translation: The 18th Destroyer Division, lying at a temporary anchorage at the mouth of Kiska harbour, was torpedoed
+    by a submarine; Arare sunk, 104 killed
+- id: J02
+  source: jacar:C16120657100
+  page: p02
+  ship: Kasumi (霞), destroyer, 18th Destroyer Division
+  event: damaged
+  date: 1942-07-05
+  time: 0300前
+  zone: I
+  place: Kiska harbour entrance (キスカ湾口)
+  original: 霞 戦死10 魚雷1本命中大破防水中
+  translation: Kasumi, 10 killed; hit by one torpedo, heavily damaged, stopping the flooding
+  note: >-
+    The same entry: 両艦機械使用不可能 (both ships' engines out of action), Kasumi and Shiranui
+- id: J03
+  source: jacar:C16120657100
+  page: p02
+  ship: Shiranui (不知火), destroyer, 18th Destroyer Division
+  event: damaged
+  date: 1942-07-05
+  time: 0300前
+  zone: I
+  place: Kiska harbour entrance (キスカ湾口)
+  original: 不知火 戦死3 / 両艦機械使用不可能
+  translation: Shiranui, 3 killed; both ships' engines out of action
