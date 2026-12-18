@@ -1,0 +1,13 @@
+# USS S-46 (SS-157). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: S-46
+hull: SS-157
+class: S
+kind: submarine
+plain: "an S-class boat of 1925 (the S-42 group): her third war patrol, from Brisbane in September and October 1942, on a patrol line east of Normanby Island to guard Milne Bay against a Japanese attack that did not come; she saw no enemy ship in twenty days ('this patrol had nothing')"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 14          # surfaced maximum, about 14 kn (S-42 group); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 3, name: Third War Patrol, dates: 10 Sep 1942 – 11 Oct 1942 }
