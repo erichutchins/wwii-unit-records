@@ -1,0 +1,18 @@
+# The Japanese record of BLUEFISH's Second War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Naval General Staff's daily summary of escort and anti-submarine events for November 1943 (大東亜戦争経過概要
+# (護衛対潜関係), jacar:C16120658700), as transcribed in convoys/attacked-ships.csv. It has the tanker Kyokuei Maru torpedoed
+# and sunk between Hainan and the Paracels at 0500 on 8 November (J01). It has no line for the destroyer Sanae on 18
+# November, nor for the second tanker of Attacks 2-4 or the tanker of Attack 5.
+- id: J01
+  source: jacar:C16120658700
+  page: p04
+  ship: 旭栄丸 (Kyokuei Maru)
+  event: sank
+  date: 1943-11-08
+  time: '0500'
+  zone: I
+  place: 海南島ト西沙群島ノ中間 (between Hainan Island and the Paracel Islands)
+  original: A旭栄丸(10570t)ハ海南島ト西沙群島ノ中間ニテ敵潜ノ雷撃ヲ受ク 沈没
+  translation: The tanker Kyokuei Maru (10,570 tons) was torpedoed by an enemy submarine between Hainan Island and the Paracel Islands; sunk
+  note: >-
+    The summary keeps zone I (-9); the place name 海南島 is faint
