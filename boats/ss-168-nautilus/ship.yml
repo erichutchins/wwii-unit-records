@@ -4,7 +4,7 @@ hull: SS-168
 class: Narwhal       # the second of the two Narwhal-class boats (SS-167, SS-168)
 # no silhouette yet: silhouettes/silhouettes.yml has no Narwhal profile (gato and balao only)
 kind: submarine
-plain: "a large submarine of the Narwhal class: her first war patrol, in the Battle of Midway on 4 June 1942, where she fired at a battleship, a cruiser and a burning carrier and took 42 depth charges, then off the coast of Honshu south of Tokyo Bay, where she sank the destroyer Yamakaze"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a large submarine of the Narwhal class: her first war patrol, in the Battle of Midway on 4 June 1942, where she fired at a battleship, a cruiser and a burning carrier and took 42 depth charges, then off the coast of Honshu south of Tokyo Bay, where she sank the destroyer Yamakaze; and her seventh, in November 1943, when she landed a Marine reconnaissance company on Abemama in the Gilberts after being shelled by an American destroyer off Tarawa"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 17          # surfaced maximum, about 17 kn (Narwhal class); the check allows 30 nm of DR on top
 dives: false
 
@@ -12,3 +12,4 @@ map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
     - { n: 1, name: First War Patrol, dates: 24 May 1942 – 11 Jul 1942 }
+    - { n: 7, name: Seventh War Patrol, dates: 8 Nov – 4 Dec 1943 }
