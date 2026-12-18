@@ -1,0 +1,26 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# DARTER kept zone H (-8) from 5 October; the summary keeps zone I (-9). JANAC credits her with ATAGO (janac:6/p12) and
+# nothing else on this patrol. Attack 1 (12 October, two tankers claimed damaged in convoy ミ19 west of Balabac) and
+# Attack 2 (19 October, a destroyer, missed) have no Japanese record found, so no record is paired.
+- attack: Attack 3A
+  record: J01
+  relation: hit
+  note: >-
+    DARTER fired six bow torpedoes at 0532 H (0632 I) on 23 October at 9-24N 117-11E at the leading ship of the port
+    column of Kurita's force and saw five hits, the cruiser 'a mass of billowing black smoke' and going down by the bow
+    (p24-p25, p41). The summary has Atago sunk at 0634 I in the line for the three cruisers lost or disabled to
+    submarines off the southern end of Palawan
+  janac:
+    - {ship: ATAGO, date: 1944-10-23, type: Heavy Cruiser, tons: "12,200", lat_raw: 9-24N, lon_raw: 117-11E,
+       agent: DARTER, probable: false, ref: janac:3/p16, appendix: janac:6/p12}
+- attack: Attack 3B
+  record: J02
+  relation: hit
+  note: >-
+    DARTER's four stern torpedoes, fired at 0533 H (0633 I) at the second cruiser, hit four times, the fourth 25
+    seconds late (p25, p43). At 0820 H she saw an Atago-class cruiser dead in the water at her attack position, and it
+    got under way at 2200 H (p28, p30). The summary has Takao disabled at 0634 I
+- attack: Attack 3B
+  record: J03
+  relation: hit
+  note: As for J02; the daily line has Takao making for Brunei at slow speed, where she arrived on the 25th
