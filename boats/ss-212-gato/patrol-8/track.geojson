@@ -1,0 +1,948 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 8,
+    "start": "1944-02-01T20:00Z",
+    "end": "1944-04-01T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      150.4167,
+      -10.35
+     ],
+     [
+      147.8667,
+      -6.65
+     ],
+     [
+      147.8667,
+      -6.65
+     ],
+     [
+      147.8667,
+      -6.65
+     ],
+     [
+      146.5833,
+      -3.8667
+     ],
+     [
+      145.0333,
+      0.2167
+     ],
+     [
+      150.1667,
+      4.0
+     ],
+     [
+      149.8167,
+      5.5333
+     ],
+     [
+      148.7167,
+      6.05
+     ],
+     [
+      138.7333,
+      -0.075
+     ],
+     [
+      138.5167,
+      1.0
+     ],
+     [
+      139.0333,
+      -0.5833
+     ],
+     [
+      140.7167,
+      -2.2333
+     ],
+     [
+      138.9667,
+      -1.8333
+     ],
+     [
+      147.85,
+      -6.6
+     ],
+     [
+      147.85,
+      -6.6
+     ],
+     [
+      135.3833,
+      -0.3333
+     ],
+     [
+      132.9167,
+      -0.4167
+     ],
+     [
+      133.0833,
+      -0.1167
+     ],
+     [
+      134.5833,
+      -0.6833
+     ],
+     [
+      134.2833,
+      -1.0
+     ],
+     [
+      132.4167,
+      1.2
+     ],
+     [
+      144.8,
+      7.3167
+     ],
+     [
+      145.7333,
+      8.0167
+     ],
+     [
+      145.7833,
+      8.15
+     ],
+     [
+      148.6167,
+      10.5333
+     ],
+     [
+      150.75,
+      13.4833
+     ],
+     [
+      -157.9667,
+      21.3667
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Milne Bay",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-01T20:00Z",
+    "lat_raw": "10-21S",
+    "lon_raw": "150-25E",
+    "typed": " ",
+    "local": "1944-02-02 0700(L)",
+    "page": "rg38-74816810/p03",
+    "note": "'(All times Zone Minus Eleven) 0700 Underway from MILNE BAY, Territory of NEW GUINEA, escorted by U.S.S. PC 1121.'",
+    "fix": "Milne Bay, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.4167,
+     -10.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Dreger Harbor",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-07T02:30Z",
+    "lat_raw": "6-39S",
+    "lon_raw": "147-52E",
+    "typed": " ",
+    "local": "1944-02-07 1330(L)",
+    "page": "rg38-74816810/p04",
+    "note": "'Entered DREGER HARBOR and moored chinese fashion to starboard side of U.S.S. PORTUNUS. Disembarked passengers and commenced fuelling.'",
+    "fix": "Dreger Harbor, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.8667,
+     -6.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-07T05:08Z",
+    "lat_raw": "6-39S",
+    "lon_raw": "147-52E",
+    "typed": " ",
+    "local": "1944-02-07 1608(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'DREGER HARBOR'; 'Obs.'; altitude 15,000; 'Bomb'; 'While fuelling from USS PORTUNUS' (narrative p04: 'A single bomb was dropped by plane (believed enemy), landing on beach')",
+    "fix": "Dreger Harbor, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.8667,
+     -6.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Dreger Harbor",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-07T08:55Z",
+    "lat_raw": "6-39S",
+    "lon_raw": "147-52E",
+    "typed": " ",
+    "local": "1944-02-07 1955(L)",
+    "page": "rg38-74816810/p04",
+    "note": "'Underway from alongside U.S.S. PORTUNUS. Enroute operating area, escorted by two PT Boats.'",
+    "fix": "Dreger Harbor, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.8667,
+     -6.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-07T22:10Z",
+    "lat_raw": "3-52S",
+    "lon_raw": "146-35E",
+    "local": "1944-02-08 0910(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'Unident'; 8 mi.; course 180; 3,000; SD; 'GATO Dived.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.5833,
+     -3.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-10T01:15Z",
+    "lat_raw": "0-13N",
+    "lon_raw": "145-02E",
+    "local": "1944-02-10 1215(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'Unident'; 6 mi.; course 060; 10,000; SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0333,
+     0.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 1",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-14T21:06Z",
+    "lat_raw": "04-00N",
+    "lon_raw": "150-10E",
+    "local": "1944-02-15 0806(L)",
+    "page": "rg38-74816810/p41",
+    "note": "Gun attack form: trawler. Ships table p33, Ship 1: 0645, 'Trawler', 4 mi., 'Destroyed with 3\"'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.1667,
+     4.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-15T04:45Z",
+    "lat_raw": "05-32N",
+    "lon_raw": "149-49E",
+    "local": "1944-02-15 1545(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'\"BETTY\"'; 1 mi.; SE; 700. Narrative p07: 'driven down by a twin engine land plane, believed to be a BETTY'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.8167,
+     5.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-16T18:42Z",
+    "lat_raw": "6-03N",
+    "lon_raw": "148-43E",
+    "typed": "6-03N 1?8-43E",
+    "local": "1944-02-17 0542(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'Unident'; 4 mi.; W; 600; SN (first digit of the longitude faint)",
+    "fix": "first digit faint; 148 read from the days around it (15 February 150-10E, 20 February 151-44E)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.7167,
+     6.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-02-19T21:30Z",
+    "lat_raw": "7-06N",
+    "lon_raw": "151-44E",
+    "local": "1944-02-20 0830(L)",
+    "page": "rg38-74816810/p33",
+    "note": "'1 CL, 1 CA, 1 AV, 1 AO, 2 DD, 2 PC'; 10 mi.; course var., 17; SD; 'Too distant for attack'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.7333,
+     7.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-02-20T01:35Z",
+    "lat_raw": "7-06N",
+    "lon_raw": "151-44E",
+    "local": "1944-02-20 1235(L)",
+    "page": "rg38-74816810/p33",
+    "note": "'YP'; 2 mi.; course 270, 12; SD; 'GATO avoided'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.7333,
+     7.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-22T05:25Z",
+    "lat_raw": "0-04.5S",
+    "lon_raw": "138-44E",
+    "typed": "0-04.5S 130-44E",
+    "local": "1944-02-22 1625(L)",
+    "page": "rg38-74816810/p35",
+    "note": "Torpedo attack form 1 (narrative p10: 'Three torpedoes exploded on reef' 1635). Ships table p33, Ship 4: 1550, 0-04.5S 138-44E, 'Unident', 4 mi., 'GATO miss with 3'",
+    "fix": "the form types 130-44E; the ships table 138-44E, which the run from 151-44E on the 20th allows (130-44E would need 25 knots)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.7333,
+     -0.075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-25T01:01Z",
+    "lat_raw": "1-00N",
+    "lon_raw": "138-31E",
+    "typed": "1-00N 1?8-31E",
+    "local": "1944-02-25 1201(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'Patrol'; 9 mi.; course 320; 5,000; SD (second digit of the longitude faint)",
+    "fix": "second digit faint; 138 read from the attacks off Hollandia on either side"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.5167,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-02-26T03:20Z",
+    "lat_raw": "0-10S",
+    "lon_raw": "138-42.5E",
+    "local": "1944-02-26 1420(L)",
+    "page": "rg38-74816810/p33",
+    "note": "'4 AK, 2 Escort'; 15 mi.; course 132, 8.8 kt; P; 'Sank 2 AK'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.7083,
+     -0.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-26T09:31Z",
+    "lat_raw": "0-35S",
+    "lon_raw": "139-02E",
+    "local": "1944-02-26 2031(L)",
+    "page": "rg38-74816810/p37",
+    "note": "Torpedo attack form 2",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.0333,
+     -0.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-02-26T23:13Z",
+    "lat_raw": "02-14S",
+    "lon_raw": "140-43E",
+    "local": "1944-02-27 1013(L)",
+    "page": "rg38-74816810/p33",
+    "note": "'2 AK, 2 Escort'; 15 mi.; course 095, 9 kt; P; 'Damaged 1 AK'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.7167,
+     -2.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-02-27T01:35Z",
+    "lat_raw": "2-14S",
+    "lon_raw": "140-43E",
+    "typed": "1-12S 134-22E",
+    "local": "1944-02-27 1235(L)",
+    "page": "rg38-74816810/p39",
+    "note": "Torpedo attack form 3. Ships table p33, Ship 6: 1013, 02-14S 140-43E, '2 AK, 2 Escort', 15 mi., course 095, 9 kt, 'Damaged 1 AK'",
+    "fix": "the form types Ship 9's position (1-12S 134-22E, 10 March); placed at Ship 6's (the narrative is off Hollandia that day)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.7167,
+     -2.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-02-29T06:40Z",
+    "lat_raw": "1-54S",
+    "lon_raw": "139-10E",
+    "local": "1944-02-29 1740(L)",
+    "page": "rg38-74816810/p33",
+    "note": "'Unident'; 6 mi.; var., 6; P; 'Believed A/S Patrol'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.1667,
+     -1.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-01T01:00Z",
+    "lat_raw": "1-50S",
+    "lon_raw": "138-58E",
+    "typed": "1-50S 13?-58E",
+    "local": "1944-03-01 1200(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'all day'; 'Medium bombers'; 3 to 4 mi.; 'Landing'; SD; 'Using WAKDE Strip'",
+    "fix": "third digit faint; 138 from Wakde (1-56S 139-01E), which the remarks name; 'all day', noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.9667,
+     -1.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Langemak Bay",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-04T03:55Z",
+    "lat_raw": "6-36S",
+    "lon_raw": "147-51E",
+    "typed": " ",
+    "local": "1944-03-04 1455(L)",
+    "page": "rg38-74816810/p16",
+    "note": "'Moored U.S.S. COUCAL in LANGEMAK BAY. Commenced fuelling.'",
+    "fix": "Langemak Bay, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.85,
+     -6.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Langemak Bay",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-05T00:00Z",
+    "lat_raw": "6-36S",
+    "lon_raw": "147-51E",
+    "typed": " ",
+    "local": "1944-03-05 1100(L)",
+    "page": "rg38-74816810/p16",
+    "note": "'Underway from LANGEMAK in company with U.S.S. SCAMP, escorted by SC 738.'",
+    "fix": "Langemak Bay, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.85,
+     -6.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 2",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-09T03:52Z",
+    "lat_raw": "0-20S",
+    "lon_raw": "135-23E",
+    "local": "1944-03-09 1452(L)",
+    "page": "rg38-74816810/p42",
+    "note": "Gun attack form 2. Ships table p33, Ship 8: 1250, 'Trawler', 10 mi., 12 kt, 'Dest. by gunfire'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.3833,
+     -0.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-03-10T02:25Z",
+    "lat_raw": "1-12S",
+    "lon_raw": "134-22E",
+    "local": "1944-03-10 1325(L)",
+    "page": "rg38-74816810/p33",
+    "note": "'1 AK, 1 Escort'; 8 mi.; stopped; R; 'No Attack'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.3667,
+     -1.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 3",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-11T23:03Z",
+    "lat_raw": "0-25S",
+    "lon_raw": "132-55E",
+    "local": "1944-03-12 1003(L)",
+    "page": "rg38-74816810/p43",
+    "note": "Gun attack form 3. Ships table p33, Ship 10: 0105, 0-25S 132-56E, '1 AO, Trawler', course 200, 7; 'Destroyed AO by gunfire'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.9167,
+     -0.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-12T00:55Z",
+    "lat_raw": "00-07S",
+    "lon_raw": "133-05E",
+    "local": "1944-03-12 1155(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'3 Unident'; course 090; 4,000; SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.0833,
+     -0.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-12T22:15Z",
+    "lat_raw": "00-41S",
+    "lon_raw": "134-35E",
+    "local": "1944-03-13 0915(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'Land-plan'; course 210; 'taking off'; SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5833,
+     -0.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 8,
+    "on_track": false,
+    "utc": "1944-03-13T01:24Z",
+    "lat_raw": "0-54S",
+    "lon_raw": "134-26E",
+    "local": "1944-03-13 1224(L)",
+    "page": "rg38-74816810/p33",
+    "note": "'Trawler'; 5 mi.; course 290; SD; 'Spared'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.4333,
+     -0.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-13T05:33Z",
+    "lat_raw": "01-00S",
+    "lon_raw": "134-17E",
+    "local": "1944-03-13 1633(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'Medium bomber'; 5 mi.; course 215; 3,000; P",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.2833,
+     -1.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-15T07:15Z",
+    "lat_raw": "01-12N",
+    "lon_raw": "132-25E",
+    "local": "1944-03-15 1815(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'\"KATE\"'; 0; course 085; 150; 'Noise'; 'Bombed GATO' (narrative p24: 1809)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.4167,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-19T22:34Z",
+    "lat_raw": "07-19N",
+    "lon_raw": "144-48E",
+    "local": "1944-03-20 0934(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'Unident'; 7 mi.; course 050; 3,000; SD; 'GATO Dived' (narrative p26: Ifalik sighted 0650)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.8,
+     7.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-20T04:00Z",
+    "lat_raw": "08-01N",
+    "lon_raw": "145-44E",
+    "local": "1944-03-20 1500(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'Float Obs.'; 10 mi.; course 055; 1,000; SD; 'Missed GATO'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.7333,
+     8.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-20T05:44Z",
+    "lat_raw": "08-09N",
+    "lon_raw": "145-47E",
+    "local": "1944-03-20 1644(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'Float Obs.'; 10 mi.; course 260; 1,500; SD; 'GATO Dived'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.7833,
+     8.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-20T22:39Z",
+    "lat_raw": "10-32N",
+    "lon_raw": "148-37E",
+    "local": "1944-03-21 0939(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'Unident'; 5 mi.; course 025; 1,000; SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.6167,
+     10.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 17",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-03-21T22:42Z",
+    "lat_raw": "13-29N",
+    "lon_raw": "150-45E",
+    "local": "1944-03-22 0942(L)",
+    "page": "rg38-74816810/p34",
+    "note": "'Unident'; 7 mi.; course 300; ?,500; SD",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.75,
+     13.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl Harbor",
+    "patrol": 8,
+    "on_track": true,
+    "utc": "1944-04-01T21:30Z",
+    "lat_raw": "21-22N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-04-01 1200(VW)",
+    "page": "rg38-74816810/p28",
+    "note": "'Arrived Pearl Harbor, T.H.'",
+    "fix": "Pearl Harbor, placed (assumed); time not typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.3667
+    ]
+   }
+  }
+ ]
+}

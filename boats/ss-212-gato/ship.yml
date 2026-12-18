@@ -4,7 +4,7 @@ hull: SS-212
 class: Gato
 kind: submarine
 silhouette: gato
-plain: "the name ship of the Gato class: her fourth war patrol, from Brisbane to Bougainville Strait in January and February 1943, where she torpedoed the transport Kenkon Maru and the cargo ship Nichiun Maru off the Shortland Islands"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "the name ship of the Gato class: her fourth war patrol, from Brisbane to Bougainville Strait in January and February 1943, where she torpedoed the transport Kenkon Maru and the cargo ship Nichiun Maru off the Shortland Islands; and her eighth, south of Truk and off northern New Guinea in February and March 1944"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
 dives: false
 
@@ -12,3 +12,4 @@ map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
     - { n: 4, name: Fourth War Patrol, dates: 13 Jan – 26 Feb 1943, area: "Brisbane by Indispensable Strait to the north-west entrance of Bougainville Strait between the Shortland Islands and Bougainville (Oema and Otua islands): the convoy of 21 January, the submarine of 23 January, the night attack of 25 January, Nichiun Maru on 29 January; Buka Passage (1-3 February), Ontong Java (4-9 February), the equator (10-11 February), Bougainville Strait again (12-20 February) and back to Brisbane" }
+    - { n: 8, name: Eighth War Patrol, dates: 2 Feb – 1 Apr 1944, area: "Milne Bay by Dreger Harbor to the Truk-Rabaul lanes south of Truk (a trawler sunk by gunfire 15 February, a task force sighted 20 February), then the north coast of New Guinea off Hollandia and Wakde (attacks 22, 26 and 27 February); Langemak Bay for fuel (4-5 March); the Vogelkop and the approaches to Halmahera (two trawlers and an oiler sunk by gunfire, 9-12 March); by Ifalik to Pearl Harbor" }
