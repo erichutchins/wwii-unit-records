@@ -1,0 +1,28 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# JANAC credits TRITON with two cargo ships on this patrol, both at the contacts table's own positions (p13-p14): SHINYO
+# MARU NO 5, 1,498 tons, on 17 February at 32-14N 127-14E and SHOKYU MARU, 4,434 tons, on 21 February at 32-10N 126-28E
+# (janac:4/p30; appendix janac:6/p53). The report claimed the ship of the Second Attack blown up by her munitions and the
+# leading ship of the Third Attack sunk in eight minutes; the ship hit at 1435 on 17 February (First Attack) ran off
+# settling by the stern, and the ship of the Fourth Attack (27 February) was lost in haze under her smoke. The Naval
+# General Staff's summary has the two JANAC ships and nothing for the First or Fourth Attacks.
+- attack: Second Attack
+  record: J01
+  relation: probable
+  note: >-
+    Fired at 1853 I on 17 February at 32-14N 127-14E; one hit, then explosions at 1903 and 1907 'evidently from
+    munitions on the torpedoed ship as she blew up and sank' (p07). The summary puts No. 5 Shinyo Maru's sinking 60
+    miles west of the Danjo Islands, which is the attack's position, but under 0700 on the 18th, twelve hours later, and
+    has her escort attacking a submarine; probable, not certain, for the time
+  janac:
+    - {ship: SHINYO MARU NO 5, date: 1942-02-17, type: Cargo, tons: "1,498", lat_raw: 32-14N, lon_raw: 127-14E,
+       agent: United States Submarine, probable: false, ref: janac:4/p30, appendix: janac:6/p53}
+- attack: Third Attack
+  record: J02
+  relation: hit
+  note: >-
+    Fired at 0928 I on 21 February at 32-10N 126-28E (typed 126-28 N); 'Two bullseyes ... Leading vessel sank about 8
+    minutes after being hit' (p08, p14). The summary has an Army transport sunk 50 miles south of Cheju at 0930, two
+    minutes after the firing and about 60 miles from the attack's position
+  janac:
+    - {ship: SHOKYU MARU, date: 1942-02-21, type: Cargo, tons: "4,434", lat_raw: 32-10N, lon_raw: 126-28E,
+       agent: United States Submarine, probable: false, ref: janac:4/p30, appendix: janac:6/p53}
