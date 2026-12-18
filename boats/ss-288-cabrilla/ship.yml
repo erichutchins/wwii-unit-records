@@ -4,11 +4,12 @@ hull: SS-288
 class: Gato
 silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
 kind: submarine
-plain: "a fleet submarine of the Gato class: her sixth war patrol, off northwest Luzon (Sep-Oct 1944), sank the tankers Zuiyō Maru and Kyokuhō Maru and two cargo ships"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Gato class: her fifth (Jul-Aug 1944) attacked a convoy off Zamboanga and patrolled the Visayas; her sixth, off northwest Luzon (Sep-Oct 1944), sank the tankers Zuiyō Maru and Kyokuhō Maru and two cargo ships"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
 dives: false
 
 map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
+    - { n: 5, name: Fifth War Patrol, dates: 3 Jul 1944 – 19 Aug 1944 }
     - { n: 6, name: Sixth War Patrol, dates: 13 Sep 1944 – 25 Oct 1944 }
