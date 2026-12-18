@@ -1,0 +1,78 @@
+# The Japanese record of NARWHAL's Third War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's daily summaries for July and August 1942 (大東亜戦争経過概要（護衛対潜関係）,
+# jacar:C16120657100, C16120657200; convoys/attacked-ships.csv), handwritten. Their times are taken as zone I (-9),
+# an hour behind NARWHAL's King (-10).
+- id: J01
+  source: jacar:C16120657100
+  page: p12
+  ship: Nisshō Maru (日照丸), 342 tons, the Nemuro-Etorofu packet
+  event: sunk
+  date: 1942-07-24
+  time: '1530'
+  zone: I
+  place: near Rubetsu Bay, Etorofu (択捉島留別湾附近)
+  original: 日照丸(根室択捉間定期 342t) 砲撃撃沈セラル
+  translation: Nisshō Maru (Nemuro-Etorofu regular service, 342 t) shelled and sunk
+- id: J02
+  source: jacar:C16120657100
+  page: p12
+  ship: Kofuji Maru (小富士丸), 134 tons
+  event: sunk
+  date: 1942-07-24
+  time: '1700'
+  zone: I
+  place: off 老門 (reading uncertain), Etorofu
+  original: 老門沖合航行中ノ小富士丸(134t) 砲撃撃沈セラル
+  translation: Kofuji Maru (134 t), under way off 老門, shelled and sunk
+- id: J03
+  source: jacar:C16120657100
+  page: p12
+  ship: No. 83 Shinsei Maru (第83新生丸), 63 tons, and one vessel not named
+  event: sunk
+  date: 1942-07-24
+  time: '1900'
+  zone: I
+  place: Utasubu Bay, Etorofu (宇多須部湾)
+  original: 南下シテ宇多須部湾ニテ 83新生丸(63t)及船名不詳ノモノ1隻ヲ撃沈セラル
+  translation: (the submarine) going south, sank No. 83 Shinsei Maru (63 t) and one vessel whose name is not known in
+    Utasubu Bay
+  note: >-
+    The remarks count four sunk that day and name the crew of 日生丸 (Nissei Maru?), nine men, as rescued; the unnamed
+    vessel may be she
+- id: J04
+  source: jacar:C16120657100
+  page: p14
+  ship: a merchant ship (mx1) of 2,000 tons, 明和丸? (Meiwa Maru) in the margin
+  event: sunk
+  date: 1942-08-01
+  time: 朝
+  zone: I
+  place: at sea south-east of Shiriya-zaki (尻矢埼SE海上)
+  original: 尻矢埼SE海上ニテ mx1(2000t) 敵潜ノ雷撃ヲウク 沈没
+  translation: south-east of Shiriya-zaki one merchant ship (2,000 t) torpedoed by an enemy submarine; sunk
+  note: >-
+    The time is written 朝 (morning). The same page is also C16120657200 p01
+- id: J05
+  source: jacar:C16120657100
+  page: p14
+  ship: Fukuyama Maru (福山丸), cargo ship, 6,020 tons
+  event: attacked
+  date: 1942-08-04
+  time: 午後
+  zone: I
+  place: off Hachinohe, Aomori prefecture (青森県八戸沖)
+  original: 福山丸(C 6020t)ハ青森県八戸沖ニテ敵潜ノ雷撃ヲ受ク
+  translation: Fukuyama Maru (cargo, 6,020 t) torpedoed by an enemy submarine off Hachinohe, Aomori prefecture
+  note: >-
+    The time is written 午後 (afternoon); no damage is stated in the line
+- id: J06
+  source: jacar:C16120657200
+  page: p03
+  ship: Bifuku Maru (美福丸), 2,600 tons, an auxiliary (雑工船)
+  event: sunk
+  date: 1942-08-08
+  time: '1030'
+  zone: I
+  place: south of Shiriya-zaki (尻矢埼南方)
+  original: 尻矢埼南方ニテ美福丸(雑工船 2600t)ハ敵潜ノ攻撃ヲウク 沈没
+  translation: south of Shiriya-zaki Bifuku Maru (2,600 t) attacked by an enemy submarine; sunk

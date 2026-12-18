@@ -19,6 +19,10 @@
 # Keys follow the hull numbers, as in other patrol datasets (SS-385 patrol 1 = SS-385-P01).
 
 boats:
+  SS-167:   # NARWHAL, Narwhal class
+    folder: boats/ss-167-narwhal
+    patrols:
+      3: { status: mapped, nara: [134361681], first_fix: 1942-07-09, last_fix: 1942-08-26, files: [positions, depths, japanese, claims, awards], antisub: "aircraft contacts p26 (table), A/S measures p27-p28 with the hourly depth-charge table, narrative p04-p16", note: "Third War Patrol (the report is headed Fourth; the citations and the division's endorsement call it the Third), Pearl Harbor 8 July via Midway to Etorofu and north-east Honshu, Midway 21 August, Pearl 26 August 1942: the war diaries' copy (Enclosure A, pp01-37); the patrol-report folder 74827136 holds the same report from p28. Zone K in the area. The narrative types few positions: the track is the aircraft table, one typed fix and the attack positions, which are placed beside their targets' positions in the ship contact table (p20-p25). Ship contacts entered are those attacked and the destroyers of 26 July and 14 August; the other contacts (sampans, lights) are not entered. Depth charges and bombs from the narrative and the hourly table of 1 August (125). Japanese side from the Navy General Staff's summaries (jacar:C16120657100 p12, p14; C16120657200 p03): all four gun attacks of 24 July, Attacks 7 and 10, and Attack 9 (Fukuyama Maru, probable). attacks.csv not written; the attack forms went to ComSubPac with the original" }
   SS-168:   # NAUTILUS, Narwhal class
     folder: boats/ss-168-nautilus
     note: "Patrol folders from nara.py find: 74827528 (May - Jul 1942), 74827587 (Aug - Nov 1942), 74827649 (Dec 1942 - Jan 1945); war diaries' copy 78388107 (eighth)"
