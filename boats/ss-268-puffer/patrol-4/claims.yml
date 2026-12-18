@@ -1,0 +1,25 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# PUFFER typed zone H (-8); the Japanese record keeps zone I (-9), one hour ahead. JANAC (janac:6/p32) credits her with
+# SHINRYU MARU (18 May, 3,181 tons, at Attack 1's position, janac:4/p59), which has no Japanese record here, and with
+# ASHIZURI and TAKASAKI (5 June, janac:4/p60).
+- attack: Attack 5
+  record: J01
+  relation: hit
+  note: >-
+    PUFFER fired three torpedoes at the right-hand tanker at 0940 H (1040 I) on 5 June, six and a half miles north of
+    Kulassein Island, then three at the centre tanker, and saw seven hits in two tankers and a third tanker listing (p28-p29,
+    p51). The summary has Ashizuri and Takasaki torpedoed at 1042 I about 60 nm NE of Tawi-Tawi, two minutes after her first
+    torpedo, and both sunk about 1315 I. They were empty gasoline carriers, which fits her note that they rode partly light
+  janac:
+    - {ship: ASHIZURI, date: 1944-06-05, type: Tanker, tons: "2,166e", lat_raw: 6-32N, lon_raw: 120-40E,
+       agent: PUFFER, probable: false, ref: janac:4/p60, appendix: janac:6/p32}
+    - {ship: TAKASAKI, date: 1944-06-05, type: Tanker, tons: "2,500e", lat_raw: 6-32N, lon_raw: 120-40E,
+       agent: PUFFER, probable: false, ref: janac:4/p60, appendix: janac:6/p32}
+- attack: Attack 5
+  record: J02
+  relation: hit
+  note: the month's table gives the same 1042 I and has both ships sinking about 1315
+- attack: Attack 5
+  record: J03
+  relation: hit
+  note: the same table, ditto

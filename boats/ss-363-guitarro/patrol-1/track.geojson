@@ -1,0 +1,906 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1944-05-07T22:30Z",
+    "end": "1944-06-27T02:15Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      123.05,
+      25.0833
+     ],
+     [
+      121.7833,
+      25.4
+     ],
+     [
+      123.4167,
+      24.3333
+     ],
+     [
+      123.5,
+      24.1667
+     ],
+     [
+      123.4167,
+      24.25
+     ],
+     [
+      123.4167,
+      24.5
+     ],
+     [
+      125.8333,
+      23.1667
+     ],
+     [
+      121.2667,
+      22.5
+     ],
+     [
+      121.1667,
+      22.5
+     ],
+     [
+      121.25,
+      22.5583
+     ],
+     [
+      121.3667,
+      22.5333
+     ],
+     [
+      120.2167,
+      21.3333
+     ],
+     [
+      119.2667,
+      21.75
+     ],
+     [
+      119.3333,
+      21.6667
+     ],
+     [
+      119.3667,
+      21.65
+     ],
+     [
+      121.1667,
+      21.9333
+     ],
+     [
+      128.25,
+      4.6667
+     ],
+     [
+      130.8333,
+      -12.4667
+     ],
+     [
+      130.8333,
+      -12.4667
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "underway Pearl Harbor",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-05-07T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-05-07 1300(VW)",
+    "page": "rg38-78589319/p02",
+    "note": "'1300 (VW) Underway from SUBMARINE BASE, PEARL HARBOR, T.H., for FIRST war patrol'",
+    "fix": "placed at Pearl Harbor (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "moored Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-05-11T19:40Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-05-11 0740(Y)",
+    "page": "rg38-78589319/p02",
+    "note": "'0740 (Y) Moored at Submarine Pier, MIDWAY.'",
+    "fix": "placed at Midway (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "underway Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-05-12T03:30Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-05-11 1530(Y)",
+    "page": "rg38-78589319/p02",
+    "note": "'1530 (Y) Underway from Submarine Pier, MIDWAY, having safety tank filled with fuel.'",
+    "fix": "placed at Midway (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-05-19T03:00Z",
+    "lat_raw": "26-27N",
+    "lon_raw": "146-44E",
+    "local": "1944-05-19 1300(K)",
+    "page": "rg38-78589319/p15",
+    "note": "'1300(K) 19 May 26-27N 146-44E Unknown 20,000 210 20 Binoculars Believed to have Radar - 89 Meg.C. Faded out 1 hr. after broke off attack.'",
+    "fix": "target's position (the narrative has the sighting at 1242 K)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.7333,
+     26.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-05-26T06:00Z",
+    "lat_raw": "25-05N",
+    "lon_raw": "123-03E",
+    "local": "1944-05-26 1400(H)",
+    "page": "rg38-78589319/p16",
+    "note": "'1400(H) 26 May 25-05N 123-03E Unknown 10,000 310 3000 ft. Periscope Not detected.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.05,
+     25.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "fifteen miles off Kirun Harbor",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-05-27T04:05Z",
+    "lat_raw": "25-24N",
+    "lon_raw": "121-47E",
+    "typed": " ",
+    "local": "1944-05-27 1205(H)",
+    "page": "rg38-78589319/p04",
+    "note": "'0405 (H) Dived and headed up the coast. Patrolled fifteen miles off KIRUN HARBOR. 1205 (H) Sighted motor sampan (Ship Contact #2) which was patrolling off the harbor.'",
+    "fix": "placed fifteen miles north of Keelung (Kirun) harbour, 25-09N 121-45E (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.7833,
+     25.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-05-27T09:30Z",
+    "lat_raw": "25-16N",
+    "lon_raw": "122-09E",
+    "local": "1944-05-27 1730(H)",
+    "page": "rg38-78589319/p15",
+    "note": "'1730(H) 27 May 25-16N 122-09E 1 Patrol boat 8,000 various 5 Periscope'",
+    "fix": "target's position (the narrative has the sampan at 1205 H)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.15,
+     25.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "channel between Yonakuni and Iriomote",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-05-29T20:13Z",
+    "lat_raw": "24-20N",
+    "lon_raw": "123-25E",
+    "typed": " ",
+    "local": "1944-05-30 0413(H)",
+    "page": "rg38-78589319/p04",
+    "note": "'0413 (H) Dived, patrolling back and forth across channel.'",
+    "fix": "placed mid-channel between Yonaguni and Iriomote Shima (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4167,
+     24.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-05-30T00:00Z",
+    "lat_raw": "24-18N",
+    "lon_raw": "123-25E",
+    "local": "1944-05-30 0800(H)",
+    "page": "rg38-78589319/p15",
+    "note": "'0800(H) 30 May 24-18N 123-25E 8 Sailing Trawlers 7,000 280 7 Periscope'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4167,
+     24.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-05-30T04:35Z",
+    "lat_raw": "24-10N",
+    "lon_raw": "123-30E",
+    "local": "1944-05-30 1235(H)",
+    "page": "rg38-78589319/p16",
+    "note": "'1235(H) 30 May 24-10N 123-30E Zero 14,000 310 4000 ft. Periscope Not detected.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.5,
+     24.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-05-30T06:22Z",
+    "lat_raw": "24-15N",
+    "lon_raw": "123-25E",
+    "typed": "24-15N 123-25",
+    "local": "1944-05-30 1422(H)",
+    "page": "rg38-78589319/p16",
+    "note": "'1422(H) 30 May 24-15 N 123-25 Zero 5,000 280 ---- Periscope Not detected.'",
+    "fix": "hemisphere letter not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4167,
+     24.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-05-30T09:25Z",
+    "lat_raw": "24-30N",
+    "lon_raw": "123-25E",
+    "local": "1944-05-30 1725(H)",
+    "page": "rg38-78589319/p15",
+    "note": "'1725(H) 30 May 24-30N 123-25E 1 AK; 2 PC 1 DD. 16,000 092\u00b0T 8.5 Periscope Not Zigging - Attack #1.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4167,
+     24.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-05-30T10:25Z",
+    "lat_raw": "24-30N",
+    "lon_raw": "123-25E",
+    "typed": "24-30N 122-30E",
+    "local": "1944-05-30 1825(H)",
+    "page": "rg38-78589319/p17",
+    "note": "'Torpedo Attack No. 1 Patrol No. 1 Time 1825 (H) Date 30 May 1944 ... A large heavily laden MKFKM type AK-AP of the AFRICA MARU class ... One 9500 ton AK-AP'",
+    "fix": "the form's 122-30E is 50 nm west of Ship 4 (24-30N 123-25E) an hour earlier, while she was submerged; the contact table's longitude taken (assumed). JANAC copies the form's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4167,
+     24.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "bt",
+    "ref": "BT 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-05-31T03:03Z",
+    "lat_raw": "23-10N",
+    "lon_raw": "125-50E",
+    "local": "1944-05-31 1103(H)",
+    "page": "rg38-78589319/p26",
+    "note": "'1103(H) 31 May 23-10N 125-50E 81\u00b0 Isothermal to 80 ft. Sharp drop to 76\u00b0 between 80 and 180 ft.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.8333,
+     23.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-06-01T18:16Z",
+    "lat_raw": "22-39N",
+    "lon_raw": "121-23.5E",
+    "typed": "22-39N 121-23\u00bdE",
+    "local": "1944-06-02 0216(H)",
+    "page": "rg38-78589319/p15",
+    "note": "'0216(H) 2 June 22-39N 121-23\u00bdE 1 Unknown 1 Tanker 2 Escorts 17,000 210 12 Radar'",
+    "fix": "target's position; half minute written as a fraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.3917,
+     22.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-06-01T19:41Z",
+    "lat_raw": "22-32N",
+    "lon_raw": "121-16E",
+    "local": "1944-06-02 0341(H)",
+    "page": "rg38-78589319/p15",
+    "note": "'0341(H) 2 June 22-32N 121-16E 1 Unknown 3 Escorts 2 Unknown (same as #5 above) 1 Hulk burning 7,900 210 12 Radar'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.2667,
+     22.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-06-01T20:17Z",
+    "lat_raw": "22-30N",
+    "lon_raw": "121-16E",
+    "local": "1944-06-02 0417(H)",
+    "page": "rg38-78589319/p15",
+    "note": "'0417(H) 2 June 22-30N 121-16E 1 Tanker 2,000 210 11 Periscope Attack #2 Bright moonlight (night)'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.2667,
+     22.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-06-01T20:17Z",
+    "lat_raw": "22-30N",
+    "lon_raw": "121-16E",
+    "local": "1944-06-02 0417(H)",
+    "page": "rg38-78589319/p19",
+    "note": "'Torpedo Attack No. 2 Patrol No. 1 Time 0417 (H) Date 2 June 1944 Lat. 22-30N Long. 121-16E ... Large tanker, MKMFK, length over 500 ft. ... Similar to NISSYO MARU class ... One 10,500 ton AO ... Target was observed to sink 46 minutes after first attack.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.2667,
+     22.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-06-01T21:09Z",
+    "lat_raw": "22-22.5N",
+    "lon_raw": "121-13E",
+    "typed": "22-22\u00bdN 121-13E",
+    "local": "1944-06-02 0509(H)",
+    "page": "rg38-78589319/p15",
+    "note": "'0509(H) 2 June 22-22\u00bdN 121-13E 1 Tanker 1 Unknown 1 AK 1 Chidori 14,000 --- -- Periscope'",
+    "fix": "target's position; half minute written as a fraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.2167,
+     22.375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-06-01T23:00Z",
+    "lat_raw": "22-30N",
+    "lon_raw": "121-10E",
+    "local": "1944-06-02 0700(H)",
+    "page": "rg38-78589319/p16",
+    "note": "'0700 - 1600(H) 2 June 22-30N 121-10E Various --- Periscope Not detected - Covering Ship contacts 7,8,9 & 10.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.1667,
+     22.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-06-02T03:30Z",
+    "lat_raw": "22-36N",
+    "lon_raw": "121-04.5E",
+    "typed": "22-36N 121-04\u00bdE",
+    "local": "1944-06-02 1130(H)",
+    "page": "rg38-78589319/p15",
+    "note": "'1130(H) 2 June 22-36N 121-04\u00bdE 1 CVE 3 AK 1 AP 1 Tanker 1 Escort 20,000 190 12 Periscope'",
+    "fix": "target's position; half minute written as a fraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.075,
+     22.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "bt",
+    "ref": "BT 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-06-02T07:30Z",
+    "lat_raw": "22-07N",
+    "lon_raw": "125-25E",
+    "local": "1944-06-02 1530(H)",
+    "page": "rg38-78589319/p26",
+    "note": "'1530(H) 2 June 22-07N 125-25E 83\u00b0 Steady drop to 78\u00b0 at 140 ft. Isoballast from 140 to 300 ft.'",
+    "fix": "she was submerged off the east coast of Formosa near 121-10E all that day (Air 4, Ship 9-10); the longitude is wrong, perhaps 121-25E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.4167,
+     22.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-06-02T14:30Z",
+    "lat_raw": "22-33.5N",
+    "lon_raw": "121-15E",
+    "local": "1944-06-02 2230(H)",
+    "page": "rg38-78589319/p21",
+    "note": "'Torpedo Attack No. 3 Patrol No. 1 Time 2230 (H) Date 2 June 1944 Lat. 22-33.5N Long. 121-15E ... Identified as MINEKAZE class destroyer ... One MINEKAZE type DD (above) - 1200 tons.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.25,
+     22.5583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-06-02T16:50Z",
+    "lat_raw": "22-32N",
+    "lon_raw": "121-22E",
+    "local": "1944-06-03 0050(H)",
+    "page": "rg38-78589319/p16",
+    "note": "'0050(H) 3 June 22-32 N 121-22E Mavis 2,000 030 500 ft. Binoculars (night) Dove to avoid.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.3667,
+     22.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "bt",
+    "ref": "BT 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-06-03T13:14Z",
+    "lat_raw": "21-20N",
+    "lon_raw": "120-13E",
+    "local": "1944-06-03 2114(H)",
+    "page": "rg38-78589319/p26",
+    "note": "'2114(H) 3 June 21-20N 120-13E 84\u00b0 Isothermal to 80 ft. Sharp drop to 82\u00b0 at 100 ft. ...'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2167,
+     21.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-06-04T16:10Z",
+    "lat_raw": "21-45N",
+    "lon_raw": "119-16E",
+    "local": "1944-06-05 0010(H)",
+    "page": "rg38-78589319/p16",
+    "note": "'0010(H) 0140(H) 0253(H) 5 June 21-45N 119-16E Mavis 2,000 --- 2500 ft. Binoculars (night) These 3 contacts believed to be the same plane ... Remained submerged after 0253 contact.'",
+    "fix": "one position for three times; the narrative's first is 0019 H"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.2667,
+     21.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-06-04T21:00Z",
+    "lat_raw": "21-40N",
+    "lon_raw": "119-20E",
+    "local": "1944-06-05 0500(H)",
+    "page": "rg38-78589319/p16",
+    "note": "'0500(H) 5 June 21-40N 119-20E Unknown 8,000 180 3000 ft. Periscope Not detected.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.3333,
+     21.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-06-04T22:00Z",
+    "lat_raw": "21-39N",
+    "lon_raw": "119-22E",
+    "local": "1944-06-05 0600(H)",
+    "page": "rg38-78589319/p16",
+    "note": "'0600(H) 5 June 21-39N 119-22E Mavis 8,500 270 ---- Periscope Not detected.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.3667,
+     21.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "bt",
+    "ref": "BT 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-06-06T12:24Z",
+    "lat_raw": "18-41N",
+    "lon_raw": "126-05E",
+    "local": "1944-06-06 2024(H)",
+    "page": "rg38-78589319/p26",
+    "note": "'2024(H) 6 June 18-41N 126-05E 84\u00b0 Isothermal to 100 ft. Sharp decline to 78\u00b0 at 240 ft.'",
+    "fix": "she was between Air 8 (21-39N 119-22E, 5 June) and Air 9 (21-56N 121-10E, 7 June); the longitude is wrong"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.0833,
+     18.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-06-07T01:15Z",
+    "lat_raw": "21-56N",
+    "lon_raw": "121-10E",
+    "local": "1944-06-07 0915(H)",
+    "page": "rg38-78589319/p16",
+    "note": "'0915(H) 7 June 21-56N 121-10E Betty 15,000 010 2000 ft. Periscope Not detected.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.1667,
+     21.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-06-11T22:45Z",
+    "lat_raw": "04-40N",
+    "lon_raw": "128-15E",
+    "local": "1944-06-12 0645(H)",
+    "page": "rg38-78589319/p16",
+    "note": "'0645(H) 12 June 04-40N 128-15E Nell 14,000 135 3000 ft. Binoculars Dove to avoid.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.25,
+     4.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "moored Darwin",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-06-19T00:25Z",
+    "lat_raw": "12-28S",
+    "lon_raw": "130-50E",
+    "typed": " ",
+    "local": "1944-06-19 0825(H)",
+    "page": "rg38-78589319/p12",
+    "note": "'0825 (H) Moored to BOOM JETTY, DARWIN, AUSTRALIA.'",
+    "fix": "placed at Darwin (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.8333,
+     -12.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "underway Darwin",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-06-21T06:30Z",
+    "lat_raw": "12-28S",
+    "lon_raw": "130-50E",
+    "typed": " ",
+    "local": "1944-06-21 1430(H)",
+    "page": "rg38-78589319/p13",
+    "note": "'1430 (H) Underway from DARWIN en route FREMANTLE, having transferred torpedoes and spare parts to PARGO and HARDER.'",
+    "fix": "placed at Darwin (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.8333,
+     -12.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "moored Fremantle",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-06-27T02:15Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "typed": " ",
+    "local": "1944-06-27 1015(H)",
+    "page": "rg38-78589319/p13",
+    "note": "'1015 (H) Moored, North Wharf, FREMANTLE, WESTERN AUSTRALIA.'",
+    "fix": "placed at Fremantle (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}

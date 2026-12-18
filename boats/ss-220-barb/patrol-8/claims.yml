@@ -1,0 +1,41 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# BARB's times are zone K, the Japanese zone I (one hour behind). JANAC (janac:6/p3) credits BARB with five ships
+# this patrol: MADRAS MARU at 48-21N 151-19E and KOTO MARU (cargo, 1,053 t) at 47-52N 151-02E on 31 May, TOTEN MARU
+# and CHIHAYA MARU at 46-58N 143-50E on 11 June, TAKASHIMA MARU at 50-47N 151-20E on 13 June. KOTO MARU, at Attack
+# 2's typed position (the attack form calls her 'KOJTOU MARU', p35), has no line in the summary. Attack 3 (2 June,
+# a Chidori-class torpedo boat, all missed) and the two trawlers sunk by gunfire on 11 June have no Japanese record found.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    BARB fired three bow tubes at 1315-1316 K (1215-1216 I) on 31 May at an AP and saw three hits; the ship sank at
+    1320 K at 48-21.1N 151-19.6E (p06, p34). The summary has Madras Maru sunk west of Matsuwa at 1205 I that day,
+    eleven minutes earlier; JANAC puts MADRAS MARU at Attack 1's position
+- attack: Attack 4
+  record: J03
+  relation: probable
+  note: >-
+    At 2334 K (2234 I) on 11 June BARB fired three bow tubes at the leading, smaller ship ('1 Medium AK ... Estimate
+    5800 T', p37) of two in echelon, one hit; Attack 6 (2349 K) sank her. The summary lists Toten Maru and Chihaya
+    Maru sunk off the SE coast of Karafuto that day, no time. Which of BARB's two targets was which is assumed from
+    their size: the smaller, Chihaya Maru (1,160 t)
+- attack: Attack 5
+  record: J02
+  relation: probable
+  note: >-
+    At 2335 K BARB fired three more bow tubes at the second, larger ship ('1 Large AK ... Estimate 9800 T', p38), two
+    hits; she sank stern first (p14). Toten Maru (3,823 t), the larger of the two in the summary, is assumed
+- attack: Attack 6
+  record: J03
+  relation: probable
+  note: >-
+    2349 K: three stern tubes at the cripple of Attack 4, three hits, 'suddenly he blew sky high' (p14, p39); the
+    pairing with Chihaya Maru, as for Attack 4, is assumed from size
+- attack: Attack 7
+  record: J04
+  relation: hit
+  note: >-
+    BARB fired two stern tubes at 2231 K (2131 I) on 13 June at an AP 'similar HUSIMI MARU class' with a torpedo-boat
+    escort, two hits; the escort depth-charged until 0315, and at 0016 the target's pip disappeared (p15, p40). The
+    summary has Takashima Maru torpedoed at 2135 I about 150 nm west of Paramushiro, four minutes later, and lists her
+    as damaged, not sunk; JANAC credits the sinking

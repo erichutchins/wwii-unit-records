@@ -9,7 +9,7 @@ sailed: 1944-07-29
 arrived: ""
 size: 16
 cargo: "Army units and other transport (陸軍部隊其ノ他輸送), as the Imperial Navy's monthly summary puts it"
-attacked_by: [ss-364-hammerhead/1, ss-384-parche/2, ss-280-steelhead/6]
+attacked_by: [ss-364-hammerhead/1, ss-384-parche/2, ss-280-steelhead/6, ss-268-puffer/5]
 sources:
   - jacar:C16120659800 p9      # the Imperial Navy's July 1944 summary, 31st: the 16-ship convoy (6 escorts) from Takao on the 29th, attacked from about 0330; ships sunk and damaged
   - jacar:C08030141100 p15     # 1st Surface Escort war diary, July 1944, chart 麾下艦船部隊ノ行動 (其ノ一): the escorts' row names
@@ -20,6 +20,7 @@ sources:
   - jacar:C08030141400 p19     # 1st Surface Escort war diary, August 1944, chart (其ノ二), days 1-10: Kazan Maru escorts the torpedoed No. 1 Ogura Maru to Santa Cruz and Corregidor; Shimushu on MI-11 rescue; Harukaze joins MI-11; both then at Manila
   - jacar:C08030141400 p11     # the same August diary's narrative: the submarine-hunting group of six (three pairs) formed on 28 July
   - jacar:C08030141400 p20     # the August chart, days 11-25: Shimushu at Miri (ミリ) and away with (ミ一二)
+  - jacar:C08030141400 p52     # the same August diary, 別表第九, convoys between Moji and Miri: (ミ一一) south of Manila, 12th 0733, one ship sunk and Jinpō Maru slightly damaged
   - jacar:C08030211100 p3      # 21st Minesweeper Division war diary, August 1944, days 1-2: survivors; Dakar Maru adrift, taken in to Calayan Island
   - jacar:C08030141100 p6      # the same diary's narrative: a convoy ミ一? attacked off Cape Bolinao; Harukaze and Kai-26 sent to hunt and rescue (which convoy, and when, uncertain)
 route: [takao, w-bashi, w-luzw, w-bataan, w-corr, manila]   # through reference/lanes/lanes.yml; assumed waypoints are drawn dotted
@@ -33,6 +34,7 @@ voyage:                     # stops and known points, Tokyo time (I), each cited
   - {at: 1944-08-01, place: "", event: rescue, words: "the 21st Minesweeper Division's diary: Minesweepers 38 and 39 (of the hunting group) with survivors at Pangui Bay; 39 moves survivors to sailing vessels and guards Dakar Maru and Fukuju Maru; 38 sails from Pangui Bay at 1325 for the place of Dakar Maru's rescue", source: jacar:C08030211100 p3, basis: reported}
   - {at: 1944-08-02 1320 I, place: "", event: rescue, words: "だかあ丸漂流位置ニ到着 (Minesweeper 39 arrives at Dakar Maru's drifting position); at 1340 Dakar Maru and Fukuju Maru in to the anchorage at Calayan Island, the minesweeper patrolling off it; the drifting position is not written", source: jacar:C08030211100 p3, basis: reported}
   - {at: 1944-08-03, place: manila, event: arrived, words: "the August chart: Shimushu (on ミ一一救助, MI-11 rescue, from the 1st) and Harukaze (with ミ一一 from the 1st) both read マニラ from about the 3rd; the day read from the column rules, the stamps' times not read; the convoy's own arrival not written", source: jacar:C08030141400 p19, basis: derived, approx: true}
+  - {at: 1944-08-12 0733 I, place: "", event: attacked, words: "the Moji-Miri chart: 12日0733 N1?-15 E12?-11 帝?丸(沈没) 神鳳丸(小破), on the (ミ一一) line between Manila and Palawan; the first name runs into the binding. PUFFER's torpedoes hit at 0631-0638 H (0731-0738 I) off Cape Calavite, Mindoro, at 13-17N 120-07.8E (boats/ss-268-puffer/patrol-5)", source: jacar:C08030141400 p52, basis: reported}
 ships:
   - ship: Shimushu
     role: escort
@@ -185,6 +187,26 @@ ships:
       the manual's index gives her 7,170 GT (1920), JANAC 7,169 GT (janac), and both have only one Dakar Maru
     sil: alaska-maru-class
     sil_basis: class
+  - ship: Teikon Maru
+    role: merchant
+    fate: sunk 1944-08-12 0733 I (the Moji-Miri chart), off Cape Calavite
+    source: jacar:C08030141400
+    page: p52
+    basis: reported
+    note: >-
+      Written 帝?丸, the second character lost in the binding; JANAC's TEIKON MARU, tanker, 5,113 tons, sunk at
+      13-17N 120-07E on 12 August and credited to PUFFER (janac). On the convoy's leg from Manila south, which ships of
+      the Takao-Manila convoy went on is not written; PUFFER saw four tankers, three freighters and a destroyer
+  - ship: Jinpō Maru
+    role: merchant
+    fate: slightly damaged (小破) 1944-08-12 0733 I (the Moji-Miri chart); JANAC has her sunk
+    source: jacar:C08030141400
+    page: p52
+    basis: reported
+    note: >-
+      Written 神鳳丸. JANAC lists SHIMPO MARU, tanker, 5,135 tons, sunk at the same time and place, agent a submarine
+      with no boat named (janac). PUFFER saw both damaged tankers drifting toward the beach at Cape Calavite, and
+      BLUEFISH put a torpedo into a tanker aground in Calavite Pass on 17 August (boats/ss-222-bluefish/patrol-6)
 ---
 
 Takao to Manila, sailing at 0500 on 29 July 1944 with sixteen ships and six escorts. The ships carried Army units
@@ -224,3 +246,7 @@ from the escorts' rows), Dakar Maru's later movements, and each lost ship's own 
 of her loss). Searched, no hits (5 Nov 2026): JACAR for Shimushu's, Kazan Maru's, Harukaze's, Yashiro's and Kusagaki's own war
 diaries or action reports, July-September 1944. Not yet read: the 21st Minesweeper Division's July 1944 diary (perhaps
 in C08030210300), which may have the night itself.
+
+The convoy went on from Manila to Miri. On the morning of 12 August, off Cape Calavite, Mindoro, PUFFER torpedoed two
+tankers and a freighter of it; the 1st Surface Escort's chart of the Moji-Miri convoys (jacar:C08030141400 p52) has
+one ship sunk at 0733 (Teikon Maru, by JANAC) and Jinpō Maru slightly damaged, which JANAC lists as sunk.

@@ -1,0 +1,28 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# HADDO kept zone H (-8); the Japanese records keep zone I (-9), an hour ahead. Attacks 3 and 4 (6 December, 2009 and
+# 2202 H, a medium tanker claimed sunk and a small engine-aft ship hit off Subic Bay) have no JANAC credit and no entry in
+# the Navy General Staff's summary for 6-7 December (jacar:C16120660300 p04, whose losses that night are convoy TAMA-34's
+# off northern Luzon).
+- attack: Attack 1-B
+  record: J01
+  relation: hit
+  note: >-
+    The fourth stern torpedo, at 1353 H (1453 I) on 9 November at the small engine-aft tanker of a convoy north of
+    Busuanga; a timed hit (p06, form p35 at 12-27 N 120-05 E). The summary has No. 2 Hishi Maru sunk by a submarine
+    west of Mindoro at 1500 I, seven minutes later, and JANAC credits HADDO with HISHI MARU NO 2 at her form's position,
+    though at 856 tons to the summary's 3,854
+  janac:
+    - {ship: HISHI MARU NO 2, date: 1944-11-09, type: Tanker, tons: "856", lat_raw: 12-27N, lon_raw: 120-05E,
+       agent: HADDO, probable: false, ref: janac:4/p74, appendix: janac:6/p20}
+- attack: Attack 2-A
+  record: J02
+  relation: possible
+  note: >-
+    Four torpedoes at 1832 H (1932 I; the form types 1930) on 25 November at the larger of two warships standing off
+    Manila during the carrier strike; one hit amidships, a deep red glow and breaking-up noises (p13, form p37 at 14-01 N
+    119-20 E). The summary has CD-38, escorting the Yasoshima convoy, torpedoed and sunk about 60 nm west of Manila at
+    2145 I, two hours and a quarter later; JANAC lists COAST DEFENSE VESSEL NO 38 sunk that day by an unnamed United
+    States submarine at 14-22N 119-57E, 40 nm from HADDO's form, and credits no boat with her in its appendix
+  janac:
+    - {ship: COAST DEFENSE VESSEL NO 38, date: 1944-11-25, type: Frigate, tons: "800e", lat_raw: 14-22N,
+       lon_raw: 119-57E, agent: United States Submarine, probable: false, ref: janac:3/p19}

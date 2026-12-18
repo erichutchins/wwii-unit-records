@@ -1,0 +1,54 @@
+# The Japanese record of TROUT's Third War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source, already transcribed in convoys/attacked-ships.csv: the Navy General Staff's day-by-day summary of escort and
+# anti-submarine events, April 1942 (jacar:C16120656800: its day pages and the table of submarines sighted from 20
+# April, p06) and May 1942 (jacar:C16120656900). Zone I (Tokyo time), which TROUT also kept off the Kii Suido. Her
+# attacks of 9-10 April (Attacks 1-3), 30 April (8-9) and 2 May (10-11) have no entry; JANAC credits her with UZAN MARU,
+# 5,014 tons, sunk on 2 May at the summary of attacks' position 33-26N 135-52E (janac:4/p31, janac:6/p53), which the
+# summary does not list.
+- id: J01
+  source: jacar:C16120656800
+  page: p03
+  ship: Nisshin Maru (日新丸)
+  event: damaged
+  date: 1942-04-11
+  zone: I
+  place: west of Shionomisaki (潮岬西方)
+  original: 日新丸 潮岬西方ニ於テ敵潜ノ攻撃ヲ受ク 被害軽微
+  translation: Nisshin Maru attacked by an enemy submarine west of Shionomisaki; slight damage
+  note: The 11th's entries; no time written, and the word before the name is not read
+- id: J02
+  source: jacar:C16120656800
+  page: p06
+  ship: Tachibana Maru (橘丸)
+  event: damaged
+  date: 1942-04-24
+  time: '1500'
+  zone: I
+  place: near Susami, at the southern end of Kii (紀州南端周参見附近)
+  original: 24 1500 紀州南端周参見附近 橘丸 浸水 應急修理ヲ要ス
+  translation: 24th, 1500, near Susami at the southern end of Kii, Tachibana Maru, flooded, needs emergency repair
+  note: The table of submarines sighted from 20 April (四月二〇日以降潜水艦出現状況); the day page has no line for her
+- id: J03
+  source: jacar:C16120656800
+  page: p07
+  ship: Kiyo Maru (紀洋丸), picket boat
+  event: attacked
+  date: 1942-04-30
+  time: '0037'
+  zone: I
+  lat_raw: 33-10N
+  lon_raw: 135-20E
+  original: 紀洋丸(監視艇) 33-10N 135-20Eニ於テ敵潜ノ襲撃ヲウク 被害ナシ
+  translation: Kiyo Maru (picket boat) attacked by an enemy submarine at 33-10N 135-20E; no damage
+  note: The same page is also C16120656900 p01
+- id: J04
+  source: jacar:C16120656900
+  page: p04
+  ship: Kongōsan Maru (金剛山丸), auxiliary gunboat of the designated defence force (指防戦aG)
+  event: sank
+  date: 1942-05-04
+  time: '1330'
+  zone: I
+  original: 金剛山丸(指防戦aG) 敵潜ニ雷撃サル…沈没 相当ノ行方不明者
+  translation: Kongōsan Maru torpedoed by an enemy submarine and sunk; a considerable number missing
+  note: No place written

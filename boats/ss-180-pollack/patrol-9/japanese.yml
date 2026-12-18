@@ -1,0 +1,33 @@
+# The Japanese record of POLLACK's Ninth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's monthly tables of ships sunk for March and April 1944 (大東亜戦争経過概要（護衛対潜関係）,
+# jacar:C16120659400 p16, C16120659600 p04; convoys/attacked-ships.csv). Their times are taken as zone I (-9), an hour
+# behind POLLACK's King (-10). Nothing is entered for 25 March (Attacks 2 and 3): the summary has no line for them.
+- id: J01
+  source: jacar:C16120659400
+  page: p16
+  ship: Hakuyō Maru (白鷹丸), 1,327 tons, Yokosuka Defence Force (横防)
+  event: sunk
+  date: 1944-03-20
+  time: '0130'
+  zone: I
+  lat_raw: 30-40N
+  lon_raw: 140-42E
+  place: near Tori-shima (鳥島附近)
+  original: 20 0130 30-40N 140-42E (鳥島附近) 白鷹丸 横防 1327 敵潜ノ雷撃 太平洋
+  translation: 20th, 0130, 30-40N 140-42E (near Tori-shima), Hakuyō Maru, Yokosuka Defence Force, 1,327 t, torpedoed by an enemy submarine; Pacific
+  note: >-
+    From the month's list of ships sunk (三月中ノ船舶被害「沈没」); no daily line was found. The reading Hakuyō of 白鷹 is
+    assumed
+- id: J02
+  source: jacar:C16120659600
+  page: p04
+  ship: Tōsei Maru (東征丸), army ship, 2,814 tons, convoy Higashi-Matsu No. 4
+  event: sunk
+  date: 1944-04-03
+  time: '1500'
+  zone: I
+  place: about 60 miles south-west of Tori-shima (鳥島ノSW約60)
+  original: 3 1500 鳥島ノSW約60 東征丸 太平洋 陸軍 2814 東松四号船団 敵潜ノ雷撃ヲ受ケ沈没
+  translation: 3rd, 1500, about 60 miles SW of Tori-shima, Tōsei Maru, Pacific, army, 2,814 t, convoy Higashi-Matsu No. 4; torpedoed by an enemy submarine and sunk
+  note: >-
+    From April's table of ships sunk (第三段作戦 船舶被害沈没之部), filed in the May part

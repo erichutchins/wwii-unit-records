@@ -1,0 +1,61 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# BLUEFISH kept zone H (-8); the Japanese records keep zone I (-9). Her targets of 19 August were two ships of HI-71
+# after RASHER's attacks of the evening before (boats/ss-269-rasher/patrol-5): (1) a very large ship she took for an
+# ex-whale factory converted to a seaplane tender, with two catapults and a float plane (Hayasui was a fleet oiler that
+# carried aircraft), and (2) a large tanker (p23). JANAC (janac:6/p7) credits BLUEFISH with HAYASUI alone, at the
+# position of Attacks 3 and 4, and credits RASHER with TEIYO MARU (janac:6/p33). Attack 1 (17 August, one torpedo
+# into the tanker PUFFER had put aground in Calavite Pass, Mindoro, p09, p21) has no entry in the August summary and
+# no JANAC credit, so no record is paired.
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    BLUEFISH fired four bow torpedoes at 0225 H (0325 I) on 19 August at the leading ship by radar, the targets unseen
+    in rain squalls, and saw and felt hits at 0226-40, 0226-50 and 0226-55 H: two on the large ship (1), which stopped
+    dead, and one on the tanker (2) (p10, p23). The summary has Hayasui hit by two torpedoes at 0320 I, six minutes
+    before the hits
+  janac:
+    - &hayasui {ship: HAYASUI, date: 1944-08-19, type: Tanker, tons: "6,500e", lat_raw: 17-34N, lon_raw: 119-24E,
+       agent: BLUEFISH, probable: false, ref: janac:4/p65, appendix: janac:6/p7}
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    The convoy chart puts Hayasui's sinking at 0320 I at N17-40 E119-30, about 10 nm north-west of BLUEFISH's form
+    position for the attack (17-35.5N 119-38.5E)
+  janac: [*hayasui]
+- attack: Attack 5
+  record: J02
+  relation: probable
+  note: >-
+    At 0718 H (0818 I) BLUEFISH, submerged, fired three more torpedoes at the stopped ship (1), 'the largest enemy
+    merchant ship I have ever seen', saw three hits, and was bombed at once; explosions went on all morning and at
+    0815 H nothing was in sight (p11-p12, p30). The chart and the summary give Hayasui's end at 0320 I, the time of the
+    first hits; BLUEFISH's account has the same ship afloat until her last attack, five hours later
+  janac: [*hayasui]
+- attack: Attack 3
+  record: J03
+  relation: hit
+  note: >-
+    Three bow torpedoes at 0400 H (0500 I) at the tanker (2), which had slowed from 14 to 11 knots after Attack 2's hit;
+    explosions at 0400-50 and 0401-05 H, a fire over the after third of the ship, and she stopped and settled aft (p11,
+    p26). The summary has Teiyō Maru hit by three torpedoes at 0510 I, ten minutes later: perhaps Attack 2's hit and
+    these two together
+  janac:
+    - &teiyo {ship: TEIYO MARU, date: 1944-08-18, type: Tanker, tons: "9,849", lat_raw: 18-09N, lon_raw: 119-56E,
+       agent: RASHER, probable: false, ref: janac:4/p65, appendix: janac:6/p33}
+- attack: Attack 3
+  record: J04
+  relation: hit
+  note: >-
+    The convoy chart has Teiyō Maru sunk at 0510 I; its position is partly unclear (N17-?0 E11?-30) and, read as
+    17-30N 119-30E, lies 6 nm east of the form's 17-34.5N 119-24.5E
+  janac: [*teiyo]
+- attack: Attack 4
+  record: J04
+  relation: probable
+  note: >-
+    Two stern torpedoes at 0503 H (0603 I) at the same tanker, one hit forward; BLUEFISH left her with the after part
+    gone and the bow and bridge high out of the water, still afloat (p11, p28). The chart's 0510 I is an hour before
+    this attack, so it marks the earlier hits
+  janac: [*teiyo]

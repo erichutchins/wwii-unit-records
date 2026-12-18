@@ -1,0 +1,39 @@
+# The Japanese record of POMPANO's Third War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary of escort and anti-submarine events, August and September
+# 1942 (jacar:C16120657200, C16120657300; ship rows in convoys/attacked-ships.csv). Zone I (Tokyo time), as POMPANO's
+# narrative ('All times are Item'). The summary has nothing off the Kii coast on 12 August (Attack 2: a destroyer and a
+# freighter claimed sunk), nothing off Nojima Saki at 0643 on 22 August (Attack 3, a miss; its rows that day are a
+# ship sunk off Inubo Saki at 1345 and torpedo tracks 45 miles south of Nojima Saki at 2245), and no patrol vessel
+# lost on 4 September (Attack 4, sunk by gunfire some 500 miles east of Japan; C16120657300 p02-p03).
+- id: J01
+  source: jacar:C16120657200
+  page: p02
+  ship: Chōyō Maru (朝陽丸)
+  event: torpedoed
+  date: 1942-08-07
+  time: '0015'
+  zone: I
+  place: off Shiono Misaki (潮岬沖)
+  original: 7-0015 朝陽丸 潮岬沖 雷撃ヲ受ク
+  translation: 7th, 0015, Chōyō Maru, off Shiono Misaki, was torpedoed
+  note: >-
+    One line of the summary's list of enemy submarine appearances (敵潜出現状況（全般）) for 6-7 August; no damage or
+    result is given
+- id: J02
+  source: jacar:C16120657200
+  page: p03
+  ship: Oboro? (朧, name uncertain), destroyer
+  event: sub_sighted
+  date: 1942-08-09
+  time: '1940'
+  zone: I
+  place: 30 nm 210° from Kazahaya Saki (風早埼ノ210° 30′)
+  original: 朧ハ風早埼ノ210° 30′ニテ敵潜×1ヲ発見 横鎮部隊ニテ制圧（掃蕩中?）
+  translation: >-
+    Oboro (?) sighted one enemy submarine 30 miles 210° from Kazahaya Saki; Yokosuka Naval District forces held it down
+    (sweeping?)
+  note: >-
+    Area column 内地 (home waters). Kazahaya Saki is read as the cape of Izu Ōshima (about 34-47N 139-25E, assumed),
+    which puts the sighting near 34-21N 139-07E. At 1937-1939 I POMPANO, surfaced 10 miles SE of Mikomoto Shima
+    (placed 34-27N 139-04E), was lit by a searchlight and fired on by a cruiser or large destroyer, dived and was
+    depth-charged from 2001 to 2140 (p52-p53). Not an attack of hers, so not paired in claims.yml

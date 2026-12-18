@@ -1,0 +1,28 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# FLIER typed zone K (-10) west of the Bonins and H (-8) off Luzon; the Japanese record keeps zone I (-9). JANAC
+# (janac:6/p14) credits her with one ship, HAKUSAN MARU (transport, 10,380 tons, 4 June, 22-55N 136-44E, janac:4/p60),
+# at her Attack 1 form's position. JANAC credits her with nothing for Attack 2 (the tanker she thought was the
+# "Huzisan Maru") or for Attacks 3-4, in which she claimed three ships sunk off Cape Calavite.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    FLIER fired two salvoes of three bow torpedoes at 0501 K (0401 I) on 4 June at a convoy of five freighters with four
+    escorts, heard two hits on the first target and one on the second, and saw the first stopped and smoking badly
+    (p05-p06, p19-p20). The summary has an eight-ship convoy torpedoed at 22-45N 136-50E, 11 nm from her form's
+    position, and Hakusan Maru sunk
+  janac:
+    - {ship: HAKUSAN MARU, date: 1944-06-04, type: Transport, tons: "10,380", lat_raw: 22-55N, lon_raw: 136-44E,
+       agent: United States Submarine, probable: false, ref: janac:4/p60, appendix: janac:6/p14}
+- attack: Attack 1
+  record: J02
+  relation: hit
+  note: the month's list gives about 0445 I, 44 minutes after her firing; she saw the ship stopped, not sinking
+- attack: Attack 2
+  record: J03
+  relation: hit
+  note: >-
+    FLIER fired four bow torpedoes at 1452 H (1552 I) on 13 June at a tanker in a convoy of eleven ships off Luzon, heard
+    two timed hits and a loud explosion, and was held down by 105 depth charges (p08-p09, p20-p21). The MI-05 chart
+    marks a ship slightly damaged at 1555 I at N16-00 E119-41, three minutes after her firing and within a mile of her
+    form's position (16-00N 119-41.5E); she claimed the tanker probably sunk

@@ -1,0 +1,15 @@
+# USS GAR (SS-206). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: GAR
+hull: SS-206
+class: Tambor       # the report doesn't name her class; SS-206 to SS-211 are the Gar class, a repeat of the Tambor class (boats/ss-199-tautog)
+# no silhouette yet: silhouettes/silhouettes.yml has no Tambor profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Gar group of the Tambor class: her first war patrol, from Pearl Harbor by Midway to the coast of Honshu in February and March 1942, when off Mikura Jima south of Tokyo Bay she sank a cargo ship; and her tenth, off Palau in January 1944"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20          # surfaced maximum, about 20 kn (Tambor class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 2 Feb – 28 Mar 1942, area: "Pearl Harbor by Midway to the south coast of Honshu: off the Kii peninsula (a freighter missed three times, 22 February), off Muroto Zaki (25-26 February), and the south-western approaches to Yokosuka (the cargo ship sunk west of Mikura Jima, 13 March); back to Pearl Harbor" }
+    - { n: 10, name: Tenth War Patrol, dates: 16 Dec 1943 – 9 Feb 1944, area: "Pearl Harbor by Midway and Wake to the Palau Islands: south and south-east of Palau (a freighter sunk 20 January, two ships of a convoy hit on the 22nd, a cargo ship blown up on the 23rd); back to Midway" }

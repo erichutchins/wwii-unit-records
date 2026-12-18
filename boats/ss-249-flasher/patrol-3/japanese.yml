@@ -1,0 +1,66 @@
+# The Japanese record of FLASHER's Third War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources, all already transcribed in convoys/: the Navy General Staff's day-by-day summary of escort and anti-submarine
+# events, June and July 1944 (jacar:C16120659700, C16120659800; convoys/attacked-ships.csv), and the 1st Surface Escort
+# Division's June and July 1944 diaries, whose convoy charts mark each loss with its time and position
+# (jacar:C08030141000, C08030141100; convoys/marks.csv). Zone I (Tokyo time) throughout; FLASHER kept zone H (-8).
+- id: J01
+  source: jacar:C08030141000
+  page: p45
+  ship: Nichihō Maru (日邦丸) and Notoro (能登呂)
+  convoy: MISHI-03
+  event: sank
+  date: 1944-06-29
+  time: '0214'
+  zone: I
+  lat_raw: 0-45N
+  lon_raw: 10?-45E
+  original: 29日0214 N0-45 E10?-45 日邦丸(沈没) 能登呂(中破)
+  translation: 29th 0214, Nichihō Maru (sunk), Notoro (moderately damaged)
+  note: >-
+    On the (ミシ〇三) line, Miri to Singapore. The longitude's third figure is not read
+- id: J02
+  source: jacar:C16120659700
+  page: p21
+  ship: Nichihō Maru (日邦丸), Army, 6,079 tons; Notoro (能登呂), special service ship (特務艦)
+  convoy: MISHI-03
+  event: sank
+  date: 1944-06-29
+  time: '0218'
+  zone: I
+  place: the eastern entrance of the Singapore Strait (昭南海峡東口)
+  original: 29 0218 昭南海峡東口 日邦丸 南西 陸軍 6079 被雷撃 … 能登呂 南西 特務艦 被雷爆(艦首ニ本命中) 大破 昭南ニ向ケ曳航
+  translation: 29th 0218, eastern entrance of the Singapore Strait, Nichihō Maru, Army, 6,079 t, torpedoed (sunk); Notoro,
+    special service ship, torpedoed (two hits in the bow), heavily damaged, towed toward Shōnan
+  note: >-
+    June's tables of ships sunk and damaged. Notoro was a seaplane tender and oiler
+- id: J03
+  source: jacar:C16120659800
+  page: p06
+  ship: Ōi (大井), light cruiser, escorted by the destroyer Shikinami (敷波)
+  event: sank
+  date: 1944-07-19
+  time: '1217'
+  zone: I
+  place: the sea west of Manila (マニラ西方海面)
+  original: 軍艦大井(護衛艦敷波)ハマニラ西方海面ニ於テ敵潜ノ雷撃一本(雷跡見ユ)ヲ受ク
+  translation: The cruiser Ōi (escort Shikinami) was hit by one torpedo (track seen) from an enemy submarine in the sea west
+    of Manila
+  note: >-
+    Remarks: engine room flooded, disabled; rescue hampered by rough seas (wind 15 m); sank at 1735
+- id: J04
+  source: jacar:C08030141100
+  page: p28
+  ship: Ōtoriyama Maru (大鳥山丸), Aki Maru (安藝丸), Tōzan Maru (東山丸), Kiyokawa Maru (聖川丸)
+  convoy: HI-68
+  event: sank
+  date: 1944-07-26
+  time: 0300-0542
+  zone: I
+  lat_raw: 17-56N / 18-28N
+  lon_raw: 118-07E / 118-08E
+  original: 自26日0300 N17-56 E118-07 至26日0542 N18-28 E118-08 大鳥山、安藝、東山 (沈没) 聖川 (小破)
+  translation: 'from the 26th 0300 N17-56 E118-07 to the 26th 0542 N18-28 E118-08: Ōtoriyama, Aki, Tōzan (sunk), Kiyokawa
+    (slightly damaged)'
+  note: >-
+    A filled mark on HI-68's Manila-Takao leg. The summary (jacar:C16120659800 p08) has Tōzan Maru (8,666 t, 110 troops)
+    torpedoed and on fire, and Aki Maru (11,409 t, empty) damaged at 0543, both north-west of Luzon

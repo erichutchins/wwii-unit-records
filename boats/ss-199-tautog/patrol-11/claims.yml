@@ -1,0 +1,26 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# TAUTOG's report types zone J, entered as K (-10); the Japanese summary keeps zone I (-9). Not paired: Attacks 1-2
+# (2 May, the anchored RYOYO MARU off Matsuwa, one hit each, 'settled until decks nearly awash', p04-p05, p15-p17), which
+# JANAC credits as sunk (RYOYO MARU, 5,973 tons, 48-04N 153-16E, janac:4/p58, appendix janac:6/p49) but the Navy General
+# Staff's summary does not mention; and Attack 6 (12 May, 0633 K off Kuro Saki, a freighter of about 3,000 tons, p10,
+# p25), JANAC's BANEI MARU NO 2 (1,186 tons, 40-01N 141-58E, janac:4/p59), on a day the summary marks 'no entry'.
+# Attack 5 (9 May, two stern torpedoes, no hits, p09, p23) has neither.
+- attack: Attack 3
+  record: J01
+  relation: hit
+  note: >-
+    Two hits at 1228 K on a ship 'similar MEIYO MARU', which went down by the bow; the pip disappeared at 1250 K (p05-p06,
+    p19); the summary has Fushimi Maru torpedoed and sunk south of Urup that day, without a time
+  janac:
+    - {ship: FUSHIMI MARU, date: 1944-05-03, type: Passenger-Cargo, tons: '4,935', lat_raw: 45-28N, lon_raw: 149-56E,
+       agent: TAUTOG, probable: false, ref: janac:4/p59, appendix: janac:6/p49}
+- attack: Attack 4
+  record: J02
+  relation: hit
+  note: >-
+    One bow hit at 1027 K (0927 I) and one stern hit at 1034 K on the second AK of a convoy rounding Esan Saki, seen
+    stern under and bow in the air (p08, p21); the summary has Miyazaki Maru torpedoed and sunk south of Muroran at
+    0931 I
+  janac:
+    - {ship: MIYAZAKI MARU, date: 1944-05-08, type: Passenger-Cargo, tons: '3,944', lat_raw: 41-49N, lon_raw: 141-12E,
+       agent: TAUTOG, probable: false, ref: janac:4/p59, appendix: janac:6/p49}

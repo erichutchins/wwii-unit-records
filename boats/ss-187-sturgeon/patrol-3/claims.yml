@@ -1,0 +1,24 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# JANAC credits STURGEON with two ships on this patrol: CHOKO MARU, cargo, 842 tons, sunk on 30 March 1942 at
+# 5-39S 119-00E (janac:4/p31; appendix janac:6/p47), and an UNKNOWN frigate of about 750 tons probably sunk on 3 April
+# at 00-36N 119-19E (appendix janac:6/p47), Attack 2's destroyer, for which no Japanese record has been found. The
+# report claimed an AK sunk on 30 March (Attack 1), a destroyer sunk and an AK hit on 3 April (Attack 2), and a dud
+# hit on a tanker on 6 April (Attack 3). The report types no positions and no zone; zone H (-8) is assumed.
+- attack: Attack 1
+  record: J01
+  relation: probable
+  note: >-
+    Fired at 0915 H (1015 I) on 30 March off the south-west entrance to Makassar; 'One torpedo hit just forward of
+    bridge ... Six minutes later she sank' (p28). The summary has a requisitioned ship torpedoed and sunk 37 miles
+    south-south-west of Makassar at 1013 I, two minutes from the firing, but under the 28th, two days before the
+    report's date (the report's 28 March has only a sound heard with no wake seen). Probable, for the date
+  janac:
+    - {ship: CHOKO MARU, date: 1942-03-30, type: Cargo, tons: "842", lat_raw: 5-39S, lon_raw: 119-00E,
+       agent: United States Submarine, probable: false, ref: janac:4/p31, appendix: janac:6/p47}
+- attack: Attack 3
+  record: J02
+  relation: hit
+  note: >-
+    Fired four torpedoes at 1242 H (1342 I) on 6 April in Makassar Strait at a ship taken for a tanker, at about 450
+    yards; 'one torpedo at least was heard to hit his side, but ... the torpedoes failed to arm' (p33). The summary has
+    the supply ship Irako torpedoed in Makassar Strait at 1340 I with no damage. A dud hit

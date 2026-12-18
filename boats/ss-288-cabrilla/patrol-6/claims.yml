@@ -1,0 +1,60 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# CABRILLA kept zone H (-8); the Japanese records keep zone I (-9). JANAC (janac:6/p9) credits her with ZUIYO MARU
+# and KYOKUHO MARU (1 Oct), YAMAMIZU MARU NO 2 (6 Oct) and SHINYO MARU NO 8 (7 Oct, 1,959 tons, 17-50N 119-37E,
+# janac:4/p70). Shinyo Maru No. 8 is not in the escort division's lists, which have Macassar Maru (まかつさ丸,
+# 4,026 tons, TAMA-28, 7th 0510 I, N17-46 E119-56; p52), JANAC's credit to ASPRO, as the only loss nearby that
+# morning, so Attack 4 (0615 H, 0715 I) is not paired. Attack 3 (night of the 6th, no hits) has no record.
+- attack: Attack 1
+  record: J04
+  relation: hit
+  note: >-
+    CABRILLA fired at 1051 H (1151 I) on 1 October at a large convoy close along the Luzon coast and saw an AP-AK
+    disintegrate after three hits and one hit on a second ship (p32). The escort division's chart has Kyokuhō Maru
+    and Zuiyō Maru sunk at 1200 I at N16-10 E119-44, nine minutes later and 5 nm south of her form position
+    (16-15N 119-43E)
+  janac:
+    - &zuiyo {ship: ZUIYO MARU, date: 1944-10-01, type: Tanker, tons: "7,385", lat_raw: 16-15N, lon_raw: 119-43E,
+       agent: CABRILLA, probable: false, ref: janac:4/p70, appendix: janac:6/p9}
+    - &kyokuho {ship: KYOKUHO MARU, date: 1944-10-01, type: Tanker, tons: "10,059", lat_raw: 16-15N, lon_raw: 119-43E,
+       agent: CABRILLA, probable: false, ref: janac:4/p70, appendix: janac:6/p9}
+- attack: Attack 1
+  record: J02
+  relation: hit
+  note: Kyokuhō Maru in the diary's list of ships sunk by submarines, convoy MIMA-11, 1200 I
+  janac: [*kyokuho]
+- attack: Attack 1
+  record: J03
+  relation: hit
+  note: Zuiyō Maru in the same list, 1200 I, N16-1? E119-44
+  janac: [*zuiyo]
+- attack: Attack 1
+  record: J01
+  relation: probable
+  note: >-
+    The General Staff's summary has the convoy torpedoed at about 1100 I, an hour before the diary, and names No. 2
+    Sansui Maru with Kyokuhō Maru
+- attack: Attack 2
+  record: J06
+  relation: hit
+  note: >-
+    CABRILLA fired six torpedoes at 1358 H (1458 I) on 6 October at a convoy of about 15 ships and timed three hits in
+    an AK and two in a tanker (p36). The chart has No. 2 Sansui Maru sunk and Hokurei Maru damaged at 1500 I at
+    N17-30 E120-21, two minutes later and 1 nm from her form position (17-31N 120-21E)
+  janac:
+    - &sansui {ship: YAMAMIZU MARU NO 2, date: 1944-10-06, type: Cargo, tons: "5,154", lat_raw: 17-31N,
+       lon_raw: 120-21E, agent: CABRILLA, probable: false, ref: janac:4/p70, appendix: janac:6/p9}
+- attack: Attack 2
+  record: J05
+  relation: hit
+  note: No. 2 Sansui Maru, 5,154 tons, in the list of ships sunk by submarines, 1500 I
+  janac: [*sansui]
+- attack: Attack 2
+  record: J07
+  relation: hit
+  note: Hokurei Maru, moderately damaged off Vigan at 1500 I, convoy MIMA-11; JANAC has no credit for her
+- attack: Attack 2
+  record: J08
+  relation: possible
+  note: >-
+    The 701st Air Group claimed a submarine sunk at 1457 I at N17-29 E120-21, a minute before CABRILLA fired. She
+    went deep and counted 36 depth charges until 1430 H (1530 I) (p17), with no word of bombs

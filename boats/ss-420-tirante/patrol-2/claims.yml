@@ -1,0 +1,15 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# JANAC (janac:6/p51) credits TIRANTE with HAKUJU MARU (11 June 1945, 2,220 tons, at Attack 3's position, janac:4/p91),
+# which has no Japanese record here, and SAITSU MARU (8 July, janac:4/p94). Attack 1 (8 June, an 830-ton cargo ship
+# claimed sunk off Nagasaki) has neither a JANAC credit nor a Japanese record.
+- attack: Attack 4
+  record: J01
+  relation: hit
+  note: >-
+    TIRANTE fired three torpedoes at the leading of two cargo ships hugging the Kwantung coast between Port Arthur and
+    Dairen at 0908 I on 8 July; all three hit and the ship sank about 30 seconds after the first (p29-30, p38). The
+    summary has a cargo ship torpedoed and sunk off Port Arthur that day, named in its margin as Saitsū Maru; JANAC
+    credits TIRANTE with SAITSU MARU at the form's position
+  janac:
+    - {ship: SAITSU MARU, date: 1945-07-08, type: Passenger-Cargo, tons: "1,045", lat_raw: 38-48N, lon_raw: 121-28E,
+       agent: TIRANTE, probable: false, ref: janac:4/p94, appendix: janac:6/p51}

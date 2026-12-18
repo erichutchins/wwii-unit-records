@@ -1,0 +1,25 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GROWLER fired at three destroyers anchored off Kiska harbour between 0555 and 0600 M (-12), one torpedo at each of
+# the first two and two at the third, and heard all three targets hit (p06-p07). The Navy General Staff's summary has
+# the 18th Destroyer Division torpedoed at anchor at the harbour mouth before 0300 I, the same minutes: Arare sunk,
+# Kasumi and Shiranui disabled. Neither record says which destroyer lay where, so each attack is paired with all three
+# as possible; the summary confirms three ships hit by three attacks. JANAC credits GROWLER with ARARE.
+- attack: Attack 1
+  record: J01
+  relation: possible
+  note: >-
+    One torpedo (heavy head) at the first destroyer, hit amidships (p06). Which of the three was first is not recorded
+  janac:
+    - {ship: ARARE, date: 1942-07-05, type: Destroyer, tons: "1,850", lat_raw: 52-00N, lon_raw: 177-40E,
+       agent: United States Submarine, probable: false, ref: janac:3/p3, appendix: janac:6/p16}
+- attack: Attack 2
+  record: J02
+  relation: possible
+  note: >-
+    One torpedo (heavy head) at the second destroyer, hit amidships (p06). The summary has Kasumi hit by one torpedo
+- attack: Attack 3
+  record: J03
+  relation: possible
+  note: >-
+    Two torpedoes (light heads) at the third destroyer, the first missed, the second hit under the foremast with heavy
+    flames at 06-00-50 M, while she fired torpedoes back at GROWLER (p07)

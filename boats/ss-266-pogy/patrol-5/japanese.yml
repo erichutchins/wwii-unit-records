@@ -1,0 +1,64 @@
+# The Japanese record of POGY's Fifth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources, all already transcribed in convoys/: the Navy General Staff's day-by-day summary of escort and anti-submarine
+# events, February 1944, with its month-end tables of ships sunk and damaged (jacar:C16120659300; convoys/attacked-ships.csv),
+# and the 1st Surface Escort Division's February 1944 convoy chart (jacar:C08030140300; convoys/marks.csv). Zone I (Tokyo
+# time) throughout; POGY kept zone H (-8).
+- id: J01
+  source: jacar:C16120659300
+  page: p04
+  ship: Minekaze (峯風), destroyer, and Malta Maru (まるた丸), civil, 5,499 tons
+  convoy: MOTA-01
+  event: sank
+  date: 1944-02-10
+  time: '0430'
+  zone: I
+  place: east of Taiwan (?湾東方海面; the month's table, p16, writes 台湾東方海面)
+  original: 駆逐艦峯風船団護衛中?湾東方海面ニ於テ敵潜ノ雷撃ヲ受ク 峯風沈没 / 仝船団中まるた丸(C 5499t)敵潜ノ雷撃ヲ受ク 沈没ノ虞アリ
+  translation: The destroyer Minekaze, escorting a convoy, was torpedoed by an enemy submarine east of Taiwan; Minekaze sank.
+    Malta Maru (civil, 5,499 t) of the same convoy was torpedoed; in danger of sinking
+  note: >-
+    The 1st Surface Escort Division's chart (jacar:C08030140300 p47) marks Minekaze and まるた丸? sunk on the MOTA-01
+    (モタ01, Moji to Takao) line, and its statistics list both as sunk
+- id: J02
+  source: jacar:C16120659300
+  page: p18
+  ship: Dai? Maru (大?丸), cargo, home waters, civil, 5,154 tons
+  event: damaged
+  date: 1944-02-20
+  time: '0240'
+  zone: I
+  lat_raw: 24-46N
+  lon_raw: 123-17E
+  place: near Taiwan (台湾附近)
+  original: 20 0240 24-46N 123-17E 台湾附近 大?丸(貨) 内地民間 5154 敵潜ノ雷撃ヲ受ケ沈没ノ虞アリ
+  translation: 20th 0240, 24-46N 123-17E, near Taiwan, Dai? Maru (cargo, home waters, civil, 5,154 t) torpedoed by an enemy
+    submarine; in danger of sinking
+  note: >-
+    The month's table of ships damaged. The name's second character is not read; 5,154 tons is JANAC's TAIJIN MARU (泰仁丸?)
+- id: J03
+  source: jacar:C16120659300
+  page: p10
+  ship: Nanyō Maru (南洋丸), the Ministry of Communications' cable ship, 3,614 tons
+  event: sank
+  date: 1944-02-20
+  time: '0605'
+  zone: I
+  place: about 5 nm west of Funauki Bay, Iriomote, Yaeyama Islands (八重山列島西表島船浮湾ノ西方約5′)
+  original: 逓信省所属海底線敷設船南洋丸(3614t)ハ海底電線修理中八重山列島西表島船浮湾ノ西方約5′ノ地点ニ於テ敵潜ノ雷撃ヲ受ク 沈没
+  translation: The Ministry of Communications' cable ship Nanyō Maru (3,614 t), repairing a submarine cable, was torpedoed by
+    an enemy submarine about 5 nm west of Funauki Bay, Iriomote; sunk
+  note: >-
+    The month's table of ships sunk (p17) repeats it
+- id: J04
+  source: jacar:C08030140300
+  page: p47
+  ship: ?ran Maru (室?丸) and Teikon Maru (帝坤丸)
+  convoy: MOTA-05
+  event: torpedoed
+  date: 1944-02-23
+  zone: I
+  original: ⛼ 室?丸(大破) 帝坤丸(小破)
+  translation: (submarine attack) ?ran Maru (heavily damaged), Teikon Maru (slightly damaged)
+  note: >-
+    On the MOTA-05 (モタ05) line, Moji to Takao; no time or position written. The chart's statistics list 寶嶺丸? (Hōrei
+    Maru, 5,588 tons) as heavily damaged, perhaps the ship marked 室?丸

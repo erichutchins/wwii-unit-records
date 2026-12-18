@@ -1,0 +1,14 @@
+# USS SEAWOLF (SS-197). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: SEAWOLF
+hull: SS-197
+class: Sargo        # the report doesn't name her class; SS-188 to SS-197 are the Sargo class, as boats/ss-188-sargo
+# no silhouette yet: silhouettes/silhouettes.yml has no Sargo profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Sargo class: her twelfth war patrol, from Pearl Harbor by Midway to the East China Sea in January 1944, when north of Okinawa she attacked a seven-ship convoy five times in sixteen hours, then on the way home sank a ship of a second convoy and with her deck gun turned another back towards USS WHALE"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Sargo class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 12, name: Twelfth War Patrol, dates: 22 Dec 1943 – 27 Jan 1944, area: "Pearl Harbor by Midway to the East China Sea west of the Nansei Shoto, through the passage between Tokuno Shima and Okinoerabu Shima (the convoy north of Okinawa, 10-11 January); back through the Tokara islands to the sea south-east of Kyūshū (the convoy of 14-17 January, with WHALE), past Kita Iwo Shima to Pearl Harbor" }

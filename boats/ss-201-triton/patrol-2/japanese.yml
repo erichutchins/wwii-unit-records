@@ -1,0 +1,31 @@
+# The Japanese record of TRITON's Second War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Naval General Staff's daily summary of escort and anti-submarine events for February 1942 (大東亜戦争経過概要
+# (護衛対潜関係), jacar:C16120656600), as transcribed in convoys/attacked-ships.csv. It has No. 5 Shinyo Maru torpedoed
+# and sunk 60 miles west of the Danjo Islands on the 18th (J01) and an Army transport sunk 50 miles south of Cheju at
+# 0930 on the 21st (J02). It has nothing for the ship hit at 1435 on 17 February or for the night attack of 27 February.
+- id: J01
+  source: jacar:C16120656600
+  page: p08
+  ship: 第5信洋丸 (No. 5 Shinyo Maru)
+  event: sank
+  date: 1942-02-18
+  time: '0700'
+  zone: I
+  place: 長崎沖男女群島ノW60′ (off Nagasaki, 60 miles west of the Danjo Islands)
+  original: aG 北京丸 #5信洋丸ハ長崎沖男女群島ノW60′ニテ潜ヲ発見攻撃 #5信洋丸被雷 … 潜x1 撃沈 #5信洋丸沈没
+  translation: The gunboat Peking Maru and No. 5 Shinyo Maru sighted and attacked a submarine 60 miles west of the Danjo Islands off Nagasaki; No. 5 Shinyo Maru was torpedoed ... one submarine sunk (claimed); No. 5 Shinyo Maru sank
+  note: >-
+    Written under 18 February at 0700; the summary keeps zone I (-9). The claim of a submarine sunk is the escort's
+- id: J02
+  source: jacar:C16120656600
+  page: p09
+  ship: 陸軍Tx1 (one Army transport)
+  event: sank
+  date: 1942-02-21
+  time: '0930'
+  zone: I
+  place: 済州島ノS50′ (50 miles south of Cheju Island)
+  original: 済州島ノS50′ニテ陸軍Tx1 敵潜ニ攻撃セラル 撃沈セラレシモ人員ノ救助…
+  translation: An Army transport was attacked by an enemy submarine 50 miles south of Cheju Island and sunk, though her people were rescued ...
+  note: >-
+    The ship is not named; the end of the line is faint

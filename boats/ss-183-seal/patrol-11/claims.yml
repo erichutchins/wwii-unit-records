@@ -1,0 +1,27 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# SEAL's narrative and forms are in zone K (-10); the Japanese summary is in zone I (-9), an hour behind on the clock.
+# Attack 2 (5 September) missed. Attack 4 (2347 K on 8 September, a 'TANGO MARU' type AK hit twice, settling by the
+# stern) and Attack 5 (0250 K on 9 September, a 'KASIMA MARU' type, two hits heard) have no Japanese record found: the
+# summary has nothing else north of Etorofu on 8-9 September. JANAC (janac:6/p41) credits SEAL with SHONAN MARU
+# (passenger-cargo, 5,859 tons, 9 Sep 1944, 47-58N 148-20E, janac:4/p66), Attack 5's form position.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    SEAL fired three bow torpedoes in fog at 0724-55 K on 24 August at a radar pip she took for a ship of about 2,000
+    tons, timed two hits at 0725-50 and 0726-02 K (0625 I), saw debris and a cloud of brown smoke 600 feet high and
+    lost the pip at 0729 (narrative p11-p12). The summary has a 531-ton ship sunk by a submarine about 35 nm NE of
+    Cape Erimo at 0600 I; SEAL types 42-31N 144-0?E, about 50 nm NE of the cape. JANAC credits SEAL with TOSEI MARU
+    at her form's position
+  janac:
+    - {ship: TOSEI MARU, date: 1944-08-24, type: Cargo, tons: "531", lat_raw: 42-30N, lon_raw: 144-05E,
+       agent: SEAL, probable: false, ref: janac:4/p65, appendix: janac:6/p41}
+- attack: Attack 3
+  record: J02
+  relation: hit
+  note: >-
+    SEAL fired four bow torpedoes at 2047-23 to 2047-52 K on 8 September at the escort abreast the leading ship of an
+    eight-ship convoy, 'a rakeish looking new type two stack destroyer'; from 2049-35 to 2050 K (1950 I) the torpedoes
+    hit and the target 'disintegrated in terrific explosion which was over 2500 feet in the air' (narrative p25). The
+    summary has the destroyer Namikaze, escorting a convoy, torpedoed 130 nm north of Etorofu at 1950 I and unable to
+    steam: hit, not sunk, so JANAC has no entry for her

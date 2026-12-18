@@ -1,0 +1,40 @@
+# The Japanese record of GATO's Fourth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary (大東亜戦争経過概要（護衛対潜関係）), January 1943 (jacar:C16120657700)
+# and February 1943 (jacar:C16120657800); convoys/attacked-ships.csv. Handwritten; zone I (Tokyo time). GATO kept zone L
+# (-11), two hours ahead of it.
+- id: J01
+  source: jacar:C16120657700
+  page: p07
+  ship: 乾坤丸 (Kenkon Maru), Army transport (陸軍T), 4,574 tons
+  event: bombed
+  date: 1943-01-21
+  time: '1613'
+  zone: I
+  place: 20 degrees, 60 miles from Buin (ブイン), Bougainville
+  original: 「ブイン」ノ20° 60′ニテ陸軍T 乾坤丸（4574t）ハB17×6ノ爆撃ヲ受ク / 大破 乗員ハdニテ救助中（11dg）
+  translation: >-
+    The Army transport Kenkon Maru (4,574 tons) bombed by six B-17s 20 degrees, 60 miles from Buin. Heavily damaged; her
+    crew being rescued by a destroyer (11th Destroyer Division)
+- id: J02
+  source: jacar:C16120657700
+  page: p10
+  ship: 日?丸 (written above the line with a query; it reads like 日運丸, Nichiun Maru), Army transport (陸軍T)
+  event: sunk
+  date: 1943-01-29
+  zone: I
+  place: north entrance of Shortland (ショートランド北口)
+  original: 陸軍Tx1 ショートランド北口ニテ敵潜ニ攻撃セラル（日?丸?） / 沈没ス
+  translation: >-
+    One Army transport attacked by an enemy submarine at the north entrance of Shortland. Sunk
+- id: J03
+  source: jacar:C16120657800
+  page: p05
+  ship: 駿河丸 (Suruga Maru), 991 tons (GF, Combined Fleet)
+  event: sunk
+  date: 1943-02-19
+  time: '1945'
+  zone: I
+  place: Munda (ムンダ), New Georgia
+  original: ムンダニ物件陸揚中ノ駿河丸（991t）空襲ヲ受ク（GF） / 沈没ス
+  translation: >-
+    Suruga Maru (991 tons), unloading stores at Munda, attacked from the air. Sunk

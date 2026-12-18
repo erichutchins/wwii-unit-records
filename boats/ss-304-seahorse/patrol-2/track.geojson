@@ -93,6 +93,10 @@
       29.8833
      ],
      [
+      140.55,
+      30.3
+     ],
+     [
       140.7833,
       28.5667
      ],
@@ -631,6 +635,30 @@
     "coordinates": [
      130.4333,
      29.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1943-11-30T04:00Z",
+    "lat_raw": "30-18N",
+    "lon_raw": "140-33E",
+    "typed": "30-18 N 140-33 E",
+    "local": "1943-11-30 1200(H)",
+    "page": "rg38-74844854/p24",
+    "note": "Aircraft contacts (the submarine's position): 4 engine flying boat, 000, \"Dived\" (no time typed)",
+    "fix": "typed with spaces or tenths of a minute (rounded); no time typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.55,
+     30.3
     ]
    }
   },

@@ -1,0 +1,48 @@
+# The Japanese record of SAURY's Sixth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary for May 1943 (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120658100;
+# convoys/attacked-ships.csv). Handwritten; zone I (Tokyo time), SAURY's own zone in the area.
+- id: J01
+  source: jacar:C16120658100
+  page: p08
+  ship: Kagi Maru (嘉義丸), Kagoshima - Nansei Shoto regular steamer, 2,342 tons
+  event: torpedoed by an enemy submarine; more than half of her 500 passengers picked up
+  date: 1943-05-26
+  time: '1000'
+  zone: I
+  place: 30 nm N of Amami O Shima
+  original: 鹿児島南西諸島定期船嘉義丸（2342T）ハ奄美大島ノN 30′ニテ敵潜ノ雷撃ヲウク / 乗客500アリ 佐鎮ノmc ?野丸護衛中 半数以上収容
+  translation: >-
+    The Kagoshima - Nansei Shoto regular steamer Kagi Maru (2,342 tons) torpedoed by an enemy submarine 30 nm north of
+    Amami O Shima. 500 passengers aboard; escorted by the Sasebo Naval District's minelayer (mc) ?no Maru; more than
+    half picked up
+- id: J02
+  source: jacar:C16120658100
+  page: p08
+  ship: Akatsuki Maru (あかつき丸), navy tanker (To), 10,000 tons
+  event: torpedoed by an enemy submarine west of Okinawa; machinery hit, drifting
+  date: 1943-05-28
+  zone: I
+  place: west of Okinawa
+  original: To あかつき丸（海軍 10000t）ハ沖縄西方ニテ敵潜ノ雷撃ヲウク / 潜×1撃沈 他ノ一隻ノ攻撃ヲ受ク 同船ハ機械被弾故障ヲ生ジ漂流中
+  translation: >-
+    The navy tanker Akatsuki Maru (10,000 tons) torpedoed by an enemy submarine west of Okinawa. (Remarks, as read:)
+    one submarine sunk(?); attacked by another; the ship, hit in the machinery, is broken down and drifting
+  note: >-
+    No time is written. The remark's first words are not clearly legible; as read they claim a submarine sunk, which
+    SAURY's report does not bear out (she was not counter-attacked after the first two charges, p14). The line records
+    the damage, not the sinking
+- id: J03
+  source: jacar:C16120658100
+  page: p09
+  ship: Takamisan Maru (高見山丸), army ship, 1,992 tons; and ?saki Maru (?崎丸), civil ship, 3,948 tons
+  event: a transport group in distress, apparently mined; Takamisan Maru sunk, ?saki Maru disabled
+  date: 1943-05-30
+  time: '1650'
+  zone: I
+  place: 31-20N 122-39E, 30 nm N of the Huaniaoshan light, Yangtze approaches
+  lat_raw: 31-20N
+  lon_raw: 122-39E
+  original: 31-20N 122-39E（揚子江花鳥山灯台ノN 30′）ニテ Tb 遭難 / 触雷セルモノノ如シ 高見山丸（陸軍 1992t）沈没 ?崎丸（C 3948t）航行不能
+  translation: >-
+    At 31-20N 122-39E (30 nm north of the Huaniaoshan light, Yangtze) a transport group (Tb) in distress. Apparently
+    mined: Takamisan Maru (army, 1,992 tons) sunk, ?saki Maru (civil, 3,948 tons) unable to steam

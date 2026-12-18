@@ -7,7 +7,7 @@
     "kind": "track",
     "patrol": 12,
     "start": "1944-12-22T20:00Z",
-    "end": "1945-02-08T00:10Z"
+    "end": "1945-02-12T23:00Z"
    },
    "geometry": {
     "type": "LineString",
@@ -211,6 +211,10 @@
      [
       140.6333,
       29.5
+     ],
+     [
+      -177.3667,
+      28.2
      ]
     ]
    }
@@ -1648,6 +1652,30 @@
     "coordinates": [
      140.6333,
      29.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway",
+    "patrol": 12,
+    "on_track": true,
+    "utc": "1945-02-12T23:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1945-02-12 1200(X)",
+    "page": "rg38-74848422/p371",
+    "note": "\"Made rendezvous with plane escort on Midway 30 mile circle, and proceeded in. Moored to berth in inner basin.\" (no time typed; port position)",
+    "fix": "port position, not typed; time not typed, noon assumed; zone X assumed (Midway)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
     ]
    }
   }

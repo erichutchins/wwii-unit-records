@@ -1,0 +1,19 @@
+# The Japanese record of PARGO's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the 1st Surface Escort Division's September 1943 convoy charts (jacar:C08030139800; in convoys/marks.csv).
+# Zone I (Tokyo time), which PARGO also kept in the area. The Navy General Staff's September 1943 summary
+# (jacar:C16120658500, in convoys/attacked-ships.csv) lists no loss in the East China Sea on 4 or 7 September. The
+# Moji-Takao chart (p28) marks convoy 194 attacked without damage at 0123 on the 7th, but at N30-45 E123-43, 300 miles
+# west of PARGO's Attack 2, so it is not entered here.
+- id: J01
+  source: jacar:C08030139800
+  page: p33
+  ship: Ryūei Maru (隆榮丸), convoy サ12
+  event: attacked
+  date: 1943-09-04
+  time: '0300'
+  zone: I
+  lat_raw: N30-13
+  lon_raw: E128-16
+  original: 隆榮丸(雷撃)被害ナシ 4日0300 N30-13 E128-16
+  translation: Ryūei Maru (torpedoed) no damage, 4th 0300, N30-13 E128-16
+  note: on the chart of southbound convoy サ12

@@ -1,0 +1,62 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# PETO typed zone K (-10); the Japanese record keeps zone I (-9), one hour ahead. JANAC (janac:6/p28) credits her with
+# TATSUAKIU (TATSUAKI) MARU on 12 November and AISAKASAN MARU and CHINKAI MARU on 18 November, at her attack forms'
+# positions (janac:4/p75-p76). Attacks 5-7 (29 November) missed and have no Japanese record.
+- attack: Attack 1
+  record: J03
+  relation: possible
+  note: >-
+    PETO fired at 0637 K (0537 I) on 12 November at a convoy of seven ships that BARB had just attacked and heard two
+    timed hits; the target slowed and fell back but did not stop (p23). The summary has MOMA-07 attacked by submarines
+    in succession from 0402 to 0909 I and Gyokuyo Maru disabled; which boat hit her is not said
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    PETO fired at 0707 K (0607 I) at two large ships and claimed both sunk (p25). The division's table has Tatsuwa Maru
+    sunk at 0609 I, two minutes later, at 31-37N 125-36E (PETO's form: 31-18N 125-30E). Only one ship is recorded sunk
+    at that hour
+  janac:
+    - {ship: TATSUAKI MARU, date: 1944-11-12, type: Cargo, tons: "2,766", lat_raw: 31-18N, lon_raw: 125-30E,
+       agent: PETO, probable: false, ref: janac:4/p75, appendix: janac:6/p28}
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: the chart's bracket of MOMA-07's losses ends at Tatsuwa Maru's 0609 I
+- attack: Attack 2
+  record: J03
+  relation: possible
+  note: the summary's 辰照丸? (2,700 t) is taken to be Tatsuwa Maru (inferred)
+- attack: Attack 3
+  record: J04
+  relation: probable
+  note: >-
+    PETO fired at 0231 K (0131 I) on 18 November at a lone tanker-like ship, a stray from the convoy SUNFISH had
+    attacked, and saw her burn and sink at 0345 K (0245 I) at 33-49N 124-45E (p11, p27). The division lists Ōsakayama
+    Maru sunk in MI-27 with no time or position; JANAC credits PETO with AISAKASAN MARU, 6,923 tons, at the form's
+    position. The pairing rests on JANAC (inferred)
+  janac:
+    - {ship: AISAKASAN MARU, date: 1944-11-18, type: Cargo, tons: "6,923", lat_raw: 33-50N, lon_raw: 124-44E,
+       agent: PETO, probable: false, ref: janac:4/p76, appendix: janac:6/p28}
+- attack: Attack 3
+  record: J06
+  relation: possible
+  note: the chart brackets MI-27's four losses from 2210 I on the 17th to 0700 I on the 18th; PETO's two sinkings fall inside it
+- attack: Attack 4
+  record: J05
+  relation: probable
+  note: >-
+    PETO fired at 0534 K (0434 I) at a ship of about 3,000 tons lying stopped with two escorts and saw her sink in six
+    minutes (p12, p29). The division lists Chinkai Maru, 2,827 tons, sunk in MI-27 with no time or position; JANAC
+    credits PETO with CHINKAI MARU, 2,827 tons, at the form's position
+  janac:
+    - {ship: CHINKAI MARU, date: 1944-11-18, type: Cargo, tons: "2,827", lat_raw: 33-39N, lon_raw: 124-26E,
+       agent: PETO, probable: false, ref: janac:4/p76, appendix: janac:6/p28}
+- attack: Attack 4
+  record: J06
+  relation: possible
+  note: inside the chart's bracket, as Attack 3
+- attack: Attack 4
+  record: J07
+  relation: possible
+  note: the summary's 億?丸 has the same 2,827 tons

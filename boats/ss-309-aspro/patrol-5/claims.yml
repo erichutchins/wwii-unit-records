@@ -1,0 +1,40 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# ASPRO kept zone H (-8); the Japanese records keep zone I (-9), an hour ahead. JANAC (janac:6/p2) credits her with
+# AZUCHISAN MARU (2 October 1944) and MACASSAR MARU (7 October), both janac:4/p70.
+- attack: Attack 1
+  record: J01
+  relation: miss
+  note: >-
+    ASPRO fired six torpedoes at a southbound convoy hugging the Luzon coast at 1238 H (1338 I) on 30 September, heard
+    two timed hits and breaking-up noises, and from 1242 H received 43 depth charges (p08, p33). The escorts and the 901st
+    Air Group claimed a submarine at 1340 I, three miles from the form's position. The division's lists have no ship lost
+    or damaged that day, and JANAC credits nothing
+- attack: Attack 2
+  record: J02
+  relation: probable
+  note: >-
+    Four bow torpedoes at the tanker of a two-ship convoy hugging the coast south of Cape Bojeador at 0846 H (0946 I) on
+    2 October; two hits, and at 0852 the ship was seen going down by the bow (p12, p34). The chart has Azuchisan Maru sunk
+    at the form's position, its hour illegible after 11 (I); JANAC credits ASPRO with AZUCHISAN MARU, a cargo ship, there.
+    ASPRO took her for a tanker, and the list's hour is half lost, so probable
+  janac:
+    - {ship: AZUCHISAN MARU, date: 1944-10-02, type: Cargo, tons: "6,888", lat_raw: 18-25N, lon_raw: 120-32E,
+       agent: ASPRO, probable: false, ref: janac:4/p70, appendix: janac:6/p2}
+- attack: Attack 3
+  record: J03
+  relation: miss
+  note: >-
+    After her stern shot at the second ship (0955-43 H) ASPRO was bombed seven times from 0958 to 1020 H, 1058-1120 I
+    (p13). The 701st Air Group's medium attack aircraft from Aparri claimed a submarine "certain" at 1102 I at
+    18° 26'N 120° 32'E: this is that bombing, at the same moment and place. No second loss is recorded: the ship she hit was found adrift next morning and sunk by Attack 4, which the division's lists do not record
+- attack: Attack 6
+  record: J04
+  relation: hit
+  note: >-
+    ASPRO fired four bow torpedoes at a large freighter in the second group of HOE's convoy at 0456-30 H (0556 I) on
+    7 October, heard three hits and saw the ship settle and go under to the deck house (p18, p39). The division's list
+    has Makassar Maru sunk at 0510 I and the chart at 0610? I, both at 17° 46'N 119° 56-57'E, eight miles from the form's
+    position; JANAC credits ASPRO with MACASSAR MARU there
+  janac:
+    - {ship: MACASSAR MARU, date: 1944-10-07, type: Passenger-Cargo, tons: "4,026", lat_raw: 17-54N, lon_raw: 119-57E,
+       agent: ASPRO, probable: false, ref: janac:4/p70, appendix: janac:6/p2}

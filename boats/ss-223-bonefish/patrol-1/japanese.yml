@@ -1,0 +1,71 @@
+# The Japanese record of BONEFISH's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the 1st Surface Escort Division's diary (第一海上護衛隊戦時日誌), its September 1943 convoy charts (jacar:C08030139800
+# p29, Takao to Shōnan; p33, Moji to Shōnan) and its October 1943 statistics table (jacar:C08030139900 p08); convoys/marks.csv.
+# The charts draw each convoy as a line across the days of the month (概位々置線, approximate positions) and write the
+# attacks beside it; the October charts carry no marks, and the October table lists the month's losses by name only.
+# The Navy General Staff's summary for September-October 1943 (jacar:C16120658500, C16120658600; convoys/attacked-ships.csv)
+# has none of these ships. Its 25 September line, Kirishima Maru sunk west of the Spratlys at 1530 (the chart: 1415,
+# N7-50 E112-30, convoy サ12), is the ship BONEFISH saw burning that evening and took for BOWFIN's. The chart's other
+# 27 September mark, Kōshin Maru (廣進丸) missed by one torpedo at 0211 near N11-3? E10?-52, is not BONEFISH's: she
+# sighted convoy smoke at 0208 H and fired nothing until 0637 H.
+- id: J01
+  source: jacar:C08030139800
+  page: p33
+  ship: Seishin Maru (誠心丸)
+  convoy: サ12
+  event: attacked
+  date: 1943-09-25
+  zone: I
+  place: beside Kirishima Maru's loss, N7-50 E112-30, on the line of the northbound convoy サ12 (Shōnan to Moji)
+  original: 誠心丸 ∞<×4 被害ナシ
+  translation: Seishin Maru, 4 torpedoes, no damage
+  note: >-
+    Written under the Kirishima Maru line (霧島丸(雷撃)沈没 25日1415 N7-50 E112-30) with no time or position of its own;
+    convoy サ12 by position (marks.csv)
+- id: J02
+  source: jacar:C08030139800
+  page: p33
+  ship: Ashizuri (足摺), fleet oiler
+  convoy: サ12
+  event: attacked
+  date: 1943-09-25
+  zone: I
+  place: as J01
+  original: 足摺 ∞<×2 被害ナシ
+  translation: Ashizuri, 2 torpedoes, no damage
+- id: J03
+  source: jacar:C08030139800
+  page: p29
+  ship: Kashima Maru (鹿島丸)
+  convoy: '428'
+  event: sank
+  date: 1943-09-27
+  time: '1055'
+  zone: I
+  lat_raw: 10-10N
+  lon_raw: 109-40E
+  place: on the line of convoy 428, southbound from Takao (Mako) to Shōnan, off the coast of French Indo-China
+  original: 鹿島丸 ∞<×2 沈没 27日1055 N10-10 E109-40
+  translation: Kashima Maru, 2 torpedoes, sunk, 27th 1055, N10-10 E109-40
+- id: J04
+  source: jacar:C08030139900
+  page: p08
+  ship: Teibi Maru (帝美丸)
+  event: sank
+  zone: I
+  place: not written
+  original: 被害 (イ)沈没 … 帝美丸 五十鈴川丸 …
+  translation: 'Losses: (a) sunk: … Teibi Maru, Isuzugawa Maru …'
+  note: >-
+    The October 1943 statistics table's list of the month's losses (記事 2) names seven ships sunk and two damaged with no
+    dates or places; the October charts (p09-p16) carry no attack or loss marks
+- id: J05
+  source: jacar:C08030139900
+  page: p08
+  ship: Isuzugawa Maru (五十鈴川丸)
+  event: sank
+  zone: I
+  place: not written
+  original: 被害 (イ)沈没 … 帝美丸 五十鈴川丸 …
+  translation: 'Losses: (a) sunk: … Teibi Maru, Isuzugawa Maru …'
+  note: As J04

@@ -1,0 +1,70 @@
+# The Japanese record of SEAWOLF's Twelfth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary for January 1944 (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120659200;
+# convoys/attacked-ships.csv): the day pages (p03, p05) and the month's list of ships sunk and damaged (p10-p11).
+# Handwritten; zone I (Tokyo time), which SEAWOLF kept in the East China Sea.
+- id: J01
+  source: jacar:C16120659200
+  page: p03
+  convoy: eight ships, escort Karukaya
+  ship: ?島丸 (army ship, A), 2,523 tons; the month's list (p10) names her 飛鳥丸 (Asuka Maru), army, 2,523 tons
+  event: torpedoed
+  date: 1944-01-10
+  time: '1230'
+  zone: I
+  place: about 80 nm N of Naha
+  original: 船団8隻(護衛艦 刈萱)那覇北方約80′ニテ雷撃ヲ受ク / ?島丸(A 2523t) 沈没 ?春丸(A 5447t) 沈没
+  translation: >-
+    A convoy of eight ships (escort Karukaya) torpedoed about 80 nm north of Naha. ?shima Maru (army, 2,523 tons) sunk;
+    ?haru Maru (army, 5,447 tons) sunk
+  note: >-
+    The day page's first character is not clearly legible; the month's list (p10, 1230, 80 nm north of Naha, escort
+    Karukaya, 'torpedoed by an enemy submarine') writes 飛鳥丸. JANAC's ASUKA MARU is 7,523 tons
+- id: J02
+  source: jacar:C16120659200
+  page: p03
+  convoy: eight ships, escort Karukaya
+  ship: ?春丸 (army ship, A), 5,447 tons; the month's list (p10) names her 弥彦丸? (Yahiko Maru?), army, 5,447 tons
+  event: torpedoed
+  date: 1944-01-10
+  time: '1230'
+  zone: I
+  place: about 80 nm N of Naha
+  original: 船団8隻(護衛艦 刈萱)那覇北方約80′ニテ雷撃ヲ受ク / ?島丸(A 2523t) 沈没 ?春丸(A 5447t) 沈没
+  translation: >-
+    The same entry: ?haru Maru (army, 5,447 tons) sunk
+  note: >-
+    The name is written twice and is not clearly legible on the day page; the month's list (p10) reads like 弥彦丸.
+    Both pages enter her loss under 1230 on the 10th, not the next morning. JANAC's YAHIKO MARU is 5,747 tons, sunk on
+    the 11th
+- id: J03
+  source: jacar:C16120659200
+  page: p03
+  convoy: eight ships, escort Karukaya
+  ship: 月?丸 (civilian ship, C), 6,440 tons; the month's list (p11) names her 月詳丸?, civilian, 6,440 tons
+  event: torpedoed
+  date: 1944-01-10
+  time: '2258'
+  zone: I
+  place: about 70 nm N of Naha
+  original: 那覇北方約70′ニテ同右再度雷撃ヲ受ク / 月?丸(C 6440t) 損傷
+  translation: >-
+    The same convoy torpedoed again about 70 nm north of Naha. 月?丸 (civilian, 6,440 tons) damaged
+  note: >-
+    The second character is not clearly legible; an arrow adds 沈? (sunk?) under the entry. The month's list (p11) has
+    her under damaged at 2258. JANAC's GETSUYO MARU is 6,440 tons, sunk on the 10th
+- id: J04
+  source: jacar:C16120659200
+  page: p05
+  ship: 山鶴丸 (Yamazuru Maru; navy ship, B, cargo), 3,651 tons
+  event: torpedoed
+  date: 1944-01-14
+  time: '2036'
+  zone: I
+  lat_raw: 28-25N
+  lon_raw: 133-30E
+  original: 山鶴丸(B貨 3651t) 28-25N 133-30Eニテ敵潜ノ雷撃ヲ受ク 護衛艦 W18 怒和島 第七玉丸 / 沈没
+  translation: >-
+    Yamazuru Maru (navy cargo ship, 3,651 tons) torpedoed by an enemy submarine at 28-25N 133-30E; escorts
+    Minesweeper No. 18, Nuwajima, No. 7 Tama Maru. Sunk
+  note: >-
+    The name is not certain (山鶴? 山鷗?). The month's list (p10) has her sunk at 2026, special transport (特運)

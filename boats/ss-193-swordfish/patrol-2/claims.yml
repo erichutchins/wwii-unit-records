@@ -1,0 +1,29 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# SWORDFISH's narrative types zone H (-8); the Japanese summary is in zone I (-9).
+- attack: Attack 1
+  record: J01
+  relation: probable
+  note: >-
+    SWORDFISH fired two torpedoes at 1238 H (1338 I) at a 7,000-ton cargo ship at anchor in lower Lembeh Strait off
+    Kema, heard two explosions and saw her listing; four minutes later two more at a 10,000-ton ship (Attack 2). The
+    summary has a submarine torpedo attack at about 1400 I at the anchorage north of Kema, with two ships sunk, the
+    auxiliary gunboat Myōken Maru and a transport. JANAC credits SWORDFISH with MYOKEN MARU. Which torpedoes hit which
+    ship the records do not say
+  janac:
+    - {ship: Myoken Maru, date: 1942-01-24, type: Cargo, tons: "4,124", lat_raw: 1-22N, lon_raw: 125-05E,
+       agent: SWORDFISH, probable: false, ref: janac:4/p29, appendix: janac:6/p47}
+- attack: Attack 2
+  record: J02
+  relation: possible
+  note: >-
+    The second target, taken for a 10,000-ton HOKUROKU MARU class ship, was hit once at 1242 H by the sound of it.
+    The summary's second ship sunk at Kema, the transport Banjō Maru (?), is not in JANAC
+- attack: Attack 6
+  record: J03
+  relation: possible
+  note: >-
+    SWORDFISH fired two stern torpedoes at 0947 H (1047 I) off Subic Bay at a small tanker (3,100 tons), heard one
+    explosion, and was depth-charged eight times by an OTORI class torpedo boat; at 1318 she saw heavy black smoke
+    near the Bataan peninsula. The summary has a ship on patrol outside Manila Bay torpedoed, counter-attacking and
+    claiming the submarine sunk by depth charges, with no damage written. The place and the counter-attack agree; the
+    summary's ship is a patrol vessel, not a tanker. JANAC credits nothing on 19 February

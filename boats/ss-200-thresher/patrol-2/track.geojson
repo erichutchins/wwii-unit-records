@@ -1,0 +1,779 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1941-12-30T22:30Z",
+    "end": "1942-02-26T22:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      177.5,
+      13.0
+     ],
+     [
+      171.9667,
+      7.1667
+     ],
+     [
+      171.7,
+      6.9667
+     ],
+     [
+      171.1167,
+      7.2333
+     ],
+     [
+      171.0667,
+      7.25
+     ],
+     [
+      171.5833,
+      7.4833
+     ],
+     [
+      171.75,
+      7.3667
+     ],
+     [
+      171.8333,
+      6.1667
+     ],
+     [
+      171.8333,
+      6.1667
+     ],
+     [
+      170.5,
+      6.5
+     ],
+     [
+      144.8667,
+      13.9667
+     ],
+     [
+      144.75,
+      13.5833
+     ],
+     [
+      145.2,
+      13.9167
+     ],
+     [
+      145.1667,
+      14.0833
+     ],
+     [
+      145.4167,
+      14.5833
+     ],
+     [
+      145.4167,
+      14.5833
+     ],
+     [
+      145.4167,
+      14.5833
+     ],
+     [
+      146.7833,
+      15.2
+     ],
+     [
+      148.3333,
+      15.6667
+     ],
+     [
+      148.3333,
+      15.6667
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "left Pearl Harbor",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1941-12-30T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1941-12-30 1200(WX)",
+    "page": "rg38-133888134/p03",
+    "note": "'Period from December 30, 1941 to February 26, 1942.'",
+    "fix": "placed at Pearl Harbor (assumed); no time typed, noon assumed; no zone typed, WX (-10 1/2), Hawaii's, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-05T18:21Z",
+    "lat_raw": "13-00N",
+    "lon_raw": "177-30E",
+    "typed": " ",
+    "local": "1942-01-06 0621(M)",
+    "page": "rg38-133888134/p07",
+    "note": "'Single engine low wing monoplane, not well observed. 500 miles northeast of MARSHALLS.' (narrative p03: 'on a westerly course heading at this vessel. After diving stayed submerged for the rest of the day')",
+    "fix": "placed 500 nm northeast of Arno on the run from Pearl, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     177.5,
+     13.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Arno",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-10T00:00Z",
+    "lat_raw": "7-10N",
+    "lon_raw": "171-58E",
+    "typed": " ",
+    "local": "1942-01-10 1200(M)",
+    "page": "rg38-133888134/p03",
+    "note": "'On January 10 sighted ARNO and made observations from northeast to southeast points. Nothing of interest seen.' (9 January: 'arrived in assigned area and headed for ARNO ATOLL, but land fall was missed that day')",
+    "fix": "placed off the eastern side of Arno, assumed; no time typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.9667,
+     7.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "south coast of Arno",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-11T00:00Z",
+    "lat_raw": "6-58N",
+    "lon_raw": "171-42E",
+    "typed": " ",
+    "local": "1942-01-11 1200(M)",
+    "page": "rg38-133888134/p03",
+    "note": "'observed south coast of ARNO, and sighted new radio masts about 3 miles west of Observation Spot, INE Island. No ships seen at INE Anchorage. Rounded western side of ARNO before dark that night.'",
+    "fix": "placed off Ine on Arno's south coast, assumed; no time typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.7,
+     6.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Majuro",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-11T18:15Z",
+    "lat_raw": "7-14N",
+    "lon_raw": "171-07E",
+    "typed": " ",
+    "local": "1942-01-12 0615(M)",
+    "page": "rg38-133888134/p03",
+    "note": "'made landfall on first periscope observation on north coast of MAJURO about 4 miles east of channel entrance.' (the narrative types (-12); the ships table, p07, (-11))",
+    "fix": "placed 4 nm east of the Calalin channel, Majuro, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.1167,
+     7.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-01-11T19:15Z",
+    "lat_raw": "7-13N",
+    "lon_raw": "171-02E",
+    "typed": " ",
+    "local": "1942-01-12 0615(L)",
+    "page": "rg38-133888134/p07",
+    "note": "'1500 ton freighter' course 270 speed 15, 'Entrance MAJURO' (the narrative, p03: 0615 (-12); 'closest range obtained was 5,000 yards before freighter went behind the reefs')",
+    "fix": "placed at the Calalin channel entrance, Majuro, assumed; the table types (-11), the narrative (-12)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.0333,
+     7.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Majuro lagoon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-12T00:00Z",
+    "lat_raw": "7-15N",
+    "lon_raw": "171-04E",
+    "typed": " ",
+    "local": "1942-01-12 1200(M)",
+    "page": "rg38-133888134/p03",
+    "note": "'Took up position off supposed lagoon entrance and at 1200 (-12) the freighter was sighted coming out of the lagoon... The freighter passed about two (2) miles away.'",
+    "fix": "placed off the Calalin channel, Majuro, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.0667,
+     7.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "north of Arno",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-12T12:30Z",
+    "lat_raw": "7-29N",
+    "lon_raw": "171-35E",
+    "typed": " ",
+    "local": "1942-01-13 0030(M)",
+    "page": "rg38-133888134/p03",
+    "note": "'about 12 miles north of Northwest Point, ARNO ATOLL sighted one green rocket. Shortly thereafter sighted one dim very low light and dove.'",
+    "fix": "placed 12 nm north of Arno's northwest point, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.5833,
+     7.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off north Arno",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-14T11:00Z",
+    "lat_raw": "7-22N",
+    "lon_raw": "171-45E",
+    "typed": " ",
+    "local": "1942-01-14 2300(M)",
+    "page": "rg38-133888134/p04",
+    "note": "'patrolled off northern coast of ARNO, no ships being sighted inside lagoon. At 2300 sighted a rocket (reddish tinge) and dove. At 2400 surfaced'",
+    "fix": "placed off Arno's north coast, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.75,
+     7.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Mili",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-16T00:00Z",
+    "lat_raw": "6-10N",
+    "lon_raw": "171-50E",
+    "typed": " ",
+    "local": "1942-01-16 1200(M)",
+    "page": "rg38-133888134/p04",
+    "note": "'MILI was observed on January 16-17, 1942 and nothing was seen in the lagoon or RHIN harbor.'",
+    "fix": "placed off Mili, assumed; no time typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.8333,
+     6.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "revisit ends",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-22T00:00Z",
+    "lat_raw": "6-10N",
+    "lon_raw": "171-50E",
+    "typed": " ",
+    "local": "1942-01-22 1200(M)",
+    "page": "rg38-133888134/p04",
+    "note": "'decided to revisit islands in same order as before, which was completed by January 22, 1942.'",
+    "fix": "placed off Mili, the last of the order, assumed; no time typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.8333,
+     6.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "left area",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-01-23T00:00Z",
+    "lat_raw": "6-30N",
+    "lon_raw": "170-30E",
+    "typed": " ",
+    "local": "1942-01-23 1200(M)",
+    "page": "rg38-133888134/p04",
+    "note": "'departed from Area -- enroute Area -- (GUAM - SAIPAN). It was decided to make the entire trip submerged during daylight'",
+    "fix": "placed west of Mili on the way to Guam, assumed; no time typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.5,
+     6.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Guam",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-03T18:02Z",
+    "lat_raw": "13-58N",
+    "lon_raw": "144-52E",
+    "typed": " ",
+    "local": "1942-02-04 0402(K)",
+    "page": "rg38-133888134/p04",
+    "note": "'arrived on station, the island of GUAM being sighted about twenty miles distant in very bright moonlight. At 0402 (- 10) sighted a ship ahead and dove.'",
+    "fix": "placed 20 nm north of Ritidian Point, Guam, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.8667,
+     13.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-02-03T18:02Z",
+    "lat_raw": "13-49N",
+    "lon_raw": "144-52E",
+    "typed": " ",
+    "local": "1942-02-04 0402(K)",
+    "page": "rg38-133888134/p07",
+    "note": "'Freighter (?)' course 'SW(?)', '10 miles North of GUAM.' ('Propeller sounds grew weaker and were soon lost')",
+    "fix": "placed 10 nm north of Ritidian Point, Guam, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.8667,
+     13.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-02-03T20:27Z",
+    "lat_raw": "13-35N",
+    "lon_raw": "144-45E",
+    "typed": " ",
+    "local": "1942-02-04 0627(K)",
+    "page": "rg38-133888134/p07",
+    "note": "'PALAU MARU' course 195 speed 15, '7 miles North AGANA, GUAM - Torpedoed.' (narrative p04 types the sighting 'At 0o27 (- 10)')",
+    "fix": "placed 7 nm north of Agana, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.75,
+     13.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-03T20:43Z",
+    "lat_raw": "13-35N",
+    "lon_raw": "144-45E",
+    "typed": " ",
+    "local": "1942-02-04 0643(K)",
+    "page": "rg38-133888134/p04",
+    "note": "'At 0643 (- 10) fired a spread of 3 torpedoes at six second intervals, and one hit was obtained... Immediately after the explosion the enemy's propellers slowed down rapidly and stopped... Three more torpedoes were fired about 0646 (- 10) but all missed... When last seen it was definitely down by the bow, stern high and rolling heavily.' (p05: 'approximately 7 miles north of AGANA, GUAM. The ship attacked looked very much like the PALAU MARU (4495 tons)')",
+    "fix": "placed 7 nm north of Agana, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.75,
+     13.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-02-04T04:33Z",
+    "lat_raw": "14-09N",
+    "lon_raw": "144-57E",
+    "typed": " ",
+    "local": "1942-02-04 1433(K)",
+    "page": "rg38-133888134/p07",
+    "note": "'Freighter' course 045 speed 12, '15 miles West of ROTA.' (narrative p05: 'a large freighter about 7 miles ahead on an impossible course for attack')",
+    "fix": "placed 15 nm west of Rota, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.95,
+     14.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "south of Rota",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-04T17:08Z",
+    "lat_raw": "13-55N",
+    "lon_raw": "145-12E",
+    "typed": " ",
+    "local": "1942-02-05 0308(K)",
+    "page": "rg38-133888134/p05",
+    "note": "'At 0308 (-10) when south of ROTA sighted a ship and dove. After diving could not pick up propeller sounds of any heavy ship but some minutes later did pick up sounds very much like that of a fast moving motor boat.' (the narrative types 0306 or 0308; the table, p07, 0308)",
+    "fix": "placed south of Rota, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.2,
+     13.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-02-04T17:08Z",
+    "lat_raw": "13-49N",
+    "lon_raw": "145-12E",
+    "typed": " ",
+    "local": "1942-02-05 0308(K)",
+    "page": "rg38-133888134/p07",
+    "note": "'(?)' course '030(?)', '20 miles South of ROTA.'",
+    "fix": "placed 20 nm south of Rota, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.2,
+     13.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-02-04T21:29Z",
+    "lat_raw": "13-54N",
+    "lon_raw": "144-55E",
+    "typed": " ",
+    "local": "1942-02-05 0729(K)",
+    "page": "rg38-133888134/p07",
+    "note": "'ATSUTA SAN MARU' course 'Various' speed 15, '15 miles North of GUAM.' (narrative p05: 'appeared to be coming up east side of GUAM... at about 6000 yards it took a zig of 90 away')",
+    "fix": "placed 15 nm north of Guam, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.9167,
+     13.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Sasanhaya Bay",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-05T02:00Z",
+    "lat_raw": "14-05N",
+    "lon_raw": "145-10E",
+    "typed": " ",
+    "local": "1942-02-05 1200(K)",
+    "page": "rg38-133888134/p05",
+    "note": "'During the day observed SANHAJA Bay, ROTA, no ships were seen, but several apparently new buildings were seen.'",
+    "fix": "placed off Sasanhaya Bay, Rota, assumed; no time typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.1667,
+     14.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Rota-Tinian",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-06T02:00Z",
+    "lat_raw": "14-35N",
+    "lon_raw": "145-25E",
+    "typed": " ",
+    "local": "1942-02-06 1200(K)",
+    "page": "rg38-133888134/p05",
+    "note": "'patrolled between ROTA and TINIAN, nothing sighted, observed current 2 to 3 knots to west.'",
+    "fix": "placed between Rota and Tinian, assumed; no time typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.4167,
+     14.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-06T22:00Z",
+    "lat_raw": "14-35N",
+    "lon_raw": "145-25E",
+    "typed": " ",
+    "local": "1942-02-07 0800(K)",
+    "page": "rg38-133888134/p07",
+    "note": "'Monoplane at great distance between ROTA and TINIAN.' (narrative p05: 'In early morning sighted one monoplane at great distance while submerged')",
+    "fix": "placed between Rota and Tinian, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.4167,
+     14.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "sound contact",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-07T00:00Z",
+    "lat_raw": "14-35N",
+    "lon_raw": "145-25E",
+    "typed": " ",
+    "local": "1942-02-07 1000(K)",
+    "page": "rg38-133888134/p05",
+    "note": "'At 1000 (-10) picked up noise on sound gear which sounded like a reciprocating pump... it seems very probable to have come from a submerged submarine, nothing could be seen by periscope.'",
+    "fix": "placed between Rota and Tinian, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.4167,
+     14.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "east of Saipan",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-07T19:14Z",
+    "lat_raw": "15-12N",
+    "lon_raw": "146-47E",
+    "typed": " ",
+    "local": "1942-02-08 0514(K)",
+    "page": "rg38-133888134/p05",
+    "note": "'At 0514 (-10) sighted a red rocket very close slightly on port bow. Dove deep expecting attack but not even propeller noises heard. Position about 60 miles east of SAIPAN.'",
+    "fix": "placed 60 nm east of Saipan, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     146.7833,
+     15.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "the cross roads",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-09T02:00Z",
+    "lat_raw": "15-40N",
+    "lon_raw": "148-20E",
+    "typed": " ",
+    "local": "1942-02-09 1200(K)",
+    "page": "rg38-133888134/p06",
+    "note": "'Spent February 9, 1942 patrolling the cross road between SAIPAN - WAKE and TOKYO - TRUK.'",
+    "fix": "placed where the Saipan-Wake and Tokyo-Truk lines cross, assumed; no time typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.3333,
+     15.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "return begins",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-10T02:00Z",
+    "lat_raw": "15-40N",
+    "lon_raw": "148-20E",
+    "typed": " ",
+    "local": "1942-02-10 1200(K)",
+    "page": "rg38-133888134/p06",
+    "note": "'started return trip, deciding to run submerged until past WAKE due to reported 600 mile heavy bomber scouting from the MARSHALLS'",
+    "fix": "placed at the cross roads, assumed; no time typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.3333,
+     15.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "entered Pearl Harbor",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-02-26T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-02-26 1200(WX)",
+    "page": "rg38-133888134/p06",
+    "note": "'nothing of interest except an attack by own PBY plane on February 24, 1942 which resulted in no damage. On February 26, 1942 entered Pearl Harbor with prearranged escorts.'",
+    "fix": "placed at Pearl Harbor (assumed); no time typed, noon assumed; no zone typed, WX (-10 1/2) assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

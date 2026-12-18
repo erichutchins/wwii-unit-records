@@ -1,0 +1,1055 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1942-03-15T11:04Z",
+    "end": "1942-05-07T04:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      115.7333,
+      -32.05
+     ],
+     [
+      115.8333,
+      -8.9167
+     ],
+     [
+      115.8333,
+      -8.25
+     ],
+     [
+      117.1667,
+      -6.1667
+     ],
+     [
+      119.1667,
+      -5.4167
+     ],
+     [
+      119.0,
+      -5.65
+     ],
+     [
+      118.5833,
+      -2.6667
+     ],
+     [
+      119.7,
+      0.8333
+     ],
+     [
+      119.2,
+      1.0
+     ],
+     [
+      119.3167,
+      0.6
+     ],
+     [
+      119.4167,
+      -0.1667
+     ],
+     [
+      119.3333,
+      0.25
+     ],
+     [
+      119.4167,
+      0.9167
+     ],
+     [
+      118.1667,
+      3.3333
+     ],
+     [
+      118.3333,
+      3.4167
+     ],
+     [
+      118.25,
+      3.3333
+     ],
+     [
+      120.1667,
+      2.1667
+     ],
+     [
+      120.0833,
+      1.6667
+     ],
+     [
+      119.5,
+      0.75
+     ],
+     [
+      118.5833,
+      -2.8333
+     ],
+     [
+      118.75,
+      -3.6667
+     ],
+     [
+      118.75,
+      -3.75
+     ],
+     [
+      118.75,
+      -3.6667
+     ],
+     [
+      117.5,
+      -5.5
+     ],
+     [
+      115.75,
+      -8.0833
+     ],
+     [
+      115.75,
+      -8.6667
+     ],
+     [
+      115.25,
+      -10.5
+     ],
+     [
+      114.5,
+      -11.5
+     ],
+     [
+      109.0333,
+      -7.8
+     ],
+     [
+      109.0,
+      -7.8
+     ],
+     [
+      109.0,
+      -7.7833
+     ],
+     [
+      110.5,
+      -11.5
+     ],
+     [
+      111.5,
+      -15.5
+     ],
+     [
+      112.5,
+      -21.0
+     ],
+     [
+      113.5,
+      -26.0
+     ],
+     [
+      113.6667,
+      -26.5
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "underway from Fremantle",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-15T11:04Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "typed": " ",
+    "local": "1942-03-15 1904(H)",
+    "page": "rg38-74852158/p25",
+    "note": "'1904 underway from Frematle, W.A., enroute to assigned station.'",
+    "fix": "placed at Fremantle; the report types no zone, H (-8) assumed throughout"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok landfall",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-24T21:00Z",
+    "lat_raw": "08-55S",
+    "lon_raw": "115-50E",
+    "typed": " ",
+    "local": "1942-03-25 0500(H)",
+    "page": "rg38-74852158/p26",
+    "note": "'Made landfall on Lombok prior to dawn.'",
+    "fix": "placed at the south entrance of Lombok Strait (assumed); time 'prior to dawn', assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8333,
+     -8.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "surfaced north of Lombok Strait",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-25T10:50Z",
+    "lat_raw": "08-15S",
+    "lon_raw": "115-50E",
+    "typed": " ",
+    "local": "1942-03-25 1850(H)",
+    "page": "rg38-74852158/p27",
+    "note": "'Dove at dawn and proceeded through Lombok Strait submerged on fair tide. No difficulties. Surfaced at 1850'",
+    "fix": "placed at the north end of Lombok Strait (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8333,
+     -8.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "DeBril Bank passed",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-26T19:00Z",
+    "lat_raw": "06-10S",
+    "lon_raw": "117-10E",
+    "typed": " ",
+    "local": "1942-03-27 0300(H)",
+    "page": "rg38-74852158/p27",
+    "note": "'After passing longitude of DeBril Bank, slowed to 6 knots, on course east.'",
+    "fix": "placed south of the Brill (De Bril) Bank (assumed; the report gives no position or time)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.1667,
+     -6.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off SW of Makassar",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-29T04:00Z",
+    "lat_raw": "05-25S",
+    "lon_raw": "119-10E",
+    "typed": " ",
+    "local": "1942-03-29 1200(H)",
+    "page": "rg38-74852158/p28",
+    "note": "'Patrolling on surface as before SW of Makassar City, Celebes.'",
+    "fix": "placed south-west of Makassar (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.1667,
+     -5.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Attack 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-30T01:15Z",
+    "lat_raw": "05-39S",
+    "lon_raw": "119-00E",
+    "typed": " ",
+    "local": "1942-03-30 0915(H)",
+    "page": "rg38-74852158/p28",
+    "note": "'At 0915 fired two (2) torpedoes from stern tubes ... One torpedo hit just forward of bridge ... Six minutes later she sank.'",
+    "fix": "placed at JANAC's position for CHOKO MARU (janac:6/p47); the report says only 'off SW entrance Makassar City'"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.0,
+     -5.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Cape William",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-03-31T04:00Z",
+    "lat_raw": "02-40S",
+    "lon_raw": "118-35E",
+    "typed": " ",
+    "local": "1942-03-31 1200(H)",
+    "page": "rg38-74852158/p30",
+    "note": "'Dove at dawn, proceeding northward through deep water passage off Cape William.'",
+    "fix": "placed west of Cape William, Celebes, as in CREVALLE 4 (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.5833,
+     -2.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off North Watcher",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-02T04:00Z",
+    "lat_raw": "00-50N",
+    "lon_raw": "119-42E",
+    "typed": " ",
+    "local": "1942-04-02 1200(H)",
+    "page": "rg38-74852158/p30",
+    "note": "'Dove at dawn off North Watches (not burning).'",
+    "fix": "placed off North Watcher (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7,
+     0.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Mangkalihat Light",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-03T04:00Z",
+    "lat_raw": "01-00N",
+    "lon_raw": "119-12E",
+    "typed": " ",
+    "local": "1942-04-03 1200(H)",
+    "page": "rg38-74852158/p30",
+    "note": "'proceeding from station off North Watches to a point about 12 miles off Mangkalihat Light ... Submerged at dawn, and patrolled back and forth off the light'",
+    "fix": "placed 12 miles east of Mangkalihat (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.2,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Attack 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-03T15:28Z",
+    "lat_raw": "00-36N",
+    "lon_raw": "119-19E",
+    "typed": " ",
+    "local": "1942-04-03 2328(H)",
+    "page": "rg38-74852158/p31",
+    "note": "'at 2328, at range of 2500 yds, fired three fish at DD ... Torpedo hit him right at the bridge ... at 2337 fired three (3) fish aft ... They all missed ... At 2342 let him have this one. It hit him just abreast the foremast'",
+    "fix": "placed at JANAC's position for the UNKNOWN frigate probably sunk on 3 April (janac:6/p47); the report gives none"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.3167,
+     0.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "across the North Watcher-Makassar track",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-04T04:00Z",
+    "lat_raw": "00-10S",
+    "lon_raw": "119-25E",
+    "typed": " ",
+    "local": "1942-04-04 1200(H)",
+    "page": "rg38-74852158/p33",
+    "note": "'Dove at dawn. Patrolled back and forth (5 mile legs) across estimated track from N. Watcher to Makassar City.'",
+    "fix": "placed on the line from North Watcher to Makassar (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.4167,
+     -0.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Attack 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-06T04:42Z",
+    "lat_raw": "00-15N",
+    "lon_raw": "119-20E",
+    "typed": " ",
+    "local": "1942-04-06 1242(H)",
+    "page": "rg38-74852158/p33",
+    "note": "'1242 fired four (4) torpedoes forward by periscope ... (about 450 yards) ... one torpedo at least was heard to hit his side, but the range was at least 100 yards too close, and the torpedoes failed to arm.'",
+    "fix": "placed in Makassar Strait south of the Mangkalihat-North Watcher line, which she reached by the next dawn (assumed); the report gives no position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.3333,
+     0.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "between Mangkalihat and North Watcher",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-06T22:00Z",
+    "lat_raw": "00-55N",
+    "lon_raw": "119-25E",
+    "typed": " ",
+    "local": "1942-04-07 0600(H)",
+    "page": "rg38-74852158/p34",
+    "note": "'Submerged at dawn between Mangahalat and N. Watcher lights, continuing to N.E.'",
+    "fix": "placed midway between Mangkalihat and North Watcher (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.4167,
+     0.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Tarakan",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-09T04:00Z",
+    "lat_raw": "03-20N",
+    "lon_raw": "118-10E",
+    "typed": " ",
+    "local": "1942-04-09 1200(H)",
+    "page": "rg38-74852158/p35",
+    "note": "'Patrolling on surface off Tarakan. Dove at dawn, surfaced at dusk. No contacts.'",
+    "fix": "placed off Tarakan, on the Tarakan-Davao route (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.1667,
+     3.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Tarakan",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-11T04:00Z",
+    "lat_raw": "03-25N",
+    "lon_raw": "118-20E",
+    "typed": " ",
+    "local": "1942-04-11 1200(H)",
+    "page": "rg38-74852158/p35",
+    "note": "'Patrolling off Tarakan. Dove at dawn, surfaced at dusk. Nothing sighted.'",
+    "fix": "placed off Tarakan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.3333,
+     3.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Tarakan",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-13T04:00Z",
+    "lat_raw": "03-20N",
+    "lon_raw": "118-15E",
+    "typed": " ",
+    "local": "1942-04-13 1200(H)",
+    "page": "rg38-74852158/p35",
+    "note": "'Lying to on surface off Tarakan. Dove at dawn, surfaced at dusk. Nothing seen.'",
+    "fix": "placed off Tarakan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.25,
+     3.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Davao-Makassar route",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-16T04:00Z",
+    "lat_raw": "02-10N",
+    "lon_raw": "120-10E",
+    "typed": " ",
+    "local": "1942-04-16 1200(H)",
+    "page": "rg38-74852158/p36",
+    "note": "'Underway on surface, standing to S.E., to Davao - Makassar route. Dove at dawn, and at noon changed course to N.W.'",
+    "fix": "placed on the Davao-Makassar route north-east of North Watcher (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.1667,
+     2.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "NE of North Watcher Light",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-17T04:00Z",
+    "lat_raw": "01-40N",
+    "lon_raw": "120-05E",
+    "typed": " ",
+    "local": "1942-04-17 1200(H)",
+    "page": "rg38-74852158/p36",
+    "note": "'Lying to on surface on Davao - Makassar route N.E. of North Watcher Light. Dove at dawn, surfaced at dusk.'",
+    "fix": "placed north-east of North Watcher (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.0833,
+     1.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "toward North Watcher",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-18T04:00Z",
+    "lat_raw": "00-45N",
+    "lon_raw": "119-30E",
+    "typed": " ",
+    "local": "1942-04-18 1200(H)",
+    "page": "rg38-74852158/p36",
+    "note": "'standing to S.W. toward North Watcher. Dove at dawn on southerly course, standing down through the strait.'",
+    "fix": "placed in the strait west of North Watcher (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.5,
+     0.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Cape William",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-20T04:00Z",
+    "lat_raw": "02-50S",
+    "lon_raw": "118-35E",
+    "typed": " ",
+    "local": "1942-04-20 1200(H)",
+    "page": "rg38-74852158/p37",
+    "note": "'Patrolling in Makassar Strait on southerly course, off Cape William.'",
+    "fix": "placed off Cape William (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.5833,
+     -2.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Cape Mandar",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-22T04:00Z",
+    "lat_raw": "03-40S",
+    "lon_raw": "118-45E",
+    "typed": " ",
+    "local": "1942-04-22 1200(H)",
+    "page": "rg38-74852158/p37",
+    "note": "'Patrolling on surface off Cape Mandar'",
+    "fix": "placed off Cape Mandar, Celebes (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.75,
+     -3.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Cape Mandar, destroyers",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-23T10:43Z",
+    "lat_raw": "03-45S",
+    "lon_raw": "118-45E",
+    "typed": " ",
+    "local": "1942-04-23 1843(H)",
+    "page": "rg38-74852158/p37",
+    "note": "'At 1843, they were definitely identified as ships, as one of them turned a searchlight at us ... at least two of them were destroyers. Dove immediately'",
+    "fix": "placed off Cape Mandar (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.75,
+     -3.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Cape Mandar, ordered to Fremantle",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-24T11:00Z",
+    "lat_raw": "03-40S",
+    "lon_raw": "118-45E",
+    "typed": " ",
+    "local": "1942-04-24 1900(H)",
+    "page": "rg38-74852158/p38",
+    "note": "'On surface as before, patrolling off Cape Mandar. Dove at dawn, surfaced at dusk. No contacts. Received orders to return to Fremantle, so set course for Lombok Strait.'",
+    "fix": "placed off Cape Mandar (assumed); time 'dusk', assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.75,
+     -3.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "south Makassar Strait",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-25T04:00Z",
+    "lat_raw": "05-30S",
+    "lon_raw": "117-30E",
+    "typed": " ",
+    "local": "1942-04-25 1200(H)",
+    "page": "rg38-74852158/p38",
+    "note": "'Underway for Fremantle, W.A., in south Makassar, headed via Lombok. Dove at dawn, surfaced at dusk. Nothing sighted.'",
+    "fix": "placed in the south of Makassar Strait on the way to Lombok (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.5,
+     -5.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "landfall on Bali",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-25T21:20Z",
+    "lat_raw": "08-05S",
+    "lon_raw": "115-45E",
+    "typed": " ",
+    "local": "1942-04-26 0520(H)",
+    "page": "rg38-74852158/p38",
+    "note": "'At 0520, made landfall on Bali. Dove at dawn, and stood into north entrance Lombok Strait.'",
+    "fix": "placed at the north entrance of Lombok Strait (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.75,
+     -8.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "through Lombok Strait",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-26T11:00Z",
+    "lat_raw": "08-40S",
+    "lon_raw": "115-45E",
+    "typed": " ",
+    "local": "1942-04-26 1900(H)",
+    "page": "rg38-74852158/p38",
+    "note": "'At dusk, surfaced in Lombok Strait, and stood on through on surface. No patrols in this strait at this time.'",
+    "fix": "placed in Lombok Strait (assumed); time 'dusk', assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.75,
+     -8.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "en route Fremantle",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-27T04:00Z",
+    "lat_raw": "10-30S",
+    "lon_raw": "115-15E",
+    "typed": " ",
+    "local": "1942-04-27 1200(H)",
+    "page": "rg38-74852158/p38",
+    "note": "'Underway, enroute from patrol station to Fremantle, W.A. Dove at dawn. Surfaced at dusk; no contacts.'",
+    "fix": "placed on the way south from Lombok (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.25,
+     -10.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "ordered to Tjilatjap",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-27T17:25Z",
+    "lat_raw": "11-30S",
+    "lon_raw": "114-30E",
+    "typed": " ",
+    "local": "1942-04-28 0125(H)",
+    "page": "rg38-74852158/p38",
+    "note": "'At 0125 received orders to proceed to Tjilatjap and effect rescue party of R.A.F. on island off entrance. Changed course to head for Tjilatjap and increased speed to 17.5 knots.'",
+    "fix": "placed on the way south from Lombok (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5,
+     -11.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Chimiring light",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-29T13:50Z",
+    "lat_raw": "07-48S",
+    "lon_raw": "109-02E",
+    "typed": " ",
+    "local": "1942-04-29 2150(H)",
+    "page": "rg38-74852158/p39",
+    "note": "'At 2130 sighted land on port bow; at 2150 identified Chimiring light. Proceeded to position three miles S.E. of light, and put boat in water.'",
+    "fix": "placed three miles SE of Tjimiring light, Nusa Kambangan, off Tjilatjap (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.0333,
+     -7.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Tjilatjap, boat sent in",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-30T15:50Z",
+    "lat_raw": "07-48S",
+    "lon_raw": "109-00E",
+    "typed": " ",
+    "local": "1942-04-30 2350(H)",
+    "page": "rg38-74852158/p39",
+    "note": "'Went in to a point two miles south of light. At 2350, boat ... left ship to make close examination of cove, and search for party.'",
+    "fix": "placed two miles south of Tjimiring light (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.0,
+     -7.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Tjilatjap, boat returns",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-04-30T18:50Z",
+    "lat_raw": "07-47S",
+    "lon_raw": "109-00E",
+    "typed": " ",
+    "local": "1942-05-01 0250(H)",
+    "page": "rg38-74852158/p39",
+    "note": "'Lying to, one to one and half miles south of Chimiring Light ... At 0250 boat returned ... no one there ... Hoisted boat aboard, reported to CSAF, and proceeded to southward.'",
+    "fix": "placed south of Tjimiring light (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.0,
+     -7.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "en route Fremantle",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-05-02T04:00Z",
+    "lat_raw": "11-30S",
+    "lon_raw": "110-30E",
+    "typed": " ",
+    "local": "1942-05-02 1200(H)",
+    "page": "rg38-74852158/p39",
+    "note": "'On surface, proceeding to Fremantle, W.A. Dove at dawn, surfaced at dusk. No contacts.'",
+    "fix": "placed on the way south from Tjilatjap (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.5,
+     -11.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-05-02T23:18Z",
+    "lat_raw": "15-30S",
+    "lon_raw": "111-30E",
+    "typed": " ",
+    "local": "1942-05-03 0718(H)",
+    "page": "rg38-74852158/p40",
+    "note": "'At 0718 sighted plane overhead in vertical dive (est. alt. 10,000 ft); made quick dive to 150 feet ... plane appeared to be type 97-VS or 97-VIB, painted silver.'",
+    "fix": "the boat's place; placed on the way to Fremantle at 15 knots (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.5,
+     -15.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "en route Fremantle",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-05-04T04:00Z",
+    "lat_raw": "21-00S",
+    "lon_raw": "112-30E",
+    "typed": " ",
+    "local": "1942-05-04 1200(H)",
+    "page": "rg38-74852158/p40",
+    "note": "'Underway on surface, enroute Fremantle, W.A. No contacts.'",
+    "fix": "placed on the way to Fremantle at 15 knots (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.5,
+     -21.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-05-05T02:14Z",
+    "lat_raw": "26-00S",
+    "lon_raw": "113-30E",
+    "typed": " ",
+    "local": "1942-05-05 1014(H)",
+    "page": "rg38-74852158/p40",
+    "note": "'1014 sighted PBY bearing 180\u00b0T, distance 12-14,000 yards, on a westerly course.'",
+    "fix": "the boat's place; placed on the way to Fremantle at 15 knots (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.5,
+     -26.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-05-05T05:00Z",
+    "lat_raw": "26-30S",
+    "lon_raw": "113-40E",
+    "typed": " ",
+    "local": "1942-05-05 1300(H)",
+    "page": "rg38-74852158/p40",
+    "note": "'1300 sighted PBY bearing 300\u00b0T; plane approached ship, and exchanged signals by blinking light.'",
+    "fix": "the boat's place; placed on the way to Fremantle at 15 knots (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.6667,
+     -26.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "entered Fremantle",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-05-07T04:00Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "typed": " ",
+    "local": "1942-05-07 1200(H)",
+    "page": "rg38-74852158/p40",
+    "note": "'ENTERED FREMANTLE 7 MAY' (pencilled)",
+    "fix": "placed at Fremantle; time not written, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# RASHER typed zone H (-8); the Japanese record keeps zone I (-9). JANAC (janac:6/p33) credits her with KOGANE MARU (9 Oct),
+# KENKOKU MARU (13 Oct), KORYO MARU (31 Oct, a 589-ton tanker at Attack 5's position, janac:4/p46; the appendix spells it
+# KORYU) and TANGO MARU (8 Nov, a 2,046-ton tanker at Attack 6's position, janac:4/p46). The last two have no Japanese record here.
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    At dawn on 9 October RASHER fired at the two ships of an unescorted convoy west of Ambon: Attack 1 at the leading
+    freighter missed, Attack 2 at the 3,000-5,000-ton freighter made two hits, and she watched it sink (p16, p18). The summary
+    has Kogane Maru (3,131 t) torpedoed and sunk west of Ambon that day; JANAC puts her at Attack 1's position
+  janac:
+    - {ship: KOGANE MARU, date: 1943-10-09, type: Passenger-Cargo, tons: "3,132", lat_raw: 3-36S, lon_raw: 127-44E,
+       agent: RASHER, probable: false, ref: janac:4/p45, appendix: janac:6/p33}
+- attack: Attack 3
+  record: J02
+  relation: hit
+  note: >-
+    On 13 October RASHER attacked a four-ship convoy with two escorts and a float plane out of Ambon at 1505 H, firing two
+    salvos (Attacks 3 and 4), and heard two hits from each; she claimed one freighter damaged (p20, p22). The summary has
+    Kenkoku Maru (3,377 t) sunk west of Ambon; JANAC puts her at the attack's position
+  janac:
+    - {ship: KENKOKU MARU, date: 1943-10-13, type: Cargo, tons: "3,127", lat_raw: 3-47S, lon_raw: 127-41E,
+       agent: RASHER, probable: false, ref: janac:4/p45, appendix: janac:6/p33}
+- attack: Attack 4
+  record: J02
+  relation: possible
+  note: the second salvo of the same minute; which of the two sank Kenkoku Maru is not known

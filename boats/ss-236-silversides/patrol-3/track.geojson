@@ -7,7 +7,7 @@
     "kind": "track",
     "patrol": 3,
     "start": "1942-10-02T18:30Z",
-    "end": "1942-11-20T22:34Z"
+    "end": "1942-11-25T02:00Z"
    },
    "geometry": {
     "type": "LineString",
@@ -117,6 +117,10 @@
       -5.9667
      ],
      [
+      154.6667,
+      -5.4167
+     ],
+     [
       154.5,
       -5.5
      ],
@@ -127,6 +131,10 @@
      [
       156.3,
       -9.4
+     ],
+     [
+      153.0333,
+      -27.4667
      ]
     ]
    }
@@ -1149,6 +1157,30 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "narrative",
+    "ref": "Buka Passage",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-17T02:00Z",
+    "lat_raw": "5-25S",
+    "lon_raw": "154-40E",
+    "typed": " ",
+    "local": "1942-11-17 1200(K)",
+    "page": "rg38-74848422/p59",
+    "note": "\"Covered Buka Passage. Nothing sighted except heavy smoke arising from other side of passage.\"",
+    "fix": "placed (assumed): off Buka Passage; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.6667,
+     -5.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "ship",
     "ref": "Ship 17",
     "patrol": 3,
@@ -1261,6 +1293,30 @@
     "coordinates": [
      156.3,
      -9.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Brisbane",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1942-11-25T02:00Z",
+    "lat_raw": "27-28S",
+    "lon_raw": "153-02E",
+    "typed": " ",
+    "local": "1942-11-25 1200(K)",
+    "page": "rg38-74848422/p59",
+    "note": "\"Entered Brisbane.\" (no time typed; port position)",
+    "fix": "port position, not typed; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.0333,
+     -27.4667
     ]
    }
   }

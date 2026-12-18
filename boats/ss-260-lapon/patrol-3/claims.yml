@@ -1,0 +1,63 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# LAPON typed zone H (-8); the Japanese record keeps zone I (-9), one hour ahead. JANAC (janac:6/p25) credits her with
+# TOYOKUNI MARU (8 March), NICHIREI MARU (9 March) and HOKUROKU MARU (18 March) at her attack forms' positions
+# (janac:4/p55-p56). Nothing is credited for Attack 3 (16 March, the AKAGI MARU type she claimed sunk).
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    LAPON fired four stern torpedoes at 1350 H (1450 I) on 8 March at a 500 ft tanker in a convoy of four freighters and
+    three escorts, heard two explosions and later saw the target in tow (p06, p19). The summary has the Takao-bound
+    convoy torpedoed SW of Pratas at 1445 I and Toyokuni Maru disabled and taken in tow by Nichirei Maru; the "tanker"
+    was the freighter Toyokuni Maru
+  janac:
+    - {ship: TOYOKUNI MARU, date: 1944-03-08, type: Cargo, tons: "5,792", lat_raw: 19-23N, lon_raw: 116-13E,
+       agent: United States Submarine, probable: false, ref: janac:4/p55, appendix: janac:6/p25}
+- attack: Attack 1
+  record: J02
+  relation: hit
+  note: the month's damaged list gives the same 1445 I and "disabled"
+- attack: Attack 2
+  record: J03
+  relation: hit
+  note: >-
+    LAPON fired at the tow and the towing ship from 0045 H (0145 I) on 9 March and saw two hits in the towing ship and
+    hits in the "tanker" (p06-p07, p21). The summary has the convoy torpedoed again, the towing ship Nichirei Maru sunk
+    about 0500 and Toyokuni Maru drifting; the month's list times the attack 0150 I, five minutes after her first torpedo
+  janac:
+    - {ship: NICHIREI MARU, date: 1944-03-09, type: Cargo, tons: "5,396", lat_raw: 19-47N, lon_raw: 116-13E,
+       agent: United States Submarine, probable: false, ref: janac:4/p55, appendix: janac:6/p25}
+- attack: Attack 2
+  record: J04
+  relation: hit
+  note: the month's list of ships sunk, 0150 I; Toyokuni Maru is not in it, only in the damaged list
+- attack: Attack 2
+  record: J05
+  relation: hit
+  note: the convoy chart marks both ships sunk, against the 8th
+- attack: Attack 3
+  record: J06
+  relation: possible
+  note: >-
+    LAPON fired six torpedoes at 2106 H (2206 I) on 16 March at a freighter of a two-ship convoy with one escort, at
+    18-21.5N 117-21.5E, and heard three hits (p11, p24). The only Japanese trace that day is an unlabelled attack mark on
+    convoy タマ11A, Takao to Manila; no ship is named lost or damaged, and JANAC credits nothing
+- attack: Attack 4
+  record: J07
+  relation: hit
+  note: >-
+    LAPON fired four torpedoes at 0010 H (0110 I) on 18 March at a loaded tanker in a convoy of one tanker, four
+    freighters and three escorts, and saw two hits and the target break up (p12-p13, p26). The summary has Hokuriku Maru
+    hit by two torpedoes 75 nm S of Pratas at 0114 I, four minutes after her firing, and sunk in about five minutes;
+    LAPON's "tanker" was the cargo ship Hokuriku Maru of HI-48
+  janac:
+    - {ship: HOKUROKU MARU, date: 1944-03-18, type: Passenger-Cargo, tons: "8,359", lat_raw: 19-22N, lon_raw: 116-52E,
+       agent: United States Submarine, probable: false, ref: janac:4/p56, appendix: janac:6/p25}
+- attack: Attack 4
+  record: J08
+  relation: hit
+  note: the month's list of ships sunk, 0114 I, with the escorts Etorofu, Shimushu, Iki and Miyake
+- attack: Attack 4
+  record: J09
+  relation: hit
+  note: the HI-48 chart marks Hokuriku Maru sunk on the 18th

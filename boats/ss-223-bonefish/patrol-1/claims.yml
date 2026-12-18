@@ -1,0 +1,49 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# BONEFISH kept zone I (-9) to noon on 20 September, then zone H (-8); the escort division's charts keep zone I. JANAC
+# credits her with three ships on this patrol (janac:6/p7-8): KASHIMA MARU on 27 September (Attack 2), TEIBI MARU and
+# ISUZUGAWA MARU on 10 October (Attack 5). Attack 3 (6 October, off Cape Varella: hits claimed on two AK's of a
+# northbound coastal convoy, which she believed could not stay afloat in the storm) and Attack 4 (7 October, the HINO
+# MARU type, no hits) have no JANAC credit and nothing in the charts or the October table, so no record is paired.
+- attack: Attack 1
+  record: J01
+  relation: possible
+  note: >-
+    At 1918 H (2018 I) on 25 September, at 11-05N 112-24E, BONEFISH fired four stern torpedoes at a large tanker she
+    took for the OMUROSAN MARU class, one of three ships fleeing from a burning ship 'just sunk by BOWFIN', and claimed
+    three hits (p07, p24-p25). The chart has Seishin Maru missed by four torpedoes and Ashizuri by two beside Kirishima
+    Maru's loss that day, with no time; it does not say which boat fired. JANAC credits no ship to BONEFISH that day
+- attack: Attack 1
+  record: J02
+  relation: possible
+  note: >-
+    As for J01: Ashizuri, a fleet oiler, missed by two torpedoes the same day in the same convoy. BONEFISH fired four
+    at one tanker, so the four-torpedo entry (J01) fits her count better; the chart does not separate the boats
+- attack: Attack 2
+  record: J03
+  relation: hit
+  note: >-
+    BONEFISH fired four stern torpedoes at 0637-0638 H (0737 I) on 27 September at 10-13.4N 109-45E on a convoy of
+    AK's and an AP, and heard four explosions and a ship breaking up (p08-p09, p26-p27). The chart has Kashima Maru,
+    convoy 428, sunk by two torpedoes at N10-10 E109-40, about five miles from the form's position; its time, 1055 I,
+    is three hours later, perhaps when she went down
+  janac:
+    - {ship: KASHIMA MARU, date: 1943-09-27, type: Transport, tons: "9,908", lat_raw: 10-14N, lon_raw: 109-45E,
+       agent: United States Submarine, probable: false, ref: janac:4/p44, appendix: janac:6/p7}
+- attack: Attack 5
+  record: J04
+  relation: hit
+  note: >-
+    BONEFISH fired her last four torpedoes at 1402 H on 10 October at 14-44N 110-19.2E, on a five-ship convoy bound
+    north to pass west of the Paracels, and saw a two-stack transport and an AK sink (p16-p18, p33-p35). The escort
+    division's October table lists Teibi Maru and Isuzugawa Maru among the month's losses, with no date or place;
+    JANAC has both at the form's position that day
+  janac:
+    - {ship: TEIBI MARU, date: 1943-10-10, type: Transport, tons: "10,086", lat_raw: 14-44N, lon_raw: 110-19E,
+       agent: United States Submarine, probable: false, ref: janac:4/p45, appendix: janac:6/p7}
+- attack: Attack 5
+  record: J05
+  relation: hit
+  note: As for J04 (the AK)
+  janac:
+    - {ship: ISUZUGAWA MARU, date: 1943-10-10, type: Cargo, tons: "4,212", lat_raw: 14-44N, lon_raw: 110-19E,
+       agent: United States Submarine, probable: false, ref: janac:4/p45, appendix: janac:6/p8}

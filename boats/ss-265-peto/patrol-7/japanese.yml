@@ -1,0 +1,88 @@
+# The Japanese record of PETO's Seventh War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the 1st Surface Escort Division's November 1944 diary, its tables of losses and charts (jacar:C08030141700,
+# in convoys/marks.csv), and the Navy General Staff's day-by-day summary of escort and anti-submarine events
+# (jacar:C16120660200, in convoys/attacked-ships.csv). Zone I (Tokyo time); PETO kept zone K (-10), one hour behind it.
+# Convoy MOMA-07 (Moji-Manila) was attacked by BARB and PETO on 12 November; convoy MI-27 (Mutsure-Takao) by SUNFISH and
+# PETO on 17-18 November. Nothing was found for Attacks 5-7 (29 November, all misses, off the west coast of Korea).
+- id: J01
+  source: jacar:C08030141700
+  page: p48
+  ship: Tatsuwa Maru (辰羽丸), 2,900 tons
+  convoy: MOMA-07
+  event: sank
+  date: 1944-11-12
+  time: '0609'
+  zone: I
+  lat_raw: 31-37N
+  lon_raw: 125-36E
+  original: 辰羽丸 2900 〃 12日0609 N31-37 E125-36 〃
+  translation: Tatsuwa Maru, 2,900 tons, sunk, 12th 0609; MOMA-07 (ditto)
+  note: The division's table of ships lost to submarines. Romanization of 辰羽丸 assumed (Tatsuwa), as in BARB's tenth patrol
+- id: J02
+  source: jacar:C08030141700
+  page: p51
+  ship: Naruo Maru, Tatsuwa Maru, Gyokuyo Maru
+  convoy: MOMA-07
+  event: sank
+  date: 1944-11-12
+  time: '0402'
+  zone: I
+  lat_raw: 31-30N
+  lon_raw: 125-57E
+  original: 自12日0402 N31-30 E125-57 至12日0609 N31-37 E125-36 鳴尾丸 辰羽丸 玉洋丸(沈没)
+  translation: 'From 12th 0402, N 31°30′ E 125°57′, to 12th 0609, N 31°37′ E 125°36′: Naruo, Tatsuwa and Gyokuyo Maru (sunk)'
+  note: The division's chart of the month's attacks
+- id: J03
+  source: jacar:C16120660200
+  page: p05
+  ship: Naruo Maru (鳴尾丸), Gyokuyo Maru (玉洋丸), Shinsho Maru? (辰照丸?)
+  event: attacked
+  date: 1944-11-12
+  time: '0402'
+  zone: I
+  original: 0402～0909 鳴尾丸（A貨4800t 部隊487名 …）玉洋丸（C貨5400t 部隊454名 震洋110基 其ノ他）辰照丸?（A貨2700t 部隊142名 其ノ他）｜ 連続潜攻撃ヲ受ク 沈没 ／ 航行不能 ／ 沈没
+  translation: '0402-0909: Naruo Maru (A cargo, 4,800 t, 487 troops), Gyokuyo Maru (C cargo, 5,400 t, 454 troops, 110 Shin''yo boats) and Shinsho Maru? (A cargo, 2,700 t, 142 troops) attacked by submarines in succession. Sunk; unable to steam; sunk'
+  note: The third name is read uncertainly; at 2,700 tons it is the division's Tatsuwa Maru (2,900 t; inferred). Gyokuyo Maru sank the next day
+- id: J04
+  source: jacar:C08030141700
+  page: p49
+  ship: Ōsakayama Maru (逢坂山丸), 6,900 tons
+  convoy: MI-27
+  event: sank
+  original: 逢坂山丸 6900 〃 ミ27
+  translation: Ōsakayama Maru, 6,900 tons, sunk; MI-27
+  note: The table of ships lost to submarines; the row's date and position cells are blank, under the Seishō Maru row's 自17日2310 N33-40 E124-53 ... 至18日0700 bracket
+- id: J05
+  source: jacar:C08030141700
+  page: p49
+  ship: Chinkai Maru (鎮海丸), 2,827 tons
+  convoy: MI-27
+  event: sank
+  original: 鎮海丸 2827 〃 〃
+  translation: Chinkai Maru, 2,827 tons, sunk; MI-27 (ditto)
+  note: Same table; date and position blank, as J04
+- id: J06
+  source: jacar:C08030141700
+  page: p58
+  ship: Ōsaka(yama) Maru, Seishō Maru, Edogawa Maru, Chinkai Maru
+  convoy: MI-27
+  event: sank
+  date: 1944-11-18
+  time: '0700'
+  zone: I
+  lat_raw: 33-50N
+  lon_raw: 124-30E
+  original: 至18日0700 N33-50 E124-30 逢坂丸 盛祥丸 江戸川丸 鎮海丸(沈没)
+  translation: 'To 18th 0700, N 33°50′ E 124°30′: Ōsaka(yama) Maru, Seishō Maru, Edogawa Maru, Chinkai Maru (sunk)'
+  note: The division's chart; the bracket opens at 17th 2210 N33-40 E124-53
+- id: J07
+  source: jacar:C16120660200
+  page: p07
+  ship: E?gawa Maru, Seisho Maru, Kacho Maru?, Oku? Maru (2,827 tons)
+  convoy: MI-27
+  event: sank
+  date: 1944-11-18
+  zone: I
+  original: PM/17～18日 ミ27船団 15日六連出港高雄ニ向ケ航行中 済州島西方海面ニ於テ連続潜ノ攻撃ヲ受ケタルモノノ如シ ｜ 沈没 江?川丸（A'貨7000t …）盛祥丸（A貨5500t …）華頂丸?（B'油6600t …）億?丸（A貨2827t 便乗者92名 需品）
+  translation: 'PM/17-18th: convoy MI-27, out of Mutsure on the 15th for Takao, apparently attacked by submarines in succession west of Cheju. Sunk: E?gawa Maru (7,000 t), Seisho Maru (5,500 t), Kacho Maru? (tanker, 6,600 t), Oku? Maru (2,827 t, 92 passengers, supplies)'
+  note: The summary's 億?丸 has Chinkai Maru's 2,827 tons (inferred the same ship). Ōsakayama Maru is not named

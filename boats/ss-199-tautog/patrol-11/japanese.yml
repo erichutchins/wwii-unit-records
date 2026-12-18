@@ -1,0 +1,29 @@
+# The Japanese record of TAUTOG's Eleventh War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's daily summary of ships attacked, May 1944 (jacar:C16120659600 p07, p08) and its
+# table of ships sunk that month (jacar:C16120659700 p02; convoys/attacked-ships.csv). Zone I (Tokyo time). TAUTOG's
+# report types zone J, entered as K (-10): Attack 4 at 1027 K is 0927 I, four minutes before the summary's time for
+# Miyazaki Maru. The summary has nothing at Matsuwa on 2 May (Attacks 1-2, the anchored Ryoyo Maru), nothing for the
+# miss of 9 May, and its margin notes 'no entry' (記事ナシ) for 9 and 12 May (Attack 6).
+- id: J01
+  source: jacar:C16120659600
+  page: p07
+  ship: Fushimi Maru (伏見丸), A (Army) ship, 4,935 tons
+  event: torpedoed
+  date: 1944-05-03
+  zone: I
+  place: sea south of Urup (得撫島南方海面)
+  original: ✓得撫島南方海面ニ於テ野風ノ護衛スル伏見丸(A 4935t)敵潜ノ雷撃ヲ受ク | 北東 | 沈没
+  translation: In the sea south of Urup, Fushimi Maru (Army, 4,935 t), escorted by Nokaze, torpedoed by an enemy submarine | Northeast (area) | sunk
+  note: No time written. The month's table of ships sunk (jacar:C16120659700 p02) lists her the same day, south of Urup
+- id: J02
+  source: jacar:C16120659600
+  page: p07
+  ship: Miyazaki Maru (宮崎丸), C (civil) ship, 3,945 tons
+  event: torpedoed
+  date: 1944-05-08
+  time: '0931'
+  zone: I
+  place: south of Muroran (室蘭南方)
+  original: 0931 ✓宮崎丸(C 3945t)室蘭南方ニ於テ敵潜ノ雷撃ヲ受ク | 内地 民間 | 沈没
+  translation: 0931, Miyazaki Maru (civil, 3,945 t) torpedoed by an enemy submarine south of Muroran | home waters, civil | sunk
+  note: The month's table (jacar:C16120659700 p02) gives the same time and place

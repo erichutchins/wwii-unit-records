@@ -1,0 +1,18 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# SPEARFISH's report types no zone (H, -8, assumed); the Navy General Staff's summary is in zone I (-9). JANAC
+# (janac:6/p45) credits SPEARFISH with an UNKNOWN MARU (4,000 tons estimated) at Attack 1's position on 17 April,
+# for which the summary has no entry (jacar:C16120656800 p03-p05 hold 16-19 April), and TOBA MARU, probably sunk,
+# at Attack 2's. Attack 3 (26 April, four stern torpedoes, all missed ahead, p34) has no Japanese record.
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    SPEARFISH fired two stern torpedoes at 1218 H on 25 April at a 6,000-ton freighter on a northerly course at
+    17-01N 120-15E, off San Fernando at the north of Lingayen Gulf; the second hit abaft the stack, the ship went
+    down by the stern burning, and at 12-24-30 the crew heard what the captain took for her ammunition exploding and
+    the ship breaking up (p33). The summary has Akamine Maru torpedoed off Lingayen and sunk at 1330 I, 1230 in
+    SPEARFISH's zone: twelve minutes after her hit. JANAC credits SPEARFISH there with TOBA MARU (cargo, 6,995 tons,
+    probably sunk, janac:4/p31), a name the summary does not have
+  janac:
+    - {ship: TOBA MARU, date: 1942-04-25, type: Cargo, tons: "6,995", lat_raw: 17-01N, lon_raw: 120-15E,
+       agent: United States Submarine, probable: true, ref: janac:4/p31, appendix: janac:6/p45}

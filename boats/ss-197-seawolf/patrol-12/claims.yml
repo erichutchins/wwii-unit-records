@@ -1,0 +1,61 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# SEAWOLF and the summary both keep zone I. JANAC (janac:6/p42) credits SEAWOLF with ASUKA, GETSUYO, YAHIKO and
+# YAMATSURU MARU. Neither gun attack (15 and 16 January) has a Japanese record found.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    SEAWOLF fired three bow torpedoes at 1224 I at the starboard flank ship of a seven-ship convoy with two destroyers,
+    just west of the Nansei Shoto, and watched her sink stern first at 1237 (p23). The summary has two ships of an
+    eight-ship convoy sunk about 80 nm north of Naha at 1230. Which of the two this attack sank is not settled: the
+    sheet's 5,000 tons is nearer 5,447 than 2,523
+  janac:
+    - {ship: ASUKA MARU, date: 1944-01-10, type: Cargo, tons: "7,523", lat_raw: 27-35N, lon_raw: 127-30E,
+       agent: SEAWOLF, probable: false, ref: janac:4/p49, appendix: janac:6/p42,
+       note: "the appendix as transcribed reads 23-35N; the merchant list prints 27-35N, the attack sheet's position"}
+- attack: Attack 2
+  record: J02
+  relation: possible
+  note: >-
+    SEAWOLF fired four stern tubes at 1232 I at the largest ship, about 10,000 tons, hit her twice and stopped her, and
+    heard two more explosions at a 4,000-ton ship beyond (p25). The summary enters both its losses at 1230; one is
+    this attack's or Attack 1's
+  janac:
+    - &yahiko {ship: YAHIKO MARU, date: 1944-01-11, type: Cargo, tons: "5,747", lat_raw: 27-10N, lon_raw: 127-28E,
+       agent: SEAWOLF, probable: false, ref: janac:4/p49, appendix: janac:6/p42}
+- attack: Attack 3
+  record: J03
+  relation: hit
+  note: >-
+    SEAWOLF fired three bow tubes at 2251 I at a 4,500-ton ship preparing to take the cripple in tow, and saw one hit in
+    the stern (p27). The summary has the convoy torpedoed again about 70 nm north of Naha at 2258 and a 6,440-ton ship
+    damaged
+  janac:
+    - &getsuyo {ship: GETSUYO MARU, date: 1944-01-10, type: Cargo, tons: "6,440", lat_raw: 27-22N, lon_raw: 127-31E,
+       agent: SEAWOLF, probable: false, ref: janac:4/p49, appendix: janac:6/p42}
+- attack: Attack 4
+  record: J03
+  relation: hit
+  note: >-
+    SEAWOLF fired four stern tubes at 2257 I at the towing ship and the cripple, nearly overlapping, claimed the towing
+    ship sunk and two more hits in the cripple (p29). The summary's 2258 entry is the minute after; it has the ship
+    damaged, with 沈? added below
+  janac: [*getsuyo]
+- attack: Attack 5
+  record: J02
+  relation: possible
+  note: >-
+    SEAWOLF fired three torpedoes on the surface at 0402 I on the 11th at the stopped 10,000-ton cripple, saw three hits
+    and lost her pip at 12,000 yards (p31). The summary has no entry for the 11th north of Naha; it enters the
+    5,447-ton ship as sunk under 1230 on the 10th. JANAC dates YAHIKO MARU the 11th at this sheet's position
+  janac: [*yahiko]
+- attack: Attack 6
+  record: J04
+  relation: hit
+  note: >-
+    SEAWOLF fired her last three torpedoes at 2022 I on 14 January at a 4,500-ton freighter of a four-ship convoy with
+    two escorts, at 28-30N 133-40E; the first hit at 1 minute 5 seconds set the ship ablaze (p33). The summary has
+    Yamazuru Maru (3,651 tons) torpedoed and sunk at 28-25N 133-30E, at 2036 on the day page and 2026 in the month's list
+  janac:
+    - {ship: YAMATSURU MARU, date: 1944-01-14, type: Cargo, tons: "3,651", lat_raw: 28-30N, lon_raw: 133-40E,
+       agent: SEAWOLF, probable: false, ref: janac:4/p50, appendix: janac:6/p42}

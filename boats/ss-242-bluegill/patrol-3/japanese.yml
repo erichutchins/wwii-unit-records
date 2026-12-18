@@ -1,0 +1,45 @@
+# The Japanese record of BLUEGILL's Third War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the 1st Surface Escort Division's war diary for October 1944, its list of ships sunk by submarines that month
+# (jacar:C08030141600 p52), as transcribed in convoys/marks.csv. The list puts three ships of the evacuation convoy
+# MAMI-12 (避退船団マミ12) out of Manila sunk on 18 October at 14-04N 119-52E (J01-J03). The same page's fourth MAMI-12 loss,
+# Shiranesan Maru (白根山丸, 2205 I, 14-44N 119-49E), JANAC credits to RATON. The Naval General Staff's daily summary
+# (convoys/attacked-ships.csv) has no entry for 18 October in the Philippines, and nothing for Torpedo Attack 1 and Gun
+# Attack 1 (6 October off Bondoc Point), Gun Attack 2 (12 October, three sea trucks off the Zamboanga Peninsula) or
+# Torpedo Attack 6 (20 October off Cape Calavite, no damage claimed).
+- id: J01
+  source: jacar:C08030141600
+  page: p52
+  ship: あらびや丸 (Arabia Maru)
+  event: sank
+  date: 1944-10-18
+  time: '0718'
+  zone: I
+  place: 14-04N 119-52E
+  original: あらびや丸(9480) 18日0718 N14-04 E119-52 避退船団マミ12
+  translation: Arabia Maru (9,480 tons), 18th 0718, 14-04N 119-52E, evacuation convoy MAMI-12; sunk by submarine
+  note: >-
+    The month's convoy chart (p67) marks the same time and position with three ships sunk, names read with doubt
+- id: J02
+  source: jacar:C08030141600
+  page: p52
+  ship: 白鹿丸 (Hakushika Maru)
+  event: sank
+  date: 1944-10-18
+  time: '0718'
+  zone: I
+  place: 14-04N 119-52E
+  original: 白鹿丸(8152) 18日0718 N14-04 E119-52 避退船団マミ12
+  translation: Hakushika Maru (8,152 tons), 18th 0718, 14-04N 119-52E, evacuation convoy MAMI-12; sunk by submarine
+- id: J03
+  source: jacar:C08030141600
+  page: p52
+  ship: 鎮西丸 (Chinzei Maru)
+  event: sank
+  date: 1944-10-18
+  time: '1230'
+  zone: I
+  place: 14-0?N 119-5?E (digits faint)
+  original: 鎮西丸(7999) 18日1230 ... 避退船団マミ12
+  translation: Chinzei Maru (7,999 tons as written), 18th 1230, evacuation convoy MAMI-12; sunk by submarine
+  note: >-
+    JANAC gives Chinzei Maru as a 1,999-ton cargo ship; the list's tonnage reads 7999

@@ -1,0 +1,60 @@
+# The Japanese record of TAMBOR's Ninth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the Navy General Staff's January and February 1944 summaries of escort and anti-submarine events
+# (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120659200, C16120659300; convoys/attacked-ships.csv), their times taken as
+# zone I (-9), TAMBOR's; and the 1st Surface Escort Division's February 1944 convoy chart (jacar:C08030140300 p47;
+# convoys/marks.csv), which writes days, not hours.
+- id: J01
+  source: jacar:C16120659200
+  page: p09
+  ship: Shuntai Maru (春泰丸), 2,254 tons
+  event: sunk
+  date: 1944-01-29
+  time: '0200'
+  zone: I
+  place: about 40 miles south-west of Amami O Shima (奄美大島ノSW方約40′)
+  original: ✓奄美大島ノSW方約40′ニテ春泰丸(2254t)潜ノ雷撃ヲ受ク | 沈没
+  translation: Shuntai Maru (2,254 t) torpedoed by a submarine about 40 miles SW of Amami O Shima; sunk
+  note: The month's list of ships sunk (p11) repeats it at 0200, a civilian ship (民間)
+- id: J02
+  source: jacar:C16120659300
+  page: p15
+  ship: Ariake Maru (ありあけ丸), 5,100 tons, convoy HI-41, escort Sado
+  event: sunk
+  date: 1944-02-03
+  time: '0416'
+  zone: I
+  lat_raw: 28-13N
+  lon_raw: 124-19E
+  place: East China Sea
+  original: 3 0416 28-13N 124-19E ありあけ丸 内地民間 5100 佐渡 敵潜 沈没
+  translation: 3rd, 0416, 28-13N 124-19E, Ariake Maru, home-waters civilian, 5,100 t, (escort) Sado, enemy submarine, sunk
+  note: >-
+    From the month's list of ships sunk. The 1st Surface Escort Division's chart has both ships marked on convoy
+    ヒ41 (HI-41): 'ありあけ丸 五洋丸 (四本 敵潜 佐渡 ...)', four torpedoes, enemy submarine, Sado (jacar:C08030140300 p46)
+- id: J03
+  source: jacar:C16120659300
+  page: p17
+  ship: Goyō Maru (五洋丸), 8,456 tons, convoy HI-41, escort Sado
+  event: heavily damaged (unable to steam)
+  date: 1944-02-03
+  time: '0416'
+  zone: I
+  lat_raw: 28-53N
+  lon_raw: 124-19E
+  place: East China Sea
+  original: 3 0416 28-53N 124-19E 五洋丸 内地民間 8456 佐渡 敵潜ノ攻撃ヲ受ケ航行不能
+  translation: 3rd, 0416, 28-53N 124-19E, Goyō Maru, home-waters civilian, 8,456 t, (escort) Sado, attacked by an enemy submarine, unable to steam
+  note: From the month's list of ships damaged; she is not in the list of ships sunk
+- id: J04
+  source: jacar:C08030140300
+  page: p47
+  ship: ?san Maru (?山丸)
+  event: sunk
+  date: 1944-02-12
+  place: not written; 'sheltered in ? bay'
+  original: ⛼ ?山丸 (?湾避泊)
+  translation: (attack mark) ?san Maru (sheltered in ? bay)
+  note: >-
+    A mark on a convoy line (perhaps タモ02, Takao-Moji) of the division's February chart; the chart writes no hour or
+    position, and the convoy and first character are uncertain. The chart's statistics list 崙山丸? (Ronsan Maru?,
+    2,735 tons) (convoys/marks.csv)

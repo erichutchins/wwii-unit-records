@@ -1,0 +1,14 @@
+# USS BERGALL (SS-320). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: BERGALL
+hull: SS-320
+class: Balao
+silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Balao class: her second war patrol (Dec 1944), from Fremantle through Lombok and Karimata Straits to the South China Sea off the southern tip of Indochina, where on 13 December she torpedoed the heavy cruiser Myōkō, was hit by a shell from her escort that left her unable to dive, and ran back on the surface with ANGLER in company"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Balao); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 2, name: Second War Patrol, dates: 2 Dec 1944 – 23 Dec 1944 }

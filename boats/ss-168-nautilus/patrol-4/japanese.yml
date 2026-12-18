@@ -1,0 +1,34 @@
+# The Japanese record of NAUTILUS's Fourth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Naval General Staff's daily summary (大東亜戦争経過概要（護衛対潜関係）) for January 1943
+# (jacar:C16120657700; in convoys/attacked-ships.csv). Under the 17th it has the 21st Minesweeper Division attacked by a
+# submarine west of Bougainville, three torpedoes and no damage, and a submarine claimed after four depth-charge attacks in
+# two hours (J01); under the 19th it has the Army transport Myoho Maru torpedoed at 5-38S 156-20E at 1435 and the
+# destroyer Akizuki, standing by her, torpedoed at 2137-2143 (J02). Nothing for 9 January (Attack 1, JANAC's
+# YOSHINOGAWA MARU), 14 January (Attack 2, the tanker) or 28-29 January off Buka (Attacks 5-7).
+- id: J01
+  source: jacar:C16120657700
+  page: p06
+  ship: 21W (21st Minesweeper Division)
+  event: attacked
+  date: 1943-01-17
+  time: '1330'
+  zone: I
+  place: 「ボーゲンビル」島W (west of Bougainville Island)
+  original: 21Wハ「ボーゲンビル」島Wニテ敵潜ノ攻撃ヲ受ケ2時間4回ニ亘リ爆雷攻撃 | 魚雷×3ヲ受ケルモ艦艇被害ナシ 潜×1効果概ネ確実
+  translation: The 21st Minesweeper Division was attacked by an enemy submarine west of Bougainville and made four depth-charge attacks over two hours; three torpedoes, no damage to the ships; one submarine, result almost certain
+  note: >-
+    Under the 17th, with no position. The summary keeps zone I (-9)
+- id: J02
+  source: jacar:C16120657700
+  page: p06
+  ship: 秋月 (Akizuki, destroyer, 61st Destroyer Division)
+  event: torpedoed
+  date: 1943-01-19
+  time: 2137〜2143
+  zone: I
+  place: 5-38S 156-20E (Myoho Maru's position, where she was standing by)
+  original: 秋月(61dg)陸軍T妙法丸救援中敵潜ニ雷撃セラル | 魚雷×1命中 中破（自力航行不能）
+  translation: Akizuki (61st Destroyer Division), standing by the Army transport Myoho Maru, was torpedoed by an enemy submarine; one torpedo hit, moderately damaged (unable to steam on her own)
+  note: >-
+    The line above it has Myoho Maru, bound from Truk for Shortland, torpedoed at 5-38S 156-20E at 1435 and disabled,
+    Akizuki and Hatsutaka sent from Shortland to help. The summary keeps zone I (-9)

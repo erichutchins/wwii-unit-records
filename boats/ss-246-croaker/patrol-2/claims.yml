@@ -1,0 +1,32 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# CROAKER and the Japanese record both keep zone I (-9) here. JANAC (janac:6/p11) credits her with SHINKI MARU (cargo,
+# 2,211 tons, 9 October, 32-08N 129-51E, janac:4/p70: Attack 1, which she took for a 10,000-ton tanker), BYAKURAN
+# MARU (cargo, 887 tons, 23 October, 35-39N 126-05E, janac:4/p73: Attack 3) and MIKAGE MARU (cargo, 2,761 tons,
+# 24 October, 33-00N 125-49E, janac:4/p73), each at her own attack position. SHINKI and BYAKURAN MARU have no
+# Japanese record found, so no record is paired; nor has Attack 2 (12 October, a minesweeper that blew up with its
+# depth charges), with no JANAC credit.
+- attack: Attack 6
+  record: J01
+  relation: probable
+  note: >-
+    CROAKER fired four stern torpedoes at 0427 I by her form (0428 in the narrative) on 24 October at a heavily loaded
+    freighter lagging behind a westbound convoy of eight merchantmen and five escorts south of Cheju Island, and at
+    0431 saw three hits; the ship 'blew up with a display of exploding ammunition' (p13, p33). The escort division
+    lists Mikage Maru of convoy MOMA-06 sunk by a submarine at 0430 I at 32-56N 125-54E, about 5 nm from her form's
+    position. Which of her three attacks in four minutes sank it is not in the Japanese record; Attack 6 is the one
+    she saw sink
+  janac:
+    - {ship: MIKAGE MARU, date: 1944-10-24, type: Cargo, tons: "2,761", lat_raw: 33-00N, lon_raw: 125-49E,
+       agent: United States Submarine, probable: false, ref: janac:4/p73, appendix: janac:6/p11}
+- attack: Attack 6
+  record: J02
+  relation: probable
+  note: the same sinking on the division's convoy chart, with the time and position
+- attack: Attack 5
+  record: J03
+  relation: possible
+  note: >-
+    CROAKER fired two bow torpedoes at another freighter at 0424 I (0425 in the narrative), saw and heard two timed
+    hits at 0427, and at daylight watched a large passenger-freighter, down by the stern and listing to port, taken in
+    tow towards Saishu To (p13-p14, p31). The division lists Nichizan Maru of the same convoy as slightly damaged at
+    0430 I; whether it is CROAKER's towed ship is not certain

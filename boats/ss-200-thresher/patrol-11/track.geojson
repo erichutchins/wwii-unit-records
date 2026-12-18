@@ -1,0 +1,733 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 11,
+    "start": "1943-12-31T03:00Z",
+    "end": "1944-02-18T19:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      141.8333,
+      24.6667
+     ],
+     [
+      138.5833,
+      23.5667
+     ],
+     [
+      132.6667,
+      21.5
+     ],
+     [
+      120.3333,
+      19.6
+     ],
+     [
+      120.6667,
+      19.75
+     ],
+     [
+      120.6667,
+      19.75
+     ],
+     [
+      119.8333,
+      19.3333
+     ],
+     [
+      120.5833,
+      20.8833
+     ],
+     [
+      119.2,
+      22.1833
+     ],
+     [
+      119.2,
+      22.1833
+     ],
+     [
+      118.8333,
+      22.05
+     ],
+     [
+      118.7,
+      22.0
+     ],
+     [
+      118.9167,
+      22.0833
+     ],
+     [
+      142.4833,
+      25.3
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -157.95,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1943-12-31T03:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-12-30 1500(Y)",
+    "page": "rg38-78343066/p02",
+    "note": "'Underway for ELEVENTH WAR PATROL. Conducted test dive. Escorted by two (2) SBD's until sunset.'",
+    "fix": "Midway, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Minami Iwo Jima on radar",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-09T04:25Z",
+    "lat_raw": "24-40N",
+    "lon_raw": "141-50E",
+    "typed": " ",
+    "local": "1944-01-09 1325(I)",
+    "page": "rg38-78343066/p02",
+    "note": "'Surface cruising. Made contact with MINAMI IWO JIMA on SD radar at 28 miles and the SJ radar at 52,000 yards.'",
+    "fix": "placed about 26 miles from Minami Iwo Jima (24-14N 141-28E), bearing not typed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8333,
+     24.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1 trawler",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-01-09T22:30Z",
+    "lat_raw": "23-34N",
+    "lon_raw": "138-35E",
+    "typed": "L23-34N l138-35E",
+    "local": "1944-01-10 0730(I)",
+    "page": "rg38-78343066/p02",
+    "note": "'Surface cruising. Sighted masts of what later appeared to be a small ship ... battle surfaced at 6,000 yards range and sank target with 45 rounds 5\", 1,000 rounds of .50 cal., and 770 rounds of 20 MM.' Ship contacts table (p16): '1-150 ton Trawler', 15,000 yds, 350 8Kts, SD, 'Sunk by Gunfire'; the table and the gun attack form type 133-35E.",
+    "fix": "the 'L' and 'l' are the narrative's labels for latitude and longitude; the table and the gun attack form type 133-35E, but the narrative's 138 fits Minami Iwo Jima the day before (133-35E would be 450 miles in 18 hours); the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.5833,
+     23.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 1",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-09T22:30Z",
+    "lat_raw": "23-34N",
+    "lon_raw": "138-35E",
+    "typed": "23-34N 133-35E",
+    "local": "1944-01-10 0930(L)",
+    "page": "rg38-78343066/p30",
+    "note": "Gun Attack No. 1: 'One (1) 150 ton trawler ... Observed numerous hits, target exploded and caught fire; left in burning and sinking condition.' Typed 0930(L); the narrative sights her at 0730(I).",
+    "fix": "133-35E is 450 miles from Minami Iwo Jima 18 hours before; the narrative's 138-35E (p02) taken"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.5833,
+     23.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "SD interference",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-01-10T06:30Z",
+    "lat_raw": "21-32N",
+    "lon_raw": "133-00E",
+    "typed": "I21-32N 1-133-00E",
+    "local": "1944-01-10 1530(I)",
+    "page": "rg38-78343066/p03",
+    "note": "'Interference on the SD radar, apparently from another radar. Nearest land 300 miles distant.' (faint)",
+    "fix": "the 'I' and '1-' are the narrative's latitude and longitude labels; the longitude's middle digit is faint and 133-00E is too far from the morning's 138-35E; off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.0,
+     21.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "SD interference",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-11T07:00Z",
+    "lat_raw": "21-30N",
+    "lon_raw": "132-40E",
+    "typed": "L21-30N 1-132-40E",
+    "local": "1944-01-11 1600(I)",
+    "page": "rg38-78343066/p03",
+    "note": "'Surface cruising ... Interference on the SD radar, apparently from another radar at regular intervals of about 3 seconds'.",
+    "fix": "the 'L' and '1-' are the narrative's latitude and longitude labels"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.6667,
+     21.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-15T00:25Z",
+    "lat_raw": "19-36N",
+    "lon_raw": "120-20E",
+    "typed": "L19-36N 1-120-20E",
+    "local": "1944-01-15 0825(H)",
+    "page": "rg38-78343066/p03",
+    "note": "'Surface patrol of EMPIRE - SINGAPORE route, southwest of BALINTANG CHANNEL ... Aircraft contact on SD radar at 7 miles. Not sighted. Dove'. Aircraft contacts table (p17): 14,000 yds, R.",
+    "fix": "the 'L' and '1-' are the narrative's latitude and longitude labels"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3333,
+     19.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2 carrier and destroyer",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-01-15T03:43Z",
+    "lat_raw": "19-29N",
+    "lon_raw": "120-15E",
+    "local": "1944-01-15 1143(H)",
+    "page": "rg38-78343066/p16",
+    "note": "Ship contacts table: '1 CV 1 DD', 17,000 yds, 240 20Kts, SD. Narrative (p04): 'Immediately on surfacing sighted an enemy aircraft carrier and one (1) DD escort, range about 17,000 yards'. The narrative's latitude is faint (19-2?N).",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.25,
+     19.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3 convoy",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-01-15T09:05Z",
+    "lat_raw": "19-20N",
+    "lon_raw": "120-26E",
+    "typed": "L19-20N 1-120-26E",
+    "local": "1944-01-15 1705(H)",
+    "page": "rg38-78343066/p04",
+    "note": "'Sighted a four (4) ship convoy, escorted by one (1) PC boat, large port angle on the bow, range about 12,000 yards.' Ship contacts table (p16): 1720, '4 AK's 1 PC', 020, 040-070 6Kts, P, '2 AK's sunk'.",
+    "fix": "the target's position; 'L' and '1-' are the narrative's labels"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4333,
+     19.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-15T14:07Z",
+    "lat_raw": "19-45N",
+    "lon_raw": "120-40E",
+    "typed": "L19-45N 1-120-40E",
+    "local": "1944-01-15 2207(H)",
+    "page": "rg38-78343066/p06",
+    "note": "Narrative: 'Fired four (4) stern tubes at leading target, \"Able\", 110\u00b0 starboard track, 1,800 yards range ... Two (2) hits aft were observed with his bow in the air and sinking rapidly.' 'TORPEDO ATTACK NO. 1 Sunk: One (1) 4,026 ton freighter similar to MACASSAR MARU' (p05). Form (p18): 19-45N 120-40E, its time faint (22-?0 (H)).",
+    "fix": "the 'L' and '1-' are the narrative's labels"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6667,
+     19.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-15T14:12Z",
+    "lat_raw": "19-45N",
+    "lon_raw": "120-40E",
+    "local": "1944-01-15 2212(H)",
+    "page": "rg38-78343066/p20",
+    "note": "Form No. 2 typed 22-16 (H) and the form's position; narrative (p06): 2212 'Fired three (3) bow tubes at target \"Baker\", second ship in column, range 1,300 yards ... Three (3) evenly distributed hits literally blew him to pieces. He was evidently loaded with gasoline in drums'. 'Sunk: One (1) 8,151 ton freighter'.",
+    "fix": "the narrative's 2212 kept; the form types 22-16"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6667,
+     19.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-18T04:10Z",
+    "lat_raw": "19-20N",
+    "lon_raw": "119-50E",
+    "typed": "L 19-20N 1 119-50E",
+    "local": "1944-01-18 1210(H)",
+    "page": "rg38-78343066/p07",
+    "note": "'Aircraft contact on the SD radar at 16 miles, closing, not sighted. Dove, continued patrol submerged.' Table (p17): 32,000 yds.",
+    "fix": "the 'L' and '1' are the narrative's labels"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.8333,
+     19.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4 trawler",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-01-19T08:37Z",
+    "lat_raw": "20-25N",
+    "lon_raw": "120-14E",
+    "typed": "L 20-25N 1 120-14E",
+    "local": "1944-01-19 1637(H)",
+    "page": "rg38-78343066/p08",
+    "note": "'Sighted a 75 ton trawler, range 1,000 yards and shortly thereafter picked him up on the sound gear. Avoided.' 'A doubtful navigational fix, the first in five (5) days showed us well to the westward of our estimated position.'",
+    "fix": "the target's position, 1,000 yards off"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2333,
+     20.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-20T01:24Z",
+    "lat_raw": "20-53N",
+    "lon_raw": "120-35E",
+    "typed": "L 20-53N 1 120-35E",
+    "local": "1944-01-20 0924(H)",
+    "page": "rg38-78343066/p08",
+    "note": "'Seven (7) minutes after surfacing from the morning trim dive, aircraft contact on the SD radar at two (2) miles. Submerged for one hour.'",
+    "fix": "the 'L' and '1' are the narrative's labels"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.5833,
+     20.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5 patrol boat",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-01-23T00:03Z",
+    "lat_raw": "22-16N",
+    "lon_raw": "120-02E",
+    "typed": "L 22-16N 1 120-02E",
+    "local": "1944-01-23 0803(H)",
+    "page": "rg38-78343066/p09",
+    "note": "'Sighted a patrol boat, range about 5,000 yards headed southwest.' Table (p16): '1-250 ton PC', 240 7-8Kts, P.",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.0333,
+     22.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contacts 6-7-8 fishing vessels",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-01-23T22:36Z",
+    "lat_raw": "22-54N",
+    "lon_raw": "120-04E",
+    "typed": "L 22-54N 1 120-04E",
+    "local": "1944-01-24 0636(H)",
+    "page": "rg38-78343066/p09",
+    "note": "'Sighted various fishing vessels.' 0935: 'Sighted a patrol boat heading 060\u00b0T.' Table (p16): 6, 0636, 22-54N 120-04E, sailing junk; 7, 0718, 22-54N 120-01E, 250 ton trawler; 8, 0935, 22-45N 120-01E, patrol boat. 'Approached to within 6 miles of TAKAO.'",
+    "fix": "the targets' position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.0667,
+     22.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9 fishing boats",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-01-26T00:11Z",
+    "lat_raw": "22-11N",
+    "lon_raw": "120-25E",
+    "local": "1944-01-26 0811(H)",
+    "page": "rg38-78343066/p16",
+    "note": "Ship contacts table: 0811-1140, '5 Fishing Boats', 2,000-4,000 yds, various, P. Narrative (p09): 'Submerged patrol of TAIWAN - PALAU route south of TAKAO.'",
+    "fix": "the targets' position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4167,
+     22.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10 convoy",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-01-26T12:50Z",
+    "lat_raw": "22-20N",
+    "lon_raw": "119-42E",
+    "typed": "L 22-20N 1 119-42E",
+    "local": "1944-01-26 2050(H)",
+    "page": "rg38-78343066/p09",
+    "note": "'Radar contact with a three (3) ship southbound convoy at 11,000 yards range. Commenced the approach. After an hour they changed base course to about 240\u00b0T.' Table (p16): '2 AO's 1 AK', 160 8Kts, R, '1-AO, 1-AK Sunk, 1-AO Damaged'.",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7,
+     22.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-26T16:11Z",
+    "lat_raw": "22-11N",
+    "lon_raw": "119-12E",
+    "local": "1944-01-27 0011(H)",
+    "page": "rg38-78343066/p22",
+    "note": "Form No. 3, 0011 (H). Narrative (p10): '00-11-00(H) Fired three (3) bow tubes at target \"Easy\", the middle ship of the formation, range 1,900 yards'; 00-12-35: '\"Easy\" got his a few seconds after \"Fox\" when two (2) hits were observed ... similar to the SAN CLEMENTE MARU CLASS'; she left the radar screen twelve minutes later.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.2,
+     22.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-26T16:12Z",
+    "lat_raw": "22-11N",
+    "lon_raw": "119-12E",
+    "local": "1944-01-27 0012(H)",
+    "page": "rg38-78343066/p24",
+    "note": "Form No. 4, 00-12(H). Narrative (p10): '00-11-35(H) Fired three (3) bow tubes at target \"Fox\", range 1,300 yards'; 00-12-35: 'The last torpedo fired scored a bullseye on the near target, a freighter ... of the TAIBUN MARU CLASS ... He disappeared from view and the radar screen a few minutes later.' 'Sunk: One (1) 6,581 ton freighter and one (1) 7,335 ton tanker.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.2,
+     22.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-26T19:44Z",
+    "lat_raw": "22-03N",
+    "lon_raw": "118-50E",
+    "local": "1944-01-27 0344(H)",
+    "page": "rg38-78343066/p26",
+    "note": "Form No. 5. Narrative (p11): 'Lined up once more, this time for a bow shot at 1,800 yards, 110\u00b0 port track. Fired three (3) bow tubes, none of which hit.' At target 'Dog', the third ship.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.8333,
+     22.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-26T20:47Z",
+    "lat_raw": "22-00N",
+    "lon_raw": "118-42E",
+    "typed": "L 22-00N 1 118-42",
+    "local": "1944-01-27 0447(H)",
+    "page": "rg38-78343066/p11",
+    "note": "Narrative: '04-46-30 Fired our last four (4) torpedoes forward, range 1,800 yards'; 04-47-50: 'one (1) hit and a terrific explosion slowed the target and stopped the THRESHER.' 'TORPEDO ATTACK NO. 6 Damaged: One (1) tanker, 9,866 tons.' Form No. 6 (p28): 0447(H), 22-00N 118-42E.",
+    "fix": "the form's position; the narrative's longitude has no letter"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.7,
+     22.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Takao 90 miles",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-01-26T21:30Z",
+    "lat_raw": "22-05N",
+    "lon_raw": "118-55E",
+    "typed": " ",
+    "local": "1944-01-27 0530(H)",
+    "page": "rg38-78343066/p12",
+    "note": "'With dawn breaking ... with surface and air coverage expected momentarily from TAKAO, 90 miles away, the chase was abandoned.'",
+    "fix": "placed between Attack 6 and the tanker's northward course (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.9167,
+     22.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-06T02:29Z",
+    "lat_raw": "25-18N",
+    "lon_raw": "142-29E",
+    "typed": "L 25-18N 1 142-29E",
+    "local": "1944-02-06 1129(I)",
+    "page": "rg38-78343066/p13",
+    "note": "'Forty-five (45) minutes after surfacing submerged for another SD radar contact, at 10 miles, closing. With visibility excellent, conducted high periscope patrol'. Typed 1129(I). Table (p17): 1129 2/6/44, 25-18N 142-29E, 20,000 yds, R.",
+    "fix": "the 'L' and '1' are the narrative's labels"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.4833,
+     25.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "moored Midway",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-15T00:45Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-02-14 1245(Y)",
+    "page": "rg38-78343066/p14",
+    "note": "'Entered MIDWAY Lagoon. Moored at NOB pier and received 18,000 gallons of fuel.'",
+    "fix": "Midway, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-15T05:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-02-14 1700(Y)",
+    "page": "rg38-78343066/p14",
+    "note": "'Underway for PEARL HARBOR.'",
+    "fix": "Midway, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "moored Pearl",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-02-18T19:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-57W",
+    "typed": " ",
+    "local": "1944-02-18 1000(VW)",
+    "page": "rg38-78343066/p14",
+    "note": "'Moored. ELEVENTH WAR PATROL completed.'",
+    "fix": "Pearl Harbor, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.95,
+     21.35
+    ]
+   }
+  }
+ ]
+}

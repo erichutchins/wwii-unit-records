@@ -1,0 +1,45 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# THRESHER's narrative keeps zone I until 12 January and H from 15 January; the attack forms type H.
+# JANAC (janac:6/p50) credits THRESHER with TATSUNO MARU and TOHO MARU on 15 January and KIKUZUKI MARU and KOSEI MARU
+# on 27 January (janac:4/p50-p51); nothing for the trawler of 10 January or the tanker claimed damaged (Attack 6).
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    THRESHER fired four stern torpedoes at the leading ship of a four-ship convoy with a PC escort at 2207 H on 15
+    January at 19-45N 120-40E and saw two hits aft; she sank by the stern (narrative p06). The division's chart marks
+    Tōhō Maru and Tatsuno Maru on convoy 882, four ships, about the 15th. Which ship each attack sank is not written;
+    JANAC's TOHO MARU (4,092 tons) is nearer this target's claimed 4,026 tons
+  janac:
+    - {ship: TOHO MARU, date: 1944-01-15, type: Cargo, tons: "4,092", lat_raw: 19-45N, lon_raw: 120-40E,
+       agent: United States Submarine, probable: false, ref: janac:4/p50, appendix: janac:6/p50}
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    THRESHER fired three bow torpedoes at the second ship at 2212 H, and three hits 'literally blew him to pieces';
+    she burned 'from stem to stern' (narrative p06). Claimed as an 8,151-ton freighter; JANAC's TATSUNO MARU is
+    6,960 tons
+  janac:
+    - {ship: TATSUNO MARU, date: 1944-01-15, type: Cargo, tons: "6,960", lat_raw: 19-45N, lon_raw: 120-40E,
+       agent: United States Submarine, probable: false, ref: janac:4/p50, appendix: janac:6/p50}
+- attack: Attack 3
+  record: J02
+  relation: hit
+  note: >-
+    THRESHER fired three bow torpedoes at target 'Easy', the middle ship of a three-ship southbound convoy, at
+    0011 H (0111 I) on 27 January at 22-11N 119-12E; two hits, and she left the radar twelve minutes later (narrative
+    p10). The summary has Kikuzuki Maru and Kōsei Maru torpedoed and both sunk about 60 miles south-west of Takao at
+    0100 I. JANAC credits THRESHER with both
+  janac:
+    - {ship: KOSEI MARU, date: 1944-01-27, type: Cargo, tons: "2,205", lat_raw: 22-11N, lon_raw: 119-12E,
+       agent: United States Submarine, probable: false, ref: janac:4/p51, appendix: janac:6/p50}
+- attack: Attack 4
+  record: J02
+  relation: hit
+  note: >-
+    THRESHER fired three bow torpedoes at target 'Fox' at 00-11-35 H, and the last 'scored a bullseye'; she
+    disappeared from view and the radar a few minutes later (narrative p10)
+  janac:
+    - {ship: KIKUZUKI MARU, date: 1944-01-27, type: Cargo, tons: "1,266", lat_raw: 22-11N, lon_raw: 119-12E,
+       agent: United States Submarine, probable: false, ref: janac:4/p51, appendix: janac:6/p50}

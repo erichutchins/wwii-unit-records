@@ -1,0 +1,15 @@
+# USS POGY (SS-266). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: POGY
+hull: SS-266
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class: her fifth war patrol (Jan-Mar 1944), off Taiwan and the Nansei Shotō, sank the destroyer Minekaze, the cable ship Nanyō Maru and two freighters; her tenth war patrol, in the Sea of Japan (Jul-Aug 1945), sank the freighter Chikuzen Maru and the cargo ship Kotohirasan Maru"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 5, name: Fifth War Patrol, dates: 15 Jan – 8 Mar 1944, area: "Midway, the Bonins, the Borodino (Daitō) Islands and Rasa Island, the Nansei Shotō, east of Taiwan (Attacks 1-2, the destroyer Minekaze and Malta Maru, 10 February), Hoka Sho and the Formosa Strait (Attack 3), Turnabout and the China coast, Yonaguni and Iriomote (Attacks 4-5, 20 February), Kume Jima (Attacks 6-7, convoy MOTA-05, 23 February), the shelling of Rasa Island (24 February), Haha Jima, Midway, Pearl Harbor" }
+    - { n: 10, name: Tenth War Patrol, dates: 2 Jul 1945 – 21 Aug 1945 }

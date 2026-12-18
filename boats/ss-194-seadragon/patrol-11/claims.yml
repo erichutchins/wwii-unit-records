@@ -1,0 +1,40 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# SEADRAGON's narrative, tables and attack forms all keep zone I (-9).
+# JANAC (janac:6/p40) credits SEADRAGON with three ships on 24 October: TAITEN MARU and KOKURYU MARU (both 'probably',
+# janac:4/p73) at Attack 2's and Attack 3's positions, and EIKO MARU. The Japanese list (J03) has Kokuryū Maru sunk
+# before ten in the morning about sixty miles south, before SEADRAGON fired; it is not paired. Nothing Japanese is
+# found for the carrier group of 22 October (Attack 1, three hits claimed) or the destroyer of 25 October (Attack 5,
+# all missed).
+- attack: Attack 2
+  record: J01
+  relation: possible
+  note: >-
+    SEADRAGON fired four bow torpedoes at 1055 I on 24 October at the leading freighter of three with a Chidori
+    escort, at 20-31N 118-32.5E, and heard two hits and breaking-up noises (narrative p07, form p15). The division's
+    list has Daiten Maru sunk at 1145? I about twelve miles east (E118-44), fifty minutes later; the hour is faint.
+    JANAC credits TAITEN MARU (Daiten Maru) to SEADRAGON at this attack's position
+  janac:
+    - {ship: TAITEN MARU, date: 1944-10-24, type: Passenger-Cargo, tons: "6,442", lat_raw: 20-31N, lon_raw: 118-32E,
+       agent: United States Submarine, probable: true, ref: janac:4/p73, appendix: janac:6/p40}
+- attack: Attack 3
+  record: J01
+  relation: possible
+  note: >-
+    SEADRAGON fired four bow torpedoes at 1214 I at one of the two remaining freighters, saw three hits and watched
+    her sink in less than two minutes (narrative p07, form p17). Daiten Maru's 1145? falls between Attack 2 and this
+    one; the list has no other ship of the convoy sunk near noon. JANAC credits KOKURYU MARU to SEADRAGON at this
+    attack's position (20-33N 118-34E)
+  janac:
+    - {ship: KOKURYU MARU, date: 1944-10-24, type: Passenger-Cargo, tons: "7,369", lat_raw: 20-33N, lon_raw: 118-34E,
+       agent: United States Submarine, probable: true, ref: janac:4/p73, appendix: janac:6/p40}
+- attack: Attack 4
+  record: J02
+  relation: probable
+  note: >-
+    SEADRAGON fired four bow torpedoes at 1404 I at the last freighter, smoking and making 3 knots with many people
+    on deck, and saw two hits; the first took off her bow and she went down by the head (narrative p07, form p19).
+    The list has Eikō Maru sunk at 1415? I, eleven minutes later. JANAC credits EIKO MARU to SEADRAGON, at 20-10N
+    118-16E, about twenty-four miles south-west of the form's position
+  janac:
+    - {ship: EIKO MARU, date: 1944-10-24, type: Cargo, tons: "1,843", lat_raw: 20-10N, lon_raw: 118-16E,
+       agent: United States Submarine, probable: false, ref: janac:4/p73, appendix: janac:6/p40}

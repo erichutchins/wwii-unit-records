@@ -1,0 +1,72 @@
+# The Japanese record of SAND LANCE's Second War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's summaries for May 1944 (大東亜戦争経過概要（護衛対潜関係）): the day lines
+# (jacar:C16120659600) and the month's table of ships sunk (第三段作戦 船舶被害「沈没」之部 19-5, jacar:C16120659700 p02);
+# convoys/attacked-ships.csv. Times are zone I (-9). The table gives places in words, not positions.
+- id: J01
+  source: jacar:C16120659700
+  page: p02
+  ship: Kenan Maru (乾安丸), 3,129 tons
+  event: sank
+  date: 1944-05-03
+  time: '0410'
+  zone: I
+  place: the sea off Saipan (「サイパン」方面海面)
+  original: 3 0410 「サイパン」方面海面 乾安丸 大平洋 呉運 3129 第三関丸 敵ノ雷撃ヲ受ケ沈没
+  translation: "3rd, 0410, the sea off Saipan, Kenan Maru, Pacific, 3,129 t, escort No. 3 Seki Maru: torpedoed by the enemy and sunk"
+  note: >-
+    The day line (C16120659600 p07) has her torpedoed by an enemy submarine 'just before entering Saipan'
+- id: J02
+  source: jacar:C16120659700
+  page: p02
+  ship: Ontakesan Maru (御嶽山丸), 4,441 tons
+  event: sank
+  date: 1944-05-11
+  time: '1514'
+  zone: I
+  place: the sea north of Saipan (「サイパン」北方海面)
+  original: "〃 1514 「サイパン」北方海面 御嶽山丸 大平洋 海軍省 4441 CD10外1隻 〃"
+  translation: "11th, 1514, the sea north of Saipan, Ontakesan Maru, Navy Ministry, 4,441 t, escort Kaibōkan No. 10 and one other: (torpedoed and sunk)"
+  note: >-
+    JANAC romanises her MITAKESAN MARU
+- id: J03
+  source: jacar:C16120659700
+  page: p02
+  ship: 東浦丸 (read Tōho Maru?), 4,291 tons
+  event: sank
+  date: 1944-05-14
+  time: '1430'
+  zone: I
+  place: south-west of Saipan (「サイパン」南西方)
+  original: 14 1430 「サイパン」南西方 東浦丸 大平洋 陸軍 4291 「グアム」ニ入港途中 敵ノ雷撃ヲ受ケ沈没
+  translation: "14th, 1430, south-west of Saipan, … Maru, Army, 4,291 t, on her way into Guam: torpedoed by the enemy and sunk"
+  note: >-
+    The first character of the name is faint. JANAC lists a KOHO MARU of the same tonnage at Attack 4's position
+- id: J04
+  source: jacar:C16120659700
+  page: p02
+  ship: Taian Maru (泰安丸), 2,633 tons
+  event: sank
+  date: 1944-05-17
+  time: '0050'
+  zone: I
+  place: 55 miles south-west of Saipan (「サイパン」南西方55′)
+  original: 17 0050 「サイパン」南西方55′ 泰安丸 佐運 2633 水無月外2隻 敵ノ雷撃ヲ受ケ沈没
+  translation: "17th, 0050, 55 miles south-west of Saipan, Taian Maru, 2,633 t, escort Minazuki and two others: torpedoed by the enemy and sunk"
+  note: >-
+    The day line (C16120659600 p08): a three-ship convoy escorted by Minazuki and subchasers Ch 31 and Ch 32 that left
+    Saipan for Palau on the 16th. JANAC romanises her TAIKOKU MARU (appendix TAOKOKU)
+- id: J05
+  source: jacar:C16120659700
+  page: p02
+  ship: Fukkō Maru (復興丸), 3,834 tons
+  event: sank
+  date: 1944-05-17
+  time: 1230頃
+  zone: I
+  place: the same place as Hiyori Maru, about 100 miles north-west of Guam (大宮島北西方約100′)
+  original: "〃 1230頃 〃 復興丸 3834 乗員殆ド全部救助"
+  translation: "17th, about 1230, (same place), Fukkō Maru, 3,834 t: almost all on board rescued"
+  note: >-
+    The line above it: 1845, about 100 miles north-west of Guam, Hiyori Maru (日和丸), Army, 4,955 t, most on board
+    rescued; JANAC credits that ship to TUNNY as NICHIWA MARU (janac:6/p54). The day line (C16120659600 p08) says
+    Fukkō Maru 'caught fire, cause unknown' in the same convoy

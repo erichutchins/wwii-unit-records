@@ -1,0 +1,77 @@
+# The Japanese record of GUITARRO's Second War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the Navy General Staff's August 1944 table of ships attacked (jacar:C16120659900; convoys/attacked-ships.csv)
+# and the 1st Surface Escort Division's August 1944 convoy charts (jacar:C08030141400; convoys/marks.csv). Zone I
+# (Tokyo time); GUITARRO kept zone H (-8), an hour behind. Neither has anything for Attack 1 (7 Aug, a miss), Attack 4
+# (10 Aug, a destroyer claimed sunk), Gun Attack 1 (8 Aug), Attack 6 or Gun Attack 2 (27 Aug, off Cape Calavite and
+# toward the Calamian Group).
+- id: J01
+  source: jacar:C16120659900
+  page: p02
+  ship: Kusagaki (草垣), escort ship (kaibōkan)
+  event: sunk by a submarine
+  date: 1944-08-07
+  time: '2205'
+  zone: I
+  place: west of Manila (マニラ西方)
+  original: 7 2205 マニラ西方 CD草垣 海防艦 潜水艦 沈没
+  translation: 7th, 2205, west of Manila, escort ship Kusagaki, (by) submarine, sunk (table of ships attacked)
+- id: J02
+  source: jacar:C08030141400
+  page: p52
+  ship: Kusagaki (草垣)
+  convoy: MI-13
+  event: sank
+  date: 1944-08-07
+  time: '2205'
+  zone: I
+  lat_raw: N14-50
+  lon_raw: E119-57
+  original: 7日2205 N14-50 E119-57 草垣(沈没)
+  translation: 7th 2205, N14-50 E119-57, Kusagaki (sunk); mark on the (MI-13) line
+- id: J03
+  source: jacar:C16120659900
+  page: p02
+  ship: Shinyo Maru(?) (進誉丸(?)), tanker, 5,135 tons
+  event: sunk by a submarine
+  date: 1944-08-10
+  time: '1135'
+  zone: I
+  place: west of Luzon (ルソン島西方海面)
+  original: 10 1135 ルソン島西方海面 進誉丸(?) 油 5135 潜水艦 沈没
+  translation: 10th, 1135, sea west of Luzon, Shinyo Maru(?), tanker, 5,135 tons, (by) submarine, sunk (table of ships attacked)
+- id: J04
+  source: jacar:C08030141400
+  page: p50
+  ship: Shinei Maru (進栄丸)
+  event: sank
+  date: 1944-08-10
+  time: '1135'
+  zone: I
+  lat_raw: N1?-15
+  lon_raw: E11?-1?
+  original: 10日1135 N1?-15 E11?-1? 進栄丸(沈没)
+  translation: 10th 1135, Shinei Maru (sunk); the position's figures partly illegible
+- id: J05
+  source: jacar:C08030141400
+  page: p52
+  ship: Kinryū Maru (金竜丸); Uga Maru (宇賀丸)
+  convoy: MI-12?
+  event: sank
+  date: 1944-08-21
+  time: '0810'
+  zone: I
+  lat_raw: N13-30
+  lon_raw: E120-15
+  original: 21日0810 N13-30 E120-15 金竜丸 宇賀丸(沈没)
+  translation: 21st 0810, N13-30 E120-15, Kinryū Maru, Uga Maru (sunk)
+- id: J06
+  source: jacar:C16120659900
+  page: p04
+  ship: four ships, among them 宇?丸 (4,433 tons) and Kinryū Maru (金龍丸)
+  event: torpedoed by a submarine
+  date: 1944-08-21
+  time: 0658~0825
+  zone: I
+  place: about 85 miles SSW of Manila (マニラノSSW 85′附近)
+  original: 21 0658~0825 マニラノSSW 85′附近 武豊丸(?) ハルホーク丸(?) 宇?丸 4433 金龍丸 潜水艦
+  translation: 21st, 0658 to 0825, about 85 miles SSW of Manila, Takeyo Maru(?), Harbor Maru(?), U? Maru (4,433 tons), Kinryū Maru, torpedoed by a submarine (table of ships attacked)

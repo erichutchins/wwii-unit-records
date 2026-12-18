@@ -1,0 +1,39 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GATO kept zone L (-11); the Navy General Staff's summary keeps zone I (-9). JANAC (janac:6/p15) credits GATO with
+# KENKON MARU, NICHIUN MARU and SURUGA MARU on this patrol.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    GATO fired two torpedoes each at the two leading ships of a four-ship convoy with two destroyers at 1812 L (1612 I)
+    on 21 January at 6-12.5S 155-51E (p06, p28); one detonated 2 minutes 20 seconds after the third tube fired, and at
+    1950 one of the Marus was burning from end to end. The summary has the Army transport Kenkon Maru heavily damaged
+    at 1613 I, 60 miles 020 degrees from Buin, about 5-53S 156-04E (Buin taken as 6-49S 155-44E, assumed), 22 miles from
+    GATO's position, and puts it down to six B-17s. The minute is GATO's; JANAC credits her with the ship at her own
+    position
+  janac:
+    - {ship: KENKON MARU, date: 1943-01-21, type: Transport, tons: "4,575", lat_raw: 6-12S, lon_raw: 155-51S,
+       agent: GATO, probable: false, ref: janac:4/p38, appendix: janac:6/p15}
+- attack: Attack 4
+  record: J02
+  relation: hit
+  note: >-
+    GATO fired two stern torpedoes at 1624 L on 29 January at 6-21.5S 156-04E, north-east of the Shortland Islands, at
+    a 7,200-ton supply ship escorted by a patrol boat; one hit under the bridge and the ship sank 19 minutes later
+    (p10, p29-p30). The summary has one Army transport, its name added above the line as 日?丸, sunk by a submarine at
+    the north entrance of Shortland that day, with no time
+  janac:
+    - {ship: NICHIUN MARU, date: 1943-01-29, type: Cargo, tons: "2,723", lat_raw: 6-21S, lon_raw: 156-04E,
+       agent: GATO, probable: false, ref: janac:4/p38, appendix: janac:6/p15}
+- attack: Attack 5
+  record: J03
+  relation: no_loss
+  note: >-
+    GATO fired at an AK and an AO with one destroyer at 2129 L on 15 February at 6-27.5S 156-02.5E and reported the AK
+    sunk about eleven minutes later (p18, p30). The summary has no loss in Bougainville Strait on 15 or 16 February.
+    JANAC credits GATO with SURUGA MARU, 991 tons, on 15 February at GATO's position; the summary has a Suruga Maru of
+    991 tons sunk by air attack at 1945 I on 19 February while unloading at Munda, 150 miles to the south-east. The
+    tonnage is the same ship's; the place and the cause are not GATO's, so the AK of 15 February stays unnamed
+  janac:
+    - {ship: SURUGA MARU, date: 1943-02-15, type: Cargo, tons: "991", lat_raw: 6-27S, lon_raw: 156-02E,
+       agent: GATO, probable: false, ref: janac:4/p38, appendix: janac:6/p15}

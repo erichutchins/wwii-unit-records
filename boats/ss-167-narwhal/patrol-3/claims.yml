@@ -1,0 +1,59 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# NARWHAL kept King (-10); the Navy General Staff's summaries are taken as zone I (-9), an hour behind. The four
+# vessels the summary has sunk round Etorofu on 24 July match her four gun attacks that day in place and hour.
+# Attack 6 (1 August, premature torpedo) and Attack 8 (1 August, a 4,000-ton tanker she claimed damaged, then 125
+# depth charges) have no line in the summaries and no JANAC credit.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    At 1626 K (1526 I) NARWHAL fired one torpedo at a small three-island steamer entering Rubetsu Bay, missed, and sank
+    her by gunfire at 1703 K (p05). The summary has the Nemuro-Etorofu packet Nisshō Maru shelled and sunk near Rubetsu
+    Bay at 1530 I
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    NARWHAL overtook a second small steamer and sank her by gunfire at 1833 K (1733 I) at 45-05N 147-24E (p06). The
+    summary has Kofuji Maru shelled and sunk at 1700 I
+  janac:
+    - {ship: UNKNOWN MARU, date: 1942-07-24, type: Cargo, tons: 1,500e, lat_raw: 45-05N, lon_raw: 147-27E,
+       agent: United States Submarine, probable: false, ref: janac:4/p32, appendix: janac:6/p26}
+- attack: Attack 3
+  record: J03
+  relation: hit
+  note: >-
+    At 2012 K (1912 I) NARWHAL set a large sampan on fire with two rounds from her 6-inch gun (p06). The summary has
+    No. 83 Shinsei Maru and an unnamed vessel sunk in Utasubu Bay at 1900 I
+- attack: Attack 4
+  record: J03
+  relation: hit
+  note: >-
+    At 2045 K (1945 I) she fired on a second, identical sampan four miles to seaward and left both blazing (p06); the
+    second of the summary's two vessels in Utasubu Bay
+- attack: Attack 7
+  record: J04
+  relation: hit
+  note: >-
+    At 0839 K NARWHAL hit a large new freighter of about 6,500 tons with two torpedoes and a third at 0855; she sank at
+    0859 (p09). The summary has a 2,000-ton merchant ship sunk south-east of Shiriya-zaki in the morning, 明和丸? in the
+    margin; JANAC has MEIWA MARU at NARWHAL's contact position
+  janac:
+    - {ship: MEIWA MARU, date: 1942-08-01, type: Cargo, tons: "2,921", lat_raw: 41-12N, lon_raw: 141-36E,
+       agent: United States Submarine, probable: false, ref: janac:4/p32, appendix: janac:6/p26}
+- attack: Attack 9
+  record: J05
+  relation: probable
+  note: >-
+    At 1632 K (1532 I) NARWHAL fired two torpedoes at a three-island freighter of about 5,000 tons four miles south of
+    Yagi, south of Hachinohe, and heard the first strike the hull without exploding (p11). The summary has Fukuyama Maru
+    (6,020 t) torpedoed off Hachinohe in the afternoon, without damage stated
+- attack: Attack 10
+  record: J06
+  relation: hit
+  note: >-
+    At 1123 K (1023 I) NARWHAL hit a heavily loaded flush-deck freighter, which sank stern first at 1129 (p12-p13). The
+    summary has Bifuku Maru sunk south of Shiriya-zaki at 1030 I
+  janac:
+    - {ship: BIFUKU MARU, date: 1942-08-08, type: Passenger-Cargo, tons: "2,559", lat_raw: 41-14N, lon_raw: 141-32E,
+       agent: United States Submarine, probable: false, ref: janac:4/p33, appendix: janac:6/p26}

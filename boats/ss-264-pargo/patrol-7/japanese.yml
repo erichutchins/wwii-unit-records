@@ -1,0 +1,21 @@
+# The Japanese record of PARGO's Seventh War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the 1st Escort Fleet's war diary for January 1945 (第一護衛艦隊戦時日誌, jacar:C08030142000), its table of
+# warships damaged by enemy submarines (被害艦艇名 (敵潜ニ依ル被害), p51), also transcribed in convoys/marks.csv. It has the
+# kaibokan Manju lightly damaged at 0630 on the 31st at 11-15N 109-12E (J01). Its February diary's loss table
+# (C08030142100 p46) has nothing on 10 February, when PARGO fired at the tankers off Cam Ranh, and the Naval General
+# Staff's daily summary (convoys/attacked-ships.csv) ends on 13 February 1945, before the destroyer of 20 February.
+# The Naval General Staff's situation summary for 16-20 February (jacar:C16120650400) lists enemy forces only.
+- id: J01
+  source: jacar:C08030142000
+  page: p51
+  ship: 満珠 (Manju, kaibokan)
+  event: damaged
+  date: 1945-01-31
+  time: '0630'
+  zone: I
+  place: N11-15 E109-12
+  original: 満珠 小破 31日 0630 N11-15 E109-12 〃
+  translation: Manju, lightly damaged, the 31st, 0630, 11-15N 109-12E (in the table of warships damaged by enemy submarines)
+  note: >-
+    The last row of the table, under the heading 被害艦艇名 (敵潜ニ依ル被害), warships damaged by enemy submarines; the
+    last column repeats the row above (〃). The diary keeps zone I (-9). Manju was a kaibokan of the Etorofu type

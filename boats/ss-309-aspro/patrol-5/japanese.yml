@@ -1,0 +1,58 @@
+# The Japanese record of ASPRO's Fifth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the 1st Surface Escort Division's war diary for October 1944 (jacar:C08030141600: its list of ships lost and
+# damaged, p51-p53, and its convoy charts, p59-p60) and for September 1944 (jacar:C08030141500 p44, its list of claims
+# against submarines), as transcribed in convoys/marks.csv. Zone I (Tokyo time); ASPRO kept zone H (-8) on station, one
+# hour behind it. Nothing was found for Attack 5 (6 October, 0830 H, off the Ilocos coast): the losses that day off
+# Luzon (Dai-2 Sansui Maru sunk and Hokurei Maru damaged at 1500 I, 17-30N 120-21E) are CABRILLA's.
+- id: J01
+  source: jacar:C08030141500
+  page: p44
+  ship: Kaibōkan No. 6(?) and No. 9, with 901st Air Group medium attack aircraft
+  event: claim
+  date: 1944-09-30
+  time: '1340'
+  zone: I
+  lat_raw: N16-58
+  lon_raw: E120-23
+  original: 11. 海6? 海9 901空中攻 30日1340 N16-58 E120-23
+  translation: 11. Kaibōkan No. 6(?) and No. 9, 901st Air Group medium attack aircraft, 30th 1340, 16° 58'N 120° 23'E
+  note: item 11 of the division's list of claims against submarines for September 1944; the first escort's number is read with doubt
+- id: J02
+  source: jacar:C08030141600
+  page: p60
+  ship: Azuchisan Maru (安土山丸), cargo ship, convoy TAMA-29
+  event: sank
+  date: 1944-10-02
+  time: 11??
+  zone: I
+  lat_raw: N18-26
+  lon_raw: E120-32
+  original: 2日11?? N18-26 E120-32 安土山丸(沈没)
+  translation: 2nd 11??, Azuchisan Maru (sunk)
+  note: the convoy chart's mark; the list of losses (p51) gives her as sunk by submarine at 0?3? on the 2nd, the row partly under a fold
+- id: J03
+  source: jacar:C08030141600
+  page: p51
+  ship: 701st Air Group medium attack aircraft from Aparri
+  event: claim
+  date: 1944-10-02
+  time: '1102'
+  zone: I
+  lat_raw: N18-26
+  lon_raw: E120-32
+  original: (2) 701空 アパリ中攻(確實) 2日1102 N18-26 E120-32
+  translation: (2) 701st Air Group, Aparri medium attack aircraft (certain), 2nd 1102
+  note: the second of the month's claims against submarines; "701" read with doubt. The chart (p60) has the same claim beside the Azuchisan Maru mark
+- id: J04
+  source: jacar:C08030141600
+  page: p52
+  ship: Makassar Maru (まかつさ丸, as written), convoy TAMA-28
+  event: sank
+  date: 1944-10-07
+  time: '0510'
+  zone: I
+  lat_raw: N17-46
+  lon_raw: E119-56
+  original: まかつさ丸(4?2?) 7日0510 N17-46 E119-56 タマ28
+  translation: Makassar Maru (4?2? tons), sunk by submarine, 7th 0510, convoy TAMA-28
+  note: the convoy chart (p59) has her sunk at 0610? at 17° 46'N 119° 57'E

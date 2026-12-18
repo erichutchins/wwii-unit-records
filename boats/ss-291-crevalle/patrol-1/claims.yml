@@ -1,0 +1,27 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# CREVALLE kept zone H (-8); the escort division's chart gives days only. JANAC credits her with one ship on this
+# patrol, KYOKKO MARU on 15 November (janac:4/p46, janac:6/p11). Attack 1 (10 November, Tablas Strait, a ship of
+# the MEIYO MARU type claimed damaged), Attack 4 (26 November, a 4,000-ton AK claimed sunk off western Luzon) and Gun
+# Attack 1 (11 November, a 750-ton motor vessel south of Mindoro) have no JANAC credit and no entry in the chart or
+# the November summary, so no record is paired with them.
+- attack: Attack 2
+  record: J01
+  relation: probable
+  note: >-
+    CREVALLE fired at 0833 H (0933 I) on 15 November at a ship she took for the TATUTAKE MARU, course 135 (towards
+    Manila), with two escorts heard and not seen, and heard her break up (p15-p16, p43). JANAC credits her with KYOKKO
+    MARU at the form's position. The chart has Kyokkō Maru, southbound in convoy 777, sunk about the 13th-14th and
+    somewhat north of where CREVALLE was; it draws positions roughly and writes no date, so the ship and the direction
+    agree and the day and place are the chart's approximations
+  janac:
+    - {ship: KYOKKO MARU, date: 1943-11-15, type: Passenger-Cargo, tons: "6,783", lat_raw: 14-53N, lon_raw: 119-54E,
+       agent: United States Submarine, probable: false, ref: janac:4/p46, appendix: janac:6/p11}
+- attack: Attack 3
+  record: J02
+  relation: possible
+  note: >-
+    At 2000 H (2100 I) on 18 November, 30-odd miles west of the Luzon coast north of Manila, CREVALLE fired at what she
+    took for an auxiliary carrier of the Long Island type, about 18,000 tons, course 350 at 19 knots with one destroyer
+    of the MUTSUKI type, heard four hits and claimed her sunk (p17-p25, p45). The chart marks a submarine on the 18th
+    at the Manila end of the northbound special convoy and convoy 874, escorted by the torpedo boat Tomozuru and the
+    escort ship Etorofu, and marks no loss; JANAC credits no ship that day

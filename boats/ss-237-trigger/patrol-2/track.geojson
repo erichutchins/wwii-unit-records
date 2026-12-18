@@ -7,7 +7,7 @@
     "kind": "track",
     "patrol": 2,
     "start": "1942-09-23T18:30Z",
-    "end": "1942-11-04T21:00Z"
+    "end": "1942-11-08T21:30Z"
    },
    "geometry": {
     "type": "LineString",
@@ -71,6 +71,10 @@
      [
       -177.3667,
       28.2
+     ],
+     [
+      -157.9667,
+      21.35
      ]
     ]
    }
@@ -561,6 +565,30 @@
     "coordinates": [
      -177.3667,
      28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl Harbor",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-11-08T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-11-08 1200(VW)",
+    "page": "rg38-74857174/p35",
+    "note": "\"Arrived Pearl in company with USS DRUM and escort.\" (port position; no time typed)",
+    "fix": "port position; time not typed, noon assumed (zone VW); zone not typed, VW (Pearl Harbor) assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
     ]
    }
   }

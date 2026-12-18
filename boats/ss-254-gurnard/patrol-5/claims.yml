@@ -1,0 +1,82 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GURNARD kept zone H (-8); the Japanese record keeps zone I (-9). JANAC (janac:6/p20) credits her with TENSHINZAN MARU,
+# TAIJIMA MARU and ADEN MARU (6 May, 2-42N 124-10E, janac:4/p59) and TATEKAWA MARU (tanker, 10,090 tons, 24 May,
+# 5-45N 125-45E, janac:4/p60), all at her own attack positions. On 6 May she fired at four ships of the Take convoy
+# (Attacks 1A-1D at 1300 H, 1400 I) and finished the burning ship with Attack 1E at 0043 H on 7 May; the Navy General
+# Staff's list puts all three sinkings at 1406 I at 2-42N 124-7E, her form's position, and does not say which torpedo
+# sank which ship, so each attack that claimed a sinking is paired with all three as possible.
+- attack: Attack 1A
+  record: J01
+  relation: possible
+  note: >-
+    three torpedoes at ship #1, an engine-amidships merchantman she put at 7,800 tons; she saw one hit forward of the bridge and heard a second (p05-p06, p33)
+  janac:
+    - {ship: ADEN MARU, date: 1944-05-06, type: Passenger-Cargo, tons: "5,824", lat_raw: 2-42N, lon_raw: 124-10E,
+       agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p20}
+- attack: Attack 1A
+  record: J02
+  relation: possible
+  janac:
+    - {ship: TAIJIMA MARU, date: 1944-05-06, type: Passenger-Cargo, tons: "6,995", lat_raw: 2-42N, lon_raw: 124-10E,
+       agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p20}
+- attack: Attack 1A
+  record: J03
+  relation: possible
+  janac:
+    - {ship: TENSHINZAN MARU, date: 1944-05-06, type: Cargo, tons: "6,886", lat_raw: 2-42N, lon_raw: 124-10E,
+       agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p20}
+- attack: Attack 1B
+  record: J01
+  relation: possible
+  note: >-
+    three torpedoes at ship #2, put at 6,500 tons, fired 15 seconds after 1A (p05, p34)
+  janac:
+    - {ship: ADEN MARU, date: 1944-05-06, type: Passenger-Cargo, tons: "5,824", lat_raw: 2-42N, lon_raw: 124-10E,
+       agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p20}
+- attack: Attack 1B
+  record: J02
+  relation: possible
+  janac:
+    - {ship: TAIJIMA MARU, date: 1944-05-06, type: Passenger-Cargo, tons: "6,995", lat_raw: 2-42N, lon_raw: 124-10E,
+       agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p20}
+- attack: Attack 1B
+  record: J03
+  relation: possible
+  janac:
+    - {ship: TENSHINZAN MARU, date: 1944-05-06, type: Cargo, tons: "6,886", lat_raw: 2-42N, lon_raw: 124-10E,
+       agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p20}
+- attack: Attack 1D
+  record: J01
+  relation: possible
+  note: >-
+    a hit on ship #5 in the far column, which she watched burning into the night and finished with Attack 1E; it sank at 0152 H on 7 May (p06-p07, p36-p37). The list has Tajima Maru disabled and sinking at 1926 I, seven hours before that
+  janac:
+    - {ship: ADEN MARU, date: 1944-05-06, type: Passenger-Cargo, tons: "5,824", lat_raw: 2-42N, lon_raw: 124-10E,
+       agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p20}
+- attack: Attack 1D
+  record: J02
+  relation: possible
+  janac:
+    - {ship: TAIJIMA MARU, date: 1944-05-06, type: Passenger-Cargo, tons: "6,995", lat_raw: 2-42N, lon_raw: 124-10E,
+       agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p20}
+- attack: Attack 1D
+  record: J03
+  relation: possible
+  janac:
+    - {ship: TENSHINZAN MARU, date: 1944-05-06, type: Cargo, tons: "6,886", lat_raw: 2-42N, lon_raw: 124-10E,
+       agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p20}
+- attack: Attack 4
+  record: J04
+  relation: hit
+  note: >-
+    GURNARD fired her last four bow torpedoes at 1414 H (1514 I) on 24 May at a very large engines-aft tanker in a
+    convoy of two tankers and two freighters with three destroyers, heard three timed hits, saw the ship afire and
+    settling aft, and heard her break up at 1431 (p14-p15, p45). The summary has Tatekawa Maru torpedoed at 1520 I at
+    5-45N 125-43E, six minutes after her firing and 2 nm from her form's position
+  janac:
+    - {ship: TATEKAWA MARU, date: 1944-05-24, type: Tanker, tons: "10,090", lat_raw: 5-45N, lon_raw: 125-45E,
+       agent: United States Submarine, probable: false, ref: janac:4/p60, appendix: janac:6/p20}
+- attack: Attack 4
+  record: J05
+  relation: hit
+  note: the month's list dates it the 24th, as GURNARD does

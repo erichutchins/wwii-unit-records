@@ -1,0 +1,18 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# CROAKER typed zone H (-8) from 6 August; the Japanese record keeps zone I (-9), an hour ahead. JANAC (janac:6/p11)
+# credits her with NAGARA (light cruiser, 5,700 tons, 7 August, 32-09N 129-53E, janac:3/p14), DAIGEN MARU NO 7
+# (converted gunboat, 1,289 tons, 14 August, 37-25N 125-12E, janac:4/p65: Attack 4) and SANSHO MARU (cargo, 6,862
+# tons, 17 August, 35-38N 126-10E, janac:4/p65: Attack 6), all at her own attack positions. The last two have no
+# Japanese record found, so no record is paired; nor has Attack 5 (16 August, a PC that blew up with one torpedo).
+- attack: Attack 3
+  record: J01
+  relation: hit
+  note: >-
+    CROAKER fired four stern torpedoes at 1121 H (1221 I) on 7 August at a KUMA-class cruiser zigzagging north off
+    Amakusa, saw one hit abreast the mainmast at 1124 H, the stern go under at 1126 H, and heard a single tremendous
+    explosion at 1141 H followed by breaking-up noises (p07-p08, p21). The summary has Nagara torpedoed west of
+    Amakusa about 1200 I and sunk in about ten minutes: the hour is rounded, and CROAKER's hit and the last explosion
+    are 1224 and 1241 I
+  janac:
+    - {ship: NAGARA, date: 1944-08-07, type: Light Cruiser, tons: "5,700", lat_raw: 32-09N, lon_raw: 129-53E,
+       agent: CROAKER, probable: false, ref: janac:3/p14, appendix: janac:6/p11}

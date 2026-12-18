@@ -1262,6 +1262,29 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 13,
+    "on_track": false,
+    "utc": "1944-07-04T04:00Z",
+    "lat_raw": "21-31.2N",
+    "lon_raw": "121-10.5E",
+    "local": "1944-07-04 1200(H)",
+    "page": "rg38-74855459/p41",
+    "note": "Trawlers and small fishing boats 4000 - 15000 yds, various; about 50 small fishing boats & trawlers contacted during the day",
+    "fix": "ship-contact positions are the target, not THRESHER; no time typed (contacts during the day), noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.175,
+     21.52
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "bt",
     "ref": "BT 33",
     "patrol": 13,
