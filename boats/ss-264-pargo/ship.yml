@@ -1,0 +1,14 @@
+# USS PARGO (SS-264). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: PARGO
+hull: SS-264
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class: on her first war patrol (Aug-Oct 1943), from Pearl Harbor by Midway to the East China Sea between Kyushu and the Danjo Islands, she attacked two convoys at night by radar"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 18 Aug – 6 Oct 1943, area: "Pearl Harbor, Midway, Tori Shima, Kuchino Shima Suido, the East China Sea between Kyushu and the Danjo Islands (Attack 1, 4 September; Attack 2, 7 September), Quelpart and Tsushima, Tokara Kaikyo, Midway, Pearl Harbor" }
