@@ -4,11 +4,12 @@ hull: SS-254
 class: Gato
 silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
 kind: submarine
-plain: "a fleet submarine of the Gato class: on her fifth war patrol (Apr-Jun 1944), from Pearl Harbor to Fremantle, she attacked the Take convoy north-west of Morotai, sinking three transports, then patrolled the approaches to Davao Gulf, where she fired at a battleship and sank a tanker"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Gato class: on her second war patrol (Jun-Jul 1943), off the west passage of Palau, she attacked two convoys and torpedoed the oiler Tsurumi, which she took for a carrier, and sank Taiko Maru on the way home; on her fifth war patrol (Apr-Jun 1944), from Pearl Harbor to Fremantle, she attacked the Take convoy north-west of Morotai, sinking three transports, then patrolled the approaches to Davao Gulf, where she fired at a battleship and sank a tanker"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
 dives: false
 
 map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
+    - { n: 2, name: Second War Patrol, dates: 12 Jun – 26 Jul 1943, area: "Pearl Harbor, Midway, the Marianas north of Pagan, Palau off Toagel Mlungui Passage (Attack 1, 29 June; Attacks 2-3, 1 July), the convoy lanes north-west of Palau (Attack 4, 11 July: Taiko Maru), Midway, Pearl Harbor" }
     - { n: 5, name: Fifth War Patrol, dates: 16 Apr – 11 Jun 1944, area: "Pearl Harbor, Johnston Island, the Marianas convoy route, the Celebes Sea north-west of Morotai (Attack 1 on the Take convoy, 6-7 May), Sarangani Strait and the approaches to Davao Gulf (Attacks 2-4, 18 and 24 May), Darwin, Fremantle" }

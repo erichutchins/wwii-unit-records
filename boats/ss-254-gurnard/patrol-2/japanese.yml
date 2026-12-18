@@ -1,0 +1,32 @@
+# The Japanese record of GURNARD's Second War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the 1st Surface Escort Division's war diary for July 1943 (第一海上護衛隊戦時日誌, jacar:C08030139700), whose
+# operations summary for the 1st has the oiler Tsurumi torpedoed off the west channel of Palau (J01; also in
+# convoys/marks.csv), and the Naval General Staff's daily summary for July 1943 (jacar:C16120658300, in
+# convoys/attacked-ships.csv), which has the Army ship Taiko Maru sunk 350 miles north-west of Palau on the 11th (J02).
+# Neither has anything for 29 June (Attack 1) or for the destroyer and merchant ships of Attack 2 (1 July, 0856).
+- id: J01
+  source: jacar:C08030139700
+  page: p49
+  ship: 鶴見 (Tsurumi, fleet oiler)
+  event: torpedoed
+  date: 1943-07-01
+  zone: I
+  place: パラオ西水道入口ヨリ二六五度 (bearing 265° from the entrance of Palau's west channel; the distance, read 45 or 4.5 miles, is faint)
+  original: 駆潜四ハ鶴見被雷ノ報ニ接シ現場ニ向ケ急行 一八〇〇 パラオ西水道入口ヨリ二六五度四?五浬ノ地点ニ到着 以後同地点ヲ中心トシ七〇浬圏内ヲ捜索スルモ… 掃蕩中 (二七八船団護衛)
+  translation: Subchaser No. 4, on the report that Tsurumi had been torpedoed, hurried to the scene; reached at 1800 a point bearing 265° from the entrance of the west channel of Palau and searched within 70 miles of it ... sweeping (escorting convoy 278)
+  note: >-
+    In the column for the 1st of the month in the diary's operations summary (経過概要記事); the ship row above has
+    Subchaser No. 4 with Tsurumi from that day. No time of the torpedoing is written. The diary keeps zone I (-9)
+- id: J02
+  source: jacar:C16120658300
+  page: p04
+  ship: 大興丸 (Taiko Maru, Army transport, 1,925 t)
+  event: sank
+  date: 1943-07-11
+  time: '0500'
+  zone: I
+  place: パラオノNW350′ (350 miles north-west of Palau)
+  original: 陸軍丁大興丸(1925t)ハパラオノNW350′ニテ雷撃ヲ受ク | 沈没
+  translation: The Army (category tei) Taiko Maru (1,925 t) was torpedoed 350 miles north-west of Palau; sunk
+  note: >-
+    The attacker is not written. The summary keeps zone I (-9)
