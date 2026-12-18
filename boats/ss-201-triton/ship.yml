@@ -1,0 +1,14 @@
+# USS TRITON (SS-201). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: TRITON
+hull: SS-201
+class: Tambor       # Tambor class (SS-198 to SS-203), as boats/ss-198-tambor
+# no silhouette yet: silhouettes/silhouettes.yml has no Tambor profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Tambor class, lost in March 1943: her third war patrol, April-June 1942, east of Marcus, in the East China Sea and south of Japan, where she sank a lighted vessel by gunfire east of the Bonins, two freighters from two convoys in the Tung Hai, a fishing vessel and a submarine, and sighted a carrier she could not close"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20          # surfaced maximum, about 20 kn (Tambor class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 3, name: Third War Patrol, dates: 13 Apr 1942 – 4 Jun 1942, area: "Pearl Harbor by Midway, north of Marcus and the Bonins, through the Nansei Shoto by Tokuno Shima to the East China Sea and the China coast off the Yushan islands; back through the Nansei Shoto to the waters south of Shikoku, then by Sofu Gan and Midway to Pearl Harbor" }
