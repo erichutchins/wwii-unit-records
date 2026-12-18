@@ -1,0 +1,14 @@
+# USS PLUNGER (SS-179). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: PLUNGER
+hull: SS-179
+class: Perch         # a P-boat of the Perch class (SS-176 to SS-181)
+# no silhouette yet: silhouettes/silhouettes.yml has no Perch profile (gato and balao only)
+kind: submarine
+plain: "a submarine of the Perch class: her tenth war patrol, January-March 1944, off the south-east coast of Honshu and on the Tokyo-Saipan lane, four attacks on coastal convoys and 312 depth charges or bombs"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 19          # surfaced maximum, about 19 kn (Perch class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 10, name: Tenth War Patrol, dates: 13 Jan 1944 – 8 Mar 1944 }
