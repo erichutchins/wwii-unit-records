@@ -1,0 +1,22 @@
+# The Japanese record of CREVALLE's Second War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Naval General Staff's daily summary of escort and anti-submarine matters (大東亜戦争経過概要（護衛対潜関係）),
+# January 1944 (jacar:C16120659200) and February 1944 (jacar:C16120659300), as transcribed in convoys/attacked-ships.csv.
+# The January part has the converted gunboat Busho Maru (武昌丸) sunk near Camranh Bay at 2322 I on the 26th (J01). The
+# February part has nothing near Halmahera on 15-16 February: its day page for the 15th (C16120659300 p06) gives only an
+# unnamed summary of three ships (about 7,900 tons) sunk by submarines on the 14th and 15th, and its month's list of
+# ships sunk (p16) names none north of Halmahera. Nothing for Torpedo Attack 1 (7 January, the RO-class submarine) or
+# the two gun actions.
+- id: J01
+  source: jacar:C16120659200
+  page: p08
+  ship: 武昌丸 (Busho Maru)
+  event: sank
+  date: 1944-01-26
+  time: '2322'
+  zone: I
+  place: 8-30N 109-10E (カムラン湾附近, near Camranh Bay)
+  original: 8-30N 109-10E(カムラン湾附近)ニテ武昌丸(B 2552t)潜ノ雷撃ヲ受ク | 沈没
+  translation: Busho Maru (B, 2,552 t) torpedoed by a submarine at 8-30N 109-10E, near Camranh Bay; sunk
+  note: >-
+    The month's list of ships sunk (p11) repeats it: 26 January, 2322, 8-30N 109-10E, 武昌丸, GKF, 2,552 tons, torpedoed
+    by an enemy submarine

@@ -1,0 +1,18 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# JANAC credits CREVALLE with one ship on this patrol: BUSHO MARU, a converted gunboat, on 26 January at the attack
+# form's own position (janac:4/p51, appendix janac:6/p11). The report took her for the 6,581-ton TAIBUN MARU. Torpedo
+# Attacks 3 and 4 (15 February, a convoy north of Halmahera: five ships claimed sunk in the first attack and the
+# escorting APK in the second, the sinkings the Navy Cross citation credits) have no JANAC credit and no Japanese entry
+# found. Torpedo Attack 1 (an RO-class submarine, both torpedoes premature) and Gun Actions 1-2 (a 5-ton sail boat, a
+# 150-ton patrol vessel) have neither.
+- attack: Torpedo Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    Four torpedoes at 2218 H (2318 I) on 26 January at 8-27N 109-12E after a 19-hour chase, at a ship escorted astern by
+    a whale-killer; the first hit about 20 feet inside the bow and she sank in about three minutes after a large
+    explosion (p15, form p40). The summary has Busho Maru torpedoed and sunk at 2322 I at 8-30N 109-10E, four minutes
+    and about 4 nm from the attack
+  janac:
+    - {ship: BUSHO MARU, date: 1944-01-26, type: Converted Gunboat, tons: "2,552", lat_raw: 8-27N, lon_raw: 109-12E,
+       agent: United States Submarine, probable: false, ref: janac:4/p51, appendix: janac:6/p11}
