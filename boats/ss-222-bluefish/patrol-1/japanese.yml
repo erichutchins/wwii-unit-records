@@ -1,0 +1,32 @@
+# The Japanese record of BLUEFISH's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's September 1943 summary of ships attacked (jacar:C16120658500 p07;
+# convoys/attacked-ships.csv). Zone I (Tokyo time); BLUEFISH kept zone H (-8), an hour behind. The summary has nothing
+# for the gun attack of 18 September (a 500-ton steamer off Saleier Strait), the miss off Kendari on 21 September, the
+# tanker she found aground off Landoila Point (19 and 23 September) or the transport she claimed sunk west of Saleier
+# on 25 September (Attacks 3A-3B).
+- id: J01
+  source: jacar:C16120658500
+  page: p07
+  ship: Kasasagi (鵲), torpedo boat
+  event: torpedoed
+  date: 1943-09-27
+  time: '0018'
+  zone: I
+  place: south-west of Celebes (セレベス島SW)
+  original: 0018 ✓セレベス島SWニテ鵲ハ護衛中敵潜ノ雷撃ヲ受ク | 沈没
+  translation: 0018, Kasasagi, on escort duty, torpedoed by an enemy submarine south-west of Celebes | sunk
+  note: The name is written 昔 over 鳥 (鵲)
+- id: J02
+  source: jacar:C16120658500
+  page: p07
+  ship: Akashi Maru (明石丸), A (Army) ship, 3,228 tons
+  event: torpedoed
+  date: 1943-09-29
+  time: '0030'
+  zone: I
+  lat_raw: 6-05S
+  lon_raw: 125-55E
+  place: 200 nm south-west of Ambon (アンボンSW200′)
+  original: 0030 A船明石丸(3228t)ハ6-5S 125-55E(アンボンSW200′)ニテ敵潜ノ雷撃ヲ受ク | 沈没 附近航行中ノ鴻(24aBg)ハ…(934fg)ト協同救助
+  translation: 0030, the Army ship Akashi Maru (3,228 t) torpedoed by an enemy submarine at 6-05S 125-55E (200 nm SW of Ambon) | sunk; the torpedo boat Otori (24th Special Base Force), passing nearby, rescued (survivors) with (aircraft of) the 934th Air Group
+  note: The first character of the name is not certain

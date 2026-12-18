@@ -4,11 +4,12 @@ hull: SS-222
 class: Gato
 kind: submarine
 silhouette: gato
-plain: "a Gato-class submarine on her sixth war patrol, from Fremantle by Darwin, the Molucca and Celebes Seas and Sibutu Passage to the South China Sea off western Luzon in July to September 1944: she finished PUFFER's grounded tanker in Calavite Pass, then in a night of rain squalls on 19 August torpedoed the fleet oiler Hayasui and the tanker Teiyō Maru of convoy HI-71 off Vigan, and went home by Convoy College and Midway to Pearl Harbor"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a Gato-class submarine on her first war patrol, from Darwin to the southern Celebes in September 1943, where she sank the torpedo boat Kasasagi and the Army ship Akashi Maru; and her sixth war patrol, from Fremantle by Darwin, the Molucca and Celebes Seas and Sibutu Passage to the South China Sea off western Luzon in July to September 1944: she finished PUFFER's grounded tanker in Calavite Pass, then in a night of rain squalls on 19 August torpedoed the fleet oiler Hayasui and the tanker Teiyō Maru of convoy HI-71 off Vigan, and went home by Convoy College and Midway to Pearl Harbor"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
 dives: false
 
 map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
+    - { n: 1, name: First War Patrol, dates: 9 Sep – 4 Oct 1943, area: "Darwin by Kisar, Lautem and Dili (Timor) to the Flores Strait-Ambon lane north of Komba, Kabaena, Tioro and Saleier Straits and Buton Passage (a steamer sunk by gunfire 18 September, a tanker aground off Landoila Point shelled 23 September), off Kendari (a miss, 21 September), west of Saleier (a transport, 25 September), the torpedo boat Kasasagi and an AK by Batu Ata (26 September), Akashi Maru south-west of Ambon (28 September); by Ombai Strait to Fremantle" }
     - { n: 6, name: Sixth War Patrol, dates: 22 Jul – 14 Sep 1944, area: "Fremantle and Darwin (29-31 July), with COD by Lifoematola Island (3 August), Lembeh Strait and Bangka Passage, the Celebes Sea, Sibutu Passage (5 August), Pearl Bank, Mindoro and Calavite Pass (PUFFER's grounded tanker, Attack 1 on 17 August), the HI-71 convoy off Vigan (Attacks 2-5 on 19 August: Hayasui and Teiyō Maru), the coast from Cape Bolinao to Cape Bojeador (20-31 August), then by Convoy College to Midway (10 September) and Pearl Harbor (14 September)" }

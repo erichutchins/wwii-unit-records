@@ -1,0 +1,23 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# BLUEFISH kept zone H (-8); the Japanese summary keeps zone I (-9). Attacks 3A-3B (25 September, a transport 'similar
+# to Takatiho Maru' claimed sunk at 06-18S 119-01E, p20-p22) have no JANAC credit and no Japanese entry.
+# Attack 4B (one hit at 2316 H on the AK Kasasagi was escorting, left circling, p10, p25) has no Japanese entry: the
+# summary names only Kasasagi that night.
+- attack: Attack 4A
+  record: J01
+  relation: hit
+  note: >-
+    Two torpedoes hit the escorting torpedo boat at about 2314 H (0014 I), which 'completely disintegrated' (p10); the
+    summary has Kasasagi torpedoed and sunk south-west of Celebes at 0018 I
+  janac:
+    - {ship: KASASAGI, date: 1943-09-26, type: Torpedo Boat, tons: '595', lat_raw: 5-50S, lon_raw: 121-57E,
+       agent: BLUEFISH, probable: false, ref: janac:3/p7, appendix: janac:6/p6}
+- attack: Attack 5
+  record: J02
+  relation: hit
+  note: >-
+    Two hits at 2318 H (0018 I), a great explosion at 2326 H (p12); the summary has Akashi Maru torpedoed at 0030 I at
+    6-05S 125-55E, 7 nm from the form's position (06-11S 126-00E)
+  janac:
+    - {ship: AKASHI MARU, date: 1943-09-28, type: Cargo, tons: '3,227', lat_raw: 6-11S, lon_raw: 126-00E,
+       agent: BLUEFISH, probable: false, ref: janac:4/p45, appendix: janac:6/p6}
