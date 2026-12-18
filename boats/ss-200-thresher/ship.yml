@@ -4,7 +4,7 @@ hull: SS-200
 class: Tambor        # the report doesn't name her class; DANFS, "Thresher I (SS-200)", and the hull numbers SS-198 to SS-203 (Tambor class)
 # no silhouette yet: silhouettes/silhouettes.yml has no Tambor profile (gato and balao only)
 kind: submarine
-plain: "a fleet submarine of the Tambor class: her sixth war patrol, from Fremantle into the Java Sea off Surabaya in December 1942, when she sank a transport by torpedo and gunfire, and her seventh, from Sunda Strait to the Flores Sea and Makassar Strait in February-March 1943; her twelfth war patrol, lifeguard off Truk in March-April 1944, and her thirteenth, in a coordinated attack group with GUARDFISH, PIRANHA and APOGON in the Luzon Strait, June-July 1944"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Tambor class: her sixth war patrol, from Fremantle into the Java Sea off Surabaya in December 1942, when she sank a transport by torpedo and gunfire, and her seventh, from Sunda Strait to the Flores Sea and Makassar Strait in February-March 1943; her eleventh, January-February 1944, west of the Luzon Strait, where she sank two ships of a Manila-Takao convoy and two of a Takao-Cap St Jacques convoy; her twelfth war patrol, lifeguard off Truk in March-April 1944, and her thirteenth, in a coordinated attack group with GUARDFISH, PIRANHA and APOGON in the Luzon Strait, June-July 1944"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20.5        # surfaced maximum, about 20 kn (Tambor class); the check allows 30 nm of DR on top. The narrative (p34) has her "making 19.2 knots" on 12 July
 dives: false
 
@@ -13,5 +13,6 @@ map:
   periods:
     - { n: 6, name: Sixth War Patrol, dates: 3 Dec 1942 – 10 Jan 1943, area: "Fremantle by Lombok Strait to the northern approaches of Surabaya and the Java Sea (a first sortie turned back by a hot run in a tube, 3-13 December)" }
     - { n: 7, name: Seventh War Patrol, dates: 25 Jan 1943 – 10 Mar 1943, area: "Fremantle by Christmas Island to Sunda Strait (south of Thwartway Island), Christmas Island again, then by Lombok Strait to the Flores Sea (Sangeang, Sape Bay), Saleier Strait, Makassar and Lari Larian, back by Lombok and Exmouth Gulf" }
+    - { n: 11, name: Eleventh War Patrol, dates: 30 Dec 1943 – 18 Feb 1944, area: "Midway by Minami Iwo Jima to the Empire-Singapore and Taiwan-Palau routes west of the Balintang and Bashi Channels and south of Takao (Attacks 1-2 on a Manila-Takao convoy, 15 January; Attacks 3-6 on a Takao-Cap St Jacques convoy, 27 January), back to Midway and Pearl" }
     - { n: 12, name: Twelfth War Patrol, dates: 18 Mar 1944 – 6 May 1944, area: "Pearl and Johnston Island to the Truk lifeguard station and photographic reconnaissance of the central Carolines (Oroluk shelled 11 April, Satawan, Pulap), back to Pearl" }
     - { n: 13, name: Thirteenth War Patrol, dates: 14 Jun 1944 – 27 Jul 1944 }
