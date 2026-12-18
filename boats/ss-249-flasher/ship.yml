@@ -4,11 +4,12 @@ hull: SS-249
 class: Gato
 silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
 kind: submarine
-plain: "a fleet submarine of the Gato class, on her fifth war patrol, in a coordinated attack group with BECUNA and HAWKBILL off Luzon and Indochina, which sank a destroyer and four tankers (Nov 1944-Jan 1945)"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Gato class: on her first war patrol (Jan-Feb 1944) she sank a freighter north of Marcus and three more off Mindoro, from Pearl Harbor to Fremantle; on her fifth, in a coordinated attack group with BECUNA and HAWKBILL off Luzon and Indochina, which sank a destroyer and four tankers (Nov 1944-Jan 1945)"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
 dives: false
 
 map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
+    - { n: 1, name: First War Patrol, dates: 6 Jan – 29 Feb 1944, area: "Pearl Harbor, Midway, north of Marcus (Attack 1, 18 January), the Luzon Strait by Balintang Island, the west coast of Luzon off Subic Bay, Cape Calavite and Calavite Pass (Attack 2 on 5 February, Attacks 3-4 on 14 February), the Sulu Sea, Makassar Strait, Lombok Strait, Fremantle" }
     - { n: 5, name: Fifth War Patrol, dates: 15 Nov 1944 – 2 Jan 1945 }

@@ -1,0 +1,77 @@
+source,ref,date,time,zone,lat_raw,lon_raw,page,note,on_track,lat_fix,lon_fix,date_fix,time_fix,fix_note
+narrative,Pearl Harbor departure,1944-01-06,1314,VW,,,rg38-78359116/p02,'Departed Pearl for Midway.',yes,21-21N,157-58W,,,"placed: Pearl Harbor, assumed"
+narrative,Midway arrival,1944-01-10,1021,Y,,,rg38-78359116/p02,'Arrived Midway. Made temporary repairs to deck forward and fueled to capacity.',yes,28-12N,177-22W,,,"placed: Midway, assumed"
+narrative,Midway departure,1944-01-10,1634,Y,,,rg38-78359116/p02,'Underway; departed Midway for patrol under Comtaskgroup 17.1.',yes,28-12N,177-22W,,,"placed: Midway, assumed"
+bt,BT 1,1944-01-15,0600,Z,25-41N,161-30E,rg38-78359116/p36,"'Density layers: depth 2455 fms., gradient started 210 ft, 2.5 neg.'",yes,,,,,
+bt,BT 2,1944-01-18,0105,Z,24-51N,150-26E,rg38-78359116/p36,"'Density layers: depth 3050 fms., gradient started 210 ft, 2.0 neg.'",yes,,,,,
+ship,Ship 1,1944-01-18,0655,K,24-10N,149-20E,rg38-78359116/p21,"'Ship contact 1: AK. 30,000. 095°T 11 Kt. SD. See Attack #1.'",no,,,,,target's position
+air,Air 1,1944-01-18,0704,K,24-08N,149-21E,rg38-78359116/p23,'Aircraft contact 1: MAVIS. 15 Miles. Searching 090-270°. SD. Patrol Plane on routine flight - providing temporary air coverage for Ship Contact #1.',yes,,,,,own position
+ship,Ship 2,1944-01-18,1159,K,23-58N,150-15E,rg38-78359116/p21,"'Ship contact 2: SC. 7,000. 095° 11 Kt. P. Escort - Ship Contact #1.'",no,,,,,target's position
+ship,Ship 3,1944-01-18,1645,K,23-45N,150-50E,rg38-78359116/p21,"'Ship contact 3: PC. 20,000. 095°T 11 Kt. P. Escort - Ship Contact #2 - joined.'",no,,,,,target's position
+attack,Attack 1,1944-01-18,1936,K,23-50.0N,151-28.0E,rg38-78359116/p24,"'Description: Freighter, 6,000 Ton, (2 small escorts). Ship's Sunk: One. ... Saw 1st torpedo hit, heard 2nd torpedo hit, observed target sink, and at the same time disappear from radar screen.' (Attack 1, form position, zone -10)",yes,,,,,
+narrative,Balintang Island sighted,1944-01-25,0659,H,,,rg38-78359116/p06,'Sighted Balintang Island bearing 230°T. after 48 hours without a fix.',yes,20-04N,122-17E,,,"placed about 10 nm northeast of Balintang Island (19-58N 122-09E) on the bearing; the distance is not typed, assumed"
+ship,Ship 4,1944-01-25,1010,H,20-02N,121-41.5E,rg38-78359116/p21,"'Ship contact 4: 2 sail boats. 12,000. 200°T 5 Kt. SD. Avoided.'",no,,,,,target's position
+ship,Ship 5,1944-01-26,2104,H,16-49.5N,119-57E,rg38-78359116/p21,"'Ship contact 5: Patrol Boat or SS. 10,000. Var. 12-15 Kt. R. Tracked then avoided.'",no,,,,,target's position
+bt,BT 3,1944-01-26,2155,Z,16-17N,119-35E,rg38-78359116/p36,"'Density layers: depth 760 fms., gradient started 150 ft, 14.3 neg.'",yes,,,,,
+narrative,abeam Hermana Mayor,1944-01-28,0148,H,,,rg38-78359116/p07,'Abeam of Hermana Mayor about 8 miles off beach.',yes,15-48N,119-38E,,,"placed 8 nm west of Hermana Mayor Island (15-48N 119-46E), assumed"
+ship,Ship 6,1944-01-28,1740,H,15-18.5N,119-38.5N,rg38-78359116/p21,"'Ship contact 6: Sampan. 10,000. 000° 5 Kt. P. Avoided.'",no,,119-38.5E,,,target's position; longitude typed with N for E
+ship,Ship 7,1944-01-29,0431,H,15-56.5N,119-30.5E,rg38-78359116/p21,"'Ship contact 7: AH. 30,000. 180°-165°T 12-14 Kt. SN. Avoided.'",no,,,,,target's position
+ship,Ship 8,1944-01-29,2149,H,15-12N,119-50E,rg38-78359116/p21,"'Ship contact 8: Patrol Boat. 9,000. 340° 9 Kt. R. Avoided.'",no,,,,,target's position
+bt,BT 4,1944-01-30,0930,Z,15-00N,118-48E,rg38-78359116/p36,"'Density layers: depth 2180 fms., gradient started 165 ft, 8.2 neg.'",no,,,,,"off the track: 1730 H on 30 January she was submerged on her station about 13 miles northwest of Capones Island (p07-p08; ship contacts 9-11 at 119-50E to 119-58E), about 60 nm east of this longitude; a mistyped degree (119?) not assumed"
+ship,Ship 9,1944-01-30,1417,H,15-12N,119-50E,rg38-78359116/p21,"'Ship contact 9: Small Vessel. 8,000. 165°T 6 Kt. P. Commenced approach then avoided.'",no,,,,,target's position
+ship,Ship 10,1944-01-30,1617,H,14-59N,119-55E,rg38-78359116/p21,"'Ship contact 10: AH. 18,000. 335°T 11-12 Kt. P. Took pictures.'",no,,,,,target's position
+ship,Ship 11,1944-01-31,0120,H,15-02N,119-58E,rg38-78359116/p21,"'Ship contact 11: Patrol Boat. 8,400. 155°T 9 Kt. R. Avoided.'",no,,,,,target's position
+ship,Ship 12,1944-02-02,1739,H,14-03N,119-16E,rg38-78359116/p21,"'Ship contact 12: Sampan. 6,000. 045°T 6 Kt. P. Avoided.'",no,,,,,target's position
+narrative,15 mi SW of Cape Calavite,1944-02-03,0200,H,,,rg38-78359116/p09,'Arrived off probable traffic lanes about 15 miles southwest of Cape Calavite. Commenced to patrol this area.',yes,13-15N,120-07E,,,"placed 15 nm southwest of Cape Calavite light (13-26N 120-18E), assumed"
+narrative,5 mi W of Cape Calavite,1944-02-03,0800,H,,,rg38-78359116/p09,"'Arrived at above point, commenced to patrol in north south direction.' (5 miles west of Cape Calavite light)",yes,13-26N,120-13E,,,"placed 5 nm west of Cape Calavite light (13-26N 120-18E), assumed"
+narrative,10 mi SW of Calavite light,1944-02-04,1847,H,,,rg38-78359116/p09,'Surfaced and resumed patrol about 10 miles southwest of Calavite light.',yes,13-19N,120-11E,,,"placed 10 nm southwest of Cape Calavite light (13-26N 120-18E), assumed"
+narrative,W of Calavite light,1944-02-05,0529,H,,,rg38-78359116/p09,"'Submerged. Resumed patrol 8,000 - 10,000 yards west of Cape Calavite light.'",yes,13-26N,120-14E,,,"placed 4.5 nm west of Cape Calavite light (13-26N 120-18E), assumed"
+ship,Ship 13,1944-02-05,1745,H,13-32N,120-22.5E,rg38-78359116/p21,"'Ship contact 13: AK. 20,000. 2?0°T 9 Kt. P. See Attack #2.'",no,,,,,target's position
+ship,Ship 14,1944-02-05,2122,H,13-12N,120-22E,rg38-78359116/p21,"'Ship contact 14: 3 Sampan. 5,000. 140°T 8.5 Kt. P. See Gun Attack #1.'",no,,,,,target's position
+attack,Attack 2,1944-02-05,2136,H,13-09N,120-24E,rg38-78359116/p25,"'Description: Freighter, 4000 Ton (Similar to Mitakesan Maru). Ship's Sunk: One. ... Saw target sink through periscope.' (Attack 2, form position)",yes,,,,,
+gun,Gun Attack 1,1944-02-05,2200,H,13-09N,120-24E,rg38-78359116/p28,"'Sunk: 1 Sampan - 40 Tons ... Damaged: 1 Sampan - 40 Tons' (Gun Attack 1, form position; the narrative opens fire at 2212, p10)",yes,,,,,
+air,Air 2,1944-02-06,1541,H,13-32N,120-12.5E,rg38-78359116/p23,'Aircraft contact 2: RUFE. 5 Miles. Various. P.',yes,,,,,own position
+narrative,10 mi SW of Cape Calavite,1944-02-06,1845,H,,,rg38-78359116/p11,'Surfaced. Continued to patrol traffic lanes about 10 miles southwest of Cape Calavite.',yes,13-19N,120-11E,,,"placed 10 nm southwest of Cape Calavite light (13-26N 120-18E), assumed"
+narrative,20 mi NW of Cabra Island,1944-02-08,0534,H,,,rg38-78359116/p11,'Submerged about 20 miles northwest of Cabra Island.',yes,14-07N,119-47E,,,"placed 20 nm northwest of Cabra Island (13-53N 120-01E), assumed"
+air,Air 3,1944-02-09,1543,H,14-11N,120-04E,rg38-78359116/p23,'Aircraft contact 3: ZEKE. 6 Miles. 045°T. P.',yes,,,,,own position
+air,Air 4,1944-02-09,1621,H,14-26N,120-20E,rg38-78359116/p23,'Aircraft contact 4: RUFE. 10 Miles. 115°T. P.',no,,,,,"off the track: 22 nm from Air 3 in 38 minutes while she was submerged all day (dived 0541, surfaced 1844, p11)"
+ship,Ship 15,1944-02-09,2243,H,14-40N,119-58E,rg38-78359116/p21,"'Ship contact 15: Patrol Boat. 14,000. 050°T 9 Kt. R. Commenced approach, identified as Patrol Boat, depth charged, and avoided.'",no,,,,,target's position
+ship,Ship 16,1944-02-10,0323,H,14-36N,119-59E,rg38-78359116/p21,"'Ship contact 16: Patrol Boat. 14,000. 210°T 14 Kt. R. Sighted, avoided.'",no,,,,,target's position
+air,Air 5,1944-02-10,0653,H,14-24N,119-54E,rg38-78359116/p23,'Aircraft contact 5: RUFE. 7 Miles. 090°T. P.',yes,,,,,own position
+air,Air 6,1944-02-10,0658,H,14-25N,119-57E,rg38-78359116/p23,'Aircraft contact 6: RUFE. 8 Miles. 045°T. P.',yes,,,,,own position
+air,Air 7,1944-02-10,0658,H,14-21N,119-54E,rg38-78359116/p23,'Aircraft contact 7: ZEKE. 4 Miles. 270°T. P.',yes,,,,,own position
+air,Air 8,1944-02-10,0912,H,14-16N,120-05E,rg38-78359116/p23,'Aircraft contact 8: RUFE. 10 Miles. 000°T. P.',yes,,,,,own position
+air,Air 9,1944-02-10,1229,H,14-24N,120-04E,rg38-78359116/p23,'Aircraft contact 9: PETE. 7 Miles. Various. P.',yes,,,,,own position
+ship,Ship 17,1944-02-10,2050,H,14-23N,119-43E,rg38-78359116/p21,"'Ship contact 17: Patrol Boat. 14,000. 230°T 12 Kt. R. Avoided.'",no,,,,,target's position
+ship,Ship 18,1944-02-11,2345,H,14-41N,119-35E,rg38-78359116/p21,"'Ship contact 18: Patrol Boat. 9,860. Var. 9 Kt. R. Avoided.'",no,,,,,target's position
+ship,Ship 19,1944-02-12,0335,H,14-33N,119-26E,rg38-78359116/p21,"'Ship contact 19: Patrol Boat. 9,100. Var. 8 Kt. SN. Avoided.'",no,,,,,target's position
+narrative,off Cape Calavite,1944-02-13,0210,H,,,rg38-78359116/p13,'Arrived off Cape Calavite. Will patrol here tonight and in the early morning head for Calavite Pass.',yes,13-26N,120-13E,,,"placed 5 nm west of Cape Calavite light (13-26N 120-18E), assumed"
+narrative,Golo Island light abeam,1944-02-13,1200,H,,,rg38-78359116/p13,'Golo Island light at Eastern end of pass abeam. Headed for Cape Santiago.',yes,13-35N,120-24E,,,"placed in the eastern end of Calavite Pass south of Golo Island (13-39N 120-24E), assumed"
+bt,BT 5,1944-02-14,1918,Z,13-44.5N,120-43E,rg38-78359116/p36,"'Density layers: depth 110 fms., gradient started 170 ft, 8.2 neg.'",yes,,,1944-02-13,,"the table lists it before 14 Feb 1045 GCT, and 1918 GCT on 13 Feb is 0318 H on the 14th, when FLASHER dived off Cape Santiago before Attack 3 (13-44.3N 120-40.1E, p26); 14 Feb 1918 GCT would put her there the next night, when she was off Cape Calavite"
+ship,Ship 20,1944-02-13,2146,H,13-37N,120-50E,rg38-78359116/p22,"'Ship contact 20: Patrol Boat. 14,000. Var. 9 Kt. R. Avoided.'",no,,,,,target's position
+ship,Ship 21,1944-02-14,0245,H,13-38N,120-50E,rg38-78359116/p22,"'Ship contact 21: AK & PC. 19,350. 335°T 9 Kt. R. See Attack #3.'",no,,,,,target's position
+ship,Ship 22,1944-02-14,0318,H,13-38N,120-50N,rg38-78359116/p22,"'Ship contact 22: PC. 8,000. 165°T 8 Kt. SN. Avoided.'",no,,120-50E,,,target's position; longitude typed with N for E
+attack,Attack 3,1944-02-14,0358,H,13-44.3N,120-40.1E,rg38-78359116/p26,"'Description: Freighter, 7000 Tons (Escorted by PC Boat). Ship's Sunk: One. ... Saw torpedo hit about amidships which appeared to break target's back. Watched target sinking.' (Attack 3, form position)",yes,,,,,
+ship,Ship 23,1944-02-14,0630,H,13-37.5N,120-27E,rg38-78359116/p22,"'Ship contact 23: 3 AK & AMc. 9,000. 015°T 9 Kt. P. See Attack #4.'",no,,,,,target's position
+attack,Attack 4,1944-02-14,0648,H,13-40.8N,120-27.3E,rg38-78359116/p27,"'Description: Freighter, 9000 Tons (One Escort). ... Ship's probably sunk: One. ... Saw 2 torpedoes hit and target sinking with a heavy list. Fires were raging from bow to stern.' (Attack 4, form position)",yes,,,,,
+narrative,Golo Island light abeam,1944-02-14,0930,H,,,rg38-78359116/p16,'Came to periscope depth and got fix with Golo Island light abeam to starboard and us in the center of the Pass heading out.',yes,13-35N,120-24E,,,"placed in Calavite Pass south of Golo Island (13-39N 120-24E), assumed"
+bt,BT 6,1944-02-14,1045,Z,13-32N,120-08E,rg38-78359116/p36,"'Density layers: depth 1914 fms., gradient started 130 ft, 4.6 neg.'",yes,,,,,
+air,Air 10,1944-02-14,1416,H,13-35N,120-25E,rg38-78359116/p23,'Aircraft contact 10: MARY. 4 Miles. Various. P. Patrolling Calavite Pass.',yes,,,,,own position
+ship,Ship 24,1944-02-15,1545,H,13-27N,120-17E,rg38-78359116/p22,"'Ship contact 24: PC. 12,000. 340°T 10 Kt. P. Commenced approach then avoided.'",no,,,,,target's position
+narrative,off Ambulong Island,1944-02-16,1837,H,,,rg38-78359116/p17,'Surfaced off Ambulong Island. Departed area at two engine speed.',yes,12-13N,120-57E,,,"placed 4 nm west of Ambulong Island (12-13N 121-01E), assumed"
+narrative,20 mi NW of Calusa Island,1944-02-18,0530,H,,,rg38-78359116/p17,'Submerged about 20 miles northwest of Calusa Island.',yes,9-51N,120-47E,,,"placed 20 nm northwest of Calusa Island (9-37N 121-01E), assumed"
+ship,Ship 25,1944-02-18,0827,H,9-56N,120-40E,rg38-78359116/p22,"'Ship contact 25: SS. 12,000. 215°T 13.5 Kt. P. Friendly submarine - avoided.'",no,,,,,target's position
+bt,BT 7,1944-02-18,0845,Z,9-01N,120-28E,rg38-78359116/p36,"'Density layers: depth 917 fms., gradient started 0 ft, 1.9 neg.'",yes,,,,,
+air,Air 11,1944-02-18,1604,H,9-00N,120-23E,rg38-78359116/p23,"'Aircraft contact 11: PETE. 12 Miles. 020°T. SD.' (the narrative has 1644, p17)",yes,,,,,own position
+ship,Ship 26,1944-02-18,1912,H,8-45N,120-19.5E,rg38-78359116/p22,"'Ship contact 26: SS. 9,600. 190°T 15 Kt. R. Friendly submarine - avoided.'",no,,,,,target's position
+narrative,15 mi N of Laparan Island,1944-02-19,0533,H,,,rg38-78359116/p18,'Submerged about 15 miles north of Laparan Island.',yes,6-11N,119-59E,,,"placed 15 nm north of Laparan Island (5-56N 119-59E), assumed"
+ship,Ship 27,1944-02-19,1921,H,5-25N,119-45E,rg38-78359116/p22,"'Ship contact 27: Small Boat. 5,000. 190°T 6 Kt. R. Avoided.'",no,,,,,target's position
+narrative,fix on Cape Mandar,1944-02-22,1150,H,,,rg38-78359116/p18,'Obtained fix on Cape Mandar.',yes,3-33S,118-52E,,,"placed a few miles off Cape Mandar (Tanjung Mandar, about 3-32S 118-58E); the fix is not typed, assumed"
+ship,Ship 28,1944-02-22,2009,H,4-03.0S,118-26.5E,rg38-78359116/p22,"'Ship contact 28: Small Boat. 8,600. 210°T 6 Kt. R. Avoided.'",no,,,,,target's position
+air,Air 12,1944-02-23,0134,H,5-08S,117-22E,rg38-78359116/p23,'Aircraft contact 12: UNIDENT. 3½ Miles. 140°T. R.',yes,,,,,own position
+air,Air 13,1944-02-23,0235,H,5-13S,117-20E,rg38-78359116/p23,'Aircraft contact 13: UNIDENT. 9 Miles. Various. R.',yes,,,,,own position
+air,Air 14,1944-02-23,0235,H,5-13S,117-20E,rg38-78359116/p23,'Aircraft contact 14: UNIDENT. 14 Miles. Various. R.',yes,,,,,own position
+narrative,north entrance Lombok Strait,1944-02-24,0547,H,,,rg38-78359116/p19,'Submerged in North entrance to Lombok Strait and commenced transit submerged.',yes,8-20S,115-50E,,,"placed at the north entrance of Lombok Strait, assumed"
+narrative,Lombok Strait transited,1944-02-24,1700,H,,,rg38-78359116/p19,'Completed transit of Lombok Strait submerged.',yes,8-50S,115-48E,,,"placed at the south end of Lombok Strait, assumed"
+ship,Ship 29,1944-02-24,1955,H,9-8S,115-33E,rg38-78359116/p22,"'Ship contact 29: SS. 7,000. 015°T 13 Kt. R. Friendly submarine - avoided.'",no,,,,,target's position
+narrative,Fremantle arrival,1944-02-29,0857,H,,,rg38-78359116/p19,"'Moored in Fremantle Harbor, Fremantle, Western Australia.'",yes,32-03S,115-45E,,,"placed: Fremantle, assumed"
