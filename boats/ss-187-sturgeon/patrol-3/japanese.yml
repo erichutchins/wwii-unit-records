@@ -1,0 +1,31 @@
+# The Japanese record of STURGEON's Third War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Naval General Staff's daily summary (大東亜戦争経過概要（護衛対潜関係）) for March and April 1942
+# (jacar:C16120656700, jacar:C16120656800; in convoys/attacked-ships.csv). It has a requisitioned ship sunk 37 miles
+# south-south-west of Makassar under the 28th (J01) and the supply ship Irako torpedoed without damage in Makassar Strait
+# on 6 April (J02). It has nothing for 3 April (Attack 2) or for the destroyers' attack off Cape Mandar on 23 April.
+- id: J01
+  source: jacar:C16120656700
+  page: p07
+  ship: 朝晃?丸 (? Maru, requisitioned by the Second Fleet; the first character is uncertain)
+  event: sank
+  date: 1942-03-28
+  time: '1013'
+  zone: I
+  place: マカッサルノ南々西37′ (37 miles south-south-west of Makassar)
+  original: 朝晃?丸(2KF徴用) マカッサルノ南々西37′ニ於テ敵潜ノ雷撃ヲウク 沈没
+  translation: '? Maru (requisitioned by the Second Fleet) torpedoed by an enemy submarine 37 miles south-south-west of Makassar; sunk'
+  note: >-
+    Under the 28th in the summary. The summary keeps zone I (-9)
+- id: J02
+  source: jacar:C16120656800
+  page: p01
+  ship: 伊良湖 (Irako, supply ship)
+  event: torpedoed
+  date: 1942-04-06
+  time: '1340'
+  zone: I
+  place: マカッサル海峡 (Makassar Strait)
+  original: 伊良湖 マカッサル海峡通航中 敵潜ノ雷撃ヲ受ク 被害ナシ
+  translation: Irako, passing through Makassar Strait, was torpedoed by an enemy submarine; no damage
+  note: >-
+    The summary keeps zone I (-9)
