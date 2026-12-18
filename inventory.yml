@@ -19,6 +19,11 @@
 # Keys follow the hull numbers, as in other patrol datasets (SS-385 patrol 1 = SS-385-P01).
 
 boats:
+  SS-145:   # S-40, S class
+    folder: boats/ss-145-s-40
+    note: "Patrol folders from nara.py find: 74839985 (Aug-Sep 1943, patrol 9); others not listed"
+    patrols:
+      9: { status: mapped, nara: [74839985], first_fix: 1943-08-12, last_fix: 1943-09-10, files: [positions, depths], antisub: "aircraft contacts p18 (table, 3: one unidentified bomber, two PBYs), A/S measures p18 (none), narrative p05-p17: no depth charges or bombs", note: "Ninth War Patrol, Dutch Harbor 12 August by Massacre Bay, Attu (16-18 August, periscope repaired) to the northern Kurils (Onekotan Strait, Araido To, Musashi Wan and the Suidos off Paramushiro, 22 August - 3 September), back by Attu to Dutch Harbor 10 September 1943 (folder pp. 01-26: narrative p05-p17, ship contacts p17, aircraft p18, defects p18-p25). Zone W throughout, as typed. Track from the daily noon positions and the positions typed at contacts; Bogoslof, Sarana Bay, Massacre Bay and Dutch Harbor placed (assumed). Three ship contacts (a trawler 27 August; a large merchant ship with a destroyer 28 August, never closer than 7,000 yards; a radar contact 31 August), off the track; the table's positions are her own. No attacks; she left the area early with the main power cables' insulation failing. No JANAC credit" }
   SS-153:   # S-42, S class
     folder: boats/ss-153-s-42
     note: "Patrol folders from nara.py find: 74840271 (titled Sep-Oct 1942 / Aug-Sep 1944: patrols 5 and 6; the fifth is Sep-Oct 1943, pp. 02-30)"
