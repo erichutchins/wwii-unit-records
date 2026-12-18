@@ -1,0 +1,1531 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1945-03-04T09:00Z",
+    "end": "1945-04-16T03:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      120.25,
+      14.7833
+     ],
+     [
+      115.9417,
+      14.6167
+     ],
+     [
+      110.9667,
+      13.05
+     ],
+     [
+      109.8417,
+      12.8167
+     ],
+     [
+      109.95,
+      13.0
+     ],
+     [
+      110.0,
+      12.9167
+     ],
+     [
+      110.0,
+      12.9167
+     ],
+     [
+      110.0,
+      12.9167
+     ],
+     [
+      109.9667,
+      13.2833
+     ],
+     [
+      110.0,
+      13.1667
+     ],
+     [
+      110.0,
+      12.9167
+     ],
+     [
+      110.05,
+      12.9667
+     ],
+     [
+      109.9333,
+      12.95
+     ],
+     [
+      110.1167,
+      13.75
+     ],
+     [
+      110.2333,
+      13.3333
+     ],
+     [
+      110.1833,
+      12.35
+     ],
+     [
+      110.0167,
+      12.8333
+     ],
+     [
+      110.15,
+      12.7667
+     ],
+     [
+      109.7833,
+      12.0
+     ],
+     [
+      109.65,
+      13.1
+     ],
+     [
+      109.9,
+      13.6167
+     ],
+     [
+      109.9167,
+      13.5833
+     ],
+     [
+      110.3333,
+      12.9167
+     ],
+     [
+      110.0333,
+      12.9167
+     ],
+     [
+      109.4917,
+      12.65
+     ],
+     [
+      109.95,
+      13.0833
+     ],
+     [
+      109.475,
+      12.6417
+     ],
+     [
+      109.5333,
+      12.6
+     ],
+     [
+      109.7333,
+      14.0833
+     ],
+     [
+      109.75,
+      13.45
+     ],
+     [
+      109.5667,
+      13.6833
+     ],
+     [
+      110.1,
+      13.6
+     ],
+     [
+      109.9,
+      13.6
+     ],
+     [
+      110.05,
+      13.625
+     ],
+     [
+      110.05,
+      12.95
+     ],
+     [
+      110.3167,
+      9.5167
+     ],
+     [
+      107.5167,
+      4.8167
+     ],
+     [
+      107.2,
+      -0.4833
+     ],
+     [
+      110.5667,
+      -4.4667
+     ],
+     [
+      114.6333,
+      -5.9333
+     ],
+     [
+      117.6667,
+      -7.15
+     ],
+     [
+      118.65,
+      -8.2
+     ],
+     [
+      118.3833,
+      -8.1667
+     ],
+     [
+      115.9667,
+      -8.2
+     ],
+     [
+      115.05,
+      -11.8833
+     ],
+     [
+      113.9,
+      -17.3167
+     ],
+     [
+      112.5333,
+      -20.6333
+     ],
+     [
+      112.7667,
+      -28.2667
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Subic Bay",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-04T09:00Z",
+    "lat_raw": "14-47N",
+    "lon_raw": "120-15E",
+    "typed": " ",
+    "local": "1945-03-04 1800(I)",
+    "page": "rg38-74806854/p04",
+    "note": "'Underway from SUBIC in company with BERGALL and BLENNY, escort DAY (DE225).'",
+    "fix": "placed in Subic Bay (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.25,
+     14.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-05T03:00Z",
+    "lat_raw": "14-37N",
+    "lon_raw": "115-56.5E",
+    "typed": "14o37'N 115o56.5'E",
+    "local": "1945-03-05 1200(I)",
+    "page": "rg38-74806854/p05",
+    "note": "'Posit 14o37'N, 115o56.5'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.9417,
+     14.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-06T03:00Z",
+    "lat_raw": "13-03N",
+    "lon_raw": "110-58E",
+    "typed": "13o03'N 110o58'E",
+    "local": "1945-03-06 1200(I)",
+    "page": "rg38-74806854/p05",
+    "note": "'Posit 13o03'N, 110o58'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.9667,
+     13.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1945-03-06T10:00Z",
+    "lat_raw": "12-55N",
+    "lon_raw": "109-40E",
+    "typed": " ",
+    "local": "1945-03-06 1800(H)",
+    "page": "rg38-74806854/p05",
+    "note": "'Submerged for single float plane, type ZEKE, crossing our bow at 6 miles.' (the report has no aircraft table: G, p45, 'An occasional ZEKE was sighted searching the coast')",
+    "fix": "no position typed; placed about 15 miles east of Cape Varella, where land was sighted at 1430 (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.6667,
+     12.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-07T04:00Z",
+    "lat_raw": "12-49N",
+    "lon_raw": "109-50.5E",
+    "typed": "12o49'N 109o50.5'E",
+    "local": "1945-03-07 1200(H)",
+    "page": "rg38-74806854/p06",
+    "note": "'Posit 12o49'N, 109o50.5'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.8417,
+     12.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-08T04:00Z",
+    "lat_raw": "13-00N",
+    "lon_raw": "109-57E",
+    "typed": "13o00'N 109o57'E",
+    "local": "1945-03-08 1200(H)",
+    "page": "rg38-74806854/p07",
+    "note": "'Posit 13o00'N, 109o57'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.95,
+     13.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-09T04:00Z",
+    "lat_raw": "12-55N",
+    "lon_raw": "110-00E",
+    "typed": "12o55'N 110o00'E",
+    "local": "1945-03-09 1200(H)",
+    "page": "rg38-74806854/p07",
+    "note": "'Posit 12o55'N, 110o00'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.0,
+     12.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-10T04:00Z",
+    "lat_raw": "12-55N",
+    "lon_raw": "110-00E",
+    "typed": "12o55'N 110o00'E",
+    "local": "1945-03-10 1200(H)",
+    "page": "rg38-74806854/p08",
+    "note": "'Posit 12o55'N, 110o00'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.0,
+     12.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-11T04:00Z",
+    "lat_raw": "12-55N",
+    "lon_raw": "110-00E",
+    "typed": "12o55'N 110o00'E",
+    "local": "1945-03-11 1200(H)",
+    "page": "rg38-74806854/p08",
+    "note": "'Posit 12o55'N, 110o00'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.0,
+     12.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Gun Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-11T23:36Z",
+    "lat_raw": "13-17N",
+    "lon_raw": "109-58E",
+    "typed": "13o17'N 109o58'E",
+    "local": "1945-03-12 0736(H)",
+    "page": "rg38-74806854/p41",
+    "note": "'Sunk: Two-masted sailing vessel, 150 tons (Commanding Officer's best estimate of size).' Narrative (p09): opened fire 2600 yards, 0759 'Target sank like a rock.' Six survivors left in the water.",
+    "fix": "as typed (the sheet's time and position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.9667,
+     13.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-12T04:00Z",
+    "lat_raw": "13-10N",
+    "lon_raw": "110-00E",
+    "typed": "13o10'N 110o00'E",
+    "local": "1945-03-12 1200(H)",
+    "page": "rg38-74806854/p09",
+    "note": "'Posit 13o10'N, 110o00'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.0,
+     13.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1945-03-12T15:58Z",
+    "lat_raw": "12-49N",
+    "lon_raw": "110-01E",
+    "typed": "12-49N 110-01E",
+    "local": "1945-03-12 2358(H)",
+    "page": "rg38-74806854/p37",
+    "note": "'PC ... 700 yds. ... He opened fire on us with small caliber weapons.' (the narrative has this at 0004 on 12 March, p08: the table's date is probably the 11th)",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.0167,
+     12.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-13T04:00Z",
+    "lat_raw": "12-55N",
+    "lon_raw": "110-00E",
+    "typed": "12o55'N 110o00'E",
+    "local": "1945-03-13 1200(H)",
+    "page": "rg38-74806854/p10",
+    "note": "'Posit 12o55'N, 110o00'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.0,
+     12.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-14T04:00Z",
+    "lat_raw": "12-58N",
+    "lon_raw": "110-03E",
+    "typed": "12o58'N 110o03'E",
+    "local": "1945-03-14 1200(H)",
+    "page": "rg38-74806854/p11",
+    "note": "'Posit 12o58'N, 110o03'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.05,
+     12.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-15T04:00Z",
+    "lat_raw": "12-57N",
+    "lon_raw": "109-56E",
+    "typed": "12o57'N 109o56'E",
+    "local": "1945-03-15 1200(H)",
+    "page": "rg38-74806854/p11",
+    "note": "'Posit 12o57'N, 109o56'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.9333,
+     12.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-16T04:00Z",
+    "lat_raw": "13-45N",
+    "lon_raw": "110-07E",
+    "typed": "13o45'N 110o07'E",
+    "local": "1945-03-16 1200(H)",
+    "page": "rg38-74806854/p12",
+    "note": "'Posit 13o45'N, 110o07'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.1167,
+     13.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-17T04:00Z",
+    "lat_raw": "13-20N",
+    "lon_raw": "110-14E",
+    "typed": "13o20'N 110o14'E",
+    "local": "1945-03-17 1200(H)",
+    "page": "rg38-74806854/p12",
+    "note": "'Posit 13o20'N, 110o14'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.2333,
+     13.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-18T04:00Z",
+    "lat_raw": "12-21N",
+    "lon_raw": "110-11E",
+    "typed": "12o21'N 110o11'E",
+    "local": "1945-03-18 1200(H)",
+    "page": "rg38-74806854/p13",
+    "note": "'Posit 12o21'N, 110o11'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.1833,
+     12.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-19T04:00Z",
+    "lat_raw": "12-50N",
+    "lon_raw": "110-01E",
+    "typed": "12o50'N 110o01'E",
+    "local": "1945-03-19 1200(H)",
+    "page": "rg38-74806854/p13",
+    "note": "'Posit 12o50'N, 110o01'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.0167,
+     12.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-20T04:00Z",
+    "lat_raw": "12-46N",
+    "lon_raw": "110-09E",
+    "typed": "12o46'N 110o09'E",
+    "local": "1945-03-20 1200(H)",
+    "page": "rg38-74806854/p14",
+    "note": "'Posit 12o46'N, 110o09'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.15,
+     12.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-21T04:00Z",
+    "lat_raw": "12-00N",
+    "lon_raw": "109-47E",
+    "typed": "1?o0?'N 109o47'E",
+    "local": "1945-03-21 1200(H)",
+    "page": "rg38-74806854/p15",
+    "note": "'Posit 1?o0?'N, 109o47'E.'",
+    "fix": "degrees and minutes faint ('1?o0?'); 12 from the days either side, minutes 0 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.7833,
+     12.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Gun Attack 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-22T00:40Z",
+    "lat_raw": "13-06N",
+    "lon_raw": "109-39E",
+    "typed": "13o06'N 109o39'E",
+    "local": "1945-03-22 0840(H)",
+    "page": "rg38-74806854/p42",
+    "note": "'Sunk: Three-masted sailing vessel, 75 tons (Commanding Officer's best estimate of size).' Narrative (p16): 0842 'Target exploded and sank.' Four survivors.",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.65,
+     13.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-23T04:00Z",
+    "lat_raw": "13-37N",
+    "lon_raw": "109-54E",
+    "typed": "13o37'N 109o54'E",
+    "local": "1945-03-23 1200(H)",
+    "page": "rg38-74806854/p18",
+    "note": "'Posit 13o37'N, 109o54'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.9,
+     13.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-24T04:00Z",
+    "lat_raw": "13-35N",
+    "lon_raw": "109-55E",
+    "typed": "13o35'N 109o5?'E",
+    "local": "1945-03-24 1200(H)",
+    "page": "rg38-74806854/p18",
+    "note": "'Posit 13o35'N, 109o5?'E.'",
+    "fix": "last digit of the longitude's minutes faint; 5 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.9167,
+     13.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-25T04:00Z",
+    "lat_raw": "12-55N",
+    "lon_raw": "110-20E",
+    "typed": "12o55'N 110o20'E",
+    "local": "1945-03-25 1200(H)",
+    "page": "rg38-74806854/p19",
+    "note": "'Posit 12o55'N, 110o20'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.3333,
+     12.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-26T04:00Z",
+    "lat_raw": "12-55N",
+    "lon_raw": "110-02E",
+    "typed": "12o55'N 110o02'E",
+    "local": "1945-03-26 1200(H)",
+    "page": "rg38-74806854/p19",
+    "note": "'Posit 12o55'N, 110o02'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.0333,
+     12.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1945-03-26T10:47Z",
+    "lat_raw": "12-39N",
+    "lon_raw": "109-29E",
+    "typed": "12-39N 109-29E",
+    "local": "1945-03-26 1847(H)",
+    "page": "rg38-74806854/p37",
+    "note": "'2 DE's ... 10000 yds. ... 250 ... 11 - 12 K. ... Missed with torpedoes.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.4833,
+     12.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-26T11:13Z",
+    "lat_raw": "12-39N",
+    "lon_raw": "109-29.5E",
+    "typed": "12o39'N 109o29.5'E",
+    "local": "1945-03-26 1913(H)",
+    "page": "rg38-74806854/p38",
+    "note": "Torpedo Attack No. 1: 'Attack was made on leading of two DE (or CHIDORI TB type) escorts.' Five Mk 18-1 fired, all missed; two circled. Narrative (p20): '1913 ... fired five MK XVIII-1 torpedoes for 300% coverage'.",
+    "fix": "the sheet's time is faint ('1?5? HOW'); the narrative's firing time 1913 used"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.4917,
+     12.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-27T04:00Z",
+    "lat_raw": "13-05N",
+    "lon_raw": "109-57E",
+    "typed": "13o05'N 109o57'E",
+    "local": "1945-03-27 1200(H)",
+    "page": "rg38-74806854/p21",
+    "note": "'Posit 13o05'N, 109o57'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.95,
+     13.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1945-03-28T02:14Z",
+    "lat_raw": "12-38N",
+    "lon_raw": "109-28E",
+    "typed": "12-38N 109-28E",
+    "local": "1945-03-28 1014(H)",
+    "page": "rg38-74806854/p37",
+    "note": "'2 Marus 8 Escorts ... 12000 yds. ... 035 14 K. ... Missed with torpedoes.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.4667,
+     12.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-28T02:15Z",
+    "lat_raw": "12-38.5N",
+    "lon_raw": "109-28.5E",
+    "typed": "12o38.5'N 109o28.5'E",
+    "local": "1945-03-28 1015(H)",
+    "page": "rg38-74806854/p39",
+    "note": "Torpedo Attack No. 2: 'The original set-up was on a medium Maru hugging the coast with eight escorts to seaward ... the point of aim was shifted to a DD'. Three stern tubes, all missed. Narrative (p21): '1058 Took bead on large DD and fired three stern shots with 1000 yard run.'",
+    "fix": "as typed; the narrative times the firing 1058"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.475,
+     12.6417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-28T04:00Z",
+    "lat_raw": "12-36N",
+    "lon_raw": "109-32E",
+    "typed": "12o36'N 109o32'E",
+    "local": "1945-03-28 1200(H)",
+    "page": "rg38-74806854/p22",
+    "note": "'Posit 12o36'N, 109o32'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.5333,
+     12.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-29T04:00Z",
+    "lat_raw": "14-05N",
+    "lon_raw": "109-44E",
+    "typed": "14o05'N 109o44'E",
+    "local": "1945-03-29 1200(H)",
+    "page": "rg38-74806854/p24",
+    "note": "'Posit 14o05'N, 109o44'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.7333,
+     14.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-30T04:00Z",
+    "lat_raw": "13-27N",
+    "lon_raw": "109-45E",
+    "typed": "13o27'N 109o45'E",
+    "local": "1945-03-30 1200(H)",
+    "page": "rg38-74806854/p25",
+    "note": "'Posit 13o27'N, 109o45'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.75,
+     13.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Gun Attack 3",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-30T08:41Z",
+    "lat_raw": "13-41N",
+    "lon_raw": "109-34E",
+    "typed": "13o41'N 109o34'E",
+    "local": "1945-03-30 1641(H)",
+    "page": "rg38-74806854/p43",
+    "note": "'Sunk: One two-masted sailboat, 75 tons. Two two-masted sailboats, 50 tons each (Commanding Officer's best estimate of size).' Narrative (p25): 1653, 1700, 1706 the three sunk; several survivors.",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.5667,
+     13.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-03-31T04:00Z",
+    "lat_raw": "13-36N",
+    "lon_raw": "110-06E",
+    "typed": "13o36'N 110o06'E",
+    "local": "1945-03-31 1200(H)",
+    "page": "rg38-74806854/p26",
+    "note": "'Posit 13o36'N, 110o06'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.1,
+     13.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-01T03:00Z",
+    "lat_raw": "13-36N",
+    "lon_raw": "109-54E",
+    "typed": "13o36'N 109o54'E",
+    "local": "1945-04-01 1200(I)",
+    "page": "rg38-74806854/p27",
+    "note": "'Posit 13o36'N, 109o54'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.9,
+     13.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-02T03:00Z",
+    "lat_raw": "13-37.5N",
+    "lon_raw": "110-03E",
+    "typed": "13o37.5'N 110o03'E",
+    "local": "1945-04-02 1200(I)",
+    "page": "rg38-74806854/p28",
+    "note": "'Posit 13o37.5'N, 110o03'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.05,
+     13.625
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-03T03:00Z",
+    "lat_raw": "12-57N",
+    "lon_raw": "110-03E",
+    "typed": "12o57'N 110o03'E",
+    "local": "1945-04-03 1200(I)",
+    "page": "rg38-74806854/p28",
+    "note": "'Posit 12o57'N, 110o03'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.05,
+     12.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-04T03:00Z",
+    "lat_raw": "09-31N",
+    "lon_raw": "110-19E",
+    "typed": "09o31'N 110o19'E",
+    "local": "1945-04-04 1200(I)",
+    "page": "rg38-74806854/p29",
+    "note": "'Posit 09o31'N, 110o19'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.3167,
+     9.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-05T03:00Z",
+    "lat_raw": "04-49N",
+    "lon_raw": "107-31E",
+    "typed": "4o49'N 107o31'E",
+    "local": "1945-04-05 1200(I)",
+    "page": "rg38-74806854/p29",
+    "note": "'Posit 4o49'N, 107o31'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.5167,
+     4.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-06T03:00Z",
+    "lat_raw": "00-29S",
+    "lon_raw": "107-12E",
+    "typed": "00o29'S 107o12'E",
+    "local": "1945-04-06 1200(I)",
+    "page": "rg38-74806854/p29",
+    "note": "'Posit 00o29'S, 107o12'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.2,
+     -0.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-07T03:00Z",
+    "lat_raw": "04-28S",
+    "lon_raw": "110-34E",
+    "typed": "4o28'S 110o34'E",
+    "local": "1945-04-07 1200(I)",
+    "page": "rg38-74806854/p30",
+    "note": "'Posit 4o28'S, 110o34'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.5667,
+     -4.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1945-04-07T22:41Z",
+    "lat_raw": "6-10.5S",
+    "lon_raw": "114-30E",
+    "typed": "6-10.5S 114-30E",
+    "local": "1945-04-08 0741(I)",
+    "page": "rg38-74806854/p37",
+    "note": "'2 Sub chasers ... 16000 yds. ... 220 12 K. Lookout. Evaded. Had 3 plane escorts.' (time typed (I))",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5,
+     -6.175
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1945-04-07T22:53Z",
+    "lat_raw": "6-10.5S",
+    "lon_raw": "114-30E",
+    "typed": " ",
+    "local": "1945-04-08 0753(I)",
+    "page": "rg38-74806854/p30",
+    "note": "'1 ZEKE joins and in next 15 minutes 2 more join sub chasers. We are opening range on the surface 8 to 10 miles from them' (Ship 4's 'Had 3 plane escorts', p37)",
+    "fix": "no position typed; placed at Ship 4, the sub chasers the planes joined (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.5,
+     -6.175
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-08T03:00Z",
+    "lat_raw": "05-56S",
+    "lon_raw": "114-38E",
+    "typed": "5o56'S 114o38'E",
+    "local": "1945-04-08 1200(I)",
+    "page": "rg38-74806854/p31",
+    "note": "'Posit 5o56'S, 114o38'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.6333,
+     -5.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-09T03:00Z",
+    "lat_raw": "07-09S",
+    "lon_raw": "117-40E",
+    "typed": "7o09'S 117o40'E",
+    "local": "1945-04-09 1200(I)",
+    "page": "rg38-74806854/p31",
+    "note": "'Posit 7o09'S, 117o40'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.6667,
+     -7.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1945-04-09T10:35Z",
+    "lat_raw": "7-24S",
+    "lon_raw": "118-00E",
+    "typed": "7-24S 118-00E",
+    "local": "1945-04-09 1935(I)",
+    "page": "rg38-74806854/p37",
+    "note": "'2 Sub chasers ... 13000 yds. ... 305 18 K. Lookout. Evaded. Apparently Hunter killer group.' (time typed (I), faint)",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.0,
+     -7.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-10T03:00Z",
+    "lat_raw": "08-12S",
+    "lon_raw": "118-39E",
+    "typed": "8o12'S 118o39'E",
+    "local": "1945-04-10 1200(I)",
+    "page": "rg38-74806854/p32",
+    "note": "'Posit 8o12'S, 118o39'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.65,
+     -8.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-11T03:00Z",
+    "lat_raw": "08-10S",
+    "lon_raw": "118-23E",
+    "typed": "8o10'S 118o23'E",
+    "local": "1945-04-11 1200(I)",
+    "page": "rg38-74806854/p33",
+    "note": "'Posit 8o10'S, 118o23'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.3833,
+     -8.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-12T03:00Z",
+    "lat_raw": "08-12S",
+    "lon_raw": "115-58E",
+    "typed": "8o12'S 115o58'E",
+    "local": "1945-04-12 1200(I)",
+    "page": "rg38-74806854/p33",
+    "note": "'Posit 8o12'S, 115o58'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.9667,
+     -8.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-13T03:00Z",
+    "lat_raw": "11-53S",
+    "lon_raw": "115-03E",
+    "typed": "11o53'S 115o03'E",
+    "local": "1945-04-13 1200(I)",
+    "page": "rg38-74806854/p34",
+    "note": "'Posit 11o53'S, 115o03'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.05,
+     -11.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-14T03:00Z",
+    "lat_raw": "17-19S",
+    "lon_raw": "113-54E",
+    "typed": "17o19'S 113o54'E",
+    "local": "1945-04-14 1200(I)",
+    "page": "rg38-74806854/p34",
+    "note": "'Posit 17o19'S, 113o54'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9,
+     -17.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-15T03:00Z",
+    "lat_raw": "20-38S",
+    "lon_raw": "112-32E",
+    "typed": "20o38'S 112o32'E",
+    "local": "1945-04-15 1200(I)",
+    "page": "rg38-74806854/p34",
+    "note": "'Posit 20o38'S, 112o32'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.5333,
+     -20.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "noon",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1945-04-16T03:00Z",
+    "lat_raw": "28-16S",
+    "lon_raw": "112-46E",
+    "typed": "28o16'S 112o46'E",
+    "local": "1945-04-16 1200(I)",
+    "page": "rg38-74806854/p35",
+    "note": "'Posit 28o16'S, 112o46'E.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.7667,
+     -28.2667
+    ]
+   }
+  }
+ ]
+}
