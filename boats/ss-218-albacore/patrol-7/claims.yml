@@ -1,0 +1,14 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# ALBACORE kept zone L (-11); the summary keeps zone I (-9), two hours behind.
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    ALBACORE fired five bow torpedoes at 1222 L (1022 I) on 25 November at 0-51N 145-56E at the largest ship of a
+    convoy of three marus, two PC boats and a trawler, saw two hits and the ship go down by the stern, and found
+    wreckage that evening (p22-p23, p32-p33). The summary has Kenzan Maru torpedoed and sunk north-west of the
+    Admiralty Islands at 1020 I, escorted by Subchasers 37 and 38. JANAC credits ALBACORE with her at the sheet's
+    position.
+  janac:
+    - {ship: KENZAN MARU, date: 1943-11-25, type: Cargo, tons: "4,705", lat_raw: 00-51N, lon_raw: 145-56E,
+       agent: United States Submarine, probable: false, ref: janac:4/p47, appendix: janac:6/p1}
