@@ -1,0 +1,14 @@
+# USS GRAYLING (SS-209). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: GRAYLING
+hull: SS-209
+class: Tambor        # the report doesn't name her class; the hull numbers SS-206 to SS-211 (the Gar group of the Tambor class), as boats/ss-206-gar
+# no silhouette yet: silhouettes/silhouettes.yml has no Tambor profile (gato and balao only)
+kind: submarine
+plain: "a submarine of the Tambor class: her second war patrol, from Pearl Harbor by Midway to the southern approaches of Kyushu and the Bungo Suido (26 March - 16 May 1942), when she sank the freighter Ryūjin Maru off Okino Shima on 13 April and was depth-charged twice and bombed once"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20          # surfaced maximum, about 20 kn (Tambor class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 2, name: Second War Patrol, dates: 26 Mar 1942 – 12 May 1942 }
