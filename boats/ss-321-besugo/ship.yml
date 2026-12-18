@@ -1,0 +1,14 @@
+# USS BESUGO (SS-321). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: BESUGO
+hull: SS-321
+class: Balao
+silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Balao class: her fourth war patrol, from Fremantle through Lombok Strait to the Flores and Java Seas in March-May 1945, when she trailed the light cruiser Isuzu's force through Sape Strait and fired at her twice (5 and 6 April), sank an escort she took for a gunboat there on 6 April, sank the German U-183 in the Java Sea on 23 April, sank a schooner by gunfire off Java, kept lifeguard stations for air raids on Surabaya and Batavia, and ended at Subic Bay by the Gulf of Siam"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 4, name: Fourth War Patrol, dates: 24 Mar 1945 – 20 May 1945 }
