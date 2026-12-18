@@ -4,7 +4,7 @@ hull: SS-196
 class: Sargo         # the report doesn't name her class; the hull numbers SS-188 to SS-199 (Sargo class), as boats/ss-188-sargo
 # no silhouette yet: silhouettes/silhouettes.yml has no Sargo profile (gato and balao only)
 kind: submarine
-plain: "a fleet submarine of the Sargo class: her third war patrol, from Fremantle to Timor in April 1942, when she took off thirty-three Australian airmen stranded near Koepang and was towed home after a fire in her main power cubicle"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Sargo class: her third war patrol, from Fremantle to Timor in April 1942, when she took off thirty-three Australian airmen stranded near Koepang and was towed home after a fire in her main power cubicle; her seventh and eighth, from Midway in 1943, to Marcus Island and the area north of the Marianas and to north-east Honshu"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 21          # surfaced maximum, about 21 kn (Sargo class); the check allows 30 nm of DR on top
 dives: false
 
@@ -12,3 +12,5 @@ map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
     - { n: 3, name: Third War Patrol, dates: 2 Apr 1942 – 24 Apr 1942, area: "Fremantle to Timor (Ombai Strait, then the west coast near Koepang: the rescue of the Australian airmen at Point Kurus, 13-19 April), back toward Fremantle until the fire of 23 April, then towed by SNAPPER and HMAS Maryborough" }
+    - { n: 7, name: Seventh War Patrol, dates: 7 Jun 1943 – 29 Jul 1943, area: "Pearl Harbor by Midway (12-16 June) to Marcus Island (24-25 June: a small freighter at anchor, not attacked), then Area Fourteen north of the Marianas and the steamer lanes towards the Bonins (28 June - 16 July: two Shōkaku-class carriers with a cruiser passed out of reach, 11 July), between 151 and 152 E north of 21 N (18-21 July), Marcus again (23 July) and back to Midway (29 July)" }
+    - { n: 8, name: Eighth War Patrol, dates: 20 Aug 1943 – 5 Oct 1943, area: "Midway to Area Three off north-east Honshu (Shioya Saki to Kinkasan, 31 August - 27 September), back by Midway (2 October) towards Pearl Harbor" }
