@@ -1,0 +1,29 @@
+# The Japanese record of GUITARRO's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the Navy General Staff's June 1944 table of ships sunk (jacar:C16120659700; convoys/attacked-ships.csv)
+# and the 1st Surface Escort Division's June 1944 convoy chart (jacar:C08030141000; convoys/marks.csv). Zone I
+# (Tokyo time); GUITARRO kept zone H (-8) from 24 May, an hour behind. Neither has anything off Yonaguni on 30 May
+# (Attack 1), nor a tanker sunk at dawn on 2 June (Attack 2) or a ship lost near midnight on 2 June (Attack 3).
+- id: J01
+  source: jacar:C16120659700
+  page: p18
+  ship: Awaji (淡路), escort ship (kaibōkan)
+  event: torpedoed by a submarine while escorting a convoy; sunk
+  date: 1944-06-02
+  time: '0245'
+  zone: I
+  place: north of Kasho To, toward Taitō (火焼島北方(台東ノ方))
+  original: 2 0245 火焼島北方(台東ノ方) 淡路 内地 海防艦 船団護衛中敵潜ノ雷撃
+  translation: 2nd, 0245, north of Kasho To (toward Taitō), Awaji, escort ship, torpedoed by an enemy submarine while escorting a convoy (table of ships sunk)
+- id: J02
+  source: jacar:C08030141000
+  page: p34
+  ship: Awaji (淡路); Arimasan Maru (有馬山丸); Shinshū Maru (神州丸)
+  convoy: HI-65
+  event: sank (Awaji); slightly damaged (the two Maru)
+  date: 1944-06-02
+  time: '0245'
+  zone: I
+  lat_raw: N22-42
+  lon_raw: E121-24
+  original: 2日0245 N22-42 E121-24 淡路(沈没) 有馬山丸 神州丸(小破)
+  translation: 2nd 0245, N22-42 E121-24, Awaji (sunk), Arimasan Maru, Shinshū Maru (slightly damaged); mark on the HI-65 line
