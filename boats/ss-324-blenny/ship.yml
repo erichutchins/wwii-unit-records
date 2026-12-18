@@ -1,0 +1,14 @@
+# USS BLENNY (SS-324). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: BLENNY
+hull: SS-324
+class: Balao
+silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Balao class, on her fourth war patrol, from Fremantle to the Java Sea and the east coast of Malaya, July-August 1945, when she sank a converted gunboat off Java and, by her count, more than fifty junks, sampans, barges and small craft with her guns"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 4, name: Fourth War Patrol, dates: 5 Jul 1945 – 14 Aug 1945, area: "Fremantle by Lombok Strait to the Java Sea, then the east coast of Malaya (Kuantan to Kota Bharu) and the Gulf of Siam, to Subic Bay" }
