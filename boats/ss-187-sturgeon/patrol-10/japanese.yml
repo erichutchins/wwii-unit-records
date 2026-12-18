@@ -1,0 +1,20 @@
+# The Japanese record of STURGEON's Tenth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's daily summary for May 1944 and its list of ships sunk (大東亜戦争経過概要（護衛対潜関係）,
+# jacar:C16120659600, C16120659700; convoys/attacked-ships.csv). Its times are taken as zone I (-9), the zone STURGEON
+# kept on station.
+# Nothing is entered for 10 May (Attack 1, 1122 I, south of Chichi Jima): the summary has no ship attacked in the
+# Bonins that day; its 10 May losses are south-east of Guam and north-west of Manila.
+- id: J01
+  source: jacar:C16120659600
+  page: p08
+  ship: Seiryū Maru (清流丸), civil (C), 1,904 tons
+  event: sunk
+  date: 1944-05-11
+  time: '0400'
+  zone: I
+  place: north of Chichi Jima (父島北方)
+  original: 清流丸(C 1904T)父島北方ニ於テ敵潜ノ雷撃ヲ受ク
+  translation: Seiryū Maru (civil, 1,904 t) was torpedoed by an enemy submarine north of Chichi Jima
+  note: >-
+    The daily line writes no time; the month's table of ships sunk (jacar:C16120659700 p02: 11 0400 父島北方 清滝丸
+    内地 民間 1904) gives 0400, the same place and tonnage, and writes the name 清滝丸. The reading Seiryū of 清流 is JANAC's (SEIRYU MARU)

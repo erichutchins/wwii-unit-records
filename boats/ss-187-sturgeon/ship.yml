@@ -4,7 +4,7 @@ hull: SS-187
 class: Salmon        # the report doesn't name her class; SS-182 to SS-187 are the Salmon class, as boats/ss-182-salmon
 # no silhouette yet: silhouettes/silhouettes.yml has no Salmon profile (gato and balao only)
 kind: submarine
-plain: "a fleet submarine of the Salmon class: her second war patrol, in the Asiatic Fleet, from Mariveles to the South China Sea and by the Sulu Sea to Tarakan, Makassar Strait and the Salayar Strait in December 1941 - February 1942, during the Japanese landings at Balikpapan and Makassar; and her ninth, December 1943 - February 1944, off the Bungo Channel and the Kyushu coast, where she sank two army ships and blew the bow off the destroyer Suzutsuki"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Salmon class: her second war patrol, in the Asiatic Fleet, from Mariveles to the South China Sea and by the Sulu Sea to Tarakan, Makassar Strait and the Salayar Strait in December 1941 - February 1942, during the Japanese landings at Balikpapan and Makassar; and her ninth, December 1943 - February 1944, off the Bungo Channel and the Kyushu coast, where she sank two army ships and blew the bow off the destroyer Suzutsuki; and her tenth, April-May 1944, in the Bonins and as lifeguard at the Marcus Island strike"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 21          # surfaced maximum, about 21 kn (Salmon class); the check allows 30 nm of DR on top
 dives: false
 
@@ -13,3 +13,4 @@ map:
   periods:
     - { n: 2, name: Second War Patrol, dates: 29 Dec 1941 – 10 Feb 1942, area: "Mariveles to a station in the South China Sea (assumed off Hong Kong), then by the West Apo Pass, the Sulu Sea and the Sibutu Passage to Tarakan, Makassar Strait off Balikpapan, and south of Pulasi Island; to Soerabaja (13 February)" }
     - { n: 9, name: Ninth War Patrol, dates: 13 Dec 1943 – 6 Feb 1944, area: "Pearl Harbor by Midway to Area Eight and Area Seven: the approaches to the Bungo Channel (Okino Shima, Ashizuri Saki) and the east coast of Kyushu (Toi Misaki, Hososhima, Shimanoura); back by the Izu coast to Midway and Pearl Harbor" }
+    - { n: 10, name: Tenth War Patrol, dates: 8 Apr 1944 – 26 May 1944, area: "Pearl Harbor by Johnston Island to Midway (a wrecked trawler off Wake on 18 April), then Area 14 in the Bonins between Yome Jima, Chichi Jima and the Izu chain, a convoy on 10-11 May, and lifeguard at Marcus Island for the carrier strike of 20-21 May; to Midway" }
