@@ -1,0 +1,33 @@
+# The Japanese record of SKATE's Third War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source, already transcribed in convoys/attacked-ships.csv: the Navy General Staff's day-by-day summary of escort and
+# anti-submarine events, February 1944 (jacar:C16120659300), its day page and its month's table of ships sunk. Zone I
+# (Tokyo time); SKATE kept zone K (-10) in the Carolines, an hour ahead. Her four convoy attacks of 1-5 March, south and
+# south-east of Palau, have no entry in the March summary (C16120659400 p01, p16-p17), which has Uchide Maru sunk 180 nm
+# north-west of Palau that week, not her convoy; JANAC credits her with nothing for them.
+- id: J01
+  source: jacar:C16120659300
+  page: p07
+  ship: Agano (阿賀野), light cruiser, with Oite and Subchaser No. 28
+  event: sank
+  date: 1944-02-16
+  time: '1645'
+  zone: I
+  place: about 160 nm north of Truk (トラックノ北方160′附近)
+  original: 阿賀野ハ追風及28chヲ伴ヒトラックヨリ佐世保ニ回航中トラックノ北方160′附近ニ於テ敵潜ノ雷撃ヲ受ク ｜ 魚雷2本中部ニ命中 0145/17沈没
+  translation: >-
+    Agano, with Oite and Subchaser No. 28, on passage from Truk to Sasebo, was torpedoed by an enemy submarine about
+    160 nm north of Truk / two torpedoes hit amidships; sank 0145 on the 17th
+- id: J02
+  source: jacar:C16120659300
+  page: p16
+  ship: Agano (阿賀野), 10th Squadron, 3rd Fleet (10S/3F)
+  event: sank
+  date: 1944-02-16
+  time: '1645'
+  zone: I
+  place: 160 nm north of Truk (トラックノ北方160′)
+  original: 1645 トラックノ北方160′ 阿賀野 太平洋 10S/3F 追風及28駆潜艇同航 敵潜ノ雷撃ヲ受ケ 0147/17沈没
+  translation: >-
+    1645, 160 nm north of Truk, Agano (Pacific, 10th Squadron, 3rd Fleet), in company with Oite and Subchaser No. 28,
+    torpedoed by an enemy submarine; sank 0147 on the 17th
+  note: The month's table of ships sunk; two minutes later for the sinking than the day page
