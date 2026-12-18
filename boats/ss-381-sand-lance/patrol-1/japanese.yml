@@ -1,0 +1,63 @@
+# The Japanese record of SAND LANCE's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's daily summaries for February and March 1944 (大東亜戦争経過概要（護衛対潜関係）,
+# jacar:C16120659300, C16120659400; convoys/attacked-ships.csv), the day lines and each month's table of ships sunk
+# and damaged. Their times are taken as zone I (-9), the summaries' own.
+- id: J01
+  source: jacar:C16120659300
+  page: p14
+  ship: 会寧丸? (name partly illegible; the month's table, p17, reads 金幸丸?), 3,548 tons
+  event: sank
+  date: 1944-02-28
+  time: '1540'
+  zone: I
+  place: off Paramushiro (幌筵島 … 附近); the month's table has near Musashi Bay (武蔵湾附近)
+  original: 会寧丸?(B 3548t)ハ幌筵島…附近ニ於テ荷役中敵潜ノ雷撃ヲ受ク 大湊…部隊 沈没
+  translation: … Maru (B, 3,548 t), working cargo off Paramushiro, torpedoed by an enemy submarine; sunk
+  note: >-
+    The month's table of ships sunk (p17) lists her under the Ōminato Guard District, 3,548 tons, near Musashi Bay,
+    at the same time
+- id: J02
+  source: jacar:C16120659400
+  page: p01
+  ship: Akashisan Maru (明石山丸), 4,541 tons
+  event: sank
+  date: 1944-03-02
+  time: '2315'
+  zone: I
+  place: south of Urup (得撫島S方)
+  original: 明石山丸(B貨 4541t)幌筵ニ向ケ航行中得撫島S方ニ於テ敵潜ノ雷撃ヲ受ク (5F) 沈没
+  translation: Akashisan Maru (B cargo, 4,541 t), bound for Paramushiro, torpedoed by an enemy submarine south of Urup; sunk
+  note: >-
+    Also in the month's table of ships sunk (p16), 2nd, 2315, Fifth Fleet. No second ship of her convoy is recorded
+    sunk or damaged that night or the next morning
+- id: J03
+  source: jacar:C16120659400
+  page: p05
+  ship: Tatsuta (龍田), light cruiser, 11th Destroyer Squadron
+  convoy: Matsu No. 2 (松二号)
+  event: sank
+  date: 1944-03-13
+  time: '0330'
+  zone: I
+  place: 40 miles south-west of Hachijō-jima (八丈島SW40′)
+  original: 松二号船団八丈島SW40′ニ於テ敵潜ノ雷撃ヲ受ク 龍田(11sd/1F)航行不能 … 龍田 前部及後部機械室浸水 人員救助状況詳細不明 1600沈没
+  translation: >-
+    Convoy Matsu No. 2 torpedoed by an enemy submarine 40 miles south-west of Hachijō-jima: Tatsuta disabled …
+    forward and after engine rooms flooded; rescue of her people not yet known; sank at 1600
+  note: >-
+    The month's table of ships damaged (p17) lists Tatsuta, 0330, 'torpedoed by an enemy submarine, unable to steam'
+- id: J04
+  source: jacar:C16120659400
+  page: p05
+  ship: Kokuyō Maru (国陽丸), 4,667 tons
+  convoy: Matsu No. 2 (松二号)
+  event: sank
+  date: 1944-03-13
+  time: '0330'
+  zone: I
+  place: 40 miles south-west of Hachijō-jima (八丈島SW40′)
+  original: 国陽丸(4667)沈没 同船団ハ航路変更…南下中
+  translation: Kokuyō Maru (4,667 t) sunk; the convoy changed course and is heading south
+  note: >-
+    The month's table of ships sunk (p16) has 國陽丸, Navy Ministry, 4,667 tons, escort 龍田 (Tatsuta). No other
+    ship of the convoy is recorded hit

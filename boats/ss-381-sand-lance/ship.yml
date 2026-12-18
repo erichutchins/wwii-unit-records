@@ -1,0 +1,14 @@
+# USS SAND LANCE (SS-381). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: SAND LANCE
+hull: SS-381
+class: Balao
+silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Balao class: her first war patrol (Feb-Mar 1944), by Midway to the Kurils in pack ice and on to the coast of Honshu, where off Hachijō-jima on 13 March she torpedoed the light cruiser Tatsuta and the Kokuyō Maru in convoy Matsu No. 2 and was held down for eighteen hours under 105 depth charges"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Balao); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 8 Feb 1944 – 23 Mar 1944 }

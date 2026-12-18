@@ -1,0 +1,54 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# SAND LANCE kept zone K (-10) in the Kurils and zone I (-9) off Honshu. JANAC credits her with four ships on this
+# patrol (janac:3/p10, janac:4/p55-p56, janac:6/p37): KAIKO MARU (28 February), AKASHISAN MARU (3 March), TATSUTA and KOKUYO MARU (13 March).
+# Attacks 4 and 5 (11 March, off Inubō Saki, all missed) have no Japanese record.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    SAND LANCE fired three torpedoes at an anchored AK off Musashi Bay, Paramushiro, at 1534 K by the form (1629 K by
+    the narrative, p04), and saw her sink in ten fathoms. The summary has a 3,548-ton ship working cargo off
+    Paramushiro torpedoed and sunk at 1540 I (1640 K), eleven minutes after the narrative's time; JANAC's KAIKO MARU
+    is the same tonnage at the form's position
+  janac:
+    - {ship: KAIKO MARU, date: 1944-02-28, type: Cargo, tons: "3,548", lat_raw: 50-02N, lon_raw: 155-30E,
+       agent: United States Submarine, probable: false, ref: janac:4/p55, appendix: janac:6/p37}
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    At 0020 K on 3 March (2320 I on the 2nd) SAND LANCE fired three torpedoes at each of two AKs with one escort,
+    northbound, and saw the leading ship blow up and sink at once (p05, p14). The summary has Akashisan Maru, bound
+    for Paramushiro, torpedoed and sunk south of Urup at 2315 I. JANAC's main list has the form's 45-52N 149-16E;
+    its appendix types 42-52N 49-16E
+  janac:
+    - {ship: AKASHISAN MARU, date: 1944-03-03, type: Cargo, tons: "4,541", lat_raw: 42-52N, lon_raw: 49-16E,
+       agent: United States Submarine, probable: false, ref: janac:4/p55, appendix: janac:6/p37}
+- attack: Attack 3
+  record: J02
+  relation: possible
+  note: >-
+    At 0745 K on 3 March SAND LANCE fired four stern torpedoes at the second AK of Attack 2, stopped and damaged, and
+    saw her sink stern first; she named her the FLORIDA MARU (p05, p16). The summary records only one ship of the
+    convoy, Akashisan Maru, sunk at 2315 I the night before, and JANAC credits only one ship. Akashisan Maru may have
+    been this ship rather than the leader, or the second ship was not sunk
+- attack: Attack 6
+  record: J03
+  relation: hit
+  note: >-
+    At 0310 I on 13 March, in a convoy of a destroyer, a TENRYU-class light cruiser and five or more AKs, SAND LANCE
+    fired two stern torpedoes at the cruiser (one hit), two at an AK (two hits) and two bow torpedoes at a MOMOYAMA
+    MARU type AK (both hit), then took 105 depth charges (p07, p22). The summary has convoy Matsu No. 2 torpedoed at
+    0330 I 40 miles south-west of Hachijō-jima, Tatsuta disabled and sunk at 1600
+  janac:
+    - {ship: TATSUTA, date: 1944-03-13, type: Light Cruiser, tons: "3,300", lat_raw: 32-58N, lon_raw: 138-52E,
+       agent: United States Submarine, probable: false, ref: janac:3/p10, appendix: janac:6/p37}
+- attack: Attack 6
+  record: J04
+  relation: hit
+  note: >-
+    Kokuyō Maru, the one merchant ship the summary records sunk in the same attack; SAND LANCE claimed one AK sunk
+    and one probably sunk
+  janac:
+    - {ship: KOKUYO MARU, date: 1944-03-13, type: Cargo, tons: "4,667", lat_raw: 32-58N, lon_raw: 138-52E,
+       agent: United States Submarine, probable: false, ref: janac:4/p56, appendix: janac:6/p37}
