@@ -4,7 +4,7 @@ hull: SS-268
 class: Gato
 silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
 kind: submarine
-plain: "a fleet submarine of the Gato class, on her first war patrol off Ambon and the northern entrance to Makassar Strait, where she stayed submerged for nearly 38 hours while escorts hunted her (Sep-Oct 1943); on her fourth (May-Jun 1944), from Fremantle by Darwin, she sank a ship in Madoera Strait, fired at a carrier off Tawi Tawi and sank two tankers north of the Sulu Archipelago"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Gato class, on her first war patrol off Ambon and the northern entrance to Makassar Strait, where she stayed submerged for nearly 38 hours while escorts hunted her (Sep-Oct 1943); on her fourth (May-Jun 1944), from Fremantle by Darwin, she sank a ship in Madoera Strait, fired at a carrier off Tawi Tawi and sank two tankers north of the Sulu Archipelago; on her fifth (Jul-Aug 1944) she torpedoed the fleet oiler Sunosaki off Tawi Tawi, which was beached, and two tankers of convoy MI-11 off Cape Calavite, Mindoro"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
 dives: false
 
@@ -13,3 +13,4 @@ map:
   periods:
     - { n: 1, name: First War Patrol, dates: 7 Sep 1943 – 18 Oct 1943 }
     - { n: 4, name: Fourth War Patrol, dates: 30 Apr 1944 – 21 Jun 1944, area: "Fremantle, Darwin, Salier Strait, Bali Strait, Madoera Strait (Attacks 1-3, 18 May; lifeguard for the Soerabaja strike, 17 May), Makassar Strait, south of Tawi Tawi (Attack 4, 22 May), Sibutu Passage, off Kulassein Island (Attack 5, 5 June), Siao Passage, Darwin, Fremantle" }
+    - { n: 5, name: Fifth War Patrol, dates: 14 Jul 1944 – 29 Aug 1944, area: "Fremantle, Exmouth Gulf, Lombok Strait, Makassar Strait, off Labuan Bini Point, Borneo (Attack 1, 29 July), off Tarakan, Sibutu Passage (Attack 2, 1 August), the Celebes Sea, west coast of Zamboanga (Attack 3, 7 August), Negros, Mindoro Strait, off Cape Calavite (Attack 4, 12 August), west of Luzon, Pearl Harbor" }
