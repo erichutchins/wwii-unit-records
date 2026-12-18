@@ -1,0 +1,40 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# Zone I on both sides. GROWLER, SEALION and PAMPANITO (Ben's Busters) attacked convoy MI-15 off southern Formosa on
+# 31 August with BARB, TUNNY and QUEENFISH nearby, and HI-72 east of Hainan on 12 September.
+- attack: Attack 1A
+  record: J01
+  relation: possible
+  note: >-
+    GROWLER claimed a large loaded tanker, engines aft, sunk at 0435-0439 I at 21-29N 121-21E (form p35). The chart
+    marks the tanker Rikkō Maru damaged, not sunk, at 21-30N 121-19E, 2 nm from GROWLER's typed position, at an hour
+    read 0135? (a faint digit). GROWLER saw a fire to the south-west at 0335 after explosions at 0324-0327 (narrative
+    p06), so another boat had attacked first: the chart's hour cannot tell whose torpedoes hit her. No JANAC credit to
+    GROWLER on 31 August; JANAC credits Chiyoda Maru, the convoy's other tanker, to QUEENFISH (21-21N 121-06E, janac:6/p32)
+- attack: Attack 1C
+  record: J02
+  relation: possible
+  note: >-
+    GROWLER claimed the destroyer chasing her sunk at 0443 I, lights out and pip gone. The convoy's only lost warship
+    is the minelayer Shirataka, sunk at 0730 I about 30 nm south of GROWLER's typed attack position; at 0733 GROWLER's
+    sound heard "breaking up noises about 130(T). The bearing of GROWLER attack position is 145(T)" (narrative p08).
+    JANAC credits SEALION
+- attack: Attack 2A
+  record: J03
+  relation: probable
+  note: >-
+    GROWLER's form puts the escort she sank at 17-54N 114-49E at 0154-0205 I; JANAC credits her HIRADO, frigate,
+    at the same position (janac:6/p16). The chart and the Navy General Staff's summary give 0340 for Hirado, about an
+    hour and a half after GROWLER saw her bridge awash; the summary's 0340 is the hour of the whole entry
+  janac:
+    - {ship: HIRADO, date: 1944-09-12, type: Frigate, tons: "860", lat_raw: 17-54N, lon_raw: 114-49E,
+       agent: GROWLER, probable: false, appendix: janac:6/p16}
+- attack: Attack 3
+  record: J04
+  relation: hit
+  note: >-
+    GROWLER fired six torpedoes at 0652 I at a "FUBUKI Class (AMAGIRI Group)" destroyer, heard two hits at 0653 and
+    breaking-up noises for fourteen minutes; the chart has Shikinami, a Fubuki-class destroyer, sunk at 0655 I. JANAC
+    credits GROWLER at the form's position, 18-16N 114-40E (janac:6/p16)
+  janac:
+    - {ship: SHIKINAMI, date: 1944-09-12, type: Destroyer, tons: "1,950", lat_raw: 18-16N, lon_raw: 114-40E,
+       agent: GROWLER, probable: false, appendix: janac:6/p16}
