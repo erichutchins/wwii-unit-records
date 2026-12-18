@@ -19,6 +19,11 @@
 # Keys follow the hull numbers, as in other patrol datasets (SS-385 patrol 1 = SS-385-P01).
 
 boats:
+  SS-168:   # NAUTILUS, Narwhal class
+    folder: boats/ss-168-nautilus
+    note: "Patrol folders from nara.py find: 74827528 (May - Jul 1942), 74827587 (Aug - Nov 1942), 74827649 (Dec 1942 - Jan 1945); war diaries' copy 78388107 (eighth)"
+    patrols:
+      1: { status: mapped, nara: [74827528], first_fix: 1942-05-24, last_fix: 1942-07-11, files: [positions, depths, japanese, claims, awards], antisub: "aircraft sighted p47 (table, no positions), enemy antisubmarine measures p49-p51, narrative p35-p43", note: "First War Patrol, Pearl Harbor 24 May 1942 to the Battle of Midway (4 June, zone Y), Midway 7-9 June, then off the coast of Honshu south of Tokyo Bay (20-30 June, times typed INT, taken as zone I) and back to Pearl Harbor 11 July. The folder holds the report twice: pp02-24 (the Force's copy) and pp35-58, read here, with the CO's 7 June letter on 4 June (p29-p34). Entered: the narrative's positions (p35-p43), the enemy-ships table (p46-p47, as targets), the eight attacks placed at their targets' positions (assumed; the attack table p48 gives none), the 42 depth charges of 4 June, the 21 of 25 June and the 11 of 28 June. The Navy General Staff's June 1942 summary (jacar:C16120657000) pairs Attacks 5, 6 and 8, its lines a day before NAUTILUS's dates: Keiyō Maru missed at 0345, Yamakaze missing, Chiyoda missed. Midway is not paired: the First Air Fleet's report (jacar:C08030023900) not read for the hours. No attacks.csv" }
   SS-171:   # CUTTLEFISH, Cachalot class
     folder: boats/ss-171-cuttlefish
     note: "Other folders: 74813022 (Jan - Jun 1942); war diaries' copies 133888306 (1st), 133925536 (2nd)"
