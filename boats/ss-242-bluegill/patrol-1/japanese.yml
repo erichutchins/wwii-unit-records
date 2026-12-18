@@ -1,0 +1,57 @@
+# The Japanese record of BLUEGILL's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the Navy General Staff's day-by-day summary (大東亜戦争経過概要（護衛対潜関係）) for April 1944
+# (jacar:C16120659500 p07) and May 1944 (jacar:C16120659600 p09), and its table of ships sunk in May 1944, filed in
+# the June part (jacar:C16120659700 p02), all as read into convoys/attacked-ships.csv. Zone I (Tokyo time), an hour
+# behind BLUEGILL's K. Neither summary has Asosan Maru (1-2 May): the April and May parts' lines for 1-2 May name no
+# ship lost east of Mindanao.
+- id: J01
+  source: jacar:C16120659500
+  page: p07
+  ship: Yūbari (夕張), light cruiser, flagship of the 3rd Destroyer Squadron
+  event: torpedoed
+  date: 1944-04-27
+  zone: I
+  place: near Sonsorol Island
+  original: セントアンドレウ諸島ニ軍隊緊急輸送中ノ夕張ハソンソル島附近ニ於テ敵潜ノ雷撃ヲ受ク 3sd/8F … 航行困難トナリ五月雨ニ曳航
+  translation: >-
+    Yūbari, carrying troops urgently to the St Andrew Islands (Sonsorol), was torpedoed by an enemy submarine near
+    Sonsorol Island (3rd Destroyer Squadron / 8th Fleet) … unable to steam, taken in tow by Samidare
+  note: No time written; the line is in the 27th's cell
+- id: J02
+  source: jacar:C16120659500
+  page: p07
+  ship: Yūbari (夕張)
+  event: sank
+  date: 1944-04-28
+  time: '1015'
+  zone: I
+  place: 30 miles north-west of Sonsorol Island
+  original: ソンソル島附近ニ於テ被雷五月雨ニテ曳航中ノ夕張ソンソル島NW30'ニテ沈没 3sd/8F … 3sd ハ将旗ヲ夕月ニ移揚
+  translation: >-
+    Yūbari, torpedoed near Sonsorol Island and in tow by Samidare, sank 30 miles north-west of Sonsorol Island
+    (3rd Destroyer Squadron / 8th Fleet) … the squadron shifted its flag to Yūzuki
+  note: >-
+    The day is not written on the line: it is the last line of the page, after the 27th's 2036 line, and is read as
+    the 28th (attacked-ships.csv)
+- id: J03
+  source: jacar:C16120659600
+  page: p09
+  ship: Miyaura Maru (宮浦丸), Army, 1,856 tons
+  event: torpedoed
+  date: 1944-05-20
+  zone: I
+  place: north of Halmahera
+  original: ハルマヘラノ北方ニ於テ宮浦丸(A 1856t)敵潜ノ雷撃ヲ受ク
+  translation: Army Miyaura Maru (1,856 tons) was torpedoed by an enemy submarine north of Halmahera
+  note: No time written; the name's first character is uncertain on this page (attacked-ships.csv)
+- id: J04
+  source: jacar:C16120659700
+  page: p02
+  ship: Miyaura Maru (宮浦丸), Army, 1,856 tons
+  event: sank
+  date: 1944-05-20
+  time: '0900'
+  zone: I
+  place: north of Halmahera
+  original: 20 0900 「ハルマヘラ」北方 宮浦丸 菲蘭 陸軍 1856 敵潜ノ雷撃ヲ受ケ沈没
+  translation: 20th, 0900, north of Halmahera, Miyaura Maru, Philippines and Netherlands Indies, Army, 1,856 tons; torpedoed by an enemy submarine and sank

@@ -1,0 +1,43 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# BLUEGILL's narrative and forms are in zone K (-10), the Japanese records in zone I (-9). JANAC credits her with
+# YUBARI (27 April, 5-20N 132-16E; janac:3/p11), ASOSAN MARU (1 May, 8,812 tons, 7-07N 129-56E; janac:4/p58) and
+# MIYAURA MARU (20 May, 1,856 tons, 2-14N 128-00E; janac:4/p59), all at her forms' positions (janac:6/p7).
+# ASOSAN MARU (Attack 4 and Gun Attack 1) has no Japanese record here (japanese.yml header). Attack 2 (27 April, four
+# stern torpedoes at the destroyer) and Attack 3 (28 April, four at a MUTSUKI class destroyer with a barge) missed
+# and are not paired.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    At 1058 K (0958 I) on 27 April, at 5-20N 132-16E off the southern tip of Sonsorol, BLUEGILL fired six bow
+    torpedoes at a YUBARI type cruiser and saw a hit about No. 1 fireroom and heard a second (p09, p42). The summary
+    has Yūbari torpedoed near Sonsorol that day while carrying troops to the island, and towed by Samidare
+  janac: &yubari
+    - {ship: YUBARI, date: 1944-04-27, type: Light Cruiser, tons: "3,500", lat_raw: 5-20N, lon_raw: 132-16E,
+       agent: United States Submarine, probable: false, ref: janac:3/p11, appendix: janac:6/p7}
+- attack: Attack 1
+  record: J02
+  relation: hit
+  note: >-
+    The cruiser BLUEGILL left dead in the water at 1103 K was gone when she came back to look at 1558 K, with four
+    destroyers searching (p11); the summary has Yūbari sinking in tow 30 miles north-west of Sonsorol at 1015 I,
+    read as the 28th
+  janac: *yubari
+- attack: Attack 5
+  record: J03
+  relation: hit
+  note: >-
+    At 1724 K on 20 May, at 2-13N 128-01E off Tg Djodjefa, Halmahera, BLUEGILL fired four stern torpedoes at a ship
+    she tentatively identified as similar to MIYAURA MARU, saw three hit and the ship 'simply evaporated' (p21-p23,
+    p52). The summary has Miyaura Maru sunk by a submarine north of Halmahera that day
+  janac: &miyaura
+    - {ship: MIYAURA MARU, date: 1944-05-20, type: Cargo, tons: "1,856", lat_raw: 2-14N, lon_raw: 128-00E,
+       agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p7}
+- attack: Attack 5
+  record: J04
+  relation: hit
+  note: >-
+    The May table gives 0900 I (1000 K) for Miyaura Maru's sinking north of Halmahera; BLUEGILL's form gives 1646 K
+    (her first sight of the ship) and the narrative fires at 1724 K. The name, day and place agree; the table's hour
+    does not
+  janac: *miyaura
