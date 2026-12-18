@@ -19,6 +19,11 @@
 # Keys follow the hull numbers, as in other patrol datasets (SS-385 patrol 1 = SS-385-P01).
 
 boats:
+  SS-153:   # S-42, S class
+    folder: boats/ss-153-s-42
+    note: "Patrol folders from nara.py find: 74840271 (titled Sep-Oct 1942 / Aug-Sep 1944: patrols 5 and 6; the fifth is Sep-Oct 1943, pp. 02-30)"
+    patrols:
+      5: { status: mapped, nara: [74840271], first_fix: 1943-09-02, last_fix: 1943-10-12, files: [positions, depths, attacks, attack_sheets], antisub: "narrative p03-p18, ship contacts p20-p21, aircraft p21-p22 (5), A/S measures p24", note: "Fifth War Patrol, Dutch Harbor 2 September 1943 by Attu (Massacre Bay, 6-7 September) to the northern Kuriles: off Araido and the west coast of Paramushiro (12-19 September), off Onekotan and Makanru (20-29 September), east of Paramushiro (30 September - 5 October); by Attu back to Dutch Harbor 12 October. Drawn for the comparison group (stratum 1941-42, draw 5; folder of two patrols, patrol 5 drawn; the folder is titled Sep-Oct 1942, but the report is dated 1943 throughout). The contact tables are headed 'All times are plus 10' (W) and the dates run without a skipped or repeated day across the date line, so the narrative is entered as W too, its dates W dates. The 11 October noon longitude is typed E; W fixed. The departure, Massacre Bay, Cape Wrangell and the arrival are placed (assumed). Attack 1, 17 September 2050: three torpedoes at a freighter of about 3,000 tons anchored west of Daigo Zaki, Paramushiro; two explosions heard, the target looked undamaged (sheet: none sunk or damaged; the report blames a low breakwater or reef). Depth charges: 14 on 13 September from a patrol boat off Araido (the A/S section counts 13), 6 distant on 17 September, 17 toward Daigo Zaki on 18 September (not at her), 4 on 3 October from the escort of a radar contact east of Paramushiro. JANAC credits nothing; no award found. The Navy General Staff's September 1943 summary (jacar:C16120658500 p05, as transcribed in convoys/attacked-ships.csv) has no Kuriles entry for 17 September" }
   SS-167:   # NARWHAL, Narwhal class
     folder: boats/ss-167-narwhal
     patrols:
