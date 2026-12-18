@@ -1,0 +1,67 @@
+# The Japanese record of GURNARD's Fifth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's list of ships sunk in May 1944 (filed in its June part, jacar:C16120659700) and its
+# day-by-day summary for May (jacar:C16120659600; both in convoys/attacked-ships.csv). Zone I (Tokyo time); GURNARD
+# kept zone H (-8), one hour behind I. Nothing was found for Attack 2 (18 May, the battleship she fired at off Davao
+# Gulf) or Attack 3 (24 May, the small freighter she missed).
+- id: J01
+  source: jacar:C16120659700
+  page: p02
+  ship: Aden Maru (亜丁丸), Army, 5,823 tons
+  event: sank
+  date: 1944-05-06
+  time: '1406'
+  zone: I
+  lat_raw: 2-42N
+  lon_raw: 124-7E
+  original: 6 1406 (2-42N 124-7E)(セレベス海) 亜丁丸 菲蘭 陸軍 5823 白鷹 狭波 白露 W22 〃
+  translation: May list of ships sunk - 6th, 1406, (2-42N 124-7E) (Celebes Sea), Aden Maru, Philippines, Army, 5,823 t, escorts Shirataka, Sazanami, Shiratsuyu, Minesweeper No. 22; sunk
+- id: J02
+  source: jacar:C16120659700
+  page: p02
+  ship: Tajima Maru (但馬丸), Army cargo, 6,995 tons
+  event: sank
+  date: 1944-05-06
+  time: '1406'
+  zone: I
+  lat_raw: 2-42N
+  lon_raw: 124-7E
+  original: 6 1406 (2-42N 124-7E)(セレベス海) 但馬丸 〃(貨) 6995 被雷撃航行不能 1926沈没
+  translation: May list of ships sunk - 6th, 1406, Celebes Sea, Tajima Maru, (Army) cargo, 6,995 t; torpedoed and disabled, sank at 1926
+- id: J03
+  source: jacar:C16120659700
+  page: p02
+  ship: Tenshinzan Maru (天津山丸), Army cargo, 6,881 tons
+  event: sank
+  date: 1944-05-06
+  time: '1406'
+  zone: I
+  lat_raw: 2-42N
+  lon_raw: 124-7E
+  original: 6 1406 (2-42N 124-7E)(セレベス海) 天津山丸 〃 貨 6881 ch37 ch38 外1隻 〃
+  translation: May list of ships sunk - 6th, 1406, Celebes Sea, Tenshinzan Maru, (Army) cargo, 6,881 t, escorts Subchasers No. 37 and 38 and one other; sunk
+  note: the escort column may belong to a later row
+- id: J04
+  source: jacar:C16120659600
+  page: p10
+  ship: Tatekawa Maru (建川丸), 10,090 tons
+  event: sank
+  date: 1944-05-23
+  time: '1520'
+  zone: I
+  lat_raw: 5-45N
+  lon_raw: 125-43E
+  original: 建川丸(B油10090t)ハダバオ南方海面5-45N 125-43Eニ於テ敵潜ノ雷撃ヲ受ク
+  translation: Navy tanker Tatekawa Maru (10,090 t) was torpedoed by an enemy submarine south of Davao at 5-45N 125-43E
+  note: the day summary puts it under the 23rd; the month's list (J05) under the 24th, GURNARD's date
+- id: J05
+  source: jacar:C16120659700
+  page: p03
+  ship: Tatekawa Maru (建川丸), Navy Ministry, 10,090 tons
+  event: sank
+  date: 1944-05-24
+  time: '1520'
+  zone: I
+  lat_raw: 5-45N
+  lon_raw: 125-43E
+  original: 24 1520 (5-45N 125-43E) 建川丸 〃 海軍省 10090 〃
+  translation: May list of ships sunk - 24th, 1520, (5-45N 125-43E), Tatekawa Maru, Navy Ministry, 10,090 t; sunk
