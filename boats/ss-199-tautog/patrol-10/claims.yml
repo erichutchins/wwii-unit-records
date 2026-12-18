@@ -1,0 +1,25 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# TAUTOG's narrative keeps zone K (-10) from 6 March and types I (-9) on 16-17 March; the attack forms type their zones.
+# JANAC (janac:6/p49) credits TAUTOG with RYUA MARU and SHOJIN MARU on 13 March, both at Attack 1's position (janac:4/p56),
+# and with SHIRAKUMO and NICHIREN MARU on 16 March: no Japanese record is found for the two ships of 13 March or for
+# Nichiren Maru. The forms count Attack 3 in three phases; the ship contacts table calls them Attacks 3 and 4.
+- attack: Attack 3 (second phase)
+  record: J01
+  relation: possible
+  note: >-
+    TAUTOG fired three bow torpedoes at 2320 I on 16 March at 42-25N 144-55E at a medium-sized ship of a convoy from
+    Kushiro, saw one hit and the ship stop, sinking (narrative p10, form p18). The summary has the escort Shirakumo
+    torpedoed and sunk about 40 miles south of Akkeshi at 2335-2336 I, fifteen minutes later. JANAC credits TAUTOG with
+    SHIRAKUMO at this position; which of the two salvoes hit her is not settled
+  janac:
+    - &shirakumo {ship: SHIRAKUMO, date: 1944-03-16, type: Destroyer, tons: "1,950", lat_raw: 42-25N, lon_raw: 144-55E,
+       agent: United States Submarine, probable: false, ref: janac:3/p10, appendix: janac:6/p49}
+- attack: Attack 3 (third phase)
+  record: J01
+  relation: probable
+  note: >-
+    TAUTOG fired four stern torpedoes at 2323-2324 I at the ship just ahead and heard hits at 1 min 47 s and 1 min 54 s;
+    the target disappeared from the radar (narrative p10, form p19), about 2326 I. The summary's 2335-2336 I is ten
+    minutes later, nearer this salvo's hits than the bow salvo's. JANAC also credits TAUTOG with NICHIREN MARU here
+    (passenger-cargo, 5,460 tons, janac:4/p56), which no Japanese record found names
+  janac: [*shirakumo]

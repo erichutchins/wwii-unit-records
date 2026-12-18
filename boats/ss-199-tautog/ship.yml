@@ -4,7 +4,7 @@ hull: SS-199
 class: Tambor        # the report doesn't name her class; the hull numbers SS-198 to SS-203 (Tambor class), as boats/ss-200-thresher
 # no silhouette yet: silhouettes/silhouettes.yml has no Tambor profile (gato and balao only)
 kind: submarine
-plain: "a submarine of the Tambor class: her second war patrol, from Pearl Harbor by Maloelap to the southern approaches of Truk and on to Fremantle in April-June 1942, when she claimed two submarines and a freighter off Truk"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a submarine of the Tambor class: her second war patrol, from Pearl Harbor by Maloelap to the southern approaches of Truk and on to Fremantle in April-June 1942, when she claimed two submarines and a freighter off Truk; and her tenth, February-March 1944, in the Kurils, where she sank two freighters off Rashuwa and the destroyer Shirakumo with a ship of her convoy off Hokkaido"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20          # surfaced maximum, about 20 kn (Tambor class); the report gives 17-18 kn on passage; the check allows 30 nm of DR on top
 dives: false
 
@@ -12,3 +12,4 @@ map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
     - { n: 2, name: Second War Patrol, dates: 24 Apr 1942 – 11 Jun 1942 }
+    - { n: 10, name: Tenth War Patrol, dates: 24 Feb 1944 – 23 Mar 1944, area: "Pearl Harbor by Midway to the Kurils: the straits and west coast of Paramushiro (ice and snow, 7-11 March), south past Shasukotan and Matsuwa to Rashuwa (two freighters, 13 March), by Urup and the Etorofu strait to the coast of Hokkaido south of Akkeshi (a convoy from Kushiro, 16 March); back to Midway" }

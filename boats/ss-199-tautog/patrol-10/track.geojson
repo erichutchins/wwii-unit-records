@@ -1,0 +1,699 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 10,
+    "start": "1944-02-24T22:30Z",
+    "end": "1944-03-23T19:35Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.3
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      154.9667,
+      49.8667
+     ],
+     [
+      155.2,
+      50.4167
+     ],
+     [
+      155.3333,
+      51.0
+     ],
+     [
+      155.2,
+      49.95
+     ],
+     [
+      155.25,
+      49.9667
+     ],
+     [
+      154.5,
+      48.8167
+     ],
+     [
+      153.6833,
+      48.2833
+     ],
+     [
+      152.8833,
+      47.6667
+     ],
+     [
+      152.6833,
+      47.6833
+     ],
+     [
+      152.8333,
+      47.6667
+     ],
+     [
+      152.6833,
+      47.6833
+     ],
+     [
+      149.5833,
+      45.8333
+     ],
+     [
+      144.8333,
+      42.75
+     ],
+     [
+      144.75,
+      42.5833
+     ],
+     [
+      144.9167,
+      42.4167
+     ],
+     [
+      144.9167,
+      42.4167
+     ],
+     [
+      -177.55,
+      28.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-24T22:30Z",
+    "lat_raw": "21-18N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-02-24 1300(VW)",
+    "page": "rg38-78388305/p02",
+    "note": "'Underway for MIDWAY ISLAND via prescribed routing. Escorted by P.C. 603.' Typed 1300(+9.5).",
+    "fix": "Pearl Harbor entrance, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "moored Midway",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-28T20:30Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-02-28 0830(Y)",
+    "page": "rg38-78388305/p03",
+    "note": "'Moored alongside Submarine Pier, MIDWAY ISLAND. Received fuel, made minor repairs.' Typed 0830(+12).",
+    "fix": "Midway, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-29T03:50Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-02-28 1550(Y)",
+    "page": "rg38-78388305/p03",
+    "note": "'Underway for patrol area via prescribed routing.' Typed 1550(+12). 29 February: 'Enroute to PARAMUSHIRU on course 323\u00b0T., speed 14 knots'.",
+    "fix": "Midway, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Onekotan Kaikyo",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-06T21:00Z",
+    "lat_raw": "49-52N",
+    "lon_raw": "154-58E",
+    "typed": " ",
+    "local": "1944-03-07 0700(K)",
+    "page": "rg38-78388305/p05",
+    "note": "'Determined position in ONEKOTAN KAIKYO by soundings and radar ranges. Visibility poor. Heavy seas from northeast. Submerged on course 301\u00b0T.' ('Times used hereafter are zone (-10) unless otherwise indicated', 6 March, p04.)",
+    "fix": "placed in the strait between Onekotan and Paramushiro, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.9667,
+     49.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Kakumabetsu Wan",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-07T19:42Z",
+    "lat_raw": "50-25N",
+    "lon_raw": "155-12E",
+    "typed": " ",
+    "local": "1944-03-08 0542(K)",
+    "page": "rg38-78388305/p05",
+    "note": "'Submerged to reconnoiter vicinity of KAKUMABETSU WAN.' 1227: 'TAUTOG only 6000 yds. off beach.'",
+    "fix": "placed off the west coast of Paramushiro, assumed (the bay is not found in a gazetteer)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.2,
+     50.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "NW of Araido To",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-08T19:49Z",
+    "lat_raw": "51-00N",
+    "lon_raw": "155-20E",
+    "typed": " ",
+    "local": "1944-03-09 0549(K)",
+    "page": "rg38-78388305/p05",
+    "note": "'Patrolling Northwest of ARAIDO TO Island. Speed 6 kts.' 0549: 'Submerged to patrol shipping routes to PARAMUSHIRU KAIKYO.'",
+    "fix": "placed north-west of Araido (Atlasov Island, 50-52N 155-34E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.3333,
+     51.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Kurabu Zaki bearing 068, 8 miles",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-09T22:30Z",
+    "lat_raw": "49-57N",
+    "lon_raw": "155-12E",
+    "typed": " ",
+    "local": "1944-03-10 0830(K)",
+    "page": "rg38-78388305/p06",
+    "note": "'Sighted light house on KURABU ZAKI bearing 068\u00b0T distant 8 miles. Observed patches of slush ice on water in strait.' 0531: 'Submerged Southwest of MUSASHI WAN.'",
+    "fix": "placed 8 miles 248\u00b0 from Kurabu Zaki (Cape Vasilyev, the south cape of Paramushiro, about 50-00N 155-24E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.2,
+     49.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "south of Musashi Wan",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-10T19:22Z",
+    "lat_raw": "49-58N",
+    "lon_raw": "155-15E",
+    "typed": " ",
+    "local": "1944-03-11 0522(K)",
+    "page": "rg38-78388305/p06",
+    "note": "'Submerged South of MUSASHI WAN ... At times TAUTOG was completely surrounded by a solid mass of floating ice about 2\" thick.' 1836: 'Surfaced and took departure for MATSUWA Island on course 180\u00b0T.'",
+    "fix": "placed off the south end of Paramushiro, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.25,
+     49.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Shasukotan abeam 15 miles",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-11T16:30Z",
+    "lat_raw": "48-49N",
+    "lon_raw": "154-30E",
+    "typed": " ",
+    "local": "1944-03-12 0230(K)",
+    "page": "rg38-78388305/p06",
+    "note": "'SHASUKOTAN TO Island abeam to starboard distant 15 miles.'",
+    "fix": "placed 15 miles east of Shasukotan (48-49N 154-07E) on her course south, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.5,
+     48.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Matsuwa dead ahead 22 miles",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-11T19:50Z",
+    "lat_raw": "48-17N",
+    "lon_raw": "153-41E",
+    "typed": " ",
+    "local": "1944-03-12 0550(K)",
+    "page": "rg38-78388305/p06",
+    "note": "'Submerged on course 237\u00b0T with MATSUWA Island dead ahead distant 22 miles.'",
+    "fix": "placed 22 miles 057\u00b0 from Matsuwa (48-05N 153-13E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.6833,
+     48.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1 freighter",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-03-12T19:47Z",
+    "lat_raw": "47-20N",
+    "lon_raw": "151-50E",
+    "typed": "47-20 N 151-50E",
+    "local": "1944-03-13 0547(K)",
+    "page": "rg38-78388305/p14",
+    "note": "Ship contacts table: 'TAGA MARU Class (AK)', 19500 yds, 060\u00b0T 7 kts, R, 'Attack No. 1'. Narrative (p07): 'Radar contact, bearing 110\u00b0T., distance 19,000 yds. One pip and no more.' (the longitude's first digits are faint)",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.8333,
+     47.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "7 miles SW of Rashuwa",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-13T00:25Z",
+    "lat_raw": "47-40N",
+    "lon_raw": "152-53E",
+    "typed": " ",
+    "local": "1944-03-13 1025(K)",
+    "page": "rg38-78388305/p07",
+    "note": "'Submerged ahead of target about 7 miles S.W. of RASHUWA TO Island.'",
+    "fix": "placed 7 miles south-west of Rashuwa (47-45N 153-01E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.8833,
+     47.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-13T02:23Z",
+    "lat_raw": "47-41N",
+    "lon_raw": "152-41E",
+    "typed": "47 - 41 N 152 - 41 E",
+    "local": "1944-03-13 1223(K)",
+    "page": "rg38-78388305/p15",
+    "note": "Torpedo Attack No. 1: 'One TAGA MARU class AK ... Ship(s) Probably Sunk: One -- Two torpedoes hit, one passed through forward peak tank ... one hit machinery spaces aft causing ship to settle by stern and stop dead in water. About 8 hits along waterline with gun (5-in). Target later observed burning furiously.' Narrative (p07): 'Fired three torpedo spread at range of 1500 yds. Two hits observed on time.' Then three more single torpedoes, which missed or broached.",
+    "fix": "spaces removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.6833,
+     47.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gun",
+    "ref": "Gun Attack 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-13T03:39Z",
+    "lat_raw": "47-40N",
+    "lon_raw": "152-50E",
+    "typed": "47-40 N 152 - 50 E",
+    "local": "1944-03-13 1339(K)",
+    "page": "rg38-78388305/p20",
+    "note": "Gun Attack No. 1: 'TAUTOG surfaced with the range about 1300 yards and expended thirteen rounds ... approaching to within 600 yards seventeen rounds were expended at the then abandoned hulk.' Broken off for the second ship.",
+    "fix": "spaces removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.8333,
+     47.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2 freighter",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-03-13T03:55Z",
+    "lat_raw": "47-35N",
+    "lon_raw": "152-36E",
+    "typed": "47-35 N 152-36E",
+    "local": "1944-03-13 1355(K)",
+    "page": "rg38-78388305/p14",
+    "note": "Ship contacts table: 'Sister ship contact No. 1', 16000 yds, 040\u00b0T 7 kts, SD, 'Sunk attack No. 2'. Narrative (p08) sights masts at 1404.",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.6,
+     47.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-13T04:50Z",
+    "lat_raw": "47-41N",
+    "lon_raw": "152-41E",
+    "typed": "47 41 N 152-41 E",
+    "local": "1944-03-13 1450(K)",
+    "page": "rg38-78388305/p16",
+    "note": "Torpedo Attack No. 2: 'One TAGA class AKS ... Ship(s) Sunk: One ... target observed through periscope to be listing to port and belching smoke and steam aft. Picture taken, periscope lowered, loud explosion heard, and periscope raised again. Target had disappeared from view.' Own ship 2.4 kts, course 301\u00b0, depth 62 ft.",
+    "fix": "spaces removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.6833,
+     47.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3 patrol yacht",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-03-13T04:55Z",
+    "lat_raw": "47-39N",
+    "lon_raw": "152-40E",
+    "typed": "47-39 N 152-40E",
+    "local": "1944-03-13 1455(K)",
+    "page": "rg38-78388305/p14",
+    "note": "Ship contacts table: 'Converted Yatch as patrol', 2500 yds, various, P, 'Sighted after attack No. 2'.",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.6667,
+     47.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "west of Urup",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-13T19:40Z",
+    "lat_raw": "45-50N",
+    "lon_raw": "149-35E",
+    "typed": " ",
+    "local": "1944-03-14 0540(K)",
+    "page": "rg38-78388305/p08",
+    "note": "'Submerged west of URUDPU TO Island on course 215\u00b0T.' 1921: 'C/C to 235\u00b0T to approach YETOROFU KAIKYO.'",
+    "fix": "placed off the west coast of Urup (45-54N 149-59E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.5833,
+     45.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4 small ship",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-03-14T19:20Z",
+    "lat_raw": "44-32N",
+    "lon_raw": "147-35E",
+    "typed": "4?-32 N 147-35E",
+    "local": "1944-03-15 0520(K)",
+    "page": "rg38-78388305/p14",
+    "note": "Ship contacts table: 'Unidentified', 12825 yds, 290\u00b0T 6-8 kts, R, 'Unable to close.' Narrative (p09): 'Proceeding along coast of YETOROFU JIMA ... a small ship, apparently headed for KUNASHI SUIDO.'",
+    "fix": "the target's position; the latitude's second digit is faint, read 44 from the coast of Etorofu"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     147.5833,
+     44.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "south of Akkeshi Wan",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-16T09:25Z",
+    "lat_raw": "42-45N",
+    "lon_raw": "144-50E",
+    "typed": " ",
+    "local": "1944-03-16 1825(I)",
+    "page": "rg38-78388305/p09",
+    "note": "'Surfaced south of AKKESHI WAN, HOKKAIDO.' Typed 1825(-9).",
+    "fix": "placed south of Akkeshi Bay (43-00N 144-50E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.8333,
+     42.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5 convoy",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-03-16T09:43Z",
+    "lat_raw": "42-42N",
+    "lon_raw": "144-40E",
+    "typed": "42-42 N 144-40E",
+    "local": "1944-03-16 1843(I)",
+    "page": "rg38-78388305/p14",
+    "note": "Ship contacts table: 'Unidentified (convoy) 7 ships', 14950 yds, 140\u00b0T 9 kts, R, 'Attacks No. 3 and No. 4. Convoy apparently departed KUSHIRO at sunset.'",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6667,
+     42.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-16T11:20Z",
+    "lat_raw": "42-35N",
+    "lon_raw": "144-45E",
+    "typed": "42 - 35 N 144 - 45 E",
+    "local": "1944-03-16 2020(I)",
+    "page": "rg38-78388305/p17",
+    "note": "Torpedo Attack No. 3 (1st Phase): 'Not identified. Ship(s) Damaged or Probably Sunk: Two ... Tremendous explosion of target upon first torpedo hit, observed from bridge. Breaking up noises heard'. Narrative (p09) types the firing 2021(-9): 'Fired four fish spread from bow tubes at ship at range of 1500 yds.'",
+    "fix": "spaces removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.75,
+     42.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3 (second phase)",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-16T14:20Z",
+    "lat_raw": "42-25N",
+    "lon_raw": "144-55E",
+    "typed": "42 - 25 N 144 - 55 E",
+    "local": "1944-03-16 2320(I)",
+    "page": "rg38-78388305/p18",
+    "note": "Attack No. 3 (second phase): 'Unidentified. Ship(s) Sunk: one ... Target observed to sink by O.O.D.' Narrative (p10): 'Fired three torpedo spread from bow tubes, range 2700 yds ... One torpedo hit causing a violent explosion.'",
+    "fix": "spaces removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.9167,
+     42.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3 (third phase)",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-16T14:23Z",
+    "lat_raw": "42-25N",
+    "lon_raw": "144-55E",
+    "typed": "42 25 N 144 - 55 E",
+    "local": "1944-03-16 2323(I)",
+    "page": "rg38-78388305/p19",
+    "note": "Torpedo Attack No. 3 (third phase): 'Ship(s) Sunk: one ... Two torpedo hits on target; which then disappeared from radar screen'. Narrative (p10) types the stern salvo 2324(-9): 'Three explosions occured at 1 min., 47 secs., 1 min., 54 secs. and 3 min., 12 secs.' The ship contacts table calls these phases 'Attacks No. 3 and No. 4'.",
+    "fix": "spaces removed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.9167,
+     42.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Midway bearing 133, 13 miles",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-03-23T19:35Z",
+    "lat_raw": "28-21N",
+    "lon_raw": "177-33W",
+    "typed": " ",
+    "local": "1944-03-23 0735(Y)",
+    "page": "rg38-78388305/p12",
+    "note": "'Sighted two escort planes and sighted MIDWAY ISLAND, bearing 133\u00b0T., distant 13 miles, and proceeded to port.' Typed 0735(+12) on the second 23 March.",
+    "fix": "placed 13 miles 313\u00b0 from Midway, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.55,
+     28.35
+    ]
+   }
+  }
+ ]
+}
