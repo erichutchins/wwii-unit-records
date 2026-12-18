@@ -1,0 +1,22 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# APOGON kept zone K (-10). Her three salvos at 2327-2332 K on 18 June claimed three ships and an escort of a convoy of
+# four ships with two escorts; CABEZON sank the last ship at about 0212 K on the 19th (p14). The Naval General Staff's
+# summary for the 19th names four ships torpedoed and sunk, and no escort. JANAC credits APOGON with HAKUAI MARU alone
+# (janac:6/p2). Gun Attack 1 (2 July, two sub-chasers) has no JANAC credit and was not looked for.
+- attack: Attack 1 Phase I
+  record: J01
+  relation: probable
+  note: >-
+    Hits at 2329-2330 K on two overlapping ships, both claimed sunk (p13, p28). The summary's four ships sunk are the
+    convoy's four; which of them APOGON's salvos hit is not settled. JANAC's HAKUAI MARU, at the form's position, is marked with JANAC's asterisk (probable)
+  janac:
+    - {ship: HAKUAI MARU, date: 1945-06-18, type: Transport, tons: '2,614', lat_raw: 50-30N, lon_raw: 155-01E,
+       agent: APOGON, probable: true, ref: janac:4/p92, appendix: janac:6/p2}
+- attack: Attack 1 Phase III
+  record: J01
+  relation: probable
+  note: Three hits at 2334 K on the leading ship of the second overlapping pair, claimed sunk (p13, p32); one of the summary's four
+- attack: Attack 1 Phase II
+  record: J01
+  relation: no_loss
+  note: The leading escort, 'believed to be of DE type', claimed sunk when its pip disappeared at 7,000 yards (p14, p30); the summary names merchant ships only

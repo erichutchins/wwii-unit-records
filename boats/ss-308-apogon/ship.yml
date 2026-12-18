@@ -4,7 +4,7 @@ hull: SS-308
 class: Balao          # the patrol report doesn't name her class; SS-308 is a Balao-class boat (Portsmouth Navy Yard), DANFS "Apogon"
 silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
 kind: submarine
-plain: "a fleet submarine of the Balao class: her second war patrol, off Saipan and Guam in January-March 1944, attacked a convoy east of Saipan on 1 February; her fourth, in GUARDFISH's pack with THRESHER and PIRANHA in Luzon Strait in 1944, ended by a Japanese freighter's ramming"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Balao class: her second war patrol, off Saipan and Guam in January-March 1944, attacked a convoy east of Saipan on 1 February; her fourth, in GUARDFISH's pack with THRESHER and PIRANHA in Luzon Strait in 1944, ended by a Japanese freighter's ramming; her seventh, off the Kurils in June-July 1945 with CABEZON's pack, torpedoed a four-ship convoy off Paramushiro"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20.5         # surfaced maximum, about 20.25 kn (Balao); the check allows 30 nm of DR on top
 dives: false
 
@@ -13,3 +13,4 @@ map:
   periods:
     - { n: 2, name: Second War Patrol, dates: 15 Jan 1944 – 9 Mar 1944, area: Marianas, co: W. P. SCHOENI }
     - { n: 4, name: Fourth War Patrol, dates: 19 Jun 1944 – 26 Jul 1944, area: Luzon Strait, co: W. P. SCHOENI }
+    - { n: 7, name: Seventh War Patrol, dates: 28 May 1945 – 14 Jul 1945, area: "Pearl Harbor by Midway to the Kurils (Etorofu, Urup, Simushir, Onekotan, Paramushiro) and the Sea of Okhotsk with CABEZON, DACE and MANTA; back to Midway", co: A. C. HOUSE }
