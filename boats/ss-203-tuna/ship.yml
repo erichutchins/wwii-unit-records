@@ -1,0 +1,14 @@
+# USS TUNA (SS-203). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: TUNA
+hull: SS-203
+class: Tambor       # Tambor class (SS-198 to SS-203), as boats/ss-198-tambor
+# no silhouette yet: silhouettes/silhouettes.yml has no Tambor profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Tambor class: her first war patrol, January-March 1942, by Midway to the steamer lanes south of Kyushu and Shikoku, off Toi Misaki and the mouth of the Bungo Suido, where she sank a loaded freighter off Okino Shima and fired at a destroyer that tried to ram her"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20          # surfaced maximum, about 20 kn (Tambor class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 25 Jan 1942 – 19 Mar 1942, area: "Pearl Harbor by Midway west along about 31° N to the waters south of Honshu, then the steamer lanes south of Kyushu and Shikoku: Van Diemen Strait to the Tokyo route, Toi Misaki and Okino Shima at the mouth of the Bungo Suido; back east along 31° N and by Midway to Pearl Harbor" }
