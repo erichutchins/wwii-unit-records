@@ -1,0 +1,44 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# TROUT and the summary both keep zone I. The Navy Cross citation's "31,000 tons" sunk and a 15,000-ton merchantman
+# damaged follow the report's own claims (Attacks 5, 6, 7, 11, 12 sunk; Attack 4 damaged). The summary has two ships
+# damaged, a picket boat unharmed and one ship sunk. JANAC credits TROUT with UZAN MARU (Attack 11, 2 May, janac:4/p31)
+# and KONGOSAN MARU (Attack 12); the summary has no entry for UZAN MARU, so Attack 11 is not paired here.
+- attack: Attack 4
+  record: J01
+  relation: hit
+  note: >-
+    Two torpedoes at 1327 I on 11 April at a 'large freighter about 15,000 tons' about 3,000 yards off Shiono Misaki;
+    the second hit and the ship drew away 'slightly down by the stern' (p22). The summary has Nisshin Maru attacked by a
+    submarine west of Shionomisaki that day, slightly damaged; no time written, and TROUT's is the only attack off
+    Shionomisaki in it that day
+- attack: Attack 5
+  record: J02
+  relation: possible
+  note: >-
+    Two torpedoes at 1431 I on 24 April at a 10,000-ton tanker between Ichie Saki and Shiono Misaki, both seen to hit;
+    the tanker stopped, listed and headed for the beach (p23). The summary's only ship damaged off Susami that day is
+    Tachibana Maru at 1500, which fits Attack 6 to the minute
+- attack: Attack 6
+  record: J02
+  relation: hit
+  note: >-
+    One bow torpedo at 1503 I on 24 April at 500 yards, at a freighter 'directly off Susami Byochi' (the Susami
+    anchorage); 'tremendous explosion', the freighter last seen 'shuddering with water pile and smoke amidships'
+    (p24). The summary's table has Tachibana Maru flooded near Susami at 1500, needing emergency repair
+- attack: Attack 7
+  record: J03
+  relation: miss
+  note: >-
+    One torpedo at 0034 I on 30 April at a stopped '1000 ton patrol vessel or minesweeper' at 32-59N 135-17E, which
+    TROUT believed sank in less than two minutes (p24-p25). The summary has the picket boat Kiyo Maru attacked by a
+    submarine at 0037 I at 33-10N 135-20E (11 nm north of TROUT's position), no damage
+- attack: Attack 12
+  record: J04
+  relation: hit
+  note: >-
+    Two torpedoes at 1328 I on 4 May at a 5,000-ton freighter at 33-32N 136-05E; the second hit forward of the
+    bridge and the ship sank in two minutes (p26). The summary has the auxiliary gunboat Kongōsan Maru torpedoed by a
+    submarine and sunk at 1330 I, no place written
+  janac:
+    - {ship: KONGOSAN MARU, date: 1942-05-04, type: Converted Gunboat, tons: "2,119", lat_raw: 33-32N, lon_raw: 136-05E,
+       agent: TROUT, probable: false, ref: janac:4/p31, appendix: janac:6/p53}
