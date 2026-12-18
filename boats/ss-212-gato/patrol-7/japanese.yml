@@ -1,0 +1,17 @@
+# The Japanese record of GATO's Seventh War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary of escort and anti-submarine events, December 1943 (jacar:C16120658800;
+# in convoys/attacked-ships.csv). Zone I (Tokyo time); GATO kept zone L (-11), two hours ahead of it. Nothing was found for
+# Attack 2 (30 Nov, JANAC's COLUMBIA MARU): the summary's November pages (C16120658700 p10) have no loss north of the
+# Admiralties on the 30th; its 1 December line for Konei Maru torpedoed at 1° 16'N, 146° 45'E (0715 I) is PETO's attack,
+# which GATO heard at 0907 L (p09).
+- id: J01
+  source: jacar:C16120658800
+  page: p04
+  ship: Tsuneshima Maru (常島丸), special transport, 2,926 tons
+  event: sank
+  date: 1943-12-20
+  time: '1537'
+  zone: I
+  original: カビエンNW220′ニテB常島丸2926tハ敵潜ノ雷撃ヲ受ク(特運) | 沈没 乗員59名ハ護衛艦ニ収容
+  translation: The ship Tsuneshima Maru (2,926 t, special transport) torpedoed by an enemy submarine 220 nm north-west of Kavieng; sunk, 59 crew picked up by the escort
+  note: the first character is written like 帝; the tonnage is JANAC's for TSUNESHIMA MARU. The entry follows the 19th's block (the 20th)

@@ -1,0 +1,14 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GATO typed zone L (-11); the Japanese record keeps zone I (-9). JANAC (janac:6/p15) credits her with COLUMBIA MARU
+# (30 Nov 1943, 5,618 tons, at Attack 2's position, janac:4/p47), which has no Japanese record here, and TSUNESHIMA MARU (20 Dec, janac:4/p48).
+- attack: Attack 4
+  record: J01
+  relation: hit
+  note: >-
+    GATO fired her bow tubes at the smaller of two cargo ships with two escorts at 1731-41 L (1531 I) on 20 December and
+    saw it blown up and sink at 1733 L (p17, p40). The summary has Tsuneshima Maru torpedoed 220 nm north-west of Kavieng
+    at 1537 I and sunk; JANAC puts her at the attack's position. GATO also claimed the larger ship (9,500 tons) as probably
+    sunk; the summary has no second loss that day
+  janac:
+    - {ship: TSUNESHIMA MARU, date: 1943-12-20, type: Cargo, tons: "2,926", lat_raw: 1-30N, lon_raw: 148-36E,
+       agent: GATO, probable: false, ref: janac:4/p48, appendix: janac:6/p15}
