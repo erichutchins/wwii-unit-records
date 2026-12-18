@@ -1,0 +1,39 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# JANAC credits BLUEGILL with three ships on this patrol, all on 18 October at the position of Torpedo Attacks 2 and 3
+# (14-06N 119-40E, janac:4/p72, appendix janac:6/p7): ARABIA MARU, CHINZEI MARU and HAKUSHIKA MARU, the evacuation convoy MAMI-12 out
+# of Manila. The report claimed two large sister ships and a small transport sunk and one large ship possibly sunk that
+# day (p22). The 1st Surface Escort Division's list times the first two sinkings at 0718 I, the attack's own minute in
+# zone I, and the third at 1230 I. Torpedo Attack 1 and Gun Attack 1 (6 October, a 1,500-ton inter-island freighter off
+# Bondoc Point), Gun Attack 2 (12 October, two sea trucks damaged) and Torpedo Attack 6 (20 October, missed) have no
+# JANAC credit and no Japanese entry found. Torpedo Attack 5 (2030 H, 18 October, two hits on the remaining cripple, whose
+# pip then left the radar screen) is not paired: the list has no later sinking near 13-55N 119-20E.
+- attack: Torpedo Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    Three torpedoes at the near one of two sister passenger-freighters at 0614.20 H and three at the other at 0615.12 H
+    (0714-0715 I), two hits timed and seen in the first and one in the second, then breaking-up noises (p17); the list
+    has Arabia Maru and Hakushika Maru sunk at 0718 I at 14-04N 119-52E, about 12 nm east of the form's 14-06N 119-40E.
+    Which of the two the report's first target was cannot be told
+  janac:
+    - {ship: ARABIA MARU, date: 1944-10-18, type: Transport, tons: "9,480", lat_raw: 14-06N, lon_raw: 119-40E,
+       agent: United States Submarine, probable: false, ref: janac:4/p72, appendix: janac:6/p7}
+- attack: Torpedo Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    The second of the two ships the list sinks at 0718 I; see J01
+  janac:
+    - {ship: HAKUSHIKA MARU, date: 1944-10-18, type: Passenger-Cargo, tons: "8,150", lat_raw: 14-06N, lon_raw: 119-40E,
+       agent: United States Submarine, probable: false, ref: janac:4/p72, appendix: janac:6/p7}
+- attack: Torpedo Attack 3
+  record: J03
+  relation: probable
+  note: >-
+    Four torpedoes at "NAN", the small transport that had echo-ranged on BLUEGILL, at 1104.52 H and two at the stopped
+    cripple at 1105.40 H (1205 I), two hits in NAN and two timed hits toward the cripple, then breaking-up noises
+    "terrific" from 1121 H (p19-p20). The list has Chinzei Maru sunk at 1230 I, 25 minutes after the attack, position
+    faint
+  janac:
+    - {ship: CHINZEI MARU, date: 1944-10-18, type: Cargo, tons: "1,999", lat_raw: 14-06N, lon_raw: 119-40E,
+       agent: United States Submarine, probable: false, ref: janac:4/p72, appendix: janac:6/p7}
