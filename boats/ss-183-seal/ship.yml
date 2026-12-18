@@ -4,11 +4,12 @@ hull: SS-183
 class: Salmon        # the report doesn't name her class; SS-182 to SS-187 are the Salmon class, as boats/ss-182-salmon
 # no silhouette yet: silhouettes/silhouettes.yml has no Salmon profile (gato and balao only)
 kind: submarine
-plain: "a fleet submarine of the Salmon class: her eleventh war patrol, from Pearl Harbor by Midway to the coast of Hokkaido and the southern Kurils in August-September 1944, when she torpedoed the destroyer Namikaze escorting a convoy north of Etorofu and was bombed through the next day"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Salmon class: her second war patrol, February-April 1942, from Tjilatjap into the Java Sea as Java fell, where she attacked a convoy off Lombok Strait and fired at cruisers and destroyers; and her eleventh war patrol, from Pearl Harbor by Midway to the coast of Hokkaido and the southern Kurils in August-September 1944, when she torpedoed the destroyer Namikaze escorting a convoy north of Etorofu and was bombed through the next day"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 21          # surfaced maximum, about 21 kn (Salmon class); the check allows 30 nm of DR on top
 dives: false
 
 map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
+    - { n: 2, name: Second War Patrol, dates: 19 Feb 1942 – 9 Apr 1942, area: "Tjilatjap through Lombok Strait to the Java Sea (Bawean, Karimoen Djawa, Mandalika), the southern approaches to Makassar, north of Wetar and east of Timor, the Roti Strait-Darwin line; to Fremantle" }
     - { n: 11, name: Eleventh War Patrol, dates: 8 Aug 1944 – 17 Sep 1944, area: "Pearl Harbor by Midway to the approaches of Tsugaru Kaikyo (Shiriya Saki, Esan Saki), the Hokkaido coast to Erimo Saki and Kushiro, Shikotan, Etorofu Kaikyo and the Sea of Okhotsk to the coast of Sakhalin; back to Midway" }
