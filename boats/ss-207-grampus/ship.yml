@@ -4,7 +4,7 @@ hull: SS-207
 class: Tambor       # the report doesn't name her class; SS-206 to SS-211 are the Gar class, a repeat of the Tambor class (boats/ss-199-tautog)
 # no silhouette yet: silhouettes/silhouettes.yml has no Tambor profile (gato and balao only)
 kind: submarine
-plain: "a fleet submarine of the Gar group of the Tambor class: her first war patrol, from Pearl Harbor past Wotje and Kwajalein to the Truk-Rabaul lanes in February and March 1942, when she sank a navy tanker south of Truk"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Gar group of the Tambor class: her first war patrol, from Pearl Harbor past Wotje and Kwajalein to the Truk-Rabaul lanes in February and March 1942, when she sank a navy tanker south of Truk, and her fourth, in the New Georgia channel in October and November 1942, when she attacked the Guadalcanal runs six times"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20          # surfaced maximum, about 20 kn (Tambor class); the check allows 30 nm of DR on top
 dives: false
 
@@ -12,3 +12,4 @@ map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
     - { n: 1, name: First War Patrol, dates: 8 Feb – 4 Apr 1942, area: "Pearl Harbor by Wotje and Kwajalein (reconnoitred 17-18 February) to Area Twenty-five south of Truk, on the Truk-Rabaul lanes (a liner missed 27 February, a tanker sunk 1 March, a tanker hit near the equator 4 March); back by Kwajalein, Maloelap and Wotje to Pearl Harbor" }
+    - { n: 4, name: Fourth War Patrol, dates: 25 Sep – 23 Nov 1942, area: "Albany to Brisbane, then by Rendova to the New Georgia channel off Visuvisu Point and Kolombangara (11 October - 18 November), landing coast watchers on Vella Lavella (14 October) and Choiseul (20 October); six attacks on cruisers and destroyers of the Guadalcanal runs (a cruiser believed hit 18 October, destroyers believed sunk 6 and 9 November), 111 depth charges; back to Brisbane" }
