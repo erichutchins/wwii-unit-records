@@ -1,0 +1,47 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GUITARRO kept zone H (-8); the Japanese records keep zone I (-9). JANAC (janac:6/p19) also credits her with
+# NANSHIN MARU NO 27 (27 Aug, tanker, 834 tons, 12-28N 119-57E, janac:4/p65) at Gun Attack 2's form position; neither
+# Japanese list has a loss that day, so it is not paired. Attack 4 (a Fubuki-class destroyer claimed sunk at 1237 H on
+# 10 Aug) has no JANAC credit and no Japanese entry.
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    Three hits at 2103 H (2203 I) on the 'lagging destroyer', which blew up and sank at 2108 H (2208 I) (p07); the
+    table has Kusagaki sunk west of Manila at 2205 I
+  janac:
+    - {ship: KUSAKAKI, date: 1944-08-07, type: Frigate, tons: 900e, lat_raw: 14-51N, lon_raw: 119-59E, agent: GUITARRO,
+       probable: false, ref: janac:3/p14, appendix: janac:6/p19}
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: The chart's mark, 2205 I at N14-50 E119-57, is 8 nm from the form's position (14-51N 119-51E) and 2 minutes from the sinking she logged
+- attack: Attack 3
+  record: J03
+  relation: hit
+  note: >-
+    GUITARRO claimed a Katori-class cruiser probably sunk and a medium freighter damaged: hits at 1032 H (1132 I) and
+    1033 H, a heavy explosion at 1035 H (p11). The table has a 5,135-ton tanker sunk west of Luzon at 1135 I; the convoy
+    she described had 'a medium tanker' astern of the 'cruiser'. JANAC's SHINEI MARU has the same tonnage
+  janac:
+    - {ship: SHINEI MARU, date: 1944-08-10, type: Cargo, tons: '5,135', lat_raw: 16-17N, lon_raw: 119-46E,
+       agent: GUITARRO, probable: false, ref: janac:4/p64, appendix: janac:6/p19}
+- attack: Attack 3
+  record: J04
+  relation: hit
+  note: The chart's mark, Shinei Maru sunk at 1135 I; its position's figures are partly illegible
+- attack: Attack 5
+  record: J05
+  relation: probable
+  note: >-
+    Two hits at 0724-0725 H (0824-0825 I), breaking-up noises until about 0756 H (p16). The chart marks Kinryū Maru and
+    Uga Maru sunk at 0810 I at N13-30 E120-15, 9 nm from the form's position (13-21N 120-18E). RAY and HADDO attacked the
+    same convoy first (0623 H, p15); the chart's 0720 I mark (Takeyo Maru and another, N13-23 E120-13) is theirs.
+    Uga Maru (4,433 tons) is JANAC's credit; which of the two GUITARRO hit is not settled
+  janac:
+    - {ship: UGA MARU, date: 1944-08-21, type: Passenger-Cargo, tons: '4,433', lat_raw: 13-23N, lon_raw: 120-19E,
+       agent: GUITARRO, probable: false, ref: janac:4/p65, appendix: janac:6/p19}
+- attack: Attack 5
+  record: J06
+  relation: probable
+  note: The table gives the convoy's four ships torpedoed between 0658 and 0825 I, among them a 4,433-ton 宇?丸 (Uga Maru's tonnage in JANAC)
