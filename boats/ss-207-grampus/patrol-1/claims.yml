@@ -1,0 +1,16 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GRAMPUS kept zone -10 (K) south of Truk (radio section p16, assumed); the summary keeps zone I (-9). JANAC (janac:6/p15)
+# credits GRAMPUS with KAIJO MARU NO 2 (1 March, Attack 2) alone. The tanker hit near the equator on 4 March (Attack 5),
+# which GRAMPUS judged sunk, has no Japanese record in the summary and no JANAC credit.
+- attack: Attack 2
+  record: J01
+  relation: probable
+  note: >-
+    GRAMPUS fired three torpedoes at 1935 K on 1 March at a tanker of the Tate Kawa Maru class at 4-52N 151-20E, heard
+    two hits and a very loud explosion at 1950, and judged her sunk by 1952 (p04). The summary has the navy tanker No. 2
+    ?jō Maru, out of Truk on the 1st, overdue and presumed sunk by a submarine, her oil found 145 miles 185 degrees from
+    Truk, about 5-00N 151-35E, some 20 miles from GRAMPUS's position. The summary gives no time, and the name is partly
+    illegible: probable
+  janac:
+    - {ship: KAIJO MARU NO 2, date: 1942-03-01, type: Tanker, tons: "8,636", lat_raw: 4-52N, lon_raw: 151-20E,
+       agent: United States Submarine, probable: false, ref: janac:4/p30, appendix: janac:6/p15}
