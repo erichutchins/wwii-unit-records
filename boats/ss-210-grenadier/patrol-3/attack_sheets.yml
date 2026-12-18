@@ -1,0 +1,33 @@
+# The 1942 report's Summary of Submarine Attacks (section 7, scan p55), as typed. Hand-edited; the numbers are in
+# attacks.csv. Units as typed: courses degrees (T), speeds kts, ranges yds, depths ft. The summary types the zone (K),
+# no tube numbers, own course, speed or depth, and does not say which two torpedoes hit. The target's course (285) is
+# the ship contact sheet's (p48). The "Firing interval" (19 sec, 20 sec) gives the gaps (`interval`).
+
+- attack: Attack 1
+  time: "1713"
+  date: 30 July 1942
+  position: "Lat. 7o 11.5'N Long. 151o 22'E."
+  description: >-
+    Torpedo. Type of target: tanker. 'Large Tanker - From comparison of size of DD it appeared that it was 500-550'
+    long and was showing about 25' freeboard.' (ship contact 7, p48-p49), escorted by a 'Destroyer of the Tomozuru
+    Class' (ship contact 8).
+  tubes: "3 (Mk. 15), stern"
+  range: "1900"
+  track: "98oP., 103oP, and 109oP"
+  gyro: "1½oL, 3oL, 5oL"
+  depth_set: 20 Feet
+  target_draft: 20 Feet
+  target_speed: 12 knots
+  interval: "19 sec, 20 sec."
+  spread: "3o (3L-0-3R) Divergent"
+  hits: "2"
+  sunk: "1; 10,000 tons or more"
+  page: rg38-74818208/p55
+  note: >-
+    'A large bubble was noted when the torpedoes were fired. To clear our firing position it was necessary to run with
+    periscope down before observation of sinking could be made the DD forced us down.' Evidence of sinking: 'Two
+    torpedo hits with heavy explosion between the two hits. Sounds of small boat screws as if abandoning ship. Heavy
+    increase in noise level in direction of target. Oil persisting in area for several days.' The narrative (p37) and
+    the contact sheet time the sighting at 1650. The division and squadron endorsements credit the tanker sunk
+    (p59-p61, not entered). JANAC credits GRENADIER with nothing on this patrol, and the Navy General Staff's daily
+    summary (jacar:C16120657100 p13-p14, convoys/attacked-ships.csv) has no ship attacked near Truk on 30 July 1942.
