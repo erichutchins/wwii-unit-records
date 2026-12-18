@@ -1,0 +1,93 @@
+# The Japanese record of LAPON's Third War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary of escort and anti-submarine events and its March 1944 lists of
+# ships sunk and damaged (jacar:C16120659400; in convoys/attacked-ships.csv), and the 1st Surface Escort Division's
+# March 1944 convoy charts (jacar:C08030140300, in convoys/marks.csv). Zone I (Tokyo time); LAPON kept zone H (-8),
+# one hour behind it. Nothing was found for Attack 3 (16 March) beyond an unlabelled attack mark on convoy タマ11A.
+- id: J01
+  source: jacar:C16120659400
+  page: p03
+  ship: Toyokuni Maru (豊国丸), with Nichirei Maru (日令丸)
+  event: damaged
+  date: 1944-03-08
+  time: '1445'
+  zone: I
+  original: 特設砲艦北京丸護衛高雄ニ向ケ航行中ノ船団東沙島ノSW海面ニ於テ敵潜ノ雷撃ヲ受ク 豊国丸 航行不能 僚船日令丸曳航
+  translation: A convoy bound for Takao, escorted by the auxiliary gunboat Peking Maru, was torpedoed by an enemy submarine in the sea SW of Pratas; Toyokuni Maru disabled, taken in tow by her consort Nichirei Maru
+  note: the second name is read 日令丸 here and 日鈴丸 in the month's list of ships sunk (p16)
+- id: J02
+  source: jacar:C16120659400
+  page: p17
+  ship: Toyokuni Maru (豊國丸), civil, 5,792 tons
+  event: damaged
+  date: 1944-03-08
+  time: '1445'
+  zone: I
+  original: 8 1445 東沙島ノSW海面 豊國丸 民間 5792 北京丸 敵潜ノ雷撃 航行不能 支那
+  translation: March list of ships damaged - 8th, 1445, SW of Pratas, Toyokuni Maru, civil, 5,792 t, escort Peking Maru; torpedoed by an enemy submarine, disabled; China area
+- id: J03
+  source: jacar:C16120659400
+  page: p03
+  ship: Nichirei Maru (日令丸), towing Toyokuni Maru
+  event: sank
+  date: 1944-03-09
+  time: '0150'
+  zone: I
+  original: 特砲北京丸護衛船団(豊国丸ヲ…曳航)再ビ敵潜ノ雷撃ヲ受ク 0500頃日令丸(C 5396t 豊国丸曳航)沈没 豊国丸(C 5792t)漂流中 … 北京丸ノ救助セル人員 豊国丸 乗員61 日令丸 12 計73
+  translation: The convoy escorted by Peking Maru (towing Toyokuni Maru) was torpedoed again by an enemy submarine; about 0500 Nichirei Maru (C, 5,396 t, towing Toyokuni Maru) sank; Toyokuni Maru (C, 5,792 t) drifting; Peking Maru rescued 61 of Toyokuni Maru's crew and 12 of Nichirei Maru's, 73 in all
+- id: J04
+  source: jacar:C16120659400
+  page: p16
+  ship: Nichirei Maru (日鈴丸), civil, 5,396 tons
+  event: sank
+  date: 1944-03-09
+  time: '0150'
+  zone: I
+  original: 9 0150 東沙島SW海面 日鈴丸 民間 5396 北京丸 敵潜ノ雷撃 支那
+  translation: March list of ships sunk - 9th, 0150, SW of Pratas, Nichirei Maru, civil, 5,396 t, escort Peking Maru; torpedoed by an enemy submarine; China area
+- id: J05
+  source: jacar:C08030140300
+  page: p73
+  ship: Nichirei Maru and Toyokuni Maru (日鈴丸 豊國丸), convoy タサ08 (Takao-Singapore)
+  event: sank
+  date: 1944-03-08
+  original: 日鈴丸 豊國丸 沈没
+  translation: Nichirei Maru, Toyokuni Maru sunk
+  note: a mark on the 1st Surface Escort Division's March 1944 chart of convoy タサ08
+- id: J06
+  source: jacar:C08030140300
+  page: p75
+  ship: convoy タマ11A (Takao-Manila)
+  event: attacked
+  date: 1944-03-16
+  original: ⛼
+  translation: attack mark (unlabelled)
+  note: no ship named and no time; the mark is the only Japanese trace found for 16 March
+- id: J07
+  source: jacar:C16120659400
+  page: p08
+  ship: Hokuriku Maru (北陸丸), B cargo, 8,359 tons, Navy Ministry
+  event: sank
+  date: 1944-03-18
+  time: '0114'
+  zone: I
+  original: B北陸丸(貨8359t)ハ東沙島ノS約75′ニ於テ敵潜ノ雷撃2本ヲ受ク (海軍省) 約5分間ニシテ沈没 護衛艦ヲシテ直ニ制圧攻撃セルモ捕捉シ得ズ 便乗者8?0名中270名…ニ収容
+  translation: Hokuriku Maru (B cargo, 8,359 t, Navy Ministry) was hit by two torpedoes from an enemy submarine about 75 nm S of Pratas; sank in about 5 minutes; the escort counter-attacked at once but could not catch the submarine; of 8?0 passengers, 270 picked up
+- id: J08
+  source: jacar:C16120659400
+  page: p16
+  ship: Hokuriku Maru (北陸丸), Navy Ministry, 8,359 tons
+  event: sank
+  date: 1944-03-18
+  time: '0114'
+  zone: I
+  original: 18 0114 東沙島ノS約75′ 北陸丸 海軍省 8359 擇捉 占守 壱岐 三宅 敵潜ノ雷撃 比蘭
+  translation: March list of ships sunk - 18th, 0114, about 75 nm S of Pratas, Hokuriku Maru, Navy Ministry, 8,359 t, escorts Etorofu, Shimushu, Iki, Miyake; torpedoed by an enemy submarine; Philippines and Netherlands Indies area
+- id: J09
+  source: jacar:C08030140300
+  page: p71
+  ship: Hokuriku Maru (北陸丸), convoy ヒ48
+  event: sank
+  date: 1944-03-18
+  original: 北陸丸沈没
+  translation: Hokuriku Maru sunk
+  note: a mark on the 1st Surface Escort Division's March 1944 chart of convoy HI-48
