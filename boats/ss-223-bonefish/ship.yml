@@ -4,7 +4,7 @@ hull: SS-223
 class: Gato          # the report doesn't name her class; the hull numbers SS-212 to SS-284 (Gato class), as boats/ss-213-greenling
 silhouette: gato
 kind: submarine
-plain: "a fleet submarine of the Gato class: her first war patrol, from Darwin to the South China Sea off French Indo-China in September-October 1943, when she sank a transport and a cargo ship from a convoy; and her third war patrol, from Fremantle by Makassar Strait to the coast of French Indo-China off Camranh Bay in January-March 1944, when she attacked two coastal convoys"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Gato class: her first war patrol, from Darwin to the South China Sea off French Indo-China in September-October 1943, when she sank a transport and a cargo ship from a convoy; and her third war patrol, from Fremantle by Makassar Strait to the coast of French Indo-China off Camranh Bay in January-March 1944, when she attacked two coastal convoys; and her sixth war patrol, from Fremantle by Darwin and the Sibutu Passage to the Sibuyan Sea, Verde Island Passage and the west coast of Luzon off Cape Bolinao in September-October 1944, with FLASHER's and LAPON's coordinated attack group: two tankers, a convoy and a small freighter attacked, 35 depth charges on 10 October, and two carrier aviators rescued off Salomague before she went home by Saipan"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
 dives: false
 
@@ -13,3 +13,4 @@ map:
   periods:
     - { n: 1, name: First War Patrol, dates: 16 Sep 1943 – 21 Oct 1943, area: "Darwin by the Banda and Molucca Seas, the Sibutu Passage and Balabac Strait to the coast of French Indo-China (Cape Padaran to Cape Varella) and the approaches to the Paracels, back by the Celebes Sea, Makassar Strait and Lombok to Fremantle" }
     - { n: 3, name: Third War Patrol, dates: 12 Jan 1944 – 13 Mar 1944, area: "Fremantle by Exmouth Gulf, Lombok and Makassar Strait, the Sibutu Passage and Balabac Strait to the coast of French Indo-China (Cape Paderan to Camranh Bay), back by the Dangerous Ground, the Celebes Sea, Makassar Strait and Lombok" }
+    - { n: 6, name: Sixth War Patrol, dates: 5 Sep 1944 – 8 Nov 1944, area: "Fremantle by Darwin, the Banda Sea, Makassar Strait and the Sibutu Passage to Tablas Strait, the Sibuyan Sea and Verde Island Passage; the west coast of Luzon from Cape Calavite to Cape Bolinao and the lifeguard station off Lingayen; back by Salomague, Balintang Channel and Saipan to Pearl Harbor" }
