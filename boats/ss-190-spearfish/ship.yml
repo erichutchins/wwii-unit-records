@@ -4,7 +4,7 @@ hull: SS-190
 class: Sargo        # the report doesn't name her class; SS-188 to SS-197 are the Sargo class, as boats/ss-188-sargo
 # no silhouette yet: silhouettes/silhouettes.yml has no Sargo profile (gato and balao only)
 kind: submarine
-plain: "a fleet submarine of the Sargo class: her third war patrol, from Albany and Fremantle by Timor and the Sulu Sea to the approaches of Lingayen Gulf in April 1942, where she sank a freighter off San Fernando, then through the destroyer patrols into Manila Bay on 3 May to take off the last party evacuated from Corregidor by submarine, and back to Fremantle"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Sargo class: her third war patrol, from Albany and Fremantle by Timor and the Sulu Sea to the approaches of Lingayen Gulf in April 1942, where she sank a freighter off San Fernando, then through the destroyer patrols into Manila Bay on 3 May to take off the last party evacuated from Corregidor by submarine, and back to Fremantle; and her tenth, January-February 1944, north-east of the Marianas and in the Luzon Strait"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 21          # surfaced maximum, about 21 kn (Sargo class); the check allows 30 nm of DR on top
 dives: false
 
@@ -12,3 +12,4 @@ map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
     - { n: 3, name: Third War Patrol, dates: 27 Mar 1942 – 20 May 1942, area: "Albany and Fremantle, north past Timor and Buru, the Molucca Passage, the Sulu Sea and Apo East Pass to the coast north of Lingayen Gulf (San Fernando, Cape Bolinao) and off Cape Bojeador; into Manila Bay off Corregidor on 3 May; back by Mindoro, the Sulu Sea, the Sibutu Passage, Makassar Strait and Lombok Strait to Fremantle" }
+    - { n: 10, name: Tenth War Patrol, dates: 17 Jan 1944 – 29 Feb 1944, area: "Pearl Harbor by Johnston Island and north of Wake to a convoy on the Empire-Truk route north-east of the Marianas (30 January), then through the Bashi Channel to the Formosa-Philippines and Singapore-Takao routes south-west of Takao (10-12 February); back by the Bashi Channel and the Kazan Retto to Pearl Harbor" }
