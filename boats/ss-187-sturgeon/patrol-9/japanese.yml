@@ -1,0 +1,49 @@
+# The Japanese record of STURGEON's Ninth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's daily summary of escort and anti-submarine events for January 1944 and the month's
+# list of ships sunk and damaged (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120659200; convoys/attacked-ships.csv).
+# Its times are taken as zone I (-9), the zone STURGEON kept on station.
+# Nothing is entered for 26 January (Attack 5, off the Izu coast): the summary has no ship attacked near 32N 139E that
+# day; STURGEON's form claims nothing.
+- id: J01
+  source: jacar:C16120659200
+  page: p04
+  ship: Erie Maru (えりい丸), army ship, 5,493 tons
+  event: sunk
+  date: 1944-01-11
+  time: '1250'
+  zone: I
+  place: south of the Bungo Channel (豊後水道南方海面)
+  original: 豊後水道南方海面ニテ?くつえりい丸(A 5493t)雷撃ヲ受ク | 沈没 乗員ノ大部分救助
+  translation: "? Erie Maru (army, 5,493 t) torpedoed south of the Bungo Channel; sunk, most of the crew rescued"
+  note: >-
+    The kana name is partly illegible on the daily page; the month's list of ships sunk (p10) writes えりい丸, army,
+    5,493 t, 1250
+- id: J02
+  source: jacar:C16120659200
+  page: p05
+  ship: Suzutsuki (涼月), destroyer, 61st Destroyer Division, 10th Squadron
+  event: heavily damaged
+  date: 1944-01-16
+  place: about 40 miles off the Bungo Channel (豊後水道沖約40′)
+  original: d涼月ハ赤城丸ヲ護衛航行中豊後水道沖約40′ニテ敵潜ノ雷撃ヲ受ク 61dg/10S | 船体艦橋前線附近ヨリ切断 前部ハ流失 後部ハd初月之ヲ宿毛ニ曳航 艦体機関共大破 行方不明司令以下121 戦死14
+  translation: >-
+    The destroyer Suzutsuki, escorting Akagi Maru, was torpedoed by an enemy submarine about 40 miles off the Bungo
+    Channel; the hull was cut through forward of the bridge and the bow lost; the stern was towed to Sukumo by the
+    destroyer Hatsuzuki; hull and machinery heavily damaged; the division commander and 120 others missing, 14 killed
+  note: >-
+    No time is written. The month's list of ships damaged (p11) repeats it: 赤城丸護衛中; 雷撃前線附近切断. Neither
+    page has Akagi Maru hit
+- id: J03
+  source: jacar:C16120659200
+  page: p08
+  ship: Chōsen Maru (朝鮮丸), army ship, 3,110 tons
+  event: sunk
+  date: 1944-01-24
+  time: '0245'
+  zone: I
+  place: off the Bungo Channel (豊後水道沖)
+  original: 豊後水道沖ニ於テ?鮮丸(A 3110t)ハ潜ノ雷撃ヲ受ク | 沈没
+  translation: "? Maru (army, 3,110 t) torpedoed by a submarine off the Bungo Channel; sunk"
+  note: >-
+    The first character of the name is unclear on the daily page; the month's list of ships sunk (p11) writes
+    朝鮮丸, army, 3,110 t, 0245, 敵潜ノ雷撃
