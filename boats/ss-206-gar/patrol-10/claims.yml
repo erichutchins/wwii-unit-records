@@ -1,0 +1,14 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GAR and the summary both keep zone I. JANAC (janac:6/p15) credits GAR with KOYU MARU (20 January, Attack 1) and TAIAN
+# MARU (23 January, Attack 3). The Navy General Staff's summary for January 1944 (jacar:C16120659200) has no ship sunk
+# or damaged near 6-40N 134-17E on 20 January, and nothing for Attack 2's two ships on the 22nd.
+- attack: Attack 3
+  record: J01
+  relation: hit
+  note: >-
+    GAR fired two stern torpedoes at 0202 I on 23 January at 5-45N 134-45E, saw one hit, and at 0224 the target 'blew
+    up with tremendous explosion' (attack sheet p25, narrative p07). The summary has Taian Maru torpedoed by a submarine
+    200 miles south of Palau at 0210 I the same night, sunk; 5-45N 134-45E is about 200 miles south of Palau
+  janac:
+    - {ship: TAIAN MARU, date: 1944-01-23, type: Cargo, tons: "3,670", lat_raw: 5-45N, lon_raw: 134-45E,
+       agent: United States Submarine, probable: false, ref: janac:4/p51, appendix: janac:6/p15}

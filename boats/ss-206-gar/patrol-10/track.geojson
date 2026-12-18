@@ -1,0 +1,212 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 10,
+    "start": "1943-12-16T22:30Z",
+    "end": "1944-02-09T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.3667
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      134.2833,
+      6.6667
+     ],
+     [
+      134.65,
+      6.1333
+     ],
+     [
+      134.75,
+      5.75
+     ],
+     [
+      -177.3667,
+      28.2
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl Harbor",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-16T22:30Z",
+    "lat_raw": "21-22N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1943-12-16 1300(VW)",
+    "page": "rg38-74816411/p03",
+    "note": "'Departed Pearl Harbor for patrol in PALAU area in accordance with Comsubpac Operation Order.'",
+    "fix": "Pearl Harbor, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-22T01:40Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-12-21 1340(Y)",
+    "page": "rg38-74816411/p03",
+    "note": "'Moored alongside tender at MIDWAY.' 1500: 'Anchored off when tender lost mooring.'",
+    "fix": "Midway, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-23T04:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-12-22 1600(Y)",
+    "page": "rg38-74816411/p03",
+    "note": "'Underway for patrol area.'",
+    "fix": "Midway, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-19T23:30Z",
+    "lat_raw": "6-40N",
+    "lon_raw": "134-17E",
+    "local": "1944-01-20 0830(I)",
+    "page": "rg38-74816411/p16",
+    "note": "Attack sheet: four bow tubes at ship \"A\"; two hits; 'sunk'. JANAC KOYU MARU (janac:4/p50) at the same position",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.2833,
+     6.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-22T14:06Z",
+    "lat_raw": "6-08N",
+    "lon_raw": "134-39E",
+    "local": "1944-01-22 2306(I)",
+    "page": "rg38-74816411/p19",
+    "note": "Attack sheet typed '22 January, 1943': convoy of three and one escort; ship B hit twice, dead in the water; ship C one hit",
+    "fix": "sheet types 1943; the patrol is Dec 1943 - Feb 1944 and the narrative (p06) puts the attack on 22 January 1944"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.65,
+     6.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-22T17:02Z",
+    "lat_raw": "5-45N",
+    "lon_raw": "134-45E",
+    "local": "1944-01-23 0202(I)",
+    "page": "rg38-74816411/p25",
+    "note": "Attack sheet: two stern tubes, one hit observed. Narrative p07, 0224: target 'blew up with tremendous explosion'. JANAC TAIAN MARU (janac:4/p51) at the same position",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.75,
+     5.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-09T21:30Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-02-09 0930(Y)",
+    "page": "rg38-74816411/p08",
+    "note": "'Sighted definite periscope with wake.' (0718) 'Arrived MIDWAY.' (the second 9 February, after the date line)",
+    "fix": "Midway, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  }
+ ]
+}
