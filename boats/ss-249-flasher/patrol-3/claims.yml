@@ -1,0 +1,62 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# FLASHER kept zone H (-8); the Japanese records keep zone I (-9), an hour ahead. Attack 2 (7 July, 2353 H, a medium
+# freighter with a minesweeper escort off Hon Doi, Indochina, seen to sink) has no entry in the Navy General Staff's July
+# summary or the escort division's charts; JANAC credits it as KOTO MARU, cargo, 3,557 tons, at 13-02N 109-26E
+# (janac:4/p63, appendix janac:6/p13). Attack 3 Phase 2 (1326 H, four torpedoes at the stopped cruiser) missed.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    FLASHER fired three torpedoes at the leading ship and three at the second at 0111 H (0211 I) on 29 June and saw
+    hits on both two minutes and twenty-five seconds later (p05-p06). The chart has Nichihō Maru sunk and Notoro damaged
+    at 0214 I, the minute of the hits. FLASHER claimed both sunk, an AK and an AP-AK (p37)
+  janac:
+    - &nippo {ship: NIPPO MARU, date: 1944-06-29, type: Cargo, tons: "6,079", lat_raw: 00-43N, lon_raw: 105-31E,
+       agent: FLASHER, probable: false, ref: janac:4/p62, appendix: janac:6/p13}
+- attack: Attack 1
+  record: J02
+  relation: hit
+  note: >-
+    The summary's tables give 0218 I and the eastern entrance of the Singapore Strait; Notoro, hit twice in the bow, was
+    towed to Singapore, so the second ship FLASHER claimed sunk was damaged
+  janac: [*nippo]
+- attack: Attack 3
+  record: J03
+  relation: hit
+  note: >-
+    Four stern torpedoes at 1110 H (1210 I) on 19 July at a KUMA-class cruiser with a destroyer on her quarter; two
+    timed hits at 1110-58 H (p15). The summary has Ōi hit by one torpedo at 1217 I, disabled, and sunk at 1735 I; FLASHER
+    lost sight of her at periscope depth between 1548 and 1651 H, heard heavy explosions from 1608 to 1630 H, and found
+    debris where she had lain (p16)
+  janac:
+    - {ship: OI, date: 1944-07-19, type: Light Cruiser, tons: "5,700", lat_raw: 12-45N, lon_raw: 114-20E,
+       agent: FLASHER, probable: false, ref: janac:3/p13, appendix: janac:6/p13}
+- attack: Attack 4
+  record: J04
+  relation: hit
+  note: >-
+    Six bow torpedoes at 0211 H (0311 I) on 26 July at the second and third ships of HI-68's port column; one went on
+    into a large tanker in the centre column, which burst into flames and was gone by dawn (p21-p23). The chart's span
+    of losses opens at 0300 I at N17-56 E118-07. JANAC credits FLASHER with OTORIYAMA MARU, the tanker
+  janac:
+    - {ship: OTORIYAMA MARU, date: 1944-07-26, type: Tanker, tons: "5,280", lat_raw: 18-10N, lon_raw: 117-56E,
+       agent: FLASHER, probable: false, ref: janac:4/p63, appendix: janac:6/p13}
+- attack: Attack 4
+  record: J04
+  relation: probable
+  note: >-
+    FLASHER's second target, an 'ASOSAN MARU type' of 8,812 tons hit twice, lay stopped until about 0700 H and went off
+    north-east with two escorts; at 1027-1030 H she heard explosions and saw brown smoke on its bearing, and CREVALLE
+    reported sinking a large damaged ship at 1030 (p23-p24). Tōzan Maru, 8,666 tons, is the convoy's ship nearest that
+    size; JANAC lists TOSAN MARU sunk at 18-13N 117-50E, agent a submarine, naming no boat. JANAC credits CREVALLE with
+    AKI MARU (11,409 t) at 18-28N 117-59E; the chart's span closes at 0542 I there
+  janac:
+    - {ship: TOSAN MARU, date: 1944-07-26, type: Passenger-Cargo, tons: "8,666", lat_raw: 18-13N, lon_raw: 117-50E,
+       agent: Submarine, probable: false, ref: janac:4/p63}
+- attack: Attack 4
+  record: J04
+  relation: possible
+  note: >-
+    The third target, a 'HIROKAWA MARU type' of 6,853 tons, took one hit and was not seen again (p42). The chart has
+    Kiyokawa Maru (聖川丸, 6,862 tons by JANAC, which has her sunk by a mine in 1945, janac:4/p89) slightly damaged in
+    the same span
