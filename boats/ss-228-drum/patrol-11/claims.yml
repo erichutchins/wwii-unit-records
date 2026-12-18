@@ -1,0 +1,59 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# DRUM's narrative and forms are in zone I, as are the Japanese records. JANAC credits her with SHIKISAN MARU on 24
+# October and with TAISHO MARU and TAIHAKU MARU, both 6,886 tons at 19-21N 120-50E, on 26 October (janac:4/p73,
+# janac:6/p12); it gives TAIYO MARU (4,168 tons, 19-04N 120-36E) that morning to ICEFISH (janac:6/p24). Attack 1
+# (24 October, 0203, four stern torpedoes on the Harukaze convoy) missed and is not paired.
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    DRUM fired four bow torpedoes at 0757 I on 24 October at 20-27N 118-31E at a freighter of the convoy SEADRAGON,
+    ICEFISH, SNOOK and SAWFISH were also attacking, saw two hits and heard a third and the ship break up (p08, p23).
+    The escort division's list has Shigisan Maru, 4,725 tons, of the Harukaze convoy sunk on the 24th near 20N
+    118-3?E; JANAC credits DRUM with SHIKISAN MARU at the form's position. The list's time is not legible
+  janac:
+    - {ship: SHIKISAN MARU, date: 1944-10-24, type: Passenger-Cargo, tons: "4,725", lat_raw: 20-27N, lon_raw: 118-31E,
+       agent: United States Submarine, probable: false, ref: janac:4/p73, appendix: janac:6/p12}
+- attack: Attack 3A
+  record: J02
+  relation: probable
+  note: >-
+    At 0354 I on 26 October at 19-21N 120-50E DRUM fired six bow torpedoes into a thirteen-ship southbound convoy,
+    'probably sinking one unidentified ship' (hit 03-56-25), and at 0357 four stern torpedoes, two hits setting a
+    four-kingpost AK afire and two sinking another freighter (Attack 4; p09, p25-p28). The list has Daishō Maru,
+    6,886 tons, sunk at 0315? at N19-30 E120-44; which salvo sank her is not certain
+  janac: &taisho
+    - {ship: TAISHO MARU, date: 1944-10-26, type: Cargo, tons: "6,886", lat_raw: 19-21N, lon_raw: 120-50E,
+       agent: United States Submarine, probable: false, ref: janac:4/p73, appendix: janac:6/p12}
+    - {ship: TAIHAKU MARU, date: 1944-10-26, type: Cargo, tons: "6,886", lat_raw: 19-21N, lon_raw: 120-50E,
+       agent: United States Submarine, probable: false, ref: janac:4/p73, appendix: janac:6/p12}
+- attack: Attack 4
+  record: J02
+  relation: probable
+  note: As for Attack 3A; the stern salvo three minutes later, at the same convoy
+  janac: *taisho
+- attack: Attack 3A
+  record: J03
+  relation: probable
+  note: >-
+    The chart's line for the convoy starts its losses at 0355 on the 26th, the minute of DRUM's first hits; it names
+    two ships sunk (Daishō, Taiyō) and two damaged
+- attack: Attack 5A
+  record: J04
+  relation: possible
+  note: >-
+    At dawn, 0652 I, at 19-00N 120-45E, DRUM fired four bow torpedoes at the convoy's best ship, a YAMAKAZE MARU
+    freighter, and saw 'a terrific hit under foremast'; two more (5B) hit a second freighter of 5,000-6,000 tons;
+    at 0925 the first target was listed with 'his back... broken' and a freighter was burning (p10, p29-p31). The
+    summary has two troop-laden ships sunk north of Luzon at 0655 I, three minutes after she fired. JANAC gives
+    TAIYO MARU to ICEFISH, which attacked the same convoy that morning; possible, since more than one boat fired
+  janac:
+    - {ship: TAIYO MARU, date: 1944-10-26, type: Cargo, tons: "4,168", lat_raw: 19-04N, lon_raw: 120-36E,
+       agent: United States Submarine, probable: false, ref: janac:4/p73, appendix: janac:6/p24,
+       note: JANAC credits ICEFISH}
+- attack: Attack 5B
+  record: J05
+  relation: possible
+  note: >-
+    The damaged list has Tatsuura Maru? moderately damaged in the same convoy on the 26th near N19-07 E120-4?, about
+    seven miles from DRUM's dawn attack; the time's hour is not legible
