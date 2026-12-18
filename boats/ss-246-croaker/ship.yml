@@ -4,7 +4,7 @@ hull: SS-246
 class: Gato
 kind: submarine
 silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
-plain: "a Gato-class submarine on her first war patrol, from Pearl Harbor by Midway to the west coast of Kyushu and the Yellow Sea in July and August 1944: off Amakusa on 7 August she sank the light cruiser Nagara with one torpedo, then off the west coast of Korea a converted gunboat, a patrol craft and a large cargo ship, and stood lifeguard for the B-29 raids before going back to Midway"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a Gato-class submarine on her first war patrol, from Pearl Harbor by Midway to the west coast of Kyushu and the Yellow Sea in July and August 1944: off Amakusa on 7 August she sank the light cruiser Nagara with one torpedo, then off the west coast of Korea a converted gunboat, a patrol craft and a large cargo ship, and stood lifeguard for the B-29 raids before going back to Midway; on her second, in October 1944, she sank a tanker and a minesweeper off the west coast of Kyushu, a coastal freighter off Korea and ships of a convoy south of Cheju Island"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
 dives: false
 
@@ -12,3 +12,4 @@ map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
     - { n: 1, name: First War Patrol, dates: 19 Jul – 23 Aug 1944, area: "Pearl Harbor and Midway (23 July), a scouting line with PINTADO across the Empire-Chichi Jima lane (1 August), the pass south of Akuseki Jima, Kusakaki Jima and Amakusa (Attacks 1-2 in and off Koshiki Kaikyo on 6 August, Nagara on 7 August), lifeguard stations in the East China Sea (10 and 20-21 August), the west coast of Korea (Attacks 4-6, 14-17 August), then east past the Nansei Shoto towards Midway" }
+    - { n: 2, name: Second War Patrol, dates: 23 Sep – 10 Nov 1944, area: "Midway with ESCOLAR and PERCH, across the Bonins patrol line (30 September), through the Nansei Shoto south of Akuseki Jima, the west coast of Kyushu (Attack 1 on 9 October, Attack 2 on the 12th, Gun Attack 1 on the 17th), the west coast of Korea (Attack 3 and Gun Attack 2, 23 October), a convoy south of Cheju Island (Attacks 4-7, 24 October), the B-29 lifeguard station off Kyushu (25 October), then Midway and Pearl Harbor" }
