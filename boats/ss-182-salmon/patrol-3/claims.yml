@@ -1,0 +1,25 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# JANAC credits SALMON with two ships on this patrol (janac:6/p36): the repair ship ASAHI on 25 May at 10-00N 110-00E
+# (janac:3/p2) and GANGES MARU on 28 May at 9-00N 111-00E (janac:4/p31), both at the report's own positions. The report
+# took the first target for the light cruiser YUBARI (p24); the Naval General Staff's summary has Asahi torpedoed at
+# 2350 I, twenty minutes after Attack 1's 2230 H (2330 I). Attack 3 (two misses at a stopped freighter, 2132 H 28 May)
+# has no JANAC credit and no Japanese entry found.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    Four torpedoes from the forward tubes at 2230 H (2330 I), four hits, at what the report took for a light cruiser
+    screened by two destroyers (p07, p24); the summary has Asahi torpedoed at 2350 I about 120 nm SSE of Camranh Bay
+    and sunk at 0103 on the 26th. The report's 10N 110E lies about 105 nm SSE of Camranh Bay
+  janac:
+    - {ship: ASAHI, date: 1942-05-25, type: Repair Ship, tons: "11,441", lat_raw: 10-00N, lon_raw: 110-00E,
+       agent: United States Submarine, probable: false, ref: janac:3/p2, appendix: janac:6/p36}
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    Firing began at 2035 H (2135 I) at a freighter of about 7,000 tons, two hits of three; she sank about 2300 H (p25-p26). The summary has Ganges Maru,
+    Hainan for Saigon, sunk east of Camranh Bay that night, untimed
+  janac:
+    - {ship: GANGES MARU, date: 1942-05-28, type: Passenger-Cargo, tons: "4,382", lat_raw: 9-00N, lon_raw: 111-00E,
+       agent: United States Submarine, probable: false, ref: janac:4/p31, appendix: janac:6/p36}
