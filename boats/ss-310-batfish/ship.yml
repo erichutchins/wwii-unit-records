@@ -1,0 +1,14 @@
+# USS BATFISH (SS-310). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: BATFISH
+hull: SS-310
+class: Balao
+silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Balao class: her second war patrol, Midway to Area 6 (Able) south of Shikoku and Kii Suido in March 1944, through two typhoons, a month of sampans and patrol planes and no ship worth a torpedo, then a day's search for a battleship east of Tanega Shima"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 2, name: Second War Patrol, dates: 22 Feb – 15 Apr 1944, area: "Midway past Sumisu Shima to Area 6 (Able) south of Shikoku and the Kii Suido (4 March - 3 April), across the Bungo Suido-Saipan, Kobe-Palau, Kobe-Saipan and Nagoya-Palau lanes, then back past Sumisu Shima to Midway and Pearl Harbor" }
