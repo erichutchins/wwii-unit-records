@@ -4,7 +4,7 @@ hull: SS-255
 class: Gato
 silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
 kind: submarine
-plain: "a fleet submarine of the Gato class; on her seventh war patrol, August to October 1944, she worked the west coast of Luzon and Mindoro with HARDER and HAKE, and was the last of the three to see HARDER; on her ninth, June and July 1945, she worked the Yellow Sea and the Gulf of Chihli"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Gato class; on her seventh war patrol, August to October 1944, she worked the west coast of Luzon and Mindoro with HARDER and HAKE, and was the last of the three to see HARDER; on her eighth, November and December 1944, she sank a small tanker west of Mindoro and attacked warships off Manila and a convoy off Subic Bay; on her ninth, June and July 1945, she worked the Yellow Sea and the Gulf of Chihli"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
 dives: false
 
@@ -12,4 +12,5 @@ map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
     - { n: 7, name: Seventh War Patrol, dates: 8 Aug 1944 – 3 Oct 1944 }
+    - { n: 8, name: Eighth War Patrol, dates: 28 Oct 1944 – 27 Dec 1944, area: "Fremantle by Lombok and Makassar Strait, Sibutu and Tawi Tawi to Mindoro Strait (Cape Calavite, Apo Reef), the 'Speedway' west of Cabra Island and Manila (the tanker of 9 November, the warships of 25 November), Balabac and the Palawan Passage, Subic Bay (the convoy of 6 December) and Capones Island, then by the Balintang Channel to Saipan and Pearl" }
     - { n: 9, name: Ninth War Patrol, dates: 31 May 1945 – 16 Jul 1945 }
