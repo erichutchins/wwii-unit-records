@@ -1,0 +1,60 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# POGY kept zone H (-8); the Japanese records keep zone I (-9), an hour ahead. Attack 1 (10 February, 0011 H, three torpedoes
+# at a lone freighter inshore of the convoy, all missed) and Attack 3 (13 February, 0517 H, two erratic torpedoes at a
+# drifting damaged freighter north of Taiwan) have no Japanese entry.
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    At 0319-0320 H (0419-0420 I) on 10 February POGY fired two torpedoes at a MUTSUKI-class destroyer, which blew up and
+    sank in two minutes, and three at the second ship of the outboard column, which sank in about a minute; a third
+    ship took one hit (p04-p05). The summary has Minekaze sunk east of Taiwan at 0430 I, ten minutes after the hits
+  janac:
+    - {ship: MINEKAZE, date: 1944-02-10, type: Destroyer, tons: "1,300", lat_raw: 23-12N, lon_raw: 121-30E,
+       agent: POGY, probable: false, ref: janac:3/p9, appendix: janac:6/p30}
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    The same line has Malta Maru torpedoed and in danger of sinking; the month's table of ships damaged lists her with
+    no result, and the escort division's statistics count her sunk. JANAC credits POGY with MALTA MARU
+  janac:
+    - {ship: MALTA MARU, date: 1944-02-10, type: Passenger-Cargo, tons: "5,500", lat_raw: 23-12N, lon_raw: 121-30E,
+       agent: POGY, probable: false, ref: janac:4/p52, appendix: janac:6/p30}
+- attack: Attack 4
+  record: J02
+  relation: hit
+  note: >-
+    Two torpedoes at 0138 H (0238 I) on 20 February at the leading ship of a two-ship convoy; both hit and she sank in
+    52 seconds (p08, p23). The table of ships damaged has a 5,154-ton cargo ship torpedoed at 0240 I, in danger of
+    sinking, 34 miles north of the attack sheet's position. JANAC credits POGY with TAIJIN MARU, 5,154 tons
+  janac:
+    - {ship: TAIJIN MARU, date: 1944-02-20, type: Cargo, tons: "5,154", lat_raw: 24-12N, lon_raw: 123-20E,
+       agent: POGY, probable: false, ref: janac:4/p54, appendix: janac:6/p30}
+- attack: Attack 5
+  record: J03
+  relation: hit
+  note: >-
+    Three torpedoes at 0508 H (0608 I) on 20 February at an unescorted freighter; one hit in the bow and the ship went off
+    south, down by the bow (p09, p25). The summary has the cable ship Nanyō Maru torpedoed and sunk at 0605 I off
+    Iriomote, the minute of the hit. JANAC's list spells her MANYO MARU, 3,610 tons, at the attack sheet's position
+  janac:
+    - {ship: MANYO MARU, date: 1944-02-20, type: Cargo, tons: "3,610", lat_raw: 24-28N, lon_raw: 123-31E,
+       agent: POGY, probable: false, ref: janac:4/p54, appendix: janac:6/p30}
+- attack: Attack 7
+  record: J04
+  relation: hit
+  note: >-
+    Four torpedoes at 0438 H (0538 I) on 23 February at a large modern freighter of the northern group; two hits, and
+    she sank eleven minutes later (p11, p29). The chart marks one ship of MOTA-05 heavily damaged and its statistics give
+    Hōrei Maru, 5,588 tons, heavily damaged; JANAC credits POGY with HOREI MARU sunk
+  janac:
+    - {ship: HOREI MARU, date: 1944-02-23, type: Cargo, tons: "5,588", lat_raw: 26-22N, lon_raw: 126-15E,
+       agent: POGY, probable: false, ref: janac:4/p55, appendix: janac:6/p30}
+- attack: Attack 6
+  record: J04
+  relation: possible
+  note: >-
+    At 0406 H (0506 I) her four torpedoes at the two leading ships missed, but one ran on about 3,300 yards and hit a large
+    freighter of the southern group, starting a small fire (p10, p27). The chart has Teikon Maru slightly damaged in the
+    same convoy
