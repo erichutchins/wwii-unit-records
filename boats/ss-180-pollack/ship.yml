@@ -1,0 +1,14 @@
+# USS POLLACK (SS-180). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: POLLACK
+hull: SS-180
+class: Perch         # a P-boat of the Perch class (SS-176 to SS-181)
+# no silhouette yet: silhouettes/silhouettes.yml has no Perch profile (gato and balao only)
+kind: submarine
+plain: "a submarine of the Perch class: her ninth war patrol, March-April 1944, in the Nanpo Shoto south of Tokyo, where she sank a tanker off Tori-shima, the subchaser No. 54 and two freighters in one convoy, and a passenger-freighter in another"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 19          # surfaced maximum, about 19 kn (Perch class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 9, name: Ninth War Patrol, dates: 3 Mar 1944 – 11 Apr 1944 }
