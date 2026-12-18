@@ -1,0 +1,22 @@
+# The Japanese record of SCAMP's Sixth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120659200,
+# January 1944), as already transcribed in convoys/attacked-ships.csv. Zone I (Tokyo time, -9); SCAMP's narrative is
+# in zone L (-11), two hours later on the clock. The summary has no line for 6 January north of the Bismarcks
+# (Attack 1, whose torpedoes exploded early).
+- id: J01
+  source: jacar:C16120659200
+  page: p05
+  ship: 日本丸 (Nippon Maru), Army-requisitioned tanker, 9,974 tons
+  event: torpedoed, sunk
+  date: 1944-01-14
+  time: '1252'
+  zone: I
+  place: 5-2N 140-50E
+  original: ✓日本丸(B 9974t 油) 5-2N 140-50Eニテ敵潜ノ雷撃ヲ受ク 護衛艦 曙波? 曙風? | 沈没
+  translation: >-
+    Nippon Maru (B tanker, 9,974 tons) torpedoed by an enemy submarine at 5-2N 140-50E; escorts … ; sunk
+  note: >-
+    The month's list of ships sunk (jacar:C16120659200 p10) has her at 1252, 5-2N 140-50E, GF, 9,974 tons, escorts
+    早波 (Hayanami) and 島風 (Shimakaze). The same summary has the tanker Kenyō Maru (建洋丸, 10,024 tons) of the same
+    convoy torpedoed at 1645 I at 5-23N 141-32E and in danger of sinking, the attack GUARDFISH made (SCAMP's sheet:
+    'Confirmed by GUARDFISH contact at 1600(L)').

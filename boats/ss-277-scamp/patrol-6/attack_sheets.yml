@@ -1,0 +1,67 @@
+# The torpedo attack report forms (section H, ATTACK DATA, report pages 15-18, scans p42-p45). Hand-edited; the
+# numbers are in attacks.csv. Units as typed: courses degrees (T), speeds kts, ranges yds, depths ft. Times are
+# zone L (-11), as typed. Each sheet's "Firing Interval" (0, 9, 21, 31 and 0, 6, 15, 25½, 34½, 44) is the time
+# since the first torpedo (`since_first`). Every torpedo's type of spread is typed "Div." (divergent).
+
+- attack: Attack 1
+  time: 1617(L)
+  date: Jan. 6
+  position: "LAT. 2o-18.5'N LONG. 147o-56'E"
+  description: >-
+    Six or seven ships convoy including one small Tanker, one or two small Freighters, three DD escorts, and some
+    miscellaneous craft appearing to be a tug; at least one craft being towed. Dark night, good visibility, sea with
+    moderate swell.
+  sunk: None.
+  damaged: None.
+  target_line: "TARGET DRAFT: 18' COURSE 150oT SPEED 11 RANGE 2500 Yd. (AT FIRING)"
+  own_ship: "SPEED 4 COURSE 060 DEPTH 60 ANGLE 0o (AT FIRING)"
+  type_attack: Submerged. First three torpedoes prematured. Fourth was aimed to miss astern, and probably did. No hits.
+  tubes: "#6 #5 #4 #3"
+  track: "881/4 90S 85S 89½S"
+  gyro: "358¼ 000 355 359½"
+  hits: "Miss Miss Miss Miss"
+  erratic: "? ? ? No"
+  torpedoes: "Mark XIV-3A, serials 39297 39377 25619 25406; Mk. VI-1A exploders 4095 6940 7133 6943; actuation set Influence, actual 'First 3 prematured', No; Mk. XVI warheads 10925 11317 11407 11486, TPX"
+  sea: Moderate Swells.
+  overhaul: Left 80'
+  remarks: >-
+    First torpedo prematured 13 Secs. after it was fired. 2nd Torpedo prematured 9 Secs. after it was fired. 3rd
+    torpedo prematured 10 Secs. after it was fired. Tubes flooded only 3 minutes prior firing.
+  page: rg38-74843274/p42
+  table_page: rg38-74843274/p43
+  note: >-
+    The sheet's TIME (1617) is the convoy's first sighting (ship contact 1, p40); the narrative (p32-p33) fires at
+    2134 (L): 'Fired 4 torpedo forward at a small tanker, range 2500 yards, 90o starboard track, zero gyro angle.'
+    Track 1 is typed '881/4' with no side (88¼ taken, starboard like the rest). Then 8, 5 and 4 depth charges at 2146,
+    2158 and 2204, the first with the boat at 320 feet; she asked to inactivate the magnetic feature and took the core
+    bars out on 7 and 9 January. JANAC credits nothing for 6 January, and the Navy General Staff's summary has no line
+    for it.
+
+- attack: Attack 2
+  time: 1451(L)
+  date: 14 JAN. '44
+  position: "LAT. 5o-02.3'N LONG. 140o-43'E"
+  description: >-
+    Convoy consisting of two ASASHIO class DD's, and three 10,000 ton tankers (NIPPON MARU, and two other tankers).
+    Sighted smoke of convoy on an overcast day with good visibility.
+  sunk: NIPPON MARU, 10,000 ton tanker.
+  determined_by: Heard two hits and heard ship breaking up. Confirmed by GUARDFISH contact at 1600(L).
+  target_line: "TARGET DRAFT: 29 COURSE 080oT SPEED 12 RANGE 1175 Yds. (AT FIRING)"
+  own_ship: "SPEED 4 COURSE 160oT DEPTH 65 Feet ANGLE 0 (AT FIRING)"
+  type_attack: Submerged.
+  tubes: "No. 6 No. 5 No. 4 No. 3 No. 2 No. 1"
+  track: "82oP 86½oP 91½o: 94½oP 99½oP 104oP"
+  gyro: "18oR 13½oR 08½oR 05½oR ½oR 4oL"
+  hits: "Miss Miss Hit Hit Miss Miss"
+  torpedoes: "Mark XIV-3A, serials 39298 25231 39357 25613 25608 25660; Mk. VI-1A exploders 7131 7139 6935 6934 6945 7135; actuation set Contact, actual - - Contact Contact - -; Mk. XVI warheads 10951 10958 11452 11445 11017 2424, TPX"
+  sea: Moderate Swells.
+  overhaul: Left 80' on all tubes fired.
+  remarks: >-
+    The best analysis indicates that two middle torpedoes of spread hit as target turned away to avoid. There is a
+    possibility that there were as many as four hits as explosives were prolonged and had secondary effects.
+  page: rg38-74843274/p44
+  table_page: rg38-74843274/p45
+  note: >-
+    The narrative (p34) fires 'at middle tanker (NIPPON MARU) on a 90o port track, range 1175 yards; zero gyro angle',
+    hears two solid hits and breaking-up noises for over five minutes, then 44 depth charges during the afternoon,
+    none too close. The ship contact table (p40) has the convoy on 070, the sheet on 080.
