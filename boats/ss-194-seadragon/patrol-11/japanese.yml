@@ -1,0 +1,52 @@
+# The Japanese record of SEADRAGON's Eleventh War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the 1st Surface Escort Division's October 1944 diary, its list of ships sunk by submarine that month
+# (jacar:C08030141600 p52; convoys/marks.csv), which gives each ship's tonnage, day, hour, position and convoy. Its
+# hours are taken as zone I (-9), SEADRAGON's. The list is faint: the hours and positions are as convoys/marks.csv
+# reads them, a digit not read as '?'.
+# Nothing is entered for 22 October (Attack 1, a carrier group at 21-57N 118-14E) or 25 October (Attack 5, a
+# destroyer at 22-00N 119-22E): neither this list nor the Navy General Staff's October summary (jacar:C16120660100;
+# convoys/attacked-ships.csv) has a ship attacked there those days.
+- id: J01
+  source: jacar:C08030141600
+  page: p52
+  ship: Daiten Maru (大天丸), the Harukaze convoy (MATA-30)
+  event: sunk
+  date: 1944-10-24
+  time: '1145'
+  zone: I
+  lat_raw: N20-29?
+  lon_raw: E118-44
+  place: west of the Bashi Channel
+  original: 大天丸(4??0) 24日1145? N20-29? E118-44 春風
+  translation: Daiten Maru (4??0 tons), 24th, 1145?, convoy Harukaze; sunk by submarine
+  note: >-
+    One of eight ships the list gives for the Harukaze convoy (春風, the destroyer escorting MATA-30, Manila-Takao) on
+    23-24 October; the hour's last digits are faint
+- id: J02
+  source: jacar:C08030141600
+  page: p52
+  ship: Eikō Maru (營口丸), the Harukaze convoy (MATA-30)
+  event: sunk
+  date: 1944-10-24
+  time: '1415'
+  zone: I
+  place: west of the Bashi Channel
+  original: 營口丸(1847?) 24日1415? 春風
+  translation: Eikō Maru (1847? tons), 24th, 1415?, convoy Harukaze; sunk by submarine
+  note: The position is too faint to read; the hour's first digit is not certain
+- id: J03
+  source: jacar:C08030141600
+  page: p52
+  ship: Kokuryū Maru (黒龍丸), the Harukaze convoy (MATA-30)
+  event: sunk
+  date: 1944-10-24
+  zone: I
+  lat_raw: N19-34
+  lon_raw: E118-32
+  place: west of the Bashi Channel
+  original: 黒龍丸(7369?) 24日0??? N19-34 E118-32 春風船団
+  translation: Kokuryū Maru (7369? tons), 24th, 0???, Harukaze convoy; sunk by submarine
+  note: >-
+    The hour is faint but begins 0, before ten in the morning, and the position is about sixty miles south of
+    SEADRAGON's attacks; JANAC credits KOKURYU MARU to SEADRAGON (see claims.yml), but this record fits none of her
+    attacks, which began at 1055
