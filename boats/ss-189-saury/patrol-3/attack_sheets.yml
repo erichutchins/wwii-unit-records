@@ -1,0 +1,64 @@
+# The 1942 report's attack particulars (section 7-(A) and 7-(B), scans p31 and p33) and its Record of Torpedo Firing
+# (p32), as typed. Hand-edited; the numbers are in attacks.csv. Units as typed: courses degrees (T), speeds kts,
+# ranges yds, depths ft. The report types no zone letter; times are taken as zone H (-8), the zone of Fremantle
+# (assumed). There is no sheet of own course and speed, tube numbers, power or torpedo marks. The table's "Firing
+# interval" (0,15,21 and 0-00,0-08,0-23) is the time since the first torpedo (`since_first`); the prose gives the gaps
+# (15 and 6 seconds; 8 and 15 seconds). The table types one track for each attack; the prose types one for each
+# torpedo, and attacks.csv takes the prose's.
+
+- attack: Attack 1
+  time: "0758"
+  date: May 18, 1942
+  position: "5.8 miles from PAMALI, WOWONI (table); a point 5.8 miles bearing 298o true from TG. PAMALI, WOWONI ISLAND (p31)"
+  description: >-
+    The target attacked was believed to be a freighter-passenger vessel of about 8,500 gross tons displacement. About
+    2,000 yards ahead of this ship was a DD, and about 1,000 yards astern of her was a freighter of about 5,477 gross
+    tons.
+  target_line: "Course 070o Speed 15 knots Range 4,050 yds Track 119o port"
+  type_attack: Day, submerged, periscope. Fire control TDC, W.L. (white light method).
+  tubes: "3 fired"
+  track: "119o, 122o and 123o port (p31); 119o port (table)"
+  gyro: "342o 339o 338o"
+  depth_set: 4 foot
+  keel_depth: 62 foot
+  run: "4,500"
+  aim: Stern, Mot, Bow
+  manoeuvred: Unknown
+  hits: Miss
+  page: rg38-74842242/p31
+  table_page: rg38-74842242/p32
+  note: >-
+    'No explosion was heard; hence, it is assumed that all torpedoes were misses. Depth control was lost immediately
+    after firing.' The report thinks the target's speed overestimated by as much as 3 to 5 knots: a plot from the smoke's
+    first sighting gave about 11 knots against the 15 used. The narrative (p07-p08) names the ships from the silhouette
+    book as Taian? Maru (5,477) and Atsutasan Maru, and fires 'at ATSUTA SAN' at 0758. JANAC credits nothing; the
+    Navy General Staff's May 1942 summary (jacar:C16120656900) has no attack off Wowoni or Kendari on the 18th.
+
+- attack: Attack 2
+  time: "1257"
+  date: May 28, 1942
+  position: "45.7 miles from TINACA PT.LT.MINDANAO. (table); a point 45.7 miles bearing 205o true from TINACA POINT LIGHT, off the southern coast of MINDANAO, P.I. (p33)"
+  description: >-
+    The target attacked was unescorted; and is believed to have been a seaplane carrier (converted merchantman) of
+    approximately 5,000 gross tons displacement, similar in most details of construction to the KAGU MARU. This ship was
+    painted a gray war color, and was carrying seaplanes on deck. No gun mounts were observed during the approach or
+    attack.
+  target_line: "Course 073o Speed 11 knots Range 4,100 yds Track 111o port"
+  type_attack: Day, submerged, periscope. Fire control TDC, W.L.
+  tubes: "3 fired"
+  track: "111o, 110o and 111o port (p33); 111o port (table)"
+  gyro: "007o 008o 007o"
+  depth_set: 6 foot
+  keel_depth: 64 foot
+  run: "4,300 yards."
+  aim: "Bow, Mot, Stern. (p33: a point just forward of the bow, the MOT, and a point just abaft the stern)"
+  manoeuvred: Believe to have.
+  hits: Miss
+  page: rg38-74842242/p33
+  table_page: rg38-74842242/p32
+  note: >-
+    'No explosion was heard, hence it is assumed that all torpedoes were misses.' The narrative (p13-p14): at 1335 the
+    target was hull down; at 134? an explosion similar to a bomb was heard that did not seem close. Earlier that morning
+    (0712-0902) she had approached a freighter of about 6,000 tons escorted by a destroyer without reaching a firing
+    position. JANAC credits nothing; the Navy General Staff's May 1942 summary has no attack off southern Mindanao on
+    the 28th.

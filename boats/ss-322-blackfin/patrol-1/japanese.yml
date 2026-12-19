@@ -1,0 +1,22 @@
+# The Japanese record of BLACKFIN's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120660200,
+# November 1944), as already transcribed in convoys/attacked-ships.csv. Zone I (Tokyo time); BLACKFIN's narrative is
+# in zone H (-8), an hour earlier on the clock. The summary has no line for 7 November in the South China Sea
+# (Attack 2).
+- id: J01
+  source: jacar:C16120660200
+  page: p01
+  ship: 第七高?丸 (No. 7 Taka? Maru), small tanker, 865 tons
+  event: torpedoed, sunk
+  date: 1944-11-01
+  time: '1023'
+  zone: I
+  place: south-west of Manila
+  original: 1023 ✓第七高?丸（B'油865t 油1400t）マニラ西南方ニ於テ被雷沈没（マニラニ向ケ北上中）
+  translation: >-
+    No. 7 Taka? Maru (small Army tanker, 865 tons, 1,400 tons of oil) torpedoed and sunk south-west of Manila,
+    northbound for Manila
+  note: >-
+    The fourth character is not read in attacked-ships.csv; on the scan it looks like 砂, which would make her the
+    Takasago Maru No. 7 (第七高砂丸), a name JANAC lists (TAKASAGO MARU NO 7, tanker, 834 tons, 26 October 1944,
+    10-18N 117-47E, credited to ROCK, janac:4/p73; appendix janac:6/p35)

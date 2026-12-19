@@ -1,0 +1,14 @@
+# USS PICKEREL (SS-177). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: PICKEREL
+hull: SS-177
+class: Perch         # a P-boat of the Perch class (SS-176 to SS-181)
+# no silhouette yet: silhouettes/silhouettes.yml has no Perch profile (gato and balao only)
+kind: submarine
+plain: "a submarine of the Asiatic Fleet's Perch class: her first war patrol, December 1941, from Manila Bay to the coast of Indochina off Camranh Bay, Cape Varella and Culao Re, where she fired five torpedoes at a small steamer and missed"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 19          # surfaced maximum, about 19 kn (Perch class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 8 Dec 1941 – 29 Dec 1941 }

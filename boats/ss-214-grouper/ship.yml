@@ -1,0 +1,14 @@
+# USS GROUPER (SS-214). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: GROUPER
+hull: SS-214
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class: her first war patrol, from Pearl Harbor to the Battle of Midway, where she was bombed and depth-charged all day on 4 June, then to the East China Sea, where she fired at a large tanker and a transport (May-July 1942)"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 20.25 kn (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 11 May – 30 Jul 1942, area: "Pearl Harbor, French Frigate Shoals, Midway (the battle, 4-6 June), by the Bonins and the Nansei Shoto to the East China Sea off the Yushan Liehtao and the Kuroshio, and back by Midway" }

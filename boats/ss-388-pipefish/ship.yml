@@ -1,0 +1,14 @@
+# USS PIPEFISH (SS-388). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: PIPEFISH
+hull: SS-388
+class: Balao
+kind: submarine
+silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+plain: "a fleet submarine of the Balao class, on her fifth war patrol in April - June 1945: from Pearl Harbor by Midway to the 'Lifeguard League' stations south of Tokyo Bay and off the Izu Islands for the B-29 and fighter strikes, picking up a B-29's crew east of Hachijo Jima on 26 May, a Mustang pilot on 29 May and two airmen off Inubo Saki on 10 June; no enemy ships seen and no attacks; back to Midway"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 5, name: Fifth War Patrol, dates: 28 Apr – 16 Jun 1945 }

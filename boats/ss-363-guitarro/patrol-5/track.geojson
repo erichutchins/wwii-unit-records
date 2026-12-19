@@ -1,0 +1,1419 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 5,
+    "start": "1945-04-09T05:00Z",
+    "end": "1945-06-08T20:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      115.7333,
+      -32.05
+     ],
+     [
+      114.1667,
+      -22.0
+     ],
+     [
+      114.1667,
+      -22.0
+     ],
+     [
+      115.8,
+      -8.8333
+     ],
+     [
+      115.3333,
+      -7.25
+     ],
+     [
+      108.6667,
+      -2.0
+     ],
+     [
+      108.5,
+      -1.1667
+     ],
+     [
+      108.6667,
+      3.4167
+     ],
+     [
+      109.7,
+      18.1333
+     ],
+     [
+      109.7,
+      18.1333
+     ],
+     [
+      109.45,
+      18.0
+     ],
+     [
+      109.55,
+      18.1333
+     ],
+     [
+      109.55,
+      18.1333
+     ],
+     [
+      110.1333,
+      18.3333
+     ],
+     [
+      109.7,
+      18.1333
+     ],
+     [
+      108.6333,
+      18.4167
+     ],
+     [
+      108.6333,
+      18.4167
+     ],
+     [
+      110.1,
+      18.3333
+     ],
+     [
+      109.7,
+      18.1333
+     ],
+     [
+      110.1,
+      18.3333
+     ],
+     [
+      108.6333,
+      18.4167
+     ],
+     [
+      108.6333,
+      18.4167
+     ],
+     [
+      109.55,
+      18.1333
+     ],
+     [
+      109.55,
+      18.1333
+     ],
+     [
+      109.55,
+      18.1333
+     ],
+     [
+      109.55,
+      18.1333
+     ],
+     [
+      109.55,
+      18.1333
+     ],
+     [
+      116.45,
+      20.7
+     ],
+     [
+      122.1667,
+      19.9667
+     ],
+     [
+      145.5833,
+      15.25
+     ],
+     [
+      145.7167,
+      15.2167
+     ],
+     [
+      -157.95,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fremantle",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-04-09T05:00Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "typed": " ",
+    "local": "1945-04-09 1400(I)",
+    "page": "rg38-74820361/p04",
+    "note": "'Underway from FREMANTLE, W.A. for fifth war patrol'",
+    "fix": "placed at Fremantle (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-04-10T09:07Z",
+    "lat_raw": "27-07S",
+    "lon_raw": "112-30E",
+    "typed": "27-07S 112-30E",
+    "local": "1945-04-10 1807(I)",
+    "page": "rg38-74820361/p16",
+    "note": "'1 - SS' 12,000 yd, 010oT 10 kts, brg 328, P: 'Exchanged recog. sigs. RNS ZWAARDVISCH'",
+    "fix": "time faint; the narrative has ZWAARDVISCH at 1807 (p04)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.5,
+     -27.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-04-10T13:50Z",
+    "lat_raw": "25-55S",
+    "lon_raw": "112-25E",
+    "typed": "25-55S 112-25E",
+    "local": "1945-04-10 2250(I)",
+    "page": "rg38-74820361/p16",
+    "note": "'1 - SS' 30,000 yd, South, brg 023, R: 'Exchanged recog. sigs. USS BESUGO.'",
+    "fix": "last figure of the time faint; 2250 taken (assumed); the narrative has BESUGO at 2320 (p04)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.4167,
+     -25.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Exmouth Gulf",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-04-12T04:55Z",
+    "lat_raw": "22-00S",
+    "lon_raw": "114-10E",
+    "typed": " ",
+    "local": "1945-04-12 1355(I)",
+    "page": "rg38-74820361/p04",
+    "note": "'Secured starboard side to USS COUCAL at EXMOUTH GULF.'",
+    "fix": "placed in Exmouth Gulf (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1667,
+     -22.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Exmouth Gulf",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-04-12T08:35Z",
+    "lat_raw": "22-00S",
+    "lon_raw": "114-10E",
+    "typed": " ",
+    "local": "1945-04-12 1735(I)",
+    "page": "rg38-74820361/p04",
+    "note": "'Underway for patrol area.'",
+    "fix": "placed in Exmouth Gulf (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.1667,
+     -22.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-04-13T19:05Z",
+    "lat_raw": "15-57.6S",
+    "lon_raw": "114-16.2E",
+    "typed": "15-57.6S 114-16.2E",
+    "local": "1945-04-14 0405(I)",
+    "page": "rg38-74820361/p17",
+    "note": "'1 - SS' 30,000 yd, South 12 kts, brg 028, R: 'Exchanged recog. sigs. USS BLUEBACK'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.27,
+     -15.96
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-04-13T21:32Z",
+    "lat_raw": "15-37.6S",
+    "lon_raw": "114-25.2E",
+    "typed": "15-37.6S 114-25.2E",
+    "local": "1945-04-14 0632(I)",
+    "page": "rg38-74820361/p17",
+    "note": "'1 - SS' 10,250 yd, South 12 kts, brg 038, R: 'Exchanged recog.sigs. USS BERGALL.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.42,
+     -15.6267
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lombok Strait",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-04-15T11:25Z",
+    "lat_raw": "08-50S",
+    "lon_raw": "115-48E",
+    "typed": " ",
+    "local": "1945-04-15 2025(I)",
+    "page": "rg38-74820361/p05",
+    "note": "'Commenced transit of LOMBOK.'",
+    "fix": "placed at the southern entrance of Lombok Strait (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8,
+     -8.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-04-15T13:50Z",
+    "lat_raw": "08-30S",
+    "lon_raw": "115-49E",
+    "typed": "08-30S 115-49E",
+    "local": "1945-04-15 2250(I)",
+    "page": "rg38-74820361/p17",
+    "note": "'1 patrol boat' 8,000 yd, 210o 10 kts, brg 100, R: 'Avoided - Lombok Passage'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8167,
+     -8.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Java Sea",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-04-15T22:00Z",
+    "lat_raw": "07-15S",
+    "lon_raw": "115-20E",
+    "typed": " ",
+    "local": "1945-04-16 0700(I)",
+    "page": "rg38-74820361/p05",
+    "note": "'Made quick dive in JAVA SEA.'",
+    "fix": "placed north of Lombok on the way to Karimata (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.3333,
+     -7.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-04-16T08:30Z",
+    "lat_raw": "06-22S",
+    "lon_raw": "114-40E",
+    "typed": "06-22S 114-40E",
+    "local": "1945-04-16 1730(I)",
+    "page": "rg38-74820361/p17",
+    "note": "'1 - SS' 4,000 yd, 090o 15 kts, brg 210, JP and P later: 'US Sub - Lombok bound.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.6667,
+     -6.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-04-16T10:00Z",
+    "lat_raw": "06-22S",
+    "lon_raw": "114-40E",
+    "typed": "06-22S 114-40E",
+    "local": "1945-04-16 1900(I)",
+    "page": "rg38-74820361/p17",
+    "note": "'Sailboat' 8,000 yd, 305o 5 kts, brg 270, P (surface): 'Closed and investigated natives (5)'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.6667,
+     -6.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Karimata Strait",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-04-17T11:00Z",
+    "lat_raw": "02-00S",
+    "lon_raw": "108-40E",
+    "typed": " ",
+    "local": "1945-04-17 2000(I)",
+    "page": "rg38-74820361/p06",
+    "note": "'Commenced transit of KARIMATA STRAIT.'",
+    "fix": "placed at the southern end of Karimata Strait (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.6667,
+     -2.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Karimata Strait",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-04-17T17:40Z",
+    "lat_raw": "01-10S",
+    "lon_raw": "108-30E",
+    "typed": " ",
+    "local": "1945-04-18 0240(I)",
+    "page": "rg38-74820361/p06",
+    "note": "'Completed transit of KARIMATA.'",
+    "fix": "placed at the northern end of Karimata Strait (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.5,
+     -1.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-04-20T22:55Z",
+    "lat_raw": "01-30N",
+    "lon_raw": "105-45E",
+    "typed": "01-30N 105-45E",
+    "local": "1945-04-21 0755(I)",
+    "page": "rg38-74820361/p17",
+    "note": "'1 - Sailboat' 5,000 yd, East, brg 347, P: 'Avoided.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.75,
+     1.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-04-21T03:00Z",
+    "lat_raw": "01-30N",
+    "lon_raw": "106-45E",
+    "typed": "01-30N 106-45N",
+    "local": "1945-04-21 1200(I)",
+    "page": "rg38-74820361/p17",
+    "note": "'1 - Sailboat' 5,000 yd, East, brg 032, P: 'Avoided'",
+    "fix": "longitude typed 106-45N; E meant"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.75,
+     1.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Natoena",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-04-21T13:00Z",
+    "lat_raw": "03-25N",
+    "lon_raw": "108-40E",
+    "typed": " ",
+    "local": "1945-04-21 2200(I)",
+    "page": "rg38-74820361/p06",
+    "note": "'Commenced transit between GREATER NATOENA and SOEBI BESAR.'",
+    "fix": "placed in the passage between Natuna Besar and Subi Besar (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.6667,
+     3.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-04-24T01:30Z",
+    "lat_raw": "14-50N",
+    "lon_raw": "113-20E",
+    "typed": "14-50N 113-20E",
+    "local": "1945-04-24 1030(I)",
+    "page": "rg38-74820361/p17",
+    "note": "'1 - Sub' 700 yd, ?, brg 310, SD: 'Sighted periscope. Avoided.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.3333,
+     14.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-04-24T13:45Z",
+    "lat_raw": "16-33N",
+    "lon_raw": "110-22E",
+    "typed": "16-33N 110-22E",
+    "local": "1945-04-24 2245(I)",
+    "page": "rg38-74820361/p17",
+    "note": "'1 - SS' 50,000 yd, 180oT 15 kts, brg 345, R: 'Rendezvoused with USS LAGARTO'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.3667,
+     16.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Gaalong Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-04-25T04:20Z",
+    "lat_raw": "18-08N",
+    "lon_raw": "109-42E",
+    "typed": " ",
+    "local": "1945-04-25 1320(I)",
+    "page": "rg38-74820361/p07",
+    "note": "'Dived. Closed beach to 5 miles and looked over GAALONG BAY. All clear.'",
+    "fix": "placed off Gaalong Bay, Hainan, about 5 miles off the beach (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.7,
+     18.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Gaalong Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-04-25T21:20Z",
+    "lat_raw": "18-08N",
+    "lon_raw": "109-42E",
+    "typed": " ",
+    "local": "1945-04-26 0620(I)",
+    "page": "rg38-74820361/p07",
+    "note": "'Dived - closed beach for submerged patrol off GAALONG BAY - GAALONG POINT.'",
+    "fix": "placed off Gaalong Bay, Hainan, about 5 miles off the beach (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.7,
+     18.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Samah Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-04-26T13:00Z",
+    "lat_raw": "18-00N",
+    "lon_raw": "109-27E",
+    "typed": " ",
+    "local": "1945-04-26 2200(I)",
+    "page": "rg38-74820361/p07",
+    "note": "'SAMAH BAY on the starboard beam. ... we were 15 miles off beach'",
+    "fix": "placed 15 miles south of Samah (Sanya) Bay, as the narrative says (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.45,
+     18.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-04-28T13:13Z",
+    "lat_raw": "17-05.8N",
+    "lon_raw": "109-05E",
+    "typed": "17-05.8N 109-05E",
+    "local": "1945-04-28 2213(I)",
+    "page": "rg38-74820361/p17",
+    "note": "'Possible sub - not sighted' 3,000 yd, ?, brg 255, R: 'Sighted torpedo wake and dived.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.0833,
+     17.0967
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Yulinkan Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-04-28T22:05Z",
+    "lat_raw": "18-08N",
+    "lon_raw": "109-33E",
+    "typed": " ",
+    "local": "1945-04-29 0705(I)",
+    "page": "rg38-74820361/p09",
+    "note": "'Dived. Closing beach for submerged patrol.' (off YULINKAN BAY)",
+    "fix": "placed off the mouth of Yulinkan Bay, Hainan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.55,
+     18.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-04-29T17:41Z",
+    "lat_raw": "17-56N",
+    "lon_raw": "108-30E",
+    "typed": "17-56N 108-30E",
+    "local": "1945-04-30 0241(I)",
+    "page": "rg38-74820361/p17",
+    "note": "'1 - US Sub' ?, ?, brg 090, R: 'Exchanged recog.sigs. Could not exchange calls.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.5,
+     17.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Yulinkan Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-04-30T21:43Z",
+    "lat_raw": "18-08N",
+    "lon_raw": "109-33E",
+    "typed": " ",
+    "local": "1945-05-01 0643(I)",
+    "page": "rg38-74820361/p09",
+    "note": "'Dived. Submerged patrol off YULINKAN BAY.'",
+    "fix": "placed off the mouth of Yulinkan Bay, Hainan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.55,
+     18.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-05-01T13:10Z",
+    "lat_raw": "18-02N",
+    "lon_raw": "109-31E",
+    "typed": "18-02N 109-31E",
+    "local": "1945-05-01 2210(I)",
+    "page": "rg38-74820361/p17",
+    "note": "'1 - SS' ?, ?, brg 160, R: 'Exchanged recog.sigs. USS SEA LION.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.5167,
+     18.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Saddle Island",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-01T21:59Z",
+    "lat_raw": "18-20N",
+    "lon_raw": "110-08E",
+    "typed": " ",
+    "local": "1945-05-02 0659(I)",
+    "page": "rg38-74820361/p09",
+    "note": "'Submerged for patrol off SADDLE ISLAND between LING SUI POINT and NAMKING ISLAND.'",
+    "fix": "placed off the south-east coast of Hainan between Lingshui and the islands off it (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.1333,
+     18.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Gaalong Point",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-02T11:39Z",
+    "lat_raw": "18-08N",
+    "lon_raw": "109-42E",
+    "typed": " ",
+    "local": "1945-05-02 2039(I)",
+    "page": "rg38-74820361/p10",
+    "note": "'Surfaced. Will patrol close inshore off GAALONG POINT tonight.'",
+    "fix": "placed off Gaalong Bay, Hainan, about 5 miles off the beach (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.7,
+     18.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Southwest Point",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-03T21:43Z",
+    "lat_raw": "18-25N",
+    "lon_raw": "108-38E",
+    "typed": " ",
+    "local": "1945-05-04 0643(I)",
+    "page": "rg38-74820361/p10",
+    "note": "'Dived for submerged patrol off SOUTHWEST POINT.'",
+    "fix": "placed off Southwest Point, Hainan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.6333,
+     18.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Southwest Point",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-04T21:27Z",
+    "lat_raw": "18-25N",
+    "lon_raw": "108-38E",
+    "typed": " ",
+    "local": "1945-05-05 0627(I)",
+    "page": "rg38-74820361/p10",
+    "note": "'Dived for submerged patrol off SOUTHWEST POINT.'",
+    "fix": "placed off Southwest Point, Hainan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.6333,
+     18.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Leong Soi Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-05T21:15Z",
+    "lat_raw": "18-20N",
+    "lon_raw": "110-06E",
+    "typed": " ",
+    "local": "1945-05-06 0615(I)",
+    "page": "rg38-74820361/p11",
+    "note": "'Dived off LEONG SOI BAY.'",
+    "fix": "placed off Leong Soi (Lingshui) Bay, Hainan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.1,
+     18.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Gaalong Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-06T21:24Z",
+    "lat_raw": "18-08N",
+    "lon_raw": "109-42E",
+    "typed": " ",
+    "local": "1945-05-07 0624(I)",
+    "page": "rg38-74820361/p11",
+    "note": "'Dived off GAALONG BAY.'",
+    "fix": "placed off Gaalong Bay, Hainan, about 5 miles off the beach (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.7,
+     18.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Leong Soi Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-07T21:18Z",
+    "lat_raw": "18-20N",
+    "lon_raw": "110-06E",
+    "typed": " ",
+    "local": "1945-05-08 0618(I)",
+    "page": "rg38-74820361/p11",
+    "note": "'Dived off LEONG SOI BAY.'",
+    "fix": "placed off Leong Soi (Lingshui) Bay, Hainan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.1,
+     18.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Southwest Point",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-08T21:21Z",
+    "lat_raw": "18-25N",
+    "lon_raw": "108-38E",
+    "typed": " ",
+    "local": "1945-05-09 0621(I)",
+    "page": "rg38-74820361/p11",
+    "note": "'Dived off SOUTHWEST POINT.'",
+    "fix": "placed off Southwest Point, Hainan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.6333,
+     18.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Southwest Point",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-09T21:25Z",
+    "lat_raw": "18-25N",
+    "lon_raw": "108-38E",
+    "typed": " ",
+    "local": "1945-05-10 0625(I)",
+    "page": "rg38-74820361/p11",
+    "note": "'Dived off SOUTHWEST POINT.'",
+    "fix": "placed off Southwest Point, Hainan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.6333,
+     18.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Yulinkan Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-10T21:07Z",
+    "lat_raw": "18-08N",
+    "lon_raw": "109-33E",
+    "typed": " ",
+    "local": "1945-05-11 0607(I)",
+    "page": "rg38-74820361/p11",
+    "note": "'Dived ... off YULINKAN BAY.'",
+    "fix": "placed off the mouth of Yulinkan Bay, Hainan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.55,
+     18.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Yulinkan Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-11T21:18Z",
+    "lat_raw": "18-08N",
+    "lon_raw": "109-33E",
+    "typed": " ",
+    "local": "1945-05-12 0618(I)",
+    "page": "rg38-74820361/p12",
+    "note": "'Dived ... off YULINKAN BAY.'",
+    "fix": "placed off the mouth of Yulinkan Bay, Hainan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.55,
+     18.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Yulinkan Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-12T22:21Z",
+    "lat_raw": "18-08N",
+    "lon_raw": "109-33E",
+    "typed": " ",
+    "local": "1945-05-13 0621(H)",
+    "page": "rg38-74820361/p12",
+    "note": "'Dived for submerged patrol off YULINKAN BAY.' (zone typed H among (I) entries)",
+    "fix": "placed off the mouth of Yulinkan Bay, Hainan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.55,
+     18.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-05-13T13:45Z",
+    "lat_raw": "18-05N",
+    "lon_raw": "109-36.2E",
+    "typed": "18-05N 109-36.2E",
+    "local": "1945-05-13 2245(I)",
+    "page": "rg38-74820361/p17",
+    "note": "'Possible patrol boat' 8,000 yd, ?, brg 007, R: 'Changed course to avoid.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.6033,
+     18.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Yulinkan Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-14T21:15Z",
+    "lat_raw": "18-08N",
+    "lon_raw": "109-33E",
+    "typed": " ",
+    "local": "1945-05-15 0615(I)",
+    "page": "rg38-74820361/p12",
+    "note": "'Dived ... off YULINKAN BAY.'",
+    "fix": "placed off the mouth of Yulinkan Bay, Hainan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.55,
+     18.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-05-14T21:40Z",
+    "lat_raw": "17-55N",
+    "lon_raw": "109-00E",
+    "typed": "17-55N 109-00E",
+    "local": "1945-05-15 0640(I)",
+    "page": "rg38-74820361/p18",
+    "note": "'1 - power sailboat' 7000 yd, N.E., brg 355, JP sound: 'Identified by periscope. Avoided.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.0,
+     17.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Yulinkan Bay",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-15T21:12Z",
+    "lat_raw": "18-08N",
+    "lon_raw": "109-33E",
+    "typed": " ",
+    "local": "1945-05-16 0612(I)",
+    "page": "rg38-74820361/p12",
+    "note": "'Dived ... off YULINKAN BAY.'",
+    "fix": "placed off the mouth of Yulinkan Bay, Hainan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.55,
+     18.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 18",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-05-17T10:32Z",
+    "lat_raw": "17-32.2N",
+    "lon_raw": "108-42.8E",
+    "typed": "17-32.2N 108-42.8E",
+    "local": "1945-05-17 1932(I)",
+    "page": "rg38-74820361/p18",
+    "note": "'1 - Sub' ?, ?, brg 180, SD: 'Sighted periscope. Avoided'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.7133,
+     17.5367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 19",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-05-17T22:00Z",
+    "lat_raw": "18-04.8N",
+    "lon_raw": "109-42.8E",
+    "typed": "18-04.8N 109-42.8E",
+    "local": "1945-05-18 0700(I)",
+    "page": "rg38-74820361/p18",
+    "note": "'1 - power sailboat' ?, ?, brg 330, JP sound: 'Confirmed by periscope.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.7133,
+     18.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pratas Reef",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-20T06:20Z",
+    "lat_raw": "20-42N",
+    "lon_raw": "116-27E",
+    "typed": " ",
+    "local": "1945-05-20 1520(I)",
+    "page": "rg38-74820361/p13",
+    "note": "'Sighted radio towers on PRATAS REEF bearing 089oT, 15 miles.'",
+    "fix": "15 miles west of Pratas Island (20-42N 116-43E), from the bearing and distance (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.45,
+     20.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Balintang Channel",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-21T13:00Z",
+    "lat_raw": "19-58N",
+    "lon_raw": "122-10E",
+    "typed": " ",
+    "local": "1945-05-21 2200(I)",
+    "page": "rg38-74820361/p13",
+    "note": "'Transitting BALINTANG CHANNEL.'",
+    "fix": "placed in Balintang Channel (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.1667,
+     19.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 20",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-05-23T10:45Z",
+    "lat_raw": "20-48N",
+    "lon_raw": "131-15E",
+    "typed": "20-48N 131-15E",
+    "local": "1945-05-23 1945(I)",
+    "page": "rg38-74820361/p18",
+    "note": "'1 - US Sub' 13,950 yd, West 12 kts, brg 132, R: 'Exchanged recog.sigs. USS CAPITAINE.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.25,
+     20.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 21",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-05-25T12:30Z",
+    "lat_raw": "17-07N",
+    "lon_raw": "139-10.1E",
+    "typed": "17-07N 139-10.1E",
+    "local": "1945-05-25 2130(I)",
+    "page": "rg38-74820361/p18",
+    "note": "'1 - US Sub' ?, ?, brg 063, R: 'Exchanged recog.sigs. USS CERO'",
+    "fix": "second figure of the time faint; the narrative has CERO at 2130 (p14)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.1683,
+     17.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 22",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1945-05-26T20:06Z",
+    "lat_raw": "15-30N",
+    "lon_raw": "145-00E",
+    "typed": "15-30N 145-00E",
+    "local": "1945-05-27 0506(I)",
+    "page": "rg38-74820361/p18",
+    "note": "'USS PADDLE, USS LOGGERHEAD, USS LCT 1098' , brg : 'Rendezvoused and entered SAIPAN.'",
+    "fix": "no time typed; the narrative sights them at 0506 (p14)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.0,
+     15.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Saipan",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-26T20:45Z",
+    "lat_raw": "15-15N",
+    "lon_raw": "145-35E",
+    "typed": " ",
+    "local": "1945-05-27 0545(I)",
+    "page": "rg38-74820361/p14",
+    "note": "'Fell in with PADDLE, LOGGERHEAD, and LST 1098 for entry into SAIPAN.'",
+    "fix": "placed off Saipan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5833,
+     15.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Saipan",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-05-28T04:16Z",
+    "lat_raw": "15-13N",
+    "lon_raw": "145-43E",
+    "typed": " ",
+    "local": "1945-05-28 1316(I)",
+    "page": "rg38-74820361/p14",
+    "note": "'we departed alongside at 1316(I) In company with the USS LOGGERHEAD and PC escort vessel enroute to PEARL.' (moored alongside USS ORION on 27 May, time faint)",
+    "fix": "placed at Tanapag Harbor, Saipan (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.7167,
+     15.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl Harbor",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1945-06-08T20:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-57W",
+    "typed": " ",
+    "local": "1945-06-08 1100(VW)",
+    "page": "rg38-74820361/p15",
+    "note": "'Moored at Submarine Base, Pearl Harbor, T.H.'",
+    "fix": "placed at the Pearl Harbor submarine base"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.95,
+     21.35
+    ]
+   }
+  }
+ ]
+}

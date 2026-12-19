@@ -1,0 +1,13 @@
+# USS PORPOISE (SS-172). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: PORPOISE
+hull: SS-172
+class: Porpoise
+kind: submarine
+plain: "the name ship of the Porpoise class, 1935: her fifth war patrol, February-April 1943, by Johnston Island to Jaluit, Kwajalein and the approaches to Truk, and on the way home one attack north of Eniwetok that sank a small armed freighter"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 19          # surfaced maximum, about 19 kn (Porpoise class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 5, name: Fifth War Patrol, dates: 26 Feb – 15 Apr 1943, area: "Pearl Harbor by Johnston Island to the Marshalls (Kwajalein, Jaluit), past Ponape to the southern and western approaches of Truk, north of Eniwetok, and back by Johnston Island to Pearl Harbor" }

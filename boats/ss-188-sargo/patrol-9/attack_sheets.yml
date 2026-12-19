@@ -1,0 +1,140 @@
+# The Ninth War Patrol's attack data (scan p20-p29), as typed: the narrative form of 1943 ("Target Data -- Damage
+# Inflicted", "Own Ship Data", "Fire Control and Torpedo Data") with a column for each tube. Hand-edited; the numbers
+# are in attacks.csv. Times zone I (-9), as the narrative (p05-p09). Gyro angles typed in degrees and minutes
+# (359°45') are written as decimals in attacks.csv (359.75).
+- attack: Attack 1
+  time: "1318"
+  date: Nov. 9, 1943
+  position: "Lat. 21-38 N Long. 131-19 E"
+  description: >-
+    'Target was center ship of three ship convoy steaming in a line of bearing, on zigzag course. Small freighter was
+    to the left, larger passenger freighter to right, with FUBUKI class destroyer patrolling ahead and pinging ... Two
+    zigs to the right placed SARGO outside of large freighter in unfavorable position, so shifted target to tanker,
+    which was trailing somewhat, and waited for zig towards. At 1318, fired four torpedoes at tanker.'
+  sunk: (See "Report of Gun Attack" for sinking of ship listed here as damaged.)
+  damaged: One oiler of 10,000 tons not similar to any tankers shown in O.N.I. 208-J.
+  determined_by: Saw torpedoes hit and ship burst into flame.
+  target_line: "Target Draft 10 ft. Course 344° Speed 10 Range 1400 yds. (at firing)"
+  own_ship: "Speed 3.5 Course 080 Depth 66 ft. Angle 0° (at firing)"
+  type_attack: >-
+    'After making end-around-run on surface ... submerged and made periscope attack. Used white light spread and fired
+    four torpedoes spread from 1/4 length ahead to 1/4 length astern. Had impression at the time that torpedoes were
+    running aft of points of aim. This was later confirmed in other attacks and was determined to be a variable lag of
+    from 1 1/2 to 4 1/2 degrees in T.D.C. solution.'
+  gyro: "359°45' - ? - 358°30' - 350°20'"
+  spread: White light (1/4 length ahead to 1/4 length aft).
+  sea: Calm, light swells.
+  overhaul: Sub Base, Pearl Harbor
+  remarks: >-
+    'Tube number 2 did not fire at the time the firing key was pressed in the Conning Tower. The tube was fired by
+    hand shortly after number 4 tube fired. ... The track angle and gyro angle of #2 torpedo is omitted on this page of
+    this report due to faulty firing described above, no data was recorded.'
+  torpedo_detail: "Mark Exploder 6-1A, 6-1A, 6-1A, 5-1; Actuation Set Contact (Magnetic feature deactivated on all torpedoes); Actuation Actual --, --, Contact, Contact; Mark Warhead 16; Explosive TPX"
+  page: rg38-74842007/p20
+  table_page: rg38-74842007/p21
+  note: >-
+    The firing interval row types '?' under tube 2, '9 sec' and '8 sec' between tubes 2, 3 and 4; tube 2 was fired
+    last, by hand. JANAC credits SARGO with TAGA MARU (2,868 tons, cargo) on 9 November at this position (janac:6/p37).
+- attack: Attack 2
+  time: "1321-38"
+  date: Nov. 9, 1943
+  position: "Lat. 21-38 N Long. 131-19 E"
+  description: >-
+    'The two freighters changed course when tanker was hit. The passenger freighter changed course to left. SARGO
+    turned to right and brought stern tubes to bear. The target was broadside to SARGO at about 2000 yds. range, but
+    during the firing it turned sharply away. ... At 1321 fired 3 torpedoes at passenger freighter.'
+  sunk: None.
+  damaged: None.
+  determined_by: "--"
+  target_line: "Target Draft 10 Course 307 Speed 10 Range 2000 yds. (at firing)"
+  own_ship: "Speed 3.5 Course 180 Depth 66 Angle 0 (at firing)"
+  type_attack: >-
+    'Used white light spread, firing first and second torpedoes at center of target and third one at bow. Intended to
+    fire fourth torpedo but saw target was turning away. Torpedoes passed astern of target due to the turning of
+    target, lag in T.D.C. solutions (see Remarks), and failure to decrease target speed ...'
+  gyro: "172 - 170 - 170°30'"
+  spread: Divergent
+  sea: Calm
+  overhaul: Sub Base, Pearl Harbor
+  remarks: >-
+    'A comparison of the solutions given by the T.D.C. with those of the Mk 8 angle solver showed that for both bow and
+    stern tubes, port and starboard tracks, the T.D.C. generates a lagging or late gyro angle, the error varying from
+    1 1/2 to 4 1/2 degrees. This defect is being made the subject of a separate letter.'
+  page: rg38-74842007/p22
+  table_page: rg38-74842007/p23
+  note: The narrative (p06) times it 1321-35 and has the target as the 'left hand ship'.
+- attack: Attack 3
+  time: "1323-56"
+  date: Nov. 9, 1943
+  position: "Lat. 21-38 N Long. 131-19 E"
+  description: >-
+    'After firing three stern torpedoes at passenger freighter in Attack No. 2 and noting that it was turning to an
+    unfavorable track, decided to fire remaining torpedo aft at tanker which had been stopped in Attack #1. At 1323
+    fired tube #8 at bow of tanker.'
+  sunk: None.
+  damaged: None.
+  determined_by: "--"
+  target_line: "Target Draft 10 ft. Course 344° Speed 0 Range 1000 yds. (at firing)"
+  own_ship: "Speed 3.5 Course 180 Depth 66 Angle 0 (at firing)"
+  type_attack: >-
+    'This was a submerged periscope attack. The point of aim was 1/4 length inside bow of tanker. Torpedo missed,
+    probably passing under the bow which was very high in water.'
+  spread: "--"
+  sea: Calm
+  overhaul: Sub Base, Pearl Harbor
+  remarks: None
+  page: rg38-74842007/p24
+  note: >-
+    The track angle is faint, read 50P; own course 180 and gyro 207 against the target's 344 give about 137P
+    (check_attacks), so one of the typed values is wrong. The narrative (p06) times it 1323-50.
+- attack: Attack 4
+  time: "1735"
+  date: Nov. 10, 1943
+  position: "Lat. 25-22.5 N Long. 130-50 E"
+  description: >-
+    'Target was a small freighter, the left hand one of two ships remaining in convoy attacked Nov. 9, 1943. Larger
+    passenger freighter was to right, and the escort destroyer was ahead, weaving and pinging. Destroyer passed close
+    aboard to starboard at range of about 500 yds. ... At 1745 fired four torpedoes forward at small freighter.'
+  sunk: None.
+  damaged: None.
+  determined_by: "--"
+  target_line: "Target Draft 10 Course 345 Speed 10 Range 1100 yds. (at firing)"
+  own_ship: "Speed 3.8 Course 230 Depth 66 ft. Angle 0 (at firing)"
+  type_attack: >-
+    'Used white light spread and fired four bow torpedoes spread from 1/4 length ahead to 1/4 length astern. Saw
+    torpedoes running but apparently without enough lead. All torpedoes missed astern.'
+  gyro: "047°45' - 51°50' - 50°30' - 52°30'"
+  spread: Divergent
+  sea: Calm
+  overhaul: Sub Base, Pearl Harbor, T.H.
+  remarks: >-
+    'It was after this attack ... when all torpedoes still missed, that a comprehensive series of comparisons were
+    made between T.D.C. solutions and Mk. 8 angle solver solutions ...'
+  page: rg38-74842007/p25
+  table_page: rg38-74842007/p26
+  note: The description types 'At 1745'; the sheet's heading and the narrative (p08) have 1735.
+- attack: Attack 5
+  time: "1137"
+  date: Nov. 11, 1943
+  position: "Lat. 27-36 N Long. 130-32 E"
+  description: >-
+    'Target was passenger freighter and SARGO was dead ahead. ... Destroyer passed down port side at estimated range of
+    300 yards. Target zigged to his left placing SARGO in good position. 1137 fired four bow tubes.'
+  sunk: One passenger freighter similar to CHICAGO MARU, page 164, O.N.I. 208-J, except that target had a cruiser spoon stern.
+  damaged: None.
+  determined_by: Saw and heard torpedoes hit and ship stopped, enveloped in smoke. Heard ship break up, and destroyer picking up survivors.
+  target_line: "Target Draft 10 ft. Course 357°30' Speed 10 Range 1000 (at firing)"
+  own_ship: "Speed 3.0 Course 288° Depth 65 ft. Angle 0 (at firing)"
+  type_attack: >-
+    'Used white light method and fired four bow torpedoes, spread from 1/4 length inside bow to 1/4 length ahead of
+    bow. Saw two torpedoes hit, one under stern and one under number four hold. The other two torpedoes ran aft. Bow
+    was used as point of aim ... because the investigation of T.D.C. errors, made after attack #4, had disclosed the
+    excessive and variable lag in solution ...'
+  gyro: "12°45'R - 16°05'R - 22°30'R - 20°00'R"
+  spread: Divergent
+  sea: Calm
+  overhaul: Sub Base, Pearl Harbor
+  remarks: None.
+  page: rg38-74842007/p27
+  table_page: rg38-74842007/p28
+  note: JANAC credits SARGO with KOSEI MARU (3,551 tons, passenger-cargo) on 11 November at this position (janac:6/p37).

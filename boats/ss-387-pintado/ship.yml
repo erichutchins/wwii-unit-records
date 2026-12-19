@@ -1,0 +1,14 @@
+# USS PINTADO (SS-387). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: PINTADO
+hull: SS-387
+class: Balao
+kind: submarine
+silhouette: gato
+plain: "a Balao-class boat of 1944: her third war patrol, leading a coordinated attack group with ATULE and JALLAO from Pearl Harbor by Saipan to Convoy College, the Luzon Strait and the South China Sea (October - December 1944), sinking the destroyer Akikaze from the screen of a carrier and two transports in a night convoy attack, then to Brisbane"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Balao class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 3, name: Third War Patrol, dates: 9 Oct 1944 – 1 Jan 1945, area: "Pearl Harbor to Saipan (21-22 October), with ATULE and JALLAO (Task Group 17.16) to the Convoy College areas: a scouting line east of Luzon after the Leyte battle (25-26 October), the Balintang Channel and off Cape Bojeador (27 October - 15 November; the carrier attack of 3 November west of Luzon), escorting the damaged HALIBUT to Saipan (15-19 November); back by the Balintang Channel to areas between Takao and Cape Bojeador (30 November - 17 December; the convoy attacks of 12-13 December), then Saipan (22-23 December) and Brisbane (1 January 1945)" }

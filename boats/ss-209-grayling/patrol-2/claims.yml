@@ -1,0 +1,14 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GRAYLING kept zone I (-9), the summary's zone. JANAC (janac:6/p16) credits GRAYLING with RYUJIN MARU on this patrol.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    GRAYLING sighted a 6,000-ton freighter at 1650 I on 13 April at 31-51N 132-50E and fired four torpedoes at
+    intervals of 2, 8 and 3 minutes; one hit and the ship's back broke abaft the engine room (p12, p15). A destroyer
+    came out from the direction of Okino Shima within 30 minutes (p15; the vessels table has it at 1735). The summary
+    has Ryūjin Maru torpedoed and sunk 20 miles south of Okino Shima (32-44N 132-33E, so about 32-24N 132-35E) at 1735
+    I, the destroyer's time, about 35 miles from GRAYLING's typed position; JANAC credits the ship at that position
+  janac:
+    - {ship: RYUJIN MARU, date: 1942-04-13, type: Cargo, tons: "6,243", lat_raw: 31-51N, lon_raw: 132-50E,
+       agent: Submarine, probable: false, ref: janac:4/p31, appendix: janac:6/p16}

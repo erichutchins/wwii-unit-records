@@ -1,0 +1,14 @@
+# USS MINGO (SS-261). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: MINGO
+hull: SS-261
+class: Gato          # the report doesn't name her class; the hull numbers SS-212 to SS-284 (Gato class), as boats/ss-213-greenling
+silhouette: gato
+kind: submarine
+plain: "a fleet submarine of the Gato class: her fifth war patrol, from Fremantle by Exmouth Gulf and Ombai Strait to the Moro Gulf and the Celebes Sea (27 August - 13 October 1944), missed two minesweepers off Davao with three torpedoes, stood plane guard for the carrier strikes on the central Philippines and the bombers over Balikpapan, sank four trawlers by gunfire off east Borneo and picked up sixteen airmen of two Liberator crews"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 5, name: Fifth War Patrol, dates: 27 Aug 1944 – 13 Oct 1944 }

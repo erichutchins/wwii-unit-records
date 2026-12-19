@@ -1,0 +1,14 @@
+# USS SCAMP (SS-277). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: SCAMP
+hull: SS-277
+class: Gato          # the report doesn't name her class; SS-212 to SS-284 are the Gato class
+kind: submarine
+silhouette: gato
+plain: "a fleet submarine of the Gato class: her sixth war patrol (December 1943 - February 1944), from Brisbane by Tulagi to the lanes north of the Bismarcks and west to the Palau - Wewak route, where three torpedoes exploded early in a convoy attack and she sank the tanker Nippon Maru, then south of Truk, before Milne Bay"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 6, name: Sixth War Patrol, dates: 16 Dec 1943 – 6 Feb 1944, area: "Brisbane, Tulagi (23-26 December), Emirau and north of Mussau, the Truk - Kavieng and Palau - Rabaul lanes (Attack 1, 6 January, three torpedoes premature), west to 140E north of New Guinea (Attack 2, the tanker Nippon Maru sunk, 14 January), Tulagi again (20-21 January), south of Truk (27-30 January), plane guard north of Lyra Reef (2 February), Milne Bay" }

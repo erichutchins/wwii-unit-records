@@ -4,7 +4,7 @@ hull: SS-208
 class: Tambor       # the report doesn't name her class; SS-206 to SS-211 are the Gar class, a repeat of the Tambor class (boats/ss-199-tautog)
 # no silhouette yet: silhouettes/silhouettes.yml has no Tambor profile (gato and balao only)
 kind: submarine
-plain: "a fleet submarine of the Gar group of the Tambor class: her first war patrol, from Pearl Harbor to Saipan and Guam in March 1942 (a ship and a subchaser torpedoed off Apra Harbor) and on to the Bonins, where she sank a freighter off Port Lloyd; and her ninth, from Midway to the Nansei Shoto between Okinawa and Kyushu in December 1943, when she attacked two convoys by night and sank the destroyer Numakaze"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a fleet submarine of the Gar group of the Tambor class: her first war patrol, from Pearl Harbor to Saipan and Guam in March 1942 (a ship and a subchaser torpedoed off Apra Harbor) and on to the Bonins, where she sank a freighter off Port Lloyd; her eighth, from Pearl Harbor by Midway to the East China Sea with CERO and SHAD in October 1943, when she sank Kozui Maru west of Amami Ōshima and the auxiliary Awata Maru west of Okinawa; and her ninth, from Midway to the Nansei Shoto between Okinawa and Kyushu in December 1943, when she attacked two convoys by night and sank the destroyer Numakaze"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 20          # surfaced maximum, about 20 kn (Tambor class); the check allows 30 nm of DR on top
 dives: false
 
@@ -12,4 +12,5 @@ map:
   # dates: the first and last transcribed fix, not the report's departure and arrival
   periods:
     - { n: 1, name: First War Patrol, dates: 15 Feb – 10 Apr 1942, area: "Pearl Harbor by Midway to the Marianas: off Saipan and Tinian (Attack 1, 3 March), Guam (Attack 2 off Apra Harbor, 5 March), Maug and Pagan; then the Bonins: off Port Lloyd, Chichi Jima (Attack 3, 17 March; Attack 4 and depth charges, 25 March), Haha Jima and Muko Jima; back past Marcus and Wake to Pearl Harbor" }
+    - { n: 8, name: Eighth War Patrol, dates: 26 Sep – 10 Nov 1943, area: "Pearl Harbor by Midway to the East China Sea with CERO and SHAD (Task Group 17.14): a convoy south of the Izu Islands (Attack 1, 10 October), Kozui Maru west of Amami Gunto (Attack 2, 14 October), Awata Maru west of Okinawa (Attack 3, 22 October), a convoy north-west of Amami Ōshima (Attacks 4 and 5, 27 October); out through Colnett Strait to Midway" }
     - { n: 9, name: Ninth War Patrol, dates: 2 Dec 1943 – 4 Jan 1944, area: "Midway to the Nansei Shoto: north of Okinawa (a convoy attacked 18-19 December, its escort blown up), the Tokara Gunto and west of Tanegashima (a second convoy, 21 December), off Kikai Jima; back past Lot's Wife (gun attack on a fishing vessel 27 December) to Pearl Harbor" }

@@ -1,0 +1,37 @@
+# The attack data sheet's words, as typed (section (H) ATTACK DATA, pp. 21-22 of the report, scans p23-p24).
+# Hand-edited; the numbers are in attacks.csv, which cites `page`. Units as typed: courses degrees (T), speeds kts,
+# ranges yds, depths and drafts ft; "--" as typed where the sheet gives none. The sheet has no hit column: `hit` is
+# left blank, and "Ship damaged or probably sunk: None" is the sheet's own verdict.
+
+- attack: Attack 1
+  time: "2050"
+  date: September 17, 1943
+  position: "Lat. 50° 22' 30\"N. Long. 155° 33' 30\"E"
+  description: >-
+    Single ship anchored west of Daigo Zaki. Length about 400 feet, three island, composite superstructure with two
+    single masts, one forward and one aft of amidships superstructure. Contact was made by periscope, visibility
+    hazy. Fired three torpedoes at a range of 2700 yards. Target was in unloaded condition.
+  sunk: None
+  damaged: None
+  target_line: "Target Draft: 10 feet. Course: - - Speed: 0 Range: 2700 yds."
+  own_ship: "Speed: 8 knots Course: 157° Depth: 49 feet. Angle: 1°D"
+  type_attack: >-
+    Ran in until estimated range was 2400 yards and fired three torpedoes amidships (no spread) at stationary target.
+  tubes: "#1, #2, #3."
+  track: 60° starboard.
+  gyro: "0 0 0"
+  depth_set: "6 ft. 6ft. 6ft."
+  torpedo: "Mark Torpedo 10-3 10-3 10-3; Serial No. 6338 12122 6247; Mark Exploders 3-1 3-1 3-1; Serial No. Unknown; Mark Warhead 10-3 10-3 10-3; Serial No. 1641 1218 1639; Explosive TNT TNT TNT"
+  interval: 10" 10"
+  spread: None
+  sea: Calm
+  overhaul: Destroyer Base, San Diego, Calif.
+  remarks: >-
+    One loud explosion heard 2 minutes, 15 seconds after firing, another (much fainter) 20 seconds later.
+  page: rg38-74840271/p23
+  table_page: rg38-74840271/p24
+  note: >-
+    The sheet types the range as 2700 yards in its description and target line, and 2400 yards ("Ran in until
+    estimated range was 2400 yards") in the type of attack; the narrative (p09) has "Estimated range 2400 yards" and
+    "The target looks to be undamaged". The report's comment (p29): "Results of torpedo firing west of Daigo Zaki
+    indicate a very low breakwater or reef behind which ships anchor."
