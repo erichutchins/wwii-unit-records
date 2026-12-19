@@ -1,12 +1,75 @@
 [
  {
+  "key": "ss-145-s-40",
+  "alias": "s-40",
+  "name": "S-40",
+  "hull": "SS-145",
+  "class": "S",
+  "kind": "submarine",
+  "plain": "an S-class boat of 1923 (the S-1 group): her seventh war patrol, from Brisbane by Nouméa to the Gilberts off Tarawa and Makin and on to Pearl Harbor (19 October - 18 November 1942), with no enemy sighted; her ninth war patrol, from Dutch Harbor by Attu to the northern Kurils off Onekotan, Araido and Paramushiro (12 August - 10 September 1943), where she sighted a large merchant ship with a destroyer escort and a night contact but could not close, and came home early with her main power cables failing",
+  "max_kts": 14,
+  "dives": false,
+  "geojson": "boats/ss-145-s-40/tracks.geojson",
+  "periods": [
+   {
+    "n": 7,
+    "name": "Seventh War Patrol",
+    "dates": "19 Oct 1942 – 18 Nov 1942"
+   },
+   {
+    "n": 9,
+    "name": "Ninth War Patrol",
+    "dates": "12 Aug 1943 – 10 Sep 1943"
+   }
+  ]
+ },
+ {
+  "key": "ss-153-s-42",
+  "alias": "s-42",
+  "name": "S-42",
+  "hull": "SS-153",
+  "class": "S",
+  "kind": "submarine",
+  "plain": "an S-class boat of 1924 (the S-42 group): her fifth war patrol, from Dutch Harbor by Attu to the northern Kuriles off Paramushiro, Araido and Onekotan in September and October 1943, firing three torpedoes at an anchored freighter off Daigo Zaki without a hit",
+  "max_kts": 14,
+  "dives": false,
+  "geojson": "boats/ss-153-s-42/tracks.geojson",
+  "periods": [
+   {
+    "n": 5,
+    "name": "Fifth War Patrol",
+    "dates": "2 Sep – 12 Oct 1943",
+    "area": "Dutch Harbor by Attu (6-7 September) to the northern Kuriles: off Araido and the west coast of Paramushiro (12-19 September), off Onekotan and Makanru (20-29 September), east of Paramushiro (30 September - 5 October), then by Attu back to Dutch Harbor"
+   }
+  ]
+ },
+ {
+  "key": "ss-157-s-46",
+  "alias": "s-46",
+  "name": "S-46",
+  "hull": "SS-157",
+  "class": "S",
+  "kind": "submarine",
+  "plain": "an S-class boat of 1925 (the S-42 group): her third war patrol, from Brisbane in September and October 1942, on a patrol line east of Normanby Island to guard Milne Bay against a Japanese attack that did not come; she saw no enemy ship in twenty days ('this patrol had nothing')",
+  "max_kts": 14,
+  "dives": false,
+  "geojson": "boats/ss-157-s-46/tracks.geojson",
+  "periods": [
+   {
+    "n": 3,
+    "name": "Third War Patrol",
+    "dates": "10 Sep 1942 – 11 Oct 1942"
+   }
+  ]
+ },
+ {
   "key": "ss-167-narwhal",
   "alias": "narwhal",
   "name": "NARWHAL",
   "hull": "SS-167",
   "class": "Narwhal",
   "kind": "submarine",
-  "plain": "a large submarine of the Narwhal class: her first war patrol, February-March 1942, scouted Wake and sank a freighter north of Amami O Shima; her third war patrol, July-August 1942, round Etorofu in the Kurils, where she sank two small steamers and two sampans by gunfire, then off north-east Honshu, where she sank two freighters and took 125 depth charges in one day",
+  "plain": "a large submarine of the Narwhal class: her first war patrol, February-March 1942, scouted Wake and sank a freighter north of Amami O Shima; her third war patrol, July-August 1942, round Etorofu in the Kurils, where she sank two small steamers and two sampans by gunfire, then off north-east Honshu, where she sank two freighters and took 125 depth charges in one day; her seventh, October-November 1943, landed a party and stores on Mindoro and cargo at Nasipit on Mindanao for the Philippine guerrillas and brought out 32 evacuees",
   "max_kts": 17,
   "dives": false,
   "geojson": "boats/ss-167-narwhal/tracks.geojson",
@@ -21,6 +84,12 @@
     "n": 3,
     "name": "Third War Patrol",
     "dates": "9 Jul 1942 – 26 Aug 1942"
+   },
+   {
+    "n": 7,
+    "name": "Seventh War Patrol",
+    "dates": "23 Oct 1943 – 22 Nov 1943",
+    "area": "Brisbane, the Solomons, north of New Guinea, Surigao Strait, the Mindanao Sea (Attack 1, a tanker, 10 November), Paluan Bay on Mindoro (a party landed, 13 November), Nasipit on Mindanao (cargo landed, 32 evacuees taken off, 15-16 November), Darwin"
    }
   ]
  },
@@ -69,6 +138,65 @@
     "n": 3,
     "name": "Third War Patrol",
     "dates": "23 Jul 1942 – 20 Sep 1942"
+   }
+  ]
+ },
+ {
+  "key": "ss-172-porpoise",
+  "alias": "porpoise",
+  "name": "PORPOISE",
+  "hull": "SS-172",
+  "class": "Porpoise",
+  "kind": "submarine",
+  "plain": "the name ship of the Porpoise class, 1935: her fifth war patrol, February-April 1943, by Johnston Island to Jaluit, Kwajalein and the approaches to Truk, and on the way home one attack north of Eniwetok that sank a small armed freighter",
+  "max_kts": 19,
+  "dives": false,
+  "geojson": "boats/ss-172-porpoise/tracks.geojson",
+  "periods": [
+   {
+    "n": 5,
+    "name": "Fifth War Patrol",
+    "dates": "26 Feb – 15 Apr 1943",
+    "area": "Pearl Harbor by Johnston Island to the Marshalls (Kwajalein, Jaluit), past Ponape to the southern and western approaches of Truk, north of Eniwetok, and back by Johnston Island to Pearl Harbor"
+   }
+  ]
+ },
+ {
+  "key": "ss-173-pike",
+  "alias": "pike",
+  "name": "PIKE",
+  "hull": "SS-173",
+  "class": "Porpoise",
+  "kind": "submarine",
+  "plain": "a Porpoise-class boat of 1935: her fifth war patrol, a station north of Oahu during the Battle of Midway (30 May - 9 June 1942), sighting only friendly aircraft",
+  "max_kts": 19,
+  "dives": false,
+  "geojson": "boats/ss-173-pike/tracks.geojson",
+  "periods": [
+   {
+    "n": 5,
+    "name": "Fifth War Patrol",
+    "dates": "30 May – 9 Jun 1942",
+    "area": "Pearl Harbor to a station at 26-30N 157-50W north of Oahu (31 May - 5 June), then a station 250 miles 330 degrees from Oahu (6-7 June) while the Battle of Midway was fought to the west, and back to Pearl Harbor"
+   }
+  ]
+ },
+ {
+  "key": "ss-177-pickerel",
+  "alias": "pickerel",
+  "name": "PICKEREL",
+  "hull": "SS-177",
+  "class": "Perch",
+  "kind": "submarine",
+  "plain": "a submarine of the Asiatic Fleet's Perch class: her first war patrol, December 1941, from Manila Bay to the coast of Indochina off Camranh Bay, Cape Varella and Culao Re, where she fired five torpedoes at a small steamer and missed",
+  "max_kts": 19,
+  "dives": false,
+  "geojson": "boats/ss-177-pickerel/tracks.geojson",
+  "periods": [
+   {
+    "n": 1,
+    "name": "First War Patrol",
+    "dates": "8 Dec 1941 – 29 Dec 1941"
    }
   ]
  },
@@ -241,7 +369,7 @@
   "hull": "SS-188",
   "class": "Sargo",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Sargo class: her third to fifth war patrols, from Surabaya to Fremantle as Java fell in February 1942, then from Fremantle in March and June 1942 by the Makassar Strait and Balabac to the southern South China Sea, the Gulf of Siam and the Borneo coast",
+  "plain": "a fleet submarine of the Sargo class: her third to fifth war patrols, from Surabaya to Fremantle as Java fell in February 1942, then from Fremantle in March and June 1942 by the Makassar Strait and Balabac to the southern South China Sea, the Gulf of Siam and the Borneo coast; and her ninth, from Pearl Harbor in October-December 1943 to the Nansei Shoto convoy routes and the south-west coast of Formosa",
   "max_kts": 21,
   "dives": false,
   "geojson": "boats/ss-188-sargo/tracks.geojson",
@@ -263,6 +391,12 @@
     "name": "Fifth War Patrol",
     "dates": "8 Jun 1942 – 3 Aug 1942",
     "area": "southern South China Sea and the Gulf of Siam"
+   },
+   {
+    "n": 9,
+    "name": "Ninth War Patrol",
+    "dates": "21 Oct 1943 – 9 Dec 1943",
+    "area": "Pearl Harbor by Midway to the convoy routes east of the Nansei Shoto (convoy attacked 9-11 November), the south-west coast of Formosa off Takao in a nine-day gale, and back by Minami Io Shima and Midway"
    }
   ]
  },
@@ -273,11 +407,17 @@
   "hull": "SS-189",
   "class": "Sargo",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Sargo class: her sixth war patrol, from Pearl Harbor by Midway past the Bonins to the Nansei Shoto and the East China Sea in May-June 1943, when she sank the Amami island steamer Kagi Maru and the tanker Akatsuki Maru and attacked a convoy off the Yangtze approaches",
+  "plain": "a fleet submarine of the Sargo class: her third war patrol, from Fremantle to the Celebes and south of Mindanao in May-June 1942, when two attacks missed; her sixth war patrol, from Pearl Harbor by Midway past the Bonins to the Nansei Shoto and the East China Sea in May-June 1943, when she sank the Amami island steamer Kagi Maru and the tanker Akatsuki Maru and attacked a convoy off the Yangtze approaches",
   "max_kts": 21,
   "dives": false,
   "geojson": "boats/ss-189-saury/tracks.geojson",
   "periods": [
+   {
+    "n": 3,
+    "name": "Third War Patrol",
+    "dates": "28 Apr 1942 – 28 Jun 1942",
+    "area": "Fremantle by Kupang Bay and the Ombai passage to Wowoni Island off Kendari, Kema and Menado Bay, the Makassar-Davao line off Balut Island south of Mindanao; back by Greyhound Strait, Buton, Dili and Kupang Bay to Fremantle (positions placed from the narrative's words)"
+   },
    {
     "n": 6,
     "name": "Sixth War Patrol",
@@ -450,7 +590,7 @@
   "hull": "SS-196",
   "class": "Sargo",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Sargo class: her third war patrol, from Fremantle to Timor in April 1942, when she took off thirty-three Australian airmen stranded near Koepang and was towed home after a fire in her main power cubicle",
+  "plain": "a fleet submarine of the Sargo class: her third war patrol, from Fremantle to Timor in April 1942, when she took off thirty-three Australian airmen stranded near Koepang and was towed home after a fire in her main power cubicle; her seventh and eighth, from Midway in 1943, to Marcus Island and the area north of the Marianas and to north-east Honshu",
   "max_kts": 21,
   "dives": false,
   "geojson": "boats/ss-196-searaven/tracks.geojson",
@@ -460,6 +600,18 @@
     "name": "Third War Patrol",
     "dates": "2 Apr 1942 – 24 Apr 1942",
     "area": "Fremantle to Timor (Ombai Strait, then the west coast near Koepang: the rescue of the Australian airmen at Point Kurus, 13-19 April), back toward Fremantle until the fire of 23 April, then towed by SNAPPER and HMAS Maryborough"
+   },
+   {
+    "n": 7,
+    "name": "Seventh War Patrol",
+    "dates": "7 Jun 1943 – 29 Jul 1943",
+    "area": "Pearl Harbor by Midway (12-16 June) to Marcus Island (24-25 June: a small freighter at anchor, not attacked), then Area Fourteen north of the Marianas and the steamer lanes towards the Bonins (28 June - 16 July: two Shōkaku-class carriers with a cruiser passed out of reach, 11 July), between 151 and 152 E north of 21 N (18-21 July), Marcus again (23 July) and back to Midway (29 July)"
+   },
+   {
+    "n": 8,
+    "name": "Eighth War Patrol",
+    "dates": "20 Aug 1943 – 5 Oct 1943",
+    "area": "Midway to Area Three off north-east Honshu (Shioya Saki to Kinkasan, 31 August - 27 September), back by Midway (2 October) towards Pearl Harbor"
    }
   ]
  },
@@ -519,6 +671,12 @@
     "n": 2,
     "name": "Second War Patrol",
     "dates": "24 Apr 1942 – 11 Jun 1942"
+   },
+   {
+    "n": 5,
+    "name": "Fifth War Patrol",
+    "dates": "15 Dec 1942 – 30 Jan 1943",
+    "area": "Fremantle to Sumba, Timor (Koepang Bay, a freighter sunk in the Ombai Strait, 25 December; the Wetar Strait), Ambon (the minelayer Wakataka hit, 9 January), the Kendari approaches and Saleier Strait (a freighter sunk, 22 January; Natori missed, 23 January); back by Lombok Strait to Fremantle"
    },
    {
     "n": 10,
@@ -718,7 +876,7 @@
   "hull": "SS-208",
   "class": "Tambor",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Gar group of the Tambor class: her first war patrol, from Pearl Harbor to Saipan and Guam in March 1942 (a ship and a subchaser torpedoed off Apra Harbor) and on to the Bonins, where she sank a freighter off Port Lloyd; and her ninth, from Midway to the Nansei Shoto between Okinawa and Kyushu in December 1943, when she attacked two convoys by night and sank the destroyer Numakaze",
+  "plain": "a fleet submarine of the Gar group of the Tambor class: her first war patrol, from Pearl Harbor to Saipan and Guam in March 1942 (a ship and a subchaser torpedoed off Apra Harbor) and on to the Bonins, where she sank a freighter off Port Lloyd; her eighth, from Pearl Harbor by Midway to the East China Sea with CERO and SHAD in October 1943, when she sank Kozui Maru west of Amami Ōshima and the auxiliary Awata Maru west of Okinawa; and her ninth, from Midway to the Nansei Shoto between Okinawa and Kyushu in December 1943, when she attacked two convoys by night and sank the destroyer Numakaze",
   "max_kts": 20,
   "dives": false,
   "geojson": "boats/ss-208-grayback/tracks.geojson",
@@ -730,10 +888,35 @@
     "area": "Pearl Harbor by Midway to the Marianas: off Saipan and Tinian (Attack 1, 3 March), Guam (Attack 2 off Apra Harbor, 5 March), Maug and Pagan; then the Bonins: off Port Lloyd, Chichi Jima (Attack 3, 17 March; Attack 4 and depth charges, 25 March), Haha Jima and Muko Jima; back past Marcus and Wake to Pearl Harbor"
    },
    {
+    "n": 8,
+    "name": "Eighth War Patrol",
+    "dates": "26 Sep – 10 Nov 1943",
+    "area": "Pearl Harbor by Midway to the East China Sea with CERO and SHAD (Task Group 17.14): a convoy south of the Izu Islands (Attack 1, 10 October), Kozui Maru west of Amami Gunto (Attack 2, 14 October), Awata Maru west of Okinawa (Attack 3, 22 October), a convoy north-west of Amami Ōshima (Attacks 4 and 5, 27 October); out through Colnett Strait to Midway"
+   },
+   {
     "n": 9,
     "name": "Ninth War Patrol",
     "dates": "2 Dec 1943 – 4 Jan 1944",
     "area": "Midway to the Nansei Shoto: north of Okinawa (a convoy attacked 18-19 December, its escort blown up), the Tokara Gunto and west of Tanegashima (a second convoy, 21 December), off Kikai Jima; back past Lot's Wife (gun attack on a fishing vessel 27 December) to Pearl Harbor"
+   }
+  ]
+ },
+ {
+  "key": "ss-209-grayling",
+  "alias": "grayling",
+  "name": "GRAYLING",
+  "hull": "SS-209",
+  "class": "Tambor",
+  "kind": "submarine",
+  "plain": "a submarine of the Tambor class: her second war patrol, from Pearl Harbor by Midway to the southern approaches of Kyushu and the Bungo Suido (26 March - 16 May 1942), when she sank the freighter Ryūjin Maru off Okino Shima on 13 April and was depth-charged twice and bombed once",
+  "max_kts": 20,
+  "dives": false,
+  "geojson": "boats/ss-209-grayling/tracks.geojson",
+  "periods": [
+   {
+    "n": 2,
+    "name": "Second War Patrol",
+    "dates": "26 Mar 1942 – 12 May 1942"
    }
   ]
  },
@@ -744,7 +927,7 @@
   "hull": "SS-210",
   "class": "Tambor",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Gar group of the Tambor class: her second war patrol, from Pearl Harbor by Midway to the East China Sea in April and May 1942, when off the Danjo Islands she sank a Soviet steamer and the transport Taiyo Maru, then back to Midway for the battle in June",
+  "plain": "a fleet submarine of the Gar group of the Tambor class: her second war patrol, from Pearl Harbor by Midway to the East China Sea in April and May 1942, when off the Danjo Islands she sank a Soviet steamer and the transport Taiyo Maru, then back to Midway for the battle in June; her third, from Pearl Harbor to the western reefs of Truk in July-August 1942, torpedoed a tanker on 30 July (no Japanese loss recorded) and went on to Fremantle",
   "max_kts": 20,
   "dives": false,
   "geojson": "boats/ss-210-grenadier/tracks.geojson",
@@ -754,6 +937,12 @@
     "name": "Second War Patrol",
     "dates": "12 Apr – 10 Jun 1942",
     "area": "Pearl Harbor by Midway (16 April) and the Nakano Shima passage to the East China Sea west of Kyushu: the Danjo Islands (the freighter of 1 May, the Taiyo Maru's convoy of 8 May), the Shanghai-Yokohama and Nagasaki-Formosa lanes, then south of the Bungo Suido; Midway 28 May and the patrol stations north-west of Midway during the battle (31 May - 6 June); back to Pearl Harbor"
+   },
+   {
+    "n": 3,
+    "name": "Third War Patrol",
+    "dates": "13 Jul – 18 Sep 1942",
+    "area": "Pearl Harbor through the Marshalls to Area 15 off the western reefs of Truk (Tol, Aualap and Piaanu Passes: a tanker torpedoed 30 July), then by the Djailolo Passage, Manipa Strait and Kisar to Fremantle"
    }
   ]
  },
@@ -899,6 +1088,27 @@
   ]
  },
  {
+  "key": "ss-214-grouper",
+  "alias": "grouper",
+  "name": "GROUPER",
+  "hull": "SS-214",
+  "class": "Gato",
+  "silhouette": "gato",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Gato class: her first war patrol, from Pearl Harbor to the Battle of Midway, where she was bombed and depth-charged all day on 4 June, then to the East China Sea, where she fired at a large tanker and a transport (May-July 1942)",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-214-grouper/tracks.geojson",
+  "periods": [
+   {
+    "n": 1,
+    "name": "First War Patrol",
+    "dates": "11 May – 30 Jul 1942",
+    "area": "Pearl Harbor, French Frigate Shoals, Midway (the battle, 4-6 June), by the Bonins and the Nansei Shoto to the East China Sea off the Yushan Liehtao and the Kuroshio, and back by Midway"
+   }
+  ]
+ },
+ {
   "key": "ss-215-growler",
   "alias": "growler",
   "name": "GROWLER",
@@ -906,7 +1116,7 @@
   "class": "Gato",
   "silhouette": "gato",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Gato class, on her ninth war patrol",
+  "plain": "a fleet submarine of the Gato class, on her first, fourth, ninth and tenth war patrols",
   "max_kts": 20.5,
   "dives": false,
   "geojson": "boats/ss-215-growler/tracks.geojson",
@@ -925,6 +1135,11 @@
     "n": 9,
     "name": "Ninth War Patrol",
     "dates": "15 May 1944 – 17 Jul 1944"
+   },
+   {
+    "n": 10,
+    "name": "Tenth War Patrol",
+    "dates": "11 Aug 1944 – 26 Sep 1944"
    }
   ]
  },
@@ -966,11 +1181,21 @@
   "class": "Gato",
   "silhouette": "gato",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Gato class, on her ninth war patrol, west of the Marianas and off Yap and Palau, which torpedoed the carrier Taihō in the Battle of the Philippine Sea (May-Jul 1944)",
+  "plain": "a fleet submarine of the Gato class, on her fourth war patrol on the Rabaul convoy lanes between Manus, Mussau and New Hanover (Apr-May 1943), on her seventh war patrol, north of New Ireland and the Admiralties (Oct-Dec 1943), when a Fifth Air Force bomber nearly sank her and she sank Kenzan Maru; and on her ninth war patrol, west of the Marianas and off Yap and Palau, which torpedoed the carrier Taihō in the Battle of the Philippine Sea (May-Jul 1944)",
   "max_kts": 20.5,
   "dives": false,
   "geojson": "boats/ss-218-albacore/tracks.geojson",
   "periods": [
+   {
+    "n": 4,
+    "name": "Fourth War Patrol",
+    "dates": "5 Apr 1943 – 26 May 1943"
+   },
+   {
+    "n": 7,
+    "name": "Seventh War Patrol",
+    "dates": "12 Oct 1943 – 5 Dec 1943"
+   },
    {
     "n": 9,
     "name": "Ninth War Patrol",
@@ -1036,6 +1261,27 @@
     "n": 12,
     "name": "Twelfth War Patrol",
     "dates": "8 Jun 1945 – 2 Aug 1945"
+   }
+  ]
+ },
+ {
+  "key": "ss-221-blackfish",
+  "alias": "blackfish",
+  "name": "BLACKFISH",
+  "hull": "SS-221",
+  "class": "Gato",
+  "kind": "submarine",
+  "silhouette": "gato",
+  "plain": "a Gato-class boat of Submarine Squadron Fifty, sent to Scotland in 1942: her second war patrol, from Rosneath to the Bay of Biscay and the Spanish coast off Gijón in December 1942 and January 1943, watching neutral trawlers and merchant ships and sighting one Focke-Wulf Condor, with no attack",
+  "max_kts": 21,
+  "dives": false,
+  "geojson": "boats/ss-221-blackfish/tracks.geojson",
+  "periods": [
+   {
+    "n": 2,
+    "name": "Second War Patrol",
+    "dates": "20 Dec 1942 – 18 Jan 1943",
+    "area": "Rosneath (Base II) to the Bay of Biscay: Area K-501 off Cape Ortegal and Estaca de Bares (27 December - 2 January, with a run west on 1 January after an enemy reported in 12-30W), Area K-506 off Gijón (3-10 January), then north to the Isles of Scilly (rendezvous with BARB 16 January) and back to Rosneath"
    }
   ]
  },
@@ -1148,6 +1394,27 @@
   ]
  },
  {
+  "key": "ss-229-flying-fish",
+  "alias": "flying fish",
+  "name": "FLYING FISH",
+  "hull": "SS-229",
+  "class": "Gato",
+  "kind": "submarine",
+  "silhouette": "gato",
+  "plain": "a fleet submarine of the Gato class, on her eleventh war patrol in August - October 1944: from Seeadler to the mouth of Davao Gulf (one convoy attack, 22 August, and about 40 depth charges that day), Mios Woendi, the Celebes Sea and Molucca Passage as lifeguard for the Morotai landings, and Convoy College, then home by Midway, where a friendly destroyer depth-charged her on 9 October",
+  "max_kts": 21,
+  "dives": false,
+  "geojson": "boats/ss-229-flying-fish/tracks.geojson",
+  "periods": [
+   {
+    "n": 11,
+    "name": "Eleventh War Patrol",
+    "dates": "9 Aug – 22 Oct 1944",
+    "area": "Seeadler Harbour with FLOUNDER by the Palau safety lane to Davao Gulf (Cape San Agustin, Calian Point: Attack 1 on a convoy outbound from Davao, 22 August), Mios Woendi (29 August - 1 September), then the Celebes Sea off Menado, Molucca Passage and the Morotai lifeguard station (15-24 September), the Luzon Strait area west of Luzon (27 September - 6 October), and by Midway (18 October) to Pearl Harbor (22 October)"
+   }
+  ]
+ },
+ {
   "key": "ss-230-finback",
   "alias": "finback",
   "name": "FINBACK",
@@ -1220,7 +1487,7 @@
   "class": "Gato",
   "silhouette": "gato",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Gato class: her second war patrol, from Midway in November 1942 by the Bonins to the coasts of Formosa and China, where she sank two freighters, then back to Midway in January 1943",
+  "plain": "a fleet submarine of the Gato class: her second war patrol, from Midway in November 1942 by the Bonins to the coasts of Formosa and China, where she sank two freighters, then back to Midway in January 1943; and her seventh, round Saipan and Guam in March 1944, when she fired no torpedoes and was depth-charged by an escort on the 31st",
   "max_kts": 20.5,
   "dives": false,
   "geojson": "boats/ss-234-kingfish/tracks.geojson",
@@ -1235,6 +1502,12 @@
     "n": 2,
     "name": "Second War Patrol",
     "dates": "26 Nov 1942 – 18 Jan 1943"
+   },
+   {
+    "n": 7,
+    "name": "Seventh War Patrol",
+    "dates": "19 Feb 1944 – 9 Apr 1944",
+    "area": "Pearl, Midway, Saipan and the Marianas (Anatahan, Guam); Majuro"
    }
   ]
  },
@@ -1485,7 +1758,7 @@
   "class": "Gato",
   "silhouette": "gato",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Gato class: her first war patrol, from Milne Bay by the Admiralties to the waters between Palau, Mindanao and Halmahera in April-May 1944, when she sank the light cruiser Yūbari off Sonsorol; her third, from Fremantle through Lombok and Makassar Straits to the Sulu and Sibuyan Seas and the southwestern approaches to Manila, sank the evacuation convoy MAMI-12's Arabia Maru, Hakushika Maru and Chinzei Maru west of Lubang on 18 October 1944, was depth-charged twice there and again off Mangkalihat Point on 17 November, with a voyage refit at Mios Woendi (27-31 October) between the two halves",
+  "plain": "a fleet submarine of the Gato class: her first war patrol, from Milne Bay by the Admiralties to the waters between Palau, Mindanao and Halmahera in April-May 1944, when she sank the light cruiser Yūbari off Sonsorol; her third, from Fremantle through Lombok and Makassar Straits to the Sulu and Sibuyan Seas and the southwestern approaches to Manila, sank the evacuation convoy MAMI-12's Arabia Maru, Hakushika Maru and Chinzei Maru west of Lubang on 18 October 1944, was depth-charged twice there and again off Mangkalihat Point on 17 November, with a voyage refit at Mios Woendi (27-31 October) between the two halves; her fourth, from Fremantle through Lombok and Karimata Straits to the South China Sea (3 January - 30 January 1945: west of the Dangerous Grounds and the western approaches to Balabac Strait), saw no ships to attack",
   "max_kts": 21,
   "dives": false,
   "geojson": "boats/ss-242-bluegill/tracks.geojson",
@@ -1500,6 +1773,11 @@
     "n": 3,
     "name": "Third War Patrol",
     "dates": "18 Sep 1944 – 24 Nov 1944"
+   },
+   {
+    "n": 4,
+    "name": "Fourth War Patrol",
+    "dates": "19 Dec 1944 – 10 Feb 1945"
    }
   ]
  },
@@ -1648,6 +1926,27 @@
     "name": "First War Patrol",
     "dates": "21 May – 5 Jul 1944",
     "area": "Pearl Harbor, Johnston Island, west of the Bonins (Attack 1, 4 June), Balintang Channel, the west coast of Luzon (Attack 2, 13 June), Verde Island Passage and Cape Calavite (Attacks 3-4, 22-23 June), the Sulu Sea, Sibutu Pass, Makassar Strait, Lombok Strait, Fremantle"
+   }
+  ]
+ },
+ {
+  "key": "ss-253-gunnel",
+  "alias": "gunnel",
+  "name": "GUNNEL",
+  "hull": "SS-253",
+  "class": "Gato",
+  "kind": "submarine",
+  "silhouette": "gato",
+  "plain": "a fleet submarine of the Gato class, on her eighth war patrol in June - July 1945: lifeguard for the B-29 raids south of Shikoku (the search for a ditched B-29, 18-19 June), then off the western entrance to the Bungo Suido with QUILLBACK and LIONFISH, where four torpedoes at a Japanese submarine missed on 9 July",
+  "max_kts": 21,
+  "dives": false,
+  "geojson": "boats/ss-253-gunnel/tracks.geojson",
+  "periods": [
+   {
+    "n": 8,
+    "name": "Eighth War Patrol",
+    "dates": "13 Jun – 24 Jul 1945",
+    "area": "Guam with STEELHEAD by Anatahan to lifeguard stations south of Shikoku (17-20 June: the search with DEVILFISH and QUEENFISH for a ditched B-29 near 30-18 N 133-36 E), then the western entrance to the Bungo Suido and off Toi Misaki, Kyushu, with QUILLBACK and later LIONFISH and WHALE (21 June - 19 July): periscopes sighted, drifting mines sunk, a Japanese submarine missed off Okino Shima (9 July); back to Guam (24 July)"
    }
   ]
  },
@@ -1894,6 +2193,46 @@
   ]
  },
  {
+  "key": "ss-261-mingo",
+  "alias": "mingo",
+  "name": "MINGO",
+  "hull": "SS-261",
+  "class": "Gato",
+  "silhouette": "gato",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Gato class: her fifth war patrol, from Fremantle by Exmouth Gulf and Ombai Strait to the Moro Gulf and the Celebes Sea (27 August - 13 October 1944), missed two minesweepers off Davao with three torpedoes, stood plane guard for the carrier strikes on the central Philippines and the bombers over Balikpapan, sank four trawlers by gunfire off east Borneo and picked up sixteen airmen of two Liberator crews",
+  "max_kts": 21,
+  "dives": false,
+  "geojson": "boats/ss-261-mingo/tracks.geojson",
+  "periods": [
+   {
+    "n": 5,
+    "name": "Fifth War Patrol",
+    "dates": "27 Aug 1944 – 13 Oct 1944"
+   }
+  ]
+ },
+ {
+  "key": "ss-262-muskallunge",
+  "alias": "muskallunge",
+  "name": "MUSKALLUNGE",
+  "hull": "SS-262",
+  "class": "Gato",
+  "silhouette": "gato",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Gato class: her first war patrol, from Pearl Harbor by Midway and the Marianas to the approaches to Palau (24 September - 8 October 1943), fired at two convoys at night on the surface, on 27 September and 2 October, and claimed hits on both, which neither JANAC nor the Navy General Staff's daily summaries record; her torpedoes ran prematurely in both attacks; then home by Wake, searching for downed aviators west of it",
+  "max_kts": 21,
+  "dives": false,
+  "geojson": "boats/ss-262-muskallunge/tracks.geojson",
+  "periods": [
+   {
+    "n": 1,
+    "name": "First War Patrol",
+    "dates": "7 Sep 1943 – 25 Oct 1943"
+   }
+  ]
+ },
+ {
   "key": "ss-264-pargo",
   "alias": "pargo",
   "name": "PARGO",
@@ -1934,7 +2273,7 @@
   "class": "Gato",
   "silhouette": "gato",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Gato class: on her seventh war patrol (Oct-Dec 1944), from Pearl Harbor by Midway to the Yellow Sea with SPADEFISH and SUNFISH, she attacked a convoy off the Yangtze and, on the night of 17-18 November, the remains of another west of Quelpart; her last three attacks, on a lone tanker off Korea, missed",
+  "plain": "a fleet submarine of the Gato class: on her seventh war patrol (Oct-Dec 1944), from Pearl Harbor by Midway to the Yellow Sea with SPADEFISH and SUNFISH, she attacked a convoy off the Yangtze and, on the night of 17-18 November, the remains of another west of Quelpart; her last three attacks, on a lone tanker off Korea, missed; on her ninth (May-Jun 1945) she stood lifeguard for the bombers off Marcus Island and for the B-29 and fighter raids off the Kii Suido, Maisaka and Tori Shima, and saw no ship to attack",
   "max_kts": 20.5,
   "dives": false,
   "geojson": "boats/ss-265-peto/tracks.geojson",
@@ -1944,6 +2283,12 @@
     "name": "Seventh War Patrol",
     "dates": "23 Oct – 6 Dec 1944",
     "area": "Pearl Harbor, Midway, Akuseki-Takara passage, the East China Sea off the Yangtze (Attacks 1-2, 12 November), west of Quelpart (Attacks 3-4, 18 November), the Yellow Sea off Kokusan To and the China coast, off the west coast of Korea (Attacks 5-7, 29 November), Guam"
+   },
+   {
+    "n": 9,
+    "name": "Ninth War Patrol",
+    "dates": "4 May – 19 Jun 1945",
+    "area": "Midway, lifeguard off Marcus Island (12-22 May), Saipan (26-27 May), lifeguard off the Kii Suido, Ichie Saki, Maisaka and Tori Shima (1-14 June), Guam"
    }
   ]
  },
@@ -2022,6 +2367,12 @@
     "name": "Fifth War Patrol",
     "dates": "14 Jul 1944 – 29 Aug 1944",
     "area": "Fremantle, Exmouth Gulf, Lombok Strait, Makassar Strait, off Labuan Bini Point, Borneo (Attack 1, 29 July), off Tarakan, Sibutu Passage (Attack 2, 1 August), the Celebes Sea, west coast of Zamboanga (Attack 3, 7 August), Negros, Mindoro Strait, off Cape Calavite (Attack 4, 12 August), west of Luzon, Pearl Harbor"
+   },
+   {
+    "n": 9,
+    "name": "Ninth War Patrol",
+    "dates": "7 Aug 1945 – 21 Aug 1945",
+    "area": "Fremantle, Lombok Strait, a scouting line east of Kangean Island with CAPITAINE and BULLHEAD (13-15 August, until the cease-fire), then by Karimata Strait and the South China Sea to Subic Bay; no attacks"
    }
   ]
  },
@@ -2054,6 +2405,68 @@
     "n": 5,
     "name": "Fifth War Patrol",
     "dates": "22 Jul 1944 – 3 Sep 1944"
+   }
+  ]
+ },
+ {
+  "key": "ss-270-raton",
+  "alias": "raton",
+  "name": "RATON",
+  "hull": "SS-270",
+  "class": "Gato",
+  "kind": "submarine",
+  "silhouette": "gato",
+  "plain": "a fleet submarine of the Gato class, on her eighth war patrol in June - July 1945: from Guam through the Batan Passage to a lifeguard and patrol area south of Hong Kong (the Lema and Kaipong Islands) for the Fifth Air Force's strikes, with junks the only shipping seen and no attacks; to Subic Bay",
+  "max_kts": 21,
+  "dives": false,
+  "geojson": "boats/ss-270-raton/tracks.geojson",
+  "periods": [
+   {
+    "n": 8,
+    "name": "Eighth War Patrol",
+    "dates": "22 Jun – 23 Jul 1945"
+   }
+  ]
+ },
+ {
+  "key": "ss-272-redfin",
+  "alias": "redfin",
+  "name": "REDFIN",
+  "hull": "SS-272",
+  "class": "Gato",
+  "silhouette": "gato",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Gato class: her seventh war patrol, July-September 1945, a mine survey with her mine detector off south-west Kyushu that found a probable minefield along the 80 fathom curve, heard the war's end at fifty feet on 15 August, and rode out a typhoon on the way back to Guam",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-272-redfin/tracks.geojson",
+  "periods": [
+   {
+    "n": 7,
+    "name": "Seventh War Patrol",
+    "dates": "30 Jul – 4 Sep 1945",
+    "area": "Guam, back to Saipan for repairs (2-5 August), then by the Nansei Shoto to the coast of south-west Kyushu (mine survey 11-15 August), the East China Sea north of 32-30N after the surrender, and back to Guam"
+   }
+  ]
+ },
+ {
+  "key": "ss-277-scamp",
+  "alias": "scamp",
+  "name": "SCAMP",
+  "hull": "SS-277",
+  "class": "Gato",
+  "kind": "submarine",
+  "silhouette": "gato",
+  "plain": "a fleet submarine of the Gato class: her sixth war patrol (December 1943 - February 1944), from Brisbane by Tulagi to the lanes north of the Bismarcks and west to the Palau - Wewak route, where three torpedoes exploded early in a convoy attack and she sank the tanker Nippon Maru, then south of Truk, before Milne Bay",
+  "max_kts": 21,
+  "dives": false,
+  "geojson": "boats/ss-277-scamp/tracks.geojson",
+  "periods": [
+   {
+    "n": 6,
+    "name": "Sixth War Patrol",
+    "dates": "16 Dec 1943 – 6 Feb 1944",
+    "area": "Brisbane, Tulagi (23-26 December), Emirau and north of Mussau, the Truk - Kavieng and Palau - Rabaul lanes (Attack 1, 6 January, three torpedoes premature), west to 140E north of New Guinea (Attack 2, the tanker Nippon Maru sunk, 14 January), Tulagi again (20-21 January), south of Truk (27-30 January), plane guard north of Lyra Reef (2 February), Milne Bay"
    }
   ]
  },
@@ -2521,6 +2934,27 @@
   ]
  },
  {
+  "key": "ss-310-batfish",
+  "alias": "batfish",
+  "name": "BATFISH",
+  "hull": "SS-310",
+  "class": "Balao",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Balao class: her second war patrol, Midway to Area 6 (Able) south of Shikoku and Kii Suido in March 1944, through two typhoons, a month of sampans and patrol planes and no ship worth a torpedo, then a day's search for a battleship east of Tanega Shima",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-310-batfish/tracks.geojson",
+  "periods": [
+   {
+    "n": 2,
+    "name": "Second War Patrol",
+    "dates": "22 Feb – 15 Apr 1944",
+    "area": "Midway past Sumisu Shima to Area 6 (Able) south of Shikoku and the Kii Suido (4 March - 3 April), across the Bungo Suido-Saipan, Kobe-Palau, Kobe-Saipan and Nagoya-Palau lanes, then back past Sumisu Shima to Midway and Pearl Harbor"
+   }
+  ]
+ },
+ {
   "key": "ss-311-archerfish",
   "alias": "archerfish",
   "name": "ARCHERFISH",
@@ -2528,7 +2962,7 @@
   "class": "Balao",
   "silhouette": "balao",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Balao class, on her fifth war patrol as lifeguard for the B-29 raids on Tokyo, when she sank the carrier Shinano, 29 November 1944",
+  "plain": "a fleet submarine of the Balao class, on her fifth war patrol as lifeguard for the B-29 raids on Tokyo, when she sank the carrier Shinano, 29 November 1944; her seventh was lifeguard duty off Hokkaido in August 1945, ending in Tokyo Bay for the surrender",
   "max_kts": 20.5,
   "dives": false,
   "geojson": "boats/ss-311-archerfish/tracks.geojson",
@@ -2543,6 +2977,12 @@
     "name": "Sixth War Patrol",
     "dates": "10 Jan 1945 – 3 Mar 1945",
     "area": "Luzon Strait and the South China Sea off Hainan, with BLACKFISH and BATFISH"
+   },
+   {
+    "n": 7,
+    "name": "Seventh War Patrol",
+    "dates": "10 Jul 1945 – 12 Sep 1945",
+    "area": "Pearl, Saipan, lifeguard off Honshu and Hokkaido (Erimo Saki), Tokyo Bay for the surrender, Pearl"
    }
   ]
  },
@@ -2567,6 +3007,26 @@
   ]
  },
  {
+  "key": "ss-313-perch",
+  "alias": "perch",
+  "name": "PERCH",
+  "hull": "SS-313",
+  "class": "Balao",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Balao class (not the Perch of 1942, SS-176): her fourth war patrol, from Darwin through the Java Sea and Karimata Strait to the South China Sea in January-February 1945, leading a coordinated attack group with GABILAN, SEALION and later BARBEL, on scouting lines off Indochina, the southern edge of the Dangerous Ground and Balabac Strait; she saw no enemy ship to attack, was bombed once by a single plane off Balabac on 31 January, and returned by Lombok Strait to Fremantle",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-313-perch/tracks.geojson",
+  "periods": [
+   {
+    "n": 4,
+    "name": "Fourth War Patrol",
+    "dates": "29 Dec 1944 – 15 Feb 1945"
+   }
+  ]
+ },
+ {
   "key": "ss-315-sealion",
   "alias": "sealion",
   "name": "SEALION",
@@ -2574,7 +3034,7 @@
   "class": "Balao",
   "silhouette": "balao",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Balao class, on her third war patrol in the East China Sea, when she sank the battleship Kongō and the destroyer Urakaze north of Formosa, 21 November 1944",
+  "plain": "a fleet submarine of the Balao class, on her third war patrol in the East China Sea, when she sank the battleship Kongō and the destroyer Urakaze north of Formosa, 21 November 1944; and her fourth, from Guam to the South China Sea, when she sank the supply ship Mamiya east of Hainan, 20-21 December 1944",
   "max_kts": 20.5,
   "dives": false,
   "geojson": "boats/ss-315-sealion/tracks.geojson",
@@ -2583,6 +3043,12 @@
     "n": 3,
     "name": "Third War Patrol",
     "dates": "31 Oct 1944 – 3 Dec 1944"
+   },
+   {
+    "n": 4,
+    "name": "Fourth War Patrol",
+    "dates": "14 Dec 1944 – 24 Jan 1945",
+    "area": "Guam by the Balintang Channel to the South China Sea, the Indochina coast and the Saigon-Singapore lanes, then to Fremantle by Karimata and Lombok Straits"
    }
   ]
  },
@@ -2607,6 +3073,109 @@
   ]
  },
  {
+  "key": "ss-321-besugo",
+  "alias": "besugo",
+  "name": "BESUGO",
+  "hull": "SS-321",
+  "class": "Balao",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Balao class: her fourth war patrol, from Fremantle through Lombok Strait to the Flores and Java Seas in March-May 1945, when she trailed the light cruiser Isuzu's force through Sape Strait and fired at her twice (5 and 6 April), sank an escort she took for a gunboat there on 6 April, sank the German U-183 in the Java Sea on 23 April, sank a schooner by gunfire off Java, kept lifeguard stations for air raids on Surabaya and Batavia, and ended at Subic Bay by the Gulf of Siam",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-321-besugo/tracks.geojson",
+  "periods": [
+   {
+    "n": 4,
+    "name": "Fourth War Patrol",
+    "dates": "24 Mar 1945 – 20 May 1945"
+   }
+  ]
+ },
+ {
+  "key": "ss-322-blackfin",
+  "alias": "blackfin",
+  "name": "BLACKFIN",
+  "hull": "SS-322",
+  "class": "Balao",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Balao class: her first war patrol (September - December 1944), from Pearl Harbor by Saipan to a station east of Luzon Strait, then in the South China Sea west of Mindoro and Palawan, sinking a small merchant ship off the Apo passes and damaging a tanker, before Darwin and Fremantle",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-322-blackfin/tracks.geojson",
+  "periods": [
+   {
+    "n": 1,
+    "name": "First War Patrol",
+    "dates": "30 Sep – 4 Dec 1944",
+    "area": "Pearl Harbor, Saipan (10-12 October), a station at 20-45N 130-00E then 134-00E (15-19 October), Balintang Channel, the South China Sea west of Mindoro and Palawan (22 October - 18 November: Attack 1, a small merchant ship sunk off West Apo Pass, 1 November; Attack 2, a tanker hit, 7 November; a special mission, 17 November), Morotai, Darwin, Fremantle"
+   }
+  ]
+ },
+ {
+  "key": "ss-324-blenny",
+  "alias": "blenny",
+  "name": "BLENNY",
+  "hull": "SS-324",
+  "class": "Balao",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Balao class, on her fourth war patrol, from Fremantle to the Java Sea and the east coast of Malaya, July-August 1945, when she sank a converted gunboat off Java and, by her count, more than fifty junks, sampans, barges and small craft with her guns",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-324-blenny/tracks.geojson",
+  "periods": [
+   {
+    "n": 4,
+    "name": "Fourth War Patrol",
+    "dates": "5 Jul 1945 – 14 Aug 1945",
+    "area": "Fremantle by Lombok Strait to the Java Sea, then the east coast of Malaya (Kuantan to Kota Bharu) and the Gulf of Siam, to Subic Bay"
+   }
+  ]
+ },
+ {
+  "key": "ss-326-blueback",
+  "alias": "blueback",
+  "name": "BLUEBACK",
+  "hull": "SS-326",
+  "class": "Balao",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Balao class: her second war patrol (March - April 1945), from Subic Bay as the senior boat of a coordinated attack group off Cape Varella, Indochina, lifeguarding for Army bombers, sinking four sailing vessels by gunfire and missing two escorts with torpedoes, then by the Java Sea, the Flores Sea and Lombok Strait to Fremantle",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-326-blueback/tracks.geojson",
+  "periods": [
+   {
+    "n": 2,
+    "name": "Second War Patrol",
+    "dates": "4 Mar – 17 Apr 1945",
+    "area": "Subic Bay to area C-3 off Cape Varella, Indochina (6 March - 3 April), commanding a coordinated attack group with BERGALL and BLACKFIN, later HAWKBILL, FLASHER and BLUEGILL; lifeguard and anti-submarine patrol, gun attacks on sailing vessels (12, 22 and 30 March) and torpedo attacks on escorts off Hon Doi (26 and 28 March); then by Karimata Strait, the Java and Flores Seas and Lombok Strait to Fremantle (17 April)"
+   }
+  ]
+ },
+ {
+  "key": "ss-333-bumper",
+  "alias": "bumper",
+  "name": "BUMPER",
+  "hull": "SS-333",
+  "class": "Balao",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Balao class: her second war patrol, from Subic Bay to the Gulf of Siam in July 1945, when she sank a schooner by gunfire, torpedoed a small tanker at anchor and made five attacks on a destroyer's convoy (19-20 July), sinking a small tanker; then lifeguard off Singapore, gun actions off Banka, and by Lombok to Fremantle",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-333-bumper/tracks.geojson",
+  "periods": [
+   {
+    "n": 2,
+    "name": "Second War Patrol",
+    "dates": "10 Jul 1945 – 15 Aug 1945"
+   }
+  ]
+ },
+ {
   "key": "ss-363-guitarro",
   "alias": "guitarro",
   "name": "GUITARRO",
@@ -2614,7 +3183,7 @@
   "class": "Gato",
   "silhouette": "gato",
   "kind": "submarine",
-  "plain": "a fleet submarine of the Gato class: her first war patrol, off the east coast of Formosa in May-June 1944, claimed a cargo ship, a tanker and a destroyer; her second, off the west coast of Luzon in August 1944 with RATON, sank the escort ship Kusagaki, the tanker Shinei Maru and a cargo ship; her third war patrol, from Fremantle by Lombok and the Sibutu Passage to Mindoro Strait and the west coast of Luzon in October-November 1944, in a coordinated attack group with BREAM and RATON, when she sank an ammunition ship and a troop transport and torpedoed the heavy cruiser Kumano",
+  "plain": "a fleet submarine of the Gato class: her first war patrol, off the east coast of Formosa in May-June 1944, claimed a cargo ship, a tanker and a destroyer; her second, off the west coast of Luzon in August 1944 with RATON, sank the escort ship Kusagaki, the tanker Shinei Maru and a cargo ship; her third war patrol, from Fremantle by Lombok and the Sibutu Passage to Mindoro Strait and the west coast of Luzon in October-November 1944, in a coordinated attack group with BREAM and RATON, when she sank an ammunition ship and a troop transport and torpedoed the heavy cruiser Kumano; her fifth, from Fremantle in April-May 1945, laid mines on a special mission in the South China Sea and patrolled the coasts of Hainan without an attack",
   "max_kts": 21,
   "dives": false,
   "geojson": "boats/ss-363-guitarro/tracks.geojson",
@@ -2636,6 +3205,12 @@
     "name": "Third War Patrol",
     "dates": "8 Oct 1944 – 16 Nov 1944",
     "area": "Fremantle by Exmouth Gulf, Lombok and Makassar Strait, the Sibutu Passage and the Sulu Sea to Mindoro Strait, Cape Calavite and Lubang, then the west coast of Luzon (Bolinao, Dasol Bay, the Capones Islands); back by the Sulu Sea, the Sibutu Passage, Makassar Strait and Lombok"
+   },
+   {
+    "n": 5,
+    "name": "Fifth War Patrol",
+    "dates": "9 Apr 1945 – 8 Jun 1945",
+    "area": "Fremantle by Exmouth Gulf, Lombok and Karimata Strait (a special mission, 19-20 April), the Natuna Islands to the south and west coasts of Hainan (Gaalong, Yulinkan and Samah Bays, Southwest Point, Leong Soi Bay); then by Pratas and Balintang Channel to Saipan and Pearl Harbor (places in words, assumed)"
    }
   ]
  },
@@ -2889,6 +3464,47 @@
   ]
  },
  {
+  "key": "ss-387-pintado",
+  "alias": "pintado",
+  "name": "PINTADO",
+  "hull": "SS-387",
+  "class": "Balao",
+  "kind": "submarine",
+  "silhouette": "gato",
+  "plain": "a Balao-class boat of 1944: her third war patrol, leading a coordinated attack group with ATULE and JALLAO from Pearl Harbor by Saipan to Convoy College, the Luzon Strait and the South China Sea (October - December 1944), sinking the destroyer Akikaze from the screen of a carrier and two transports in a night convoy attack, then to Brisbane",
+  "max_kts": 21,
+  "dives": false,
+  "geojson": "boats/ss-387-pintado/tracks.geojson",
+  "periods": [
+   {
+    "n": 3,
+    "name": "Third War Patrol",
+    "dates": "9 Oct 1944 – 1 Jan 1945",
+    "area": "Pearl Harbor to Saipan (21-22 October), with ATULE and JALLAO (Task Group 17.16) to the Convoy College areas: a scouting line east of Luzon after the Leyte battle (25-26 October), the Balintang Channel and off Cape Bojeador (27 October - 15 November; the carrier attack of 3 November west of Luzon), escorting the damaged HALIBUT to Saipan (15-19 November); back by the Balintang Channel to areas between Takao and Cape Bojeador (30 November - 17 December; the convoy attacks of 12-13 December), then Saipan (22-23 December) and Brisbane (1 January 1945)"
+   }
+  ]
+ },
+ {
+  "key": "ss-388-pipefish",
+  "alias": "pipefish",
+  "name": "PIPEFISH",
+  "hull": "SS-388",
+  "class": "Balao",
+  "kind": "submarine",
+  "silhouette": "balao",
+  "plain": "a fleet submarine of the Balao class, on her fifth war patrol in April - June 1945: from Pearl Harbor by Midway to the 'Lifeguard League' stations south of Tokyo Bay and off the Izu Islands for the B-29 and fighter strikes, picking up a B-29's crew east of Hachijo Jima on 26 May, a Mustang pilot on 29 May and two airmen off Inubo Saki on 10 June; no enemy ships seen and no attacks; back to Midway",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-388-pipefish/tracks.geojson",
+  "periods": [
+   {
+    "n": 5,
+    "name": "Fifth War Patrol",
+    "dates": "28 Apr – 16 Jun 1945"
+   }
+  ]
+ },
+ {
   "key": "ss-389-piranha",
   "alias": "piranha",
   "name": "PIRANHA",
@@ -2997,6 +3613,26 @@
     "n": 5,
     "name": "Fifth War Patrol",
     "dates": "2 Jun 1945 – 26 Jul 1945"
+   }
+  ]
+ },
+ {
+  "key": "ss-394-razorback",
+  "alias": "razorback",
+  "name": "RAZORBACK",
+  "hull": "SS-394",
+  "class": "Balao",
+  "kind": "submarine",
+  "silhouette": "balao",
+  "plain": "a fleet submarine of the Balao class, on her fourth war patrol in May - June 1945: from Pearl Harbor by Midway to lifeguard stations off Tokyo Bay and the Kii Suido for the B-29 and fighter strikes, picking up a fighter pilot on 25 May and a B-29's crew on 5 June; one attack on a lugger, reported separately; back to Midway",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-394-razorback/tracks.geojson",
+  "periods": [
+   {
+    "n": 4,
+    "name": "Fourth War Patrol",
+    "dates": "7 May – 27 Jun 1945"
    }
   ]
  },
@@ -3220,6 +3856,27 @@
     "n": 5,
     "name": "Fifth War Patrol",
     "dates": "27 May 1945 – 4 Jul 1945"
+   }
+  ]
+ },
+ {
+  "key": "ss-419-tigrone",
+  "alias": "tigrone",
+  "name": "TIGRONE",
+  "hull": "SS-419",
+  "class": "Tench",
+  "silhouette": "balao",
+  "kind": "submarine",
+  "plain": "a fleet submarine of the Tench class, on her first war patrol leading a coordinated attack group off Hainan and the China coast in March-April 1945: lifeguard stations, junk fleets and radar contacts that vanished, a torpedo fired at her on 8 April, and gunfire on Pratas and Batan on the way home",
+  "max_kts": 20.5,
+  "dives": false,
+  "geojson": "boats/ss-419-tigrone/tracks.geojson",
+  "periods": [
+   {
+    "n": 1,
+    "name": "First War Patrol",
+    "dates": "9 Mar 1945 – 24 Apr 1945",
+    "area": "Pearl Harbor to Guam (19-21 March), then with BLACKFISH, BULLHEAD and SEAHORSE by the Bashi Channel to the South China Sea: lifeguard and patrol stations off the east coast of Hainan and the China coast towards Hong Kong (28 March - 15 April); gunfire on Pratas (16 April) and with ROCK on Mahatao and Basco, Batan (18 April), then back to Guam (24 April)"
    }
   ]
  },

@@ -1,0 +1,19 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# SEALION kept zone H (-8); the summary keeps zone I (-9), an hour ahead.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    SEALION fired six bow torpedoes at 1937 H (2037 I) on 20 December at 17-48N 114-09E at a large freighter she
+    identified as of the MAMIYA MARU class, and saw and heard four timed hits; the target stopped (p04-p05, p23-p24).
+    The summary has Mamiya torpedoed and disabled about 250 miles east of Sanya at 2040 I.
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    At 0032 H (0132 I) on 21 December she fired three more at the stopped ship: two hits, flames and smoke, and the
+    target disappeared at 0052 H (p06, p25). The summary has Mamiya torpedoed again and sunk 270 miles east of Sanya at
+    0137 I. JANAC credits SEALION with her on 20 December at the sheets' position.
+  janac:
+    - {ship: MAMIYA, date: 1944-12-20, type: Collier, tons: "7,000e", lat_raw: 17-48N, lon_raw: 114-09E,
+       agent: United States Submarine, probable: false, ref: janac:4/p78, appendix: janac:6/p41}

@@ -1,0 +1,51 @@
+# The Fourth War Patrol's Particulars of Attacks (scan p49-p51), as typed. Hand-edited; the numbers are in attacks.csv.
+# Units as typed: courses degrees (T), speeds kts, ranges yds, depths ft. Times are typed K (-10). The sheets give
+# no tube numbers and no target course.
+
+- attack: Attack 1
+  time: "0742 K"
+  date: April 15
+  position: "01-50 S, 149-28 E"
+  description: >-
+    Type target: '6,000 ton AK.' Hits '0'; number sunk '0'; damaged or probably sunk '0'. Remarks (p50): 'Convoy
+    consisted of one large AK, and two smaller AK's zig-zagging in open formation escorted by sub-chaser at the head of
+    the column ... Fired four torpedoes, 2° divergent spread, 130° starboard track, range 2400 yards. Miss. Target
+    observed to swing left and parallel the track of the torpedoes.'
+  type: "Periscope depth: Yes. Surface - Night: No. Torpedoes heard running: Yes."
+  target: "Draft 20 ft. Speed 9 knots Range 2,400 yds."
+  own: "Course 140°"
+  shot: Bow
+  track: "130 Stbd."
+  gyro: "8-4-6-8 L."
+  depth_set: "15 ft."
+  interval: "10 sec."
+  spread: "0-2R-2L-4L 2° Diverg."
+  page: rg38-74800502/p49
+  note: >-
+    The remarks have 'Three distant depth charges' after she dove; the narrative (p08) has '4 depth charges. None
+    close' at 0747 K. depths.csv follows the narrative.
+
+- attack: Attack 2
+  time: "0906-30 K"
+  date: 23 April
+  position: "00-55 S 148-00 E"
+  description: >-
+    Type target: '2,000 ton AK.' Hits '0'; number sunk '0'; damaged or probably sunk '0'. Remarks (p51): 'A submerged
+    approach was made on two small AK's in column after long run on surface to gain position ahead ... Apparently
+    sighted by target. Next observation target had zigged 100° right, 120° port track, range 2200 yards. Fired 3
+    torpedoes, 1° divergent spread at after ship. Miss ahead. One torpedo observed to explode between the two ships,
+    about 400 yards ahead of actual target. Apparently detonated by wake of leading ship.'
+  type: "Periscope depth: Yes. Surface - Night: ----. Torpedoes heard running: Yes."
+  target: "Draft 12 ft. Speed 12 knots Range 2,200 yds."
+  own: "Course 000°"
+  shot: Stern
+  track: "135 P."
+  gyro: "8R-5R-6R"
+  depth_set: "12 ft."
+  interval: "10 secs."
+  spread: "1° Divergent"
+  page: rg38-74800502/p50
+  note: >-
+    The sheet's header (items 1-9) is on p50 and the data (items 10-23) and remarks on p51. The sheet types the track
+    135 P. and its remarks 120° port; the narrative (p15) has the leading ship, 'a Diesel driven craft about 500 tons',
+    opening fire with its gun.

@@ -1,0 +1,86 @@
+# The Second War Patrol's torpedo and gun attack reports (scan p21-p32), their headers and target data as typed.
+# Hand-edited. The torpedo tables under each header are not entered, so there is no attacks.csv. Times are typed
+# Item (I, -9), as the whole report ('ALL TIMES ITEM(-9)').
+
+- attack: Attack 1
+  time: "1030 (Item)"
+  date: July 17, 1945
+  position: "Lat. 10-54.2N Long. 99-31.0E"
+  description: >-
+    'One small coastal tanker, anchored in cove of LEM CHONG PRAU. Sighted by periscope, visibility unlimited.' Sunk:
+    'Small coastal tanker. Tonnage from ONI 208J chart estimated at 800 tons.' 'Saw two torpedoes hit, target blown to
+    pieces, with bow sticking out of water. Oil cargo caught fire, and was still burning three hours after hits.'
+  page: rg38-74809520/p21
+  note: >-
+    No JANAC credit for 17 July. Ship Contact 2 (p19) times the sighting 0915 I at 10-54N 99-33E.
+
+- attack: Attack 2
+  time: "1817 (Item)"
+  date: July 19, 1945
+  position: "Lat. 6-50N Long. 103-35E."
+  description: >-
+    'Convoy consisting of one KAMIKAZE destroyer, two small tankers, one very small freighter, and several PC escorts.'
+    Sunk or damaged: 'None.' 'Day submerged attack on destroyer. Fired three torpedoes forward with large gyros on
+    varying track, close range. Checked fire when gyros became too large.'
+  page: rg38-74809520/p23
+  note: >-
+    Six depth charges followed from 1820 I (depths.csv, p08). The A/S section (p33): 'His depth charging was short,
+    spiritless, and ineffective.'
+
+- attack: Attack 3
+  time: "0135 (Item)"
+  date: July 20, 1945
+  position: "Lat. 7-45N Long. 103-40E."
+  description: >-
+    'Same convoy as Attack #2.' None sunk or damaged. 'Night submerged attack, using ST radar. Fired six torpedoes at
+    destroyer, who avoided all six.'
+  page: rg38-74809520/p25
+
+- attack: Attack 4
+  time: "0345 (Item)"
+  date: July 20, 1945
+  position: "Lat. 7-58N Long. 103-40E."
+  description: >-
+    'Same convoy as in Attack #2.' None sunk or damaged. 'Night surface attack using SJ radar on two unidentified
+    targets. Targets not sighted; radar bearings were used for firing.'
+  page: rg38-74809520/p27
+
+- attack: Attack 5
+  time: "0530 (Item)"
+  date: July 20, 1945
+  position: "Lat. 8-08N Long. 103-40E."
+  description: >-
+    'Same convoy as Attack #2.' Sunk: 'One Small Tanker, new standard type, estimated 1200 tons (EC).' 'Saw one torpedo
+    hit. One hour later closed target to 750 yards on surface - all that remained was bow section sticking out of
+    water. Depth of water 13 fathoms by fathometer.'
+  page: rg38-74809520/p29
+  note: >-
+    JANAC credits BUMPER with the tanker KYOEI MARU NO 3, 1,189 tons, at 8-08N 103-40E on 20 July (janac:6/p9). No
+    Japanese record sought: the Naval General Staff's daily summaries end 10 July 1945. The report's navigational aids
+    (p18) put the wreck at 08-10-30N 103-49-00E.
+
+- attack: Gun Attack 1
+  time: "1503 (Item)"
+  date: July 15, 1945
+  position: "Lat. 6-42N Long. 101-45E"
+  description: >-
+    Sunk: 'One Sailing Schooner, heavily laden. Estimated 250 tons.' 'Battle surfaced at 3100 yards range. Opened fire
+    with 5", 40MM, and 20MM. Saw three 5" hits ... Closed target to 1000 yards for final hit.' 'Ammunition expended: 24
+    rounds of 5"/25 cal., 90 rounds of 40MM, 135 rounds of 20MM.'
+  page: rg38-74809520/p31
+  note: >-
+    Ship Contact 1 (p19) types the schooner's position 6-42S; the narrative (p05) and the navigational aids (p18) put
+    the wreck at 06-39N 101-41E.
+
+- attack: Gun Attack 3
+  time: "0915 (Item)"
+  date: August 5, 1945
+  position: "Lat. 1-36S Long. 105-24E."
+  description: >-
+    Sunk: 'One MEDIUM LUGGER, estimated 75 tons.' 'LUGGER was anchored in cove behind rocks. Fired from the 10 fathom
+    curve, range 3800 yards. Submarine stopped, to improve fire control. Saw five hits.' 'Ammunition Expended: 24 rounds
+    5".'
+  page: rg38-74809520/p32
+  note: >-
+    The sheet's 0915 is Ship Contact 4's time (the tug and barge, Gun Action #2); the narrative (p16) and Ship Contact 5
+    (p19) time the lugger 1230 I. The Gun Attack #2 sheet is not in the folder.

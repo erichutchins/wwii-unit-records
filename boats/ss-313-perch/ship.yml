@@ -1,0 +1,14 @@
+# USS PERCH (SS-313), the second of the name. Hand-edited; see boats/ss-385-bang/ship.yml.
+name: PERCH
+hull: SS-313
+class: Balao
+silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Balao class (not the Perch of 1942, SS-176): her fourth war patrol, from Darwin through the Java Sea and Karimata Strait to the South China Sea in January-February 1945, leading a coordinated attack group with GABILAN, SEALION and later BARBEL, on scouting lines off Indochina, the southern edge of the Dangerous Ground and Balabac Strait; she saw no enemy ship to attack, was bombed once by a single plane off Balabac on 31 January, and returned by Lombok Strait to Fremantle"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 4, name: Fourth War Patrol, dates: 29 Dec 1944 – 15 Feb 1945 }

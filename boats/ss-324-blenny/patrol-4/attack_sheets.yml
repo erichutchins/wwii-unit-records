@@ -1,0 +1,80 @@
+# The Fourth War Patrol's torpedo attack report forms (scan p79-p86), as typed. Hand-edited; the numbers are in
+# attacks.csv. Times zone I (-9): the narrative is headed 'All times ITEM' (p03). Halves and quarters typed as
+# fractions are written as decimals in attacks.csv; a spread typed in degrees (3/4°L) is the torpedo's offset.
+- attack: Attack 1
+  time: "0311-30"
+  date: 16 July 45
+  position: "LAT 5-27.3S LONG 110-48.9E"
+  description: "'Hokoku Maru (XPG) 1300 Tons Draft 12' Length 225' Escorted by PC (500 tons) converted type.' ('Hokoku' typed over an erasure)"
+  sunk: None
+  damaged: None
+  target_line: "Target Draft 12' Course 300 Speed 11.5 Range 2150-2040 (at firing)"
+  own_ship: "Speed 6.5 Course 215 Depth 20' Angle 24° R (at firing)"
+  type_attack: Night surface radar attack, ST ranges and TBT bearings.
+  torpedo_detail: "Mark Exploder 8-5 (4-7 on tube 2); Actuation Set Cont.; Mark War Head 18-2 (18 on tube 4); Explosive TPX; Firing Interval 10 seconds; Sea Conditions 1; Overhaul Activity Navy 137; Torpedo Run 2400, 2350, 2300, 2500, 2525, 2500"
+  remarks: >-
+    'Plot of targets track showed that he was making from 30 to 60 degree zigs at the same time varying his speed.
+    Both target and escort were pinging. Data not being quite as accurate as it should have been all torpedoes missed
+    ... Target zigged before all torpedoes were fired which was introduced roughly into the TDC. Neither target nor
+    escort was alerted.' Injection temperature 84°F; electrolyte 83°F; correction to torpedo speed 1.1 knot.
+  page: rg38-74806498/p79
+  note: >-
+    The track angles are faint (115S, 116S, 116S, 130S, 13?S, 131S, p80). Tube 3's gyro is typed 221.5 among
+    024.5-016.5, the first figure struck heavily: 021.5 was surely meant, and attacks.csv keeps 221.5 as typed. The
+    narrative (p14) times the firing 0311 at Lat 5-27 S, Long 110-49 E: 'average gyro 20R, initial track 115 S, average
+    run 2430 yards spread for a 400 foot target'. Tubes 4-6 type tracks 15-20° wider than own course, gyro and
+    target course give: 'Target zigged before all torpedoes were fired' (p79), so the zig is in the later tracks.
+- attack: Attack 2
+  time: "0430"
+  date: 16 July 45
+  position: "LAT 05-?6.8S LONG 110-?3.2E"
+  description: "'Hokoku Maru (XPG) 1300 Tons Lenght 225' One stack Draft 12''"
+  sunk: "Hokoku Maru (XPG) 1300 Tons"
+  determined_by: "Saw four torpedoes hit. Watched target disappear. Confirmed by prisoners report."
+  target_line: "Target Draft 12' course 270 Speed 8 Range 1800-1300 (at firing)"
+  own_ship: "Speed 6.5 Course 160 Depth 20' Angle 8° R (at firing)"
+  torpedo_detail: "Mark Exploder 8-5; Actuation Set Cont, Actual Cont (1-4), ---- (5, 6); Mark War Head 18; Explosive TPX; Firing Interval 10 seconds; Sea Conditions 1; Overhaul Activity Navy 137; Torpedo Run 2000, 1900, 1825, 1750, 1675, 1600"
+  remarks: >-
+    'This was another attack on the same target as in attack #1. However this time the attack was timed to be sure to
+    get a good track and small gyro in the middle of one leg of the target's zig. Four torpedoes hit the target which
+    sank in about 60 seconds. There was also evidence of a magazine explosion.' Timed hits #1 1M55S, #2 2M05S, #3 2M14S,
+    #4 2M25S.
+  page: rg38-74806498/p81
+  note: >-
+    The tube numbers are left blank (p82). Gyros are typed in degrees and minutes (7-50R, ?-30R, then 359 40', 358 50',
+    357 20', 353 30'). The narrative (p15) times the firing 0440 and has 'average gyro 001, average track 90 starboard,
+    average run 1800 yards'; the hand-drawn attack chart (p165) also says 'Time 0440 July 16, 1945' but repeats Attack 1's
+    position. The sheet's latitude and longitude tens are faint, so the position is off the track. A prisoner (p16)
+    named his ship as the converted gunboat 'Hyoku Maru' of 2000 tons. JANAC lists no loss for 16 July 1945 to BLENNY;
+    its HOKOKU MARU credited to her (520 t, 30 May 1945, janac:6/p6) is a third-patrol sinking.
+- attack: Attack 3
+  time: "0435"
+  date: 4 Aug. 1945
+  position: "LAT 05-29N LONG 103-04E"
+  description: "'Sara Sinohu Class YP -1-3 72 ft. length 3'7\" draft 50 tons'"
+  sunk: None
+  damaged: None
+  target_line: "Target Draft 3½' Course 305 Speed 9.5 Range 1350 (at firing)"
+  own_ship: "Speed 9 Course 238 Depth (faint) Angle 4° R (at firing)"
+  torpedo_detail: "Mark Exploder 8-5; Actuation Set Cont; Mark War Head 18 (tube 1), 18-2 (2, 3); Explosive TPX; Firing Interval ---, 10, 10; Sea Conditions 1; Overhaul Activity Navy 137; Torpedo Run 1400, 1375, 1350"
+  remarks: >-
+    'This was a night surface attack with the TDC setup on the target checking nicely. No. 2 torpedo was seen to take a
+    radical angle to the left for no apparent reason. Sound was able to track the torpedo out. Target did not changed
+    course until several minutes after torpedoes should have crossed track.'
+  page: rg38-74806498/p83
+  note: >-
+    Gyros are typed in degrees and minutes: 4 30' R, 2R and 30' R alone (0-30R in attacks.csv). Ship contact 39 (p73) is this patrol craft, 'Torpedo Att Failed'.
+- attack: Attack 4
+  time: "1050"
+  date: 11 Aug 1945
+  position: "LAT 6-38.3N LONG 102-11.8E"
+  description: "'150 Ton - 3 masted junk'"
+  target_line: "Target Draft 6' Course (faint) Speed 1/4Kt Range 1000 (at firing)"
+  own_ship: "Speed 0 Course 200 Depth Surface Angle 180° (at firing)"
+  torpedo_detail: "Mark Torpedo 14-3A; Mark Exploder 6-5; Actuation Set Cont; Mark War Head 16"
+  remarks: >-
+    'This was a cold set up fired with a 0° gyro from #8 tube with a Mk 14-3A set on 0 feet at low power. The torpedo
+    gained running depth quickly and did not broach, but it did take a jump to the right before settling down causing it
+    to miss the target by about 30 feet being 80 feet to right of MOT.'
+  page: rg38-74806498/p85
+  note: The gyro row types 180 against the text's 0° gyro (a stern tube, own course 200). The first endorsement (p168) says the junk was later sunk with a demolition charge.

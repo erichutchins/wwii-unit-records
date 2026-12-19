@@ -1,0 +1,36 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# PINTADO's sheets are in zone H; the summary's times are zone I, one hour later on the clock.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    PINTADO fired six torpedoes at 2150-38 H (2250 I) at a SHOKAKU class carrier and saw the port destroyer blow up at
+    2153 H and sink at 2158 H; the summary has Akikaze, escorting Junyō, sunk by a submarine at 2255 I. The carrier
+    PINTADO took for a SHOKAKU class was Junyō; the summary records no hit on her
+  janac:
+    - {ship: AKIKAZE, date: 1944-11-03, type: Destroyer, tons: "1,300", lat_raw: 16-48N, lon_raw: 117-17E,
+       agent: PINTADO, probable: false, ref: janac:3/p17, appendix: janac:6/p29}
+- attack: Attack 2
+  record: J02
+  relation: probable
+  note: >-
+    Two ships of a three-ship convoy seen to blow up at 0008 and 0017 H (0108, 0117 I) after the 2355 H salvo; the
+    summary has both transports torpedoed at 0230 I about 200 nm south-east of Takao (the attack position is about
+    175 nm south-south-east). The summary's time is an hour or more after PINTADO's, and it says "enemy submarines"
+  janac:
+    - &t12 {ship: TRANSPORT NO 12, date: 1944-12-13, type: High Speed Transport, tons: "1,900e", lat_raw: 20-34N,
+       lon_raw: 118-45E, agent: PINTADO, probable: false, ref: janac:3/p20, appendix: janac:6/p29}
+    - &t104 {ship: TRANSPORT NO 104, date: 1944-12-13, type: Tank Landing Ship, tons: "1,900e", lat_raw: 20-34N,
+       lon_raw: 118-45E, agent: PINTADO, probable: false, ref: janac:3/p20, appendix: janac:6/p29}
+- attack: Attack 2
+  record: J03
+  relation: probable
+  note: As the J02 pairing
+  janac: [*t12, *t104]
+- attack: Attack 4
+  record: J03
+  relation: possible
+  note: >-
+    PINTADO claimed the third ship sunk at 0440 H after Attack 4 (one hit at 0251 H). The summary lists only the two
+    transports, and JANAC credits two ships, both at Attack 2's position: Attack 4's third ship has no separate
+    Japanese entry, so Attack 2's second ship and Attack 4's target may be one of the same two transports

@@ -1,0 +1,14 @@
+# USS FLYING FISH (SS-229). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: FLYING FISH
+hull: SS-229
+class: Gato
+kind: submarine
+silhouette: gato
+plain: "a fleet submarine of the Gato class, on her eleventh war patrol in August - October 1944: from Seeadler to the mouth of Davao Gulf (one convoy attack, 22 August, and about 40 depth charges that day), Mios Woendi, the Celebes Sea and Molucca Passage as lifeguard for the Morotai landings, and Convoy College, then home by Midway, where a friendly destroyer depth-charged her on 9 October"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 11, name: Eleventh War Patrol, dates: 9 Aug – 22 Oct 1944, area: "Seeadler Harbour with FLOUNDER by the Palau safety lane to Davao Gulf (Cape San Agustin, Calian Point: Attack 1 on a convoy outbound from Davao, 22 August), Mios Woendi (29 August - 1 September), then the Celebes Sea off Menado, Molucca Passage and the Morotai lifeguard station (15-24 September), the Luzon Strait area west of Luzon (27 September - 6 October), and by Midway (18 October) to Pearl Harbor (22 October)" }

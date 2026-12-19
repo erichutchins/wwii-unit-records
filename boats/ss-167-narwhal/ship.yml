@@ -4,7 +4,7 @@ hull: SS-167
 class: Narwhal       # the first of the two Narwhal-class boats (SS-167, SS-168)
 # no silhouette yet: silhouettes/silhouettes.yml has no Narwhal profile (gato and balao only)
 kind: submarine
-plain: "a large submarine of the Narwhal class: her first war patrol, February-March 1942, scouted Wake and sank a freighter north of Amami O Shima; her third war patrol, July-August 1942, round Etorofu in the Kurils, where she sank two small steamers and two sampans by gunfire, then off north-east Honshu, where she sank two freighters and took 125 depth charges in one day"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a large submarine of the Narwhal class: her first war patrol, February-March 1942, scouted Wake and sank a freighter north of Amami O Shima; her third war patrol, July-August 1942, round Etorofu in the Kurils, where she sank two small steamers and two sampans by gunfire, then off north-east Honshu, where she sank two freighters and took 125 depth charges in one day; her seventh, October-November 1943, landed a party and stores on Mindoro and cargo at Nasipit on Mindanao for the Philippine guerrillas and brought out 32 evacuees"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 max_kts: 17          # surfaced maximum, about 17 kn (Narwhal class); the check allows 30 nm of DR on top
 dives: false
 
@@ -13,3 +13,4 @@ map:
   periods:
     - { n: 1, name: First War Patrol, dates: 2 Feb 1942 – 28 Mar 1942, area: "Pearl Harbor, Midway, Wake (reconnaissance, 15-16 February), west of the Bonins (Attack 1, a tanker, 28 February), Amami O Shima and the Tokara Strait (Attack 2, 4 March), Tokuno Shima, east of Kikai Shima, east of the Nansei Shotō (Attack 3, a carrier, 9 March), Marcus, Midway, Pearl Harbor" }
     - { n: 3, name: Third War Patrol, dates: 9 Jul 1942 – 26 Aug 1942 }
+    - { n: 7, name: Seventh War Patrol, dates: 23 Oct 1943 – 22 Nov 1943, area: "Brisbane, the Solomons, north of New Guinea, Surigao Strait, the Mindanao Sea (Attack 1, a tanker, 10 November), Paluan Bay on Mindoro (a party landed, 13 November), Nasipit on Mindanao (cargo landed, 32 evacuees taken off, 15-16 November), Darwin" }

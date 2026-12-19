@@ -1,0 +1,17 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GRAYBACK and the summary both keep zone I (-9). JANAC (janac:6/p16) credits GRAYBACK with KOZUI MARU (14 October,
+# Passenger-Cargo, 7,072 tons, 27-35N 127-27E, Attack 2; janac:4/p45) and AWATA MARU (22 October, Attack 3). JANAC's
+# merchant list also has FUJI MARU (Transport, 9,138 tons) sunk by a United States submarine on 27 October at 28-25N
+# 128-04E, Attack 4's position, credited to no boat in the appendix (janac:4/p45). The summary has neither Kozui Maru
+# nor Fuji Maru, so neither is paired here.
+- attack: Attack 3
+  record: J01
+  relation: hit
+  note: >-
+    GRAYBACK fired six torpedoes at 0347 I on 22 October at 26-48N 124-56-20E at the converted 'ASAKA MARU' of a
+    two-ship convoy with three destroyers, saw one hit and heard four (p14, p36-p37). The summary has Awata Maru
+    torpedoed 140 miles west of Okinawa at 0348 I and sunk, with part of the 17th Division aboard; the position is
+    about 150 miles west of Okinawa. JANAC credits GRAYBACK with her at the sheet's position.
+  janac:
+    - {ship: AWATA MARU, date: 1943-10-22, type: Converted Light Cruiser, tons: "7,397", lat_raw: 26-48N, lon_raw: 124-56E,
+       agent: United States Submarine, probable: false, ref: janac:4/p45, appendix: janac:6/p16}

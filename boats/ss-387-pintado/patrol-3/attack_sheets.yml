@@ -1,0 +1,112 @@
+# The attack data sheets' words, as typed (section H, ATTACK DATA, pp. 32-39 of the report, scans p34-p41).
+# Hand-edited; the numbers are in attacks.csv. Each sheet runs over two scans: `page` (time, position, target and
+# own-ship data, type of attack) and `table_page` (one column per torpedo). attacks.csv cites `page`.
+# Units as typed: courses degrees (T), speeds kts, ranges yds, depths ft. The sheets type HIT OR MISS once across the
+# columns ("4 HITS", "3 HITS", "1 HIT", "MISS"), not per torpedo: attacks.csv leaves `hit` blank where the sheet gives
+# a count for the salvo, and writes Miss where the whole salvo missed. Firing intervals in seconds (10 written 10s).
+# Spread typed "1o DIVERGENT" on every sheet.
+
+- attack: Attack 1
+  time: "2150(H)"
+  date: 11/3/44
+  position: "LAT. 16-48N LONG. 117-17E"
+  description: Task force consisting of 1 CV, 3 DD and 1 CL.
+  sunk: 1 large destroyer, TERUTSUKI CLASS - 2300 tons (EC)
+  damaged: 1 CV, SHOKAKU CLASS - 29,800 tons - (EC)
+  determined_by: >-
+    Four timed hits heard at 1m-52s, 1m-58s, 2m-08s, 2m-18s after firing - one or two timing to the carrier for a
+    2200 yard torpedo run and the others timing to the destroyer for a 1600 yard torpedo run. Saw the DD blow up
+    forward at 2153(H) and saw it sink at 2158(H).
+  target_line: "TARGET DRAFT - COURSE 140oT SPEED 21 RANGE 3000 (AT FIRING)"
+  own_ship: "SPEED 4 COURSE 250oT DEPTH 64 ANGLE 0"
+  type_attack: >-
+    Night submerged periscope attack in bright moonlight preceeded by surface radar tracking to determine course,
+    speed and zig plan. Continuous bearings were introduced into the TDC during firing.
+  tubes: "1 2 3 4 5 6"
+  track: 74P
+  gyro: "355 352-20 350 347-30 347 345-30"
+  hits: 4 HITS
+  sea: "1"
+  overhaul: Submarine Base, Pearl Harbor, T.H.
+  page: rg38-74831581/p34
+  table_page: rg38-74831581/p35
+  note: >-
+    The narrative (p12) has the firing at 2150-38 and the track "75o port"; the sheet types 74P. The narrative's note
+    of 4 November (p13): "Two solutions are possible ... 2 hits in the carrier and two in the destroyer or 1 hit in
+    the carrier and 3 in the destroyer."
+
+- attack: Attack 2
+  time: "2355-13(H)"
+  date: 12/12/44
+  position: "LAT. 20-34N LONG. 118-45E"
+  description: 1 large AK and 1 medium AK in a convoy of 3 ships.
+  sunk: "1 large AK (EU) - 7500 tons - class unknown; 1 medium AK (EU) - 4000 tons - class unknown"
+  determined_by: >-
+    Observed one hit in the medium AK and two hits in the large AK. Observed one target blow up 10 minutes after the
+    attack and disappear from the radar screen. Observed the second target blow up 19 minutes after the attack and
+    also disappear from the radar screen. Range at time of explosions was less than 5500 yards.
+  target_line: "TARGET DRAFT - COURSE 220oT SPEED 14 RANGE 2400 (AT FIRING)"
+  own_ship: "SPEED 5 COURSE 310oT DEPTH Surface ANGLE -"
+  type_attack: >-
+    Night surface radar attack. Firing was by radar bearings initially, supplemented by visual bearings from the TBT.
+  tubes: "1 2 3 4 5 6"
+  track: "104P 105P 112P 115P 122P 126P"
+  gyro: "346-30 344-30 336-15 333-30 326 323-30"
+  hits: 3 HITS
+  sea: "5"
+  overhaul: Submarine Base - Pearl Harbor, T.H.
+  page: rg38-74831581/p36
+  table_page: rg38-74831581/p37
+  note: >-
+    The narrative (p22) has "a 105o port track, gyro angle 345, torpedo run 2400 yards" and a forward gyro regulator
+    and angle solver casualty that made the firing interval irregular (41 and 32 seconds in the table).
+
+- attack: Attack 3
+  time: "0003-25(H)"
+  date: 12/13/44
+  position: "LAT. 20-34N LONG. 118-45E"
+  description: 1 large AK, the third ship of attack #2.
+  sunk: None
+  damaged: None
+  determined_by: None - torpedoes missed.
+  target_line: "TARGET DRAFT - COURSE 080oT SPEED 14 RANGE 2300 (AT FIRING)"
+  own_ship: "SPEED 15 COURSE 120oT DEPTH Surface ANGLE -"
+  type_attack: Night surface radar attack using radar ranges and continuous TBT bearings during firing.
+  tubes: "7 8 9 10"
+  track: "90 91 92 94"
+  gyro: "229-30 230-30 231-45 233"
+  hits: MISS
+  sea: "5"
+  overhaul: Submarine Base, Pearl Harbor, T.H.
+  page: rg38-74831581/p38
+  table_page: rg38-74831581/p39
+  note: >-
+    The narrative (p23) has "Commenced firing 4 stern tubes at the third ship on a 95o starboard track, 230 gyro
+    angle, range 2300 yards" at 0003-20; the sheet's tracks are typed without a side (90 to 94). The table's firing
+    interval is headed "(00-02-52)".
+
+- attack: Attack 4
+  time: "0251(H)"
+  date: 12/13/44
+  position: "LAT. 20-07N LONG. 118-56E"
+  description: "1 large AK - Same as attack #3 (the line is struck through on the scan)"
+  sunk: 1 large AK (EU) - 7500 tons - class unknown
+  determined_by: >-
+    One timed hit which slowed target to 3 knots. During another approach on which we did not attack, about 1 1/2
+    hours later, target maneuvered radically and tried to put on a burst of speed which was evidently fatal. One hour
+    and 49 minutes after the initial attack it blew up and sank.
+  target_line: "TARGET DRAFT - COURSE 175oT SPEED 15 RANGE 2200 (AT FIRING)"
+  own_ship: "SPEED 9.3 COURSE 280oT DEPTH Surface ANGLE -"
+  type_attack: Night surface radar attack using radar ranges and continuous TBT bearings during firing.
+  tubes: "1 2 3 4 5 6"
+  track: "103P 105P 108P 112P 115P 118P"
+  gyro: "331-30 328-30 326 324 321-30 317"
+  hits: 1 HIT
+  sea: "5"
+  overhaul: U.S.S. FULTON - SAIPAN, M.I.
+  page: rg38-74831581/p40
+  table_page: rg38-74831581/p41
+  note: >-
+    Torpedoes 4-6 (set at 3 feet) erratic: the narrative (p24) has them seen "to broach, one turning to the right and
+    two turning hard to the left". The table's firing interval is headed "(02-50-24)". The target was last seen to
+    explode at 0440 (p25).

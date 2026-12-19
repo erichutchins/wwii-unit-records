@@ -1,0 +1,62 @@
+# The First War Patrol's particulars of attacks (scan p23), as typed: one table for the four attacks, no data sheets.
+# Hand-edited; the numbers are in attacks.csv. No times, tubes, gyro angles or courses are typed in the table; the
+# times are the narrative's (Yoke, Y (+12) at Midway; Item (Int), I (-9); How (Hypo), H (-8)).
+- attack: Attack 1
+  date: June 4
+  time: "1959 (Yoke), second torpedo 2016"
+  description: >-
+    The narrative (p06): 'Decided to come up to 120 feet and fire circulars' at the HIBIKI class destroyer that had
+    depth-charged her since 1422; a right circular, slow speed, from the bow tubes at 1959, an explosion 'like
+    torpedo hit' at 2004, and a right circular from the stern tubes at 2016.
+  tubes: "bow, then stern (the narrative)"
+  torpedo_detail: "No. Torps. Fired 2; Firing Int. -; Point of Aim Circular; Track angle -; Depth Setting 8'; Est. Draft 9'; Torp. Performance Ran in a circle; Est. Enemy Speed -"
+  hits: "Results One explosion"
+  remarks: "Evidence of Sinking: None, but no more depth charges were dropped"
+  page: rg38-74818335/p23
+  note: >-
+    No position is typed; positions.csv places the attack at the destroyer contact, 160 miles 320 T from Midway
+    (contacts table, p20). The table's attack numbers are kept as the attacks' refs.
+- attack: Attack 2
+  date: June 6
+  time: "0833 (Yoke)"
+  description: "One torpedo from the stern tubes, slow speed, at a periscope two miles on the port beam (the narrative, p08)."
+  torpedo_detail: "No. Torps. Fired 1; Firing Int. -; Point of Aim 6° ahead of periscope; Track angle 90; Depth Setting 45'; Est. Draft -; Torp. Performance Hot straight normal; Est. Enemy Speed 3"
+  hits: "Results Nil"
+  remarks: "Evidence of Sinking: None"
+  page: rg38-74818335/p23
+  note: The periscope contact (p20) is 115 miles 307 T from Midway; no position is typed for the attack.
+- attack: Attack 3
+  date: June 25
+  time: "1017 (Int), last torpedo 1020"
+  position: "24-46N 136-36E (the contacts table, p20)"
+  description: >-
+    'Empty whaler or tanker. Course 330. Speed 8 - 10' (p20). The narrative (p11): 'Fired three torpedoes from stern
+    tubes. No explosion heard in conning tower although a light cloud of smoke appeared along the ship's water line
+    making me think the torpedoes were running under and not exploding. ... Fired last torpedo in after tubes. ...
+    Sound man reported a hot straight run, torpedo hit making a loud explosion ... The ship was definitely identified
+    ... as the TOHAN MARU No.? (19,600 tons) shown on plate 19 in "Recognition of Japanese Merchantmen". The only other
+    possibility being the NISSHIN MARU shown on plate 95.'
+  torpedo_detail: "No. Torps. Fired 4; Firing Int. First 3 10 sec. last 3 min. later; Point of Aim MOT; Track angle 120; Depth Setting 12' for 1st 3 8' for last; Est. Draft 12'; Torp. Performance \" (hot straight normal); Est. Enemy Speed 8 & 10"
+  hits: "Results 1 sure 3 possible"
+  remarks: "Evidence of Sinking: Nothing could be sighted 25 minutes after explosions."
+  page: rg38-74818335/p23
+  note: >-
+    'last 3 min. later' is written as 180 seconds after the third torpedo. The number after 'No.' in the ship's name
+    is cut at the scan's edge (p11). Both torpedo rooms and the manoeuvring room reported two explosions after the
+    first three were fired (p11).
+- attack: Attack 4
+  date: July 6
+  time: "1804 (Hypo), second salvo 1807"
+  position: "28-37N, 127-36E (the 1741 sighting, p14)"
+  description: >-
+    'Transport. Course 225. Speed 16-18' (p20). The narrative (p14): 'Fired three straight bow shots. All apparently
+    missed. TDC did not check after firing. Range and speed over-estimated. ... Fired three more torpedoes all of
+    which hit. ... Raised periscope to observe target when a terrific explosion occurred very close aboard.'
+  torpedo_detail: "No. Torps. Fired 6; Firing Int. 1st 3 10 sec. second 3 10 & 20; Point of Aim MOT; Track angle 1st 3 95 last 3 140; Depth Setting 1st 3 20' last 3 15'; Est. Draft 20'; Torp. Performance \" (hot straight normal); Est. Enemy Speed 16 & 18"
+  hits: "Results 3 hits"
+  remarks: "Evidence of Sinking: None, but propeller no longer heard by sound after hits & ship could not survive 3 hits. Last explosion heard believed to be boilers"
+  page: rg38-74818335/p23
+  note: >-
+    The interval is written as time since each salvo's first torpedo (0, 10, 20 twice), reading '10 sec.' for the
+    first salvo as the gap between torpedoes. The 'terrific explosion ... very close aboard' and those after it are
+    entered in depths.csv as bombs and depth charges (p14-p15).
