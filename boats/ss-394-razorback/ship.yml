@@ -1,0 +1,14 @@
+# USS RAZORBACK (SS-394). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: RAZORBACK
+hull: SS-394
+class: Balao
+kind: submarine
+silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+plain: "a fleet submarine of the Balao class, on her fourth war patrol in May - June 1945: from Pearl Harbor by Midway to lifeguard stations off Tokyo Bay and the Kii Suido for the B-29 and fighter strikes, picking up a fighter pilot on 25 May and a B-29's crew on 5 June; one attack on a lugger, reported separately; back to Midway"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 20.25 kn (Balao); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 4, name: Fourth War Patrol, dates: 7 May – 27 Jun 1945 }
