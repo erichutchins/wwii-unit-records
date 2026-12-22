@@ -111,7 +111,7 @@ ning-hai: {method: none, note: "the ONI 41-42 plate is tone-shaded with stipple;
 # strip 0-5 ft above the bottom is dropped.
 iowa: {dark: 70, min_len: 40}
 yorktown: {min_len: 30}
-atlanta: {dark: 80, min_len: 35, drop: [[0, -5, 541, 1]]}
+atlanta: {method: skip, note: "redrawn by hand to its plate, part by part: the trace's lines no longer sit on it"}
 sangamon: {dark: 80, min_len: 40, inset: 8, drop: [[60, -19, 205, -13]]}
 casablanca: {method: none, note: "the FM 30-50 type sheet draws CASABLANCA as a solid black silhouette: nothing inside the outline"}
 benson-livermore: {dark: 60, min_len: 40, drop: [[0, -13, 348, 2]], note: "the lower hull's stipple is darkened under the scan's grey watermark; dropped below 13 ft"}
@@ -148,11 +148,11 @@ liberty: {method: none, note: "the plate's EC-2 profile is a solid silhouette: n
 gato: {method: none, note: "ONI 222-US draws the GATO's hull as dense black cross-hatching: no key lines inside the outline"}
 balao: {method: none, note: "ONI 222-US draws the BALAO's hull as dense black cross-hatching: no key lines inside the outline"}
 buckley: {method: none, note: "ONI 222-US prints the BUCKLEY nearly solid black with speckle: no key lines inside the outline"}
-fletcher: {dark: 120, min_len: 30, inset: 6}
+fletcher: {method: skip, note: "redrawn by hand to its plate, part by part: the trace's lines no longer sit on it"}
 ancon: {method: lines, dark: 130, min_len: 60}
 
 # Retraced 24 Nov 2026 from ONI 222-US at 400 dpi: longer runs only (the plates' strakes and stipple edges are many).
-southdakota: {min_len: 80, dark: 80, drop: [[0, -5, 700, 1]]}
-northcarolina: {min_len: 80, dark: 80, drop: [[0, -5, 750, 1]]}
-essex: {min_len: 80, dark: 80, drop: [[0, -5, 900, 1]]}
+southdakota: {method: skip, note: "redrawn by hand to its plate, part by part: the trace's lines no longer sit on it"}
+northcarolina: {method: skip, note: "redrawn by hand to its plate, part by part: the trace's lines no longer sit on it"}
+essex: {method: skip, note: "redrawn by hand to its plate, part by part: the trace's lines no longer sit on it"}
 sumner: {method: none, note: "ONI 222-US prints the SUMNER solid black: no key lines inside the outline"}

@@ -97,6 +97,26 @@ nara-morning-reports:
   used_for: army/stations.csv (source mr, regt, div)
   series_of: nara-catalog
 
+fold3-mr-1945:
+  title: US, Morning Reports, 1945 (Army companies, batteries and detachments)
+  by: Adjutant General's Office
+  kind: record
+  of: us
+  short: Fold3, Morning Reports 1945
+  held: Fold3 (Ancestry), from the microfilm of the 1945 morning reports (Record Group 64, National Personnel Records
+    Center, St. Louis); not in the National Archives Catalog
+  url: https://www.fold3.com/
+  rights: Public domain (records of the U.S. government); the scans are behind Fold3's subscription
+  cite: fold3-<image ID>      # e.g. fold3-754025378, the number in the scan's fold3.com/image/ address
+  match: '^fold3-(\d+)$'
+  link: https://www.fold3.com/image/{1}
+  used_for: army/stations.csv (source mr) for 1945, after the Catalog's run ends
+  note: >-
+    Fold3 groups the 1945 reports by month and reel (the reel numbers start again each month; March 1945 for the 19th
+    Tank Battalion is reel 317) and numbers each reel's images as pages; a row gives the reel and page in its note,
+    and the image ID links the scan. Fold3's name index holds only the men a report names, so a unit's run is found by
+    its reel, not by a man's serial number.
+
 nara-muster-rolls:
   title: Muster Rolls of U.S. Navy Ships, Stations, and Other Naval Activities, 1939–1949
   by: Bureau of Naval Personnel
@@ -650,6 +670,23 @@ lastampa:
     the Axis side's claims, not facts. Under the Salò Republic from September 1943. The OCR runs the
     columns together: find the bulletin by its number, then read it on the page image.
 
+lwoffz:
+  title: Career Summaries – Luftwaffe Officers 1935–1945 (four PDFs, A–F, G–K, L–R, S–Z; version of April 2024)
+  by: Michael Holm (ww2.dk)
+  kind: secondary
+  of: de
+  held: ww2.dk, The Luftwaffe, 1933–45
+  url: http://www.ww2.dk/lwoffz.html
+  rights: Free to view
+  cite: lwoffz:<SURNAME>, e.g. lwoffz:STAHL (the entry under the officer's surname, as the list spells it)
+  match: '^lwoffz:([A-ZÄÖÜ-]+)$'
+  link: http://www.ww2.dk/lwoffz.html
+  used_for: engagements/algiers-1943/claims.yml (the officers lost on the raids on Algiers, May and June 1943)
+  note: >-
+    A compilation of officers' careers and losses, officers only, with no source given entry by entry (the losses
+    read as though from the Quartermaster-General's returns). An NCO crew member does not appear. Each loss is a lead
+    to the return itself (BA-MA RL 2 III) until a primary record is read.
+
 skl-ktb:
   title: War Diary, German Naval Staff Operations Division (Kriegstagebuch der Seekriegsleitung, Teil A), 1943
   by: Seekriegsleitung; translated by the US Office of Naval Intelligence
@@ -1096,7 +1133,10 @@ taic-1:
   held: Internet Archive
   url: https://archive.org/details/japanese-aircraft-performance-characteristics-taic-manual
   rights: Public domain (U.S. government publication)
-  used_for: silhouettes/silhouettes.yml (TONY; the level-6 drawings' propeller diameters and blade counts for the Japanese types)
+  cite: taic-1/n<leaf>      # the Internet Archive's leaf, e.g. taic-1/n114 (JUDY 33, sheet 206C-2)
+  match: '^taic-1/n(\d+)$'
+  link: https://archive.org/details/japanese-aircraft-performance-characteristics-taic-manual/page/n{1}/mode/1up
+  used_for: silhouettes/silhouettes.yml (TONY; the level-6 drawings' propeller diameters and blade counts for the Japanese types); air/aircraft.yml (JUDY 33)
 
 pby-5a-erection:
   title: Erection and Maintenance Instructions for Model PBY-5A Airplane (June 1942)
@@ -1295,6 +1335,18 @@ oni-54:
   of: us
   rights: Public domain (U.S. government publication)
   used_for: silhouettes/silhouettes.yml (each ship's heights and length, as its plate prints them)
+
+oni-31ss:
+  title: ONI 31SS (Rev. 1), Submarine Sighting Guide (April 1955)
+  by: Office of Naval Intelligence, Department of the Navy
+  kind: reference
+  of: us
+  held: Navy Department Library, Naval History and Heritage Command (online reading room, PDF; Library of Congress call
+    number VA52.A92); a copy of the PDF is in the cache bucket, wwii-cache "Spec VA52.A92 ONI 31SS Rev.1.pdf.pdf"
+  url: https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/submarine-sighting-guide-oni-31ss-rev--1.html
+  rights: Public domain (U.S. government publication)
+  used_for: >-
+    silhouettes/silhouettes.yml (German TYPE VII-C class, p. 5, no. 48: the type-viic profile, for U-385)
 
 oni-222-us:
   title: ONI 222-US, Recognition Manual, United States Naval Vessels (issued 1 September 1945)
