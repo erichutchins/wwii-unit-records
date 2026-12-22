@@ -1,9 +1,9 @@
-# USS Solar (DE-221): her war diaries, September 1944 - October 1945. Hand-edited; see boats/ss-385-bang/ship.yml.
+# USS Solar (DE-221): her war diaries, February 1944 - October 1945. Hand-edited; see boats/ss-385-bang/ship.yml.
 name: Solar
 hull: DE-221
 class: Buckley
 kind: destroyer escort
-plain: "a destroyer escort of the Buckley class that screened convoys between the United States and North Africa, followed through her war diaries"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+plain: "a destroyer escort of the Buckley class that screened convoys between the United States and North Africa, followed through her war diaries from her commissioning"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
 # Her war history (NARA 77691503) gives 23 kn, a Buckley's turbo-electric top speed; the diaries' own legs run at
 # convoy speed, 10-12 kn.
 max_kts: 23.0
@@ -12,14 +12,15 @@ silhouette: buckley     # her class's profile in silhouettes/silhouettes.yml (ON
 
 map:
   title: USS Solar (DE-221)
-  heading: USS Solar (DE-221) — September 1944 to October 1945
-  intro: "Every position USS Solar reported in her war diaries from September 1944 to October 1945: four Atlantic convoys
-    to North Africa and back (GUS-50 home, UGS-57/GUS-57, UGS-72/GUS-74 and UGS-84/GUS-86), training off Norfolk,
-    New London and Casco Bay, then Guantanamo, Miami and Navy Day at Baltimore. Transcribed from the "
+  heading: USS Solar (DE-221) — February 1944 to October 1945
+  intro: "Every position USS Solar reported in her war diaries from her commissioning in February 1944 to October 1945: shakedown at
+    Bermuda, the screen of RANGER and CARD to Casablanca and back (April-May 1944), Atlantic convoys to North Africa and
+    back (GUS-43 home, UGS-50 out, GUS-50 home, UGS-57/GUS-57, UGS-72/GUS-74 and UGS-84/GUS-86), an escort to Naples
+    (August 1944), training off Norfolk, New London and Casco Bay, then Guantanamo, Miami and Navy Day at Baltimore. Transcribed from the "
   introLink: National Archives scans
   introEnd: . Click any point to see the page it came from.
   periods:
-    - { n: 1, name: War diaries, dates: 1 Sep 1944 – 31 Oct 1945, area: North Atlantic · Mediterranean · U.S. East Coast · Caribbean,
+    - { n: 1, name: War diaries, dates: 15 Feb 1944 – 31 Oct 1945, area: North Atlantic · Mediterranean · U.S. East Coast · Caribbean,
         co: Lt. Cdr. H. A. Hull; Lt. Cdr. W. F. Grubbs; Lt. Donough Prince (acting); George R. Brines }
   home: [[-82.0, 44.0], [16.0, 18.0]]
   rotate: 35     # centre the projection on the Atlantic (the Pacific ships use the default, 160E)
@@ -28,6 +29,9 @@ map:
     - { name: Gibraltar, lon: -5.35, lat: 36.13 }
     - { name: Bizerte, lon: 9.87, lat: 37.27 }
     - { name: Palermo, lon: 13.37, lat: 38.13 }
+    - { name: Casablanca, lon: -7.62, lat: 33.6 }
+    - { name: Algiers, lon: 3.07, lat: 36.78 }
+    - { name: Naples, lon: 14.25, lat: 40.83 }
     - { name: Boston, lon: -71.03, lat: 42.35 }
     - { name: Casco Bay, lon: -70.22, lat: 43.68 }
     - { name: New York, lon: -74.0, lat: 40.7 }
