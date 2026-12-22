@@ -1,0 +1,34 @@
+# The Japanese record of SALMON's Third War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Naval General Staff's daily summary of escort and anti-submarine events for May 1942 (大東亜戦争経過概要
+# (護衛対潜関係), jacar:C16120656900), as transcribed in convoys/attacked-ships.csv. It has the repair ship Asahi torpedoed
+# SSE of Camranh Bay on the night of 25 May (J01) and Ganges Maru sunk east of Camranh Bay on the night of 28 May (J02).
+# Nothing in it answers Attack 3 (28 May, two misses at a stopped freighter) or the small freighter of p27 that SALMON
+# chased without firing.
+- id: J01
+  source: jacar:C16120656900
+  page: p11
+  ship: 朝日 (Asahi)
+  event: sank
+  date: 1942-05-25
+  time: '2350'
+  zone: I
+  place: カムラン湾ノSSE120′ (120 nm SSE of Camranh Bay)
+  original: 朝日ハカムラン湾ノSSE120′附近ニテ敵潜ノ雷撃ヲ受ク 0103/26 朝日沈没
+  translation: Asahi was torpedoed by an enemy submarine about 120 nm SSE of Camranh Bay; Asahi sank at 0103 on the 26th
+  note: >-
+    Repair ship (工作艦), escorted by the 9th Destroyer Division (9ch護衛), out of Shōnan (Singapore) on 22 May
+- id: J02
+  source: jacar:C16120656900
+  page: p12
+  ship: ガンヂス丸 (Ganges Maru)
+  event: sank
+  date: 1942-05-28
+  time: 夜
+  zone: I
+  place: カムラン湾E (east of Camranh Bay)
+  original: ガンヂス丸ハカムラン湾Eニテ敵潜ノ攻撃ヲ受ク 所在chニテ救助中 沈没 海南島ヨリ西貢ニ向ケ航行中
+  translation: >-
+    Ganges Maru was attacked by an enemy submarine east of Camranh Bay; sank while the destroyers on the spot were
+    rescuing; on passage from Hainan Island to Saigon
+  note: >-
+    Timed only "night" (夜)

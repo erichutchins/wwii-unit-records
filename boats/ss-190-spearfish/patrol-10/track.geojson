@@ -1,0 +1,637 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 10,
+    "start": "1944-01-17T22:30Z",
+    "end": "1944-02-29T20:45Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.3
+     ],
+     [
+      -169.5333,
+      16.7333
+     ],
+     [
+      -169.5333,
+      16.7333
+     ],
+     [
+      166.6167,
+      21.2833
+     ],
+     [
+      149.3,
+      21.25
+     ],
+     [
+      122.25,
+      20.5
+     ],
+     [
+      121.0833,
+      20.8333
+     ],
+     [
+      120.4167,
+      20.6333
+     ],
+     [
+      119.4,
+      21.6
+     ],
+     [
+      119.2167,
+      21.8833
+     ],
+     [
+      119.1167,
+      21.0
+     ],
+     [
+      117.7833,
+      20.5167
+     ],
+     [
+      120.6667,
+      20.5833
+     ],
+     [
+      121.5,
+      20.4167
+     ],
+     [
+      140.8333,
+      25.8333
+     ],
+     [
+      142.0833,
+      25.5833
+     ],
+     [
+      -157.95,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-17T22:30Z",
+    "lat_raw": "21-18N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-01-17 1300(VW)",
+    "page": "rg38-78359455/p02",
+    "note": "'Underway for tenth patrol, in company with Seal, escorted by PC 1081, enroute Johnston.'",
+    "fix": "Pearl Harbor entrance, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrived Johnston",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-20T00:00Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-32W",
+    "typed": " ",
+    "local": "1944-01-19 1330(WX)",
+    "page": "rg38-78359455/p02",
+    "note": "'Arrived Johnston Island. Topped off with fuel, lub, and water.'",
+    "fix": "Johnston Island, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5333,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Johnston",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-20T04:00Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-32W",
+    "typed": " ",
+    "local": "1944-01-19 1730(WX)",
+    "page": "rg38-78359455/p02",
+    "note": "'Underway for patrol area, air escort till dark.'",
+    "fix": "Johnston Island, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5333,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "north of Wake",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-25T01:00Z",
+    "lat_raw": "21-17N",
+    "lon_raw": "166-37E",
+    "typed": " ",
+    "local": "1944-01-25 1200(L)",
+    "page": "rg38-78359455/p03",
+    "note": "'Passing 120 north of Wake Island, bucking heavy swells, spent most of the day submerged.' No time or zone typed (21 January is typed Y, 27 January L; the date was set ahead to 23 January at midnight on the 21st).",
+    "fix": "placed 120 miles north of Wake Island (19-17N 166-37E) (assumed); noon and zone L assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6167,
+     21.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1 convoy",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-29T20:25Z",
+    "lat_raw": "21-15N",
+    "lon_raw": "149-18E",
+    "typed": "21-15 149-18",
+    "local": "1944-01-30 0625(K)",
+    "page": "rg38-78359455/p13",
+    "note": "Ship contacts table: 1103 (K) 30 Jan, 'Convoy, 3AKS & 2 escorts', 25,000 yards, 160, 7.5, SD, 'Attacked.' Narrative (p03): 0625 '200 miles northeast of northernmost Marianas ... sighted smoke bearing 300\u00b0 T.' The table's position and time are the attack's; the row is dated at first sight.",
+    "fix": "the table's header types Lat (N) and Long (E); ship-contact position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.3,
+     21.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-30T01:03Z",
+    "lat_raw": "21-15N",
+    "lon_raw": "149-18E",
+    "typed": "21\u00b0-15' N 149\u00b0-18' E",
+    "local": "1944-01-30 1103(K)",
+    "page": "rg38-78359455/p14",
+    "note": "Torpedo Attack No. 1, typed 0103 (Z): 'Convoy of three merchantmen, two corvette type escorts ... Ship Damaged: One AK, similiar Lima Maru, 7098 tons ... (This ship sunk in attack #2). Damage Determined By: Two timed hits. Six hours later saw ship dead in water.' Narrative (p04): 1103 'fired the four stern tubes (MK 18's) at the port wing ship, range 1200 yards'; 1104 'Two timed hits'.",
+    "fix": "the form's time is GCT (0103 Z); zone K (-10) from the narrative"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.3,
+     21.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-30T12:33Z",
+    "lat_raw": "21-15N",
+    "lon_raw": "149-18E",
+    "typed": "21-15' N 149-18' E",
+    "local": "1944-01-30 2233(K)",
+    "page": "rg38-78359455/p16",
+    "note": "Torpedo Attack No. 2, typed 1233 (Z): 'Lima Maru, stopped as result of damage from torpedo attack #1. Aden Maru ... drawing alongside ... Ships Sunk: One AK similiar Lima Maru, 7098 ton ... One AK, similiar Aden Maru, 5901 ton ... One corvette type escort vessel, estimated 500 tons.' Narrative (p05): 'Two tremendous pillars of fire rose 1000 feet in the air ... \"They have all disappeared\".' The form repeats Attack 1's position.",
+    "fix": "the form's time is GCT (1233 Z); the form repeats Attack 1's position (the targets had drifted, stopped, about 18,000 yards from the boat at 1700)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.3,
+     21.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Batan landfall",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-06T20:10Z",
+    "lat_raw": "20-30N",
+    "lon_raw": "122-15E",
+    "typed": " ",
+    "local": "1944-02-07 0410(H)",
+    "page": "rg38-78359455/p06",
+    "note": "'SJ PPI landfall on Bataan Islands, range 40,000 yards.' 0530: 'Submerged for passage through Bashi Channel, into South China Sea.'",
+    "fix": "placed about 20 miles east of the Batan Islands (20-27N 121-58E) (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.25,
+     20.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "surfaced west of Bashi",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-07T10:35Z",
+    "lat_raw": "20-50N",
+    "lon_raw": "121-05E",
+    "typed": " ",
+    "local": "1944-02-07 1835(H)",
+    "page": "rg38-78359455/p06",
+    "note": "'Surfaced, headed for Philippines - Formosa traffic route.' No position typed.",
+    "fix": "placed at the western end of the Bashi Channel, about 13 hours submerged at 2-3 knots from the 0530 dive (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.0833,
+     20.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-08T02:42Z",
+    "lat_raw": "20-38N",
+    "lon_raw": "120-25E",
+    "typed": "20-38 120-25E",
+    "local": "1944-02-08 1042(H)",
+    "page": "rg38-78359455/p13",
+    "note": "Mavis, 6 mi., 180, periscope. Narrative (p07): 1045 'Sighted Mavis type flying boat, flying from Formosa to Philippines. Moved west three miles to get on his track.'",
+    "fix": "latitude typed without N"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4167,
+     20.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 2",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-10T04:40Z",
+    "lat_raw": "21-36N",
+    "lon_raw": "119-24E",
+    "local": "1944-02-10 1240(H)",
+    "page": "rg38-78359455/p13",
+    "note": "2 eng. bomber, 6 mi., 000, periscope. Narrative (p07): 'Sighted two engine bomber flying south.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.4,
+     21.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2 convoy",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-02-10T10:59Z",
+    "lat_raw": "21-53N",
+    "lon_raw": "119-13E",
+    "typed": "21-53 119-13",
+    "local": "1944-02-10 1859(H)",
+    "page": "rg38-78359455/p13",
+    "note": "Ship contacts table: 2146 (H) 10 Feb, 'Convoy, 3AKS, 1 AP, 2 DD's & escorts', 15,000 yards, 045, 7.0, R, 'Attacked.' Narrative (p07): 1859 'PPI contact bearing 290\u00b0 T, range 14,000 yards ... course 045\u00b0 T, speed 6.5 knots'. The table's position and time are the attack's.",
+    "fix": "ship-contact position (the attack's)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.2167,
+     21.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-10T13:46Z",
+    "lat_raw": "21-53N",
+    "lon_raw": "119-13E",
+    "typed": "21\u00b0-53 N 119\u00b0-13' E",
+    "local": "1944-02-10 2146(H)",
+    "page": "rg38-78359455/p18",
+    "note": "Torpedo Attack #3, typed 1340 (Z): 'Convoy of one AP, 3 AK's, 2 DD's and other escorts ... Ships Sunk: One AP, exact identification uncertain, estimated 8500 ton. Ship Damaged: One AK, type unknown, estimated 5500 ton.' Narrative (p07-p08): 2146 'fired the four bow tubes at the major target, who was now seen to be a large passenger freighter ... two minutes after the hits the smoke suddenly disappeared and there was no ship there'.",
+    "fix": "the form's 1340 (Z) is 2140 H; the narrative types 2146 (H), taken"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.2167,
+     21.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3 convoy",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-02-10T15:20Z",
+    "lat_raw": "21-00N",
+    "lon_raw": "119-07E",
+    "typed": "21-00 119-07",
+    "local": "1944-02-10 2320(H)",
+    "page": "rg38-78359455/p13",
+    "note": "Ship contacts table: 0243 (H) 11 Feb, 'Convoy, 6 or 7 AKS, 4 or 5 escorts', 24,000 yards, 190, 7.5, R, 'Attacked.' Narrative (p09): 2320 'PPI contact bearing 200\u00b0 T, range 25,000 yards'; 'a Takoa-Philippine convoy. At least eleven vessels in this one, course 190\u00b0 T, speed 8 knots.'",
+    "fix": "ship-contact position (the attack's)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.1167,
+     21.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-10T18:43Z",
+    "lat_raw": "21-00N",
+    "lon_raw": "119-07E",
+    "typed": "21\u00b0-00'N 119\u00b0-07' E",
+    "local": "1944-02-11 0243(H)",
+    "page": "rg38-78359455/p20",
+    "note": "Torpedo Attack #4, typed 1843 (Z) Feb. 10 and 0243 (H) Feb. 11: 'Convoy of eleven ships (AK's and escorts) ... Ships Damaged: One AK, estimated 6000 ton, type unknown. Damage Determined By: One timed hit.' Narrative (p09): 'fired the four bow tubes at the trailing AK, range 5800 yards, 130 track, in low power'.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.1167,
+     21.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 3",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-02-11T13:57Z",
+    "lat_raw": "21-37N",
+    "lon_raw": "107-58E",
+    "local": "1944-02-11 2157(H)",
+    "page": "rg38-78359455/p13",
+    "note": "'?', 10 mi., PPI of SJ radar: 'Dove'. Narrative (p10): 2211 'Aircraft contact on PPI (rapid change of range and bearing). Submerged.'",
+    "fix": "longitude typed 107-58E, in the Gulf of Tonkin, 650 miles from her; 117-58E would fit but is not certain"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.9667,
+     21.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4 convoy",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-02-12T03:00Z",
+    "lat_raw": "20-31N",
+    "lon_raw": "117-47E",
+    "typed": "20-31 117-47",
+    "local": "1944-02-12 1100(H)",
+    "page": "rg38-78359455/p13",
+    "note": "Ship contacts table: 1100 (H) 12 Feb, 'Convoy, 4 AKS, 1 DD, 1 AS AK.', 14,000 yards, 045, 7.5, PD, 'Attacked.' Narrative (p10): 'base course 045 T (Singapore-Takoa again!)'.",
+    "fix": "ship-contact position (the attack's)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.7833,
+     20.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-12T04:13Z",
+    "lat_raw": "20-31N",
+    "lon_raw": "117-47E",
+    "typed": "20\u00b0-31' N 117\u00b0-47' E",
+    "local": "1944-02-12 1213(H)",
+    "page": "rg38-78359455/p22",
+    "note": "Torpedo Attack #5, typed 0413 (Z) and 1213 (H): 'Convoy of four AK's, one DD and one AS vessel ... Ships Sunk: One AK, similiar Bordeau Maru, 6586 tons ... TWO timed hits ... Twenty four minutes later heard very distinct breaking up and sinking noises'. Narrative (p10-p11): 'fired the four stern tubes (MK 18 torpedoes) at the leading starboard AK'.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.7833,
+     20.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "south of Formosa",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-12T22:45Z",
+    "lat_raw": "20-35N",
+    "lon_raw": "120-40E",
+    "typed": " ",
+    "local": "1944-02-13 0645(H)",
+    "page": "rg38-78359455/p11",
+    "note": "'Headed for Bashi Channel, on surface and four engines. Ninety miles south of Formosa.' 0645: 'Avoided one sampan.' 0830: 'Submerged for approach to Bataan Islands.'",
+    "fix": "placed 90 miles south of Formosa's southern cape (21-54N 120-51E) (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6667,
+     20.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Batan landfall",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-13T18:00Z",
+    "lat_raw": "20-25N",
+    "lon_raw": "121-30E",
+    "typed": " ",
+    "local": "1944-02-14 0200(H)",
+    "page": "rg38-78359455/p12",
+    "note": "'PPI landfall on Bataan Islands, 50,000 yards.' 0530: 'Completed passage Bashi Channel'.",
+    "fix": "placed about 25 miles west of the Batan Islands, bound east (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5,
+     20.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Kita Io Shima landfall",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-18T17:00Z",
+    "lat_raw": "25-50N",
+    "lon_raw": "140-50E",
+    "typed": " ",
+    "local": "1944-02-19 0200(I)",
+    "page": "rg38-78359455/p12",
+    "note": "'PPI landfall on KITA IO SHIMA (2630 foot volcano) at 75,000 yards. Passed through KAZAN RETTO. Dove at dawn as we were 90 miles south of CHICHI JIMA (Bonin) airfields'.",
+    "fix": "placed about 37 miles west of Kita I\u014d Jima (25-26N 141-17E), bound east (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.8333,
+     25.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dove 90 miles S of Chichi Jima",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-18T21:00Z",
+    "lat_raw": "25-35N",
+    "lon_raw": "142-05E",
+    "typed": " ",
+    "local": "1944-02-19 0600(I)",
+    "page": "rg38-78359455/p12",
+    "note": "'Dove at dawn as we were 90 miles south of CHICHI JIMA (Bonin) airfields, bucking heavy seas'. No time typed; dawn, 0600 assumed.",
+    "fix": "placed 90 miles south of Chichi Jima (27-05N 142-12E) (assumed); dawn, time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0833,
+     25.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "moored Pearl",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-02-29T20:45Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-57W",
+    "typed": " ",
+    "local": "1944-02-29 1115(VW)",
+    "page": "rg38-78359455/p12",
+    "note": "'Moored S/M Base, Pearl Harbor.'",
+    "fix": "Pearl Harbor, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.95,
+     21.35
+    ]
+   }
+  }
+ ]
+}

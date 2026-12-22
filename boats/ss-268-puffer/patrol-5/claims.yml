@@ -1,0 +1,40 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# PUFFER kept zone H (-8); the Japanese records keep zone I (-9), an hour ahead. JANAC (janac:6/p32) credits PUFFER with
+# TEIKON MARU alone. Attack 1 (29 July, six torpedoes missed off Labuan Bini Point, Borneo) claimed nothing. Attack 3
+# (7 August, 1245 H, a freighter off the west coast of Zamboanga that 'disintegrated in a cloud of smoke', p25) has no
+# entry in the August summary at that place: its ship sunk SW of Mindanao at about 1330 I that day, Sanju(?) Maru with
+# 1,650 troops, is JANAC's SANJU MARU, credited to BLUEGILL at 6-04N 124-22E (janac:6/p7). A tanker PUFFER saw burning
+# and drifting off Itbayat at 0040 H on 16 August (Ship 31, p39, p45) is not an attack; the nearest record is JANAC's
+# BUTSU MARU, a tanker lost by marine casualty on 13 August at 20-16N 121-52E (janac:4/p64).
+- attack: Attack 2(a)
+  record: J01
+  relation: hit
+  note: >-
+    PUFFER fired six bow torpedoes at 1043 H (1143 I) on 1 August at the ship she took for the submarine tender
+    Tsurugisaki or Takasaki, escorted by two minelayers, and heard and saw two hits, at 1044-21 and 1044-51 H (p18). The
+    summary has Sunosaki torpedoed at 1145 I and beached on the south coast of Tawi Tawi, PUFFER's target being headed
+    for Tawi Tawi Bay. PUFFER claimed her sunk from her stopped screws and breaking-up noises (p21, p49)
+- attack: Attack 4(a)
+  record: J02
+  relation: hit
+  note: >-
+    Three bow torpedoes at 0631 H (0731 I) on 12 August at the leading tanker of the seaward column of a convoy passing
+    Cape Calavite, Mindoro; two hits, at 0631-41 and 0631-45 H, and the tanker burst into flames (p33). The chart has
+    MI-11's loss at 0733 I, two minutes after the hits, and its position N1?-15 E12?-11 fits the attack's 13-17N
+    120-07.8E. PUFFER claimed this tanker damaged (p55)
+  janac:
+    - {ship: TEIKON MARU, date: 1944-08-12, type: Tanker, tons: "5,113", lat_raw: 13-17N, lon_raw: 120-07E,
+       agent: PUFFER, probable: false, ref: janac:4/p64, appendix: janac:6/p32}
+- attack: Attack 4(b)
+  record: J02
+  relation: hit
+  note: >-
+    Three stern torpedoes at 0636-48 to 0637-07 H at a freighter-passenger ship crossing astern; two hits on her and,
+    at 0638-30 H, a third heard that turned out to be in the bow of the second tanker (p34). PUFFER claimed the
+    freighter sunk and the second tanker damaged (p56). The chart has Jinpō Maru slightly damaged (小破) and no
+    freighter lost. JANAC lists SHIMPO MARU, a tanker, sunk at the same time and place, the agent a submarine but no
+    boat named; both damaged tankers drifted toward the beach at Cape Calavite (p35), and on 17 August BLUEFISH fired a
+    torpedo into a tanker aground in Calavite Pass (boats/ss-222-bluefish/patrol-6)
+  janac:
+    - {ship: SHIMPO MARU, date: 1944-08-12, type: Tanker, tons: "5,135", lat_raw: 13-17N, lon_raw: 120-07E,
+       agent: Submarine, probable: false, ref: janac:4/p64}

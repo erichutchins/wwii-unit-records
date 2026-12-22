@@ -1,0 +1,18 @@
+# USS GUITARRO (SS-363). Hand-edited; see boats/ss-385-bang/ship.yml.
+# Class: the report doesn't name it; SS-363 was one of the Manitowoc-built boats of the Gato class, as boats/ss-364-hammerhead.
+name: GUITARRO
+hull: SS-363
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class: her first war patrol, off the east coast of Formosa in May-June 1944, claimed a cargo ship, a tanker and a destroyer; her second, off the west coast of Luzon in August 1944 with RATON, sank the escort ship Kusagaki, the tanker Shinei Maru and a cargo ship; her third war patrol, from Fremantle by Lombok and the Sibutu Passage to Mindoro Strait and the west coast of Luzon in October-November 1944, in a coordinated attack group with BREAM and RATON, when she sank an ammunition ship and a troop transport and torpedoed the heavy cruiser Kumano; her fifth, from Fremantle in April-May 1945, laid mines on a special mission in the South China Sea and patrolled the coasts of Hainan without an attack"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 7 May 1944 – 27 Jun 1944, area: "Pearl Harbor by Midway and the Nanpō Shotō to the east coast of Formosa (Keelung, Yonaguni and Iriomote, Kasho To) and the Bashi Channel; then by the Molucca Passage and Timor to Darwin and Fremantle" }
+    - { n: 2, name: Second War Patrol, dates: 21 Jul 1944 – 8 Sep 1944, area: "Fremantle by Exmouth Gulf, Lombok, Makassar Strait and the Sibutu Passage to the west coast of Luzon (Botolan Point, the Capones Islands, Cape Bolinao) and Cape Calavite, with RATON; back by the Sibutu Passage and Lombok" }
+    - { n: 3, name: Third War Patrol, dates: 8 Oct 1944 – 16 Nov 1944, area: "Fremantle by Exmouth Gulf, Lombok and Makassar Strait, the Sibutu Passage and the Sulu Sea to Mindoro Strait, Cape Calavite and Lubang, then the west coast of Luzon (Bolinao, Dasol Bay, the Capones Islands); back by the Sulu Sea, the Sibutu Passage, Makassar Strait and Lombok" }
+    - { n: 5, name: Fifth War Patrol, dates: 9 Apr 1945 – 8 Jun 1945, area: "Fremantle by Exmouth Gulf, Lombok and Karimata Strait (a special mission, 19-20 April), the Natuna Islands to the south and west coasts of Hainan (Gaalong, Yulinkan and Samah Bays, Southwest Point, Leong Soi Bay); then by Pratas and Balintang Channel to Saipan and Pearl Harbor (places in words, assumed)" }

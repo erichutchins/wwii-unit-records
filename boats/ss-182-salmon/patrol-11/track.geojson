@@ -1,0 +1,954 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 11,
+    "start": "1944-09-24T21:30Z",
+    "end": "1944-11-03T10:50Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      145.75,
+      15.2333
+     ],
+     [
+      145.75,
+      15.2333
+     ],
+     [
+      123.6333,
+      24.6333
+     ],
+     [
+      123.6,
+      24.5667
+     ],
+     [
+      123.6,
+      24.6
+     ],
+     [
+      123.6667,
+      23.8333
+     ],
+     [
+      123.4667,
+      23.6667
+     ],
+     [
+      123.5333,
+      24.5333
+     ],
+     [
+      123.3333,
+      24.35
+     ],
+     [
+      123.7,
+      24.4167
+     ],
+     [
+      123.5,
+      23.8
+     ],
+     [
+      123.5167,
+      24.4
+     ],
+     [
+      123.5,
+      24.5
+     ],
+     [
+      124.25,
+      24.4167
+     ],
+     [
+      123.6667,
+      24.5833
+     ],
+     [
+      123.8667,
+      24.55
+     ],
+     [
+      124.1667,
+      24.6667
+     ],
+     [
+      124.4333,
+      24.4333
+     ],
+     [
+      125.55,
+      24.55
+     ],
+     [
+      121.6667,
+      23.9167
+     ],
+     [
+      128.3167,
+      25.1167
+     ],
+     [
+      132.75,
+      29.4167
+     ],
+     [
+      134.45,
+      28.4167
+     ],
+     [
+      136.2667,
+      26.5667
+     ],
+     [
+      145.75,
+      15.2333
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-09-24T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "local": "1944-09-24 1200(VW)",
+    "page": "rg38-74841537/p04",
+    "note": "Enroute from Pearl to Saipan as a member of a coordinated attack group with the SILVERSIDES and TRIGGER; Commander COYE, in the SILVERSIDES, Group Commander. (No time typed; noon assumed.)",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Saipan",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-03T01:00Z",
+    "lat_raw": "15-14N",
+    "lon_raw": "145-45E",
+    "local": "1944-10-03 1200(L)",
+    "page": "rg38-74841537/p05",
+    "note": "Alongside U.S.S. FULTON in Tanapag Harbor, Saipan. (No time typed; noon assumed.)",
+    "fix": "port position (Tanapag, placed), not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.75,
+     15.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Saipan",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-04T08:00Z",
+    "lat_raw": "15-14N",
+    "lon_raw": "145-45E",
+    "local": "1944-10-04 1700(I)",
+    "page": "rg38-74841537/p05",
+    "note": "Departed Saipan in company with SILVERSIDES enroute assigned patrol area. Course 240\u00b0(T), speed thirteen knots.",
+    "fix": "port position (Tanapag, placed), not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.75,
+     15.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-10T22:50Z",
+    "lat_raw": "24-38N",
+    "lon_raw": "123-38E",
+    "typed": "24-38N 128-38E",
+    "local": "1944-10-11 0750(I)",
+    "page": "rg38-74841537/p19",
+    "note": "Aircraft Contact #1 (0750 zone -9): Betty",
+    "fix": "the table types 128-38E; the narrative (p06) has 123-38E, and the boat was off Yonakuni Jima"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.6333,
+     24.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-11T06:40Z",
+    "lat_raw": "24-34N",
+    "lon_raw": "123-36E",
+    "local": "1944-10-11 1540(I)",
+    "page": "rg38-74841537/p19",
+    "note": "Aircraft Contact #2 (1540 zone -9): Betty",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.6,
+     24.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-11T08:20Z",
+    "lat_raw": "24-36N",
+    "lon_raw": "123-36E",
+    "local": "1944-10-11 1720(I)",
+    "page": "rg38-74841537/p19",
+    "note": "Aircraft Contact #3 (1720 zone -9): Fighter",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.6,
+     24.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-11T23:43Z",
+    "lat_raw": "23-50N",
+    "lon_raw": "123-40E",
+    "local": "1944-10-12 0843(I)",
+    "page": "rg38-74841537/p19",
+    "note": "Aircraft Contact #4 (0843 zone -9): Betty",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.6667,
+     23.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-12T09:10Z",
+    "lat_raw": "23-40N",
+    "lon_raw": "123-28E",
+    "local": "1944-10-12 1810(I)",
+    "page": "rg38-74841537/p19",
+    "note": "Aircraft Contact #5 (1810 zone -9): 6 Unk",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4667,
+     23.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-13T05:35Z",
+    "lat_raw": "24-32N",
+    "lon_raw": "123-32E",
+    "typed": "24-32N 128-32E",
+    "local": "1944-10-13 1435(I)",
+    "page": "rg38-74841537/p19",
+    "note": "Aircraft Contact #6 (1435 zone -9): 3 SB2C",
+    "fix": "typed 128-32E in the table and the narrative (p06); the contacts either side are at 123-20E to 123-40E, so 123-32E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.5333,
+     24.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-14T02:15Z",
+    "lat_raw": "24-21N",
+    "lon_raw": "123-20E",
+    "local": "1944-10-14 1115(I)",
+    "page": "rg38-74841537/p20",
+    "note": "Aircraft Contact #7 (1115 zone -9): Unk",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.3333,
+     24.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-10-14T22:15Z",
+    "lat_raw": "24-23N",
+    "lon_raw": "123-34E",
+    "local": "1944-10-15 0715(I)",
+    "page": "rg38-74841537/p18",
+    "note": "Two Sampans, 12,000, 290\u00b0, Periscope Sight",
+    "fix": "ship-contact positions are the target, not SALMON"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.5667,
+     24.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-15T03:40Z",
+    "lat_raw": "24-25N",
+    "lon_raw": "123-42E",
+    "local": "1944-10-15 1240(I)",
+    "page": "rg38-74841537/p20",
+    "note": "Aircraft Contact #8 (1240 zone -9): Fighter",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.7,
+     24.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-10-15T20:40Z",
+    "lat_raw": "24-30N",
+    "lon_raw": "123-15E",
+    "local": "1944-10-16 0540(I)",
+    "page": "rg38-74841537/p18",
+    "note": "Patrol Craft, 2,000, 025\u00b0, Sight. Apparently Anti-Submarine Patrol.",
+    "fix": "ship-contact positions are the target, not SALMON"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.25,
+     24.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-17T07:10Z",
+    "lat_raw": "23-48N",
+    "lon_raw": "123-30E",
+    "local": "1944-10-17 1610(I)",
+    "page": "rg38-74841537/p20",
+    "note": "Aircraft Contact #9 (1610 zone -9): Unk",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.5,
+     23.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-19T00:43Z",
+    "lat_raw": "24-24N",
+    "lon_raw": "123-31E",
+    "local": "1944-10-19 0943(I)",
+    "page": "rg38-74841537/p20",
+    "note": "Aircraft Contact #10 (0943 zone -9): Zeke",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.5167,
+     24.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-10-19T03:34Z",
+    "lat_raw": "24-25N",
+    "lon_raw": "123-25E",
+    "local": "1944-10-19 1234(I)",
+    "page": "rg38-74841537/p18",
+    "note": "Sampan, 10,000, 070\u00b0, Periscope",
+    "fix": "ship-contact positions are the target, not SALMON"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4167,
+     24.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-19T04:20Z",
+    "lat_raw": "24-30N",
+    "lon_raw": "123-30E",
+    "local": "1944-10-19 1320(I)",
+    "page": "rg38-74841537/p20",
+    "note": "Aircraft Contact #11 (1320 zone -9): Val",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.5,
+     24.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-22T05:52Z",
+    "lat_raw": "24-25N",
+    "lon_raw": "124-15E",
+    "local": "1944-10-22 1452(I)",
+    "page": "rg38-74841537/p20",
+    "note": "Aircraft Contact #12 (1452 zone -9): Betty",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.25,
+     24.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-23T01:16Z",
+    "lat_raw": "24-35N",
+    "lon_raw": "123-40E",
+    "local": "1944-10-23 1016(I)",
+    "page": "rg38-74841537/p21",
+    "note": "Aircraft Contact #13 (1016 zone -9): 3",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.6667,
+     24.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-23T08:00Z",
+    "lat_raw": "24-33N",
+    "lon_raw": "123-52E",
+    "local": "1944-10-23 1700(I)",
+    "page": "rg38-74841537/p21",
+    "note": "Aircraft Contact #14 (1700 zone -9): 1",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.8667,
+     24.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "radio masts",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-10-23T22:15Z",
+    "lat_raw": "24-35N",
+    "lon_raw": "124-20E",
+    "local": "1944-10-24 0715(I)",
+    "page": "rg38-74841537/p09",
+    "note": "Sighted radio masts on ISHIGAKI lat. 24\u00b0-35'N. long. 124\u00b0-20'E.",
+    "fix": "a landmark sighted from the boat, not her position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.3333,
+     24.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-10-24T05:30Z",
+    "lat_raw": "24-42N",
+    "lon_raw": "124-20E",
+    "local": "1944-10-24 1430(I)",
+    "page": "rg38-74841537/p18",
+    "note": "Trawler, 12,000, 260\u00b0 9 kts., Periscope",
+    "fix": "ship-contact positions are the target, not SALMON"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.3333,
+     24.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 15",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-24T06:20Z",
+    "lat_raw": "24-40N",
+    "lon_raw": "124-10E",
+    "local": "1944-10-24 1520(I)",
+    "page": "rg38-74841537/p21",
+    "note": "Aircraft Contact #15 (1520 zone -9): 1",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.1667,
+     24.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-10-24T15:30Z",
+    "lat_raw": "24-47N",
+    "lon_raw": "124-32E",
+    "local": "1944-10-25 0030(I)",
+    "page": "rg38-74841537/p18",
+    "note": "Patrol Craft, 9,400, 045\u00b0 8 kts., Radar. Flashed white light irregular intervals.",
+    "fix": "ship-contact positions are the target, not SALMON"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.5333,
+     24.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 16",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-25T05:10Z",
+    "lat_raw": "24-26N",
+    "lon_raw": "124-26E",
+    "local": "1944-10-25 1410(I)",
+    "page": "rg38-74841537/p21",
+    "note": "Aircraft Contact #16 (1410 zone -9): 1",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.4333,
+     24.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "periscope sighted",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-26T01:30Z",
+    "lat_raw": "24-33N",
+    "lon_raw": "125-33E",
+    "local": "1944-10-26 1030(I)",
+    "page": "rg38-74841537/p10",
+    "note": "Sighted periscope bearing 320\u00b0(T), distant about 1,300 yards, lat. 24\u00b0-33'N. long. 125\u00b0-33'E. Turned away.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.55,
+     24.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 17",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-26T22:25Z",
+    "lat_raw": "23-55N",
+    "lon_raw": "121-40E",
+    "local": "1944-10-27 0725(I)",
+    "page": "rg38-74841537/p21",
+    "note": "Aircraft Contact #17 (0725 zone -9): 1",
+    "fix": "the narrative (p10) types 24-26N 124-26E, a copy of contact 16's; the table (p21) has 23-55N 121-40E, which fits \"about ten miles east of KARENKO\""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.6667,
+     23.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 18",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-27T23:17Z",
+    "lat_raw": "25-07N",
+    "lon_raw": "128-19E",
+    "typed": "25-07N 12?-19E",
+    "local": "1944-10-28 0817(I)",
+    "page": "rg38-74841537/p21",
+    "note": "Aircraft Contact #18 (0817 zone -9): 1",
+    "fix": "the table's longitude is unclear (12?-19E); the narrative (p11) types 128-19"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.3167,
+     25.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-10-29T19:01Z",
+    "lat_raw": "28-43N",
+    "lon_raw": "131-22E",
+    "local": "1944-10-30 0401(I)",
+    "page": "rg38-74841537/p18",
+    "note": "AO & 4 PCs, 20,000, 050\u00b0 12 kts., Radar. Attack #1.",
+    "fix": "ship-contact positions are the target, not SALMON; the narrative (p11) types long. 131\u00b0-2'E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.3667,
+     28.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "target 1115 position",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-10-30T02:15Z",
+    "lat_raw": "29-00N",
+    "lon_raw": "132-27E",
+    "local": "1944-10-30 1115(I)",
+    "page": "rg38-74841537/p12",
+    "note": "Sent message giving targets' 1115 I position lat. 29\u00b0-00'N. long. 132\u00b0-27'E., course 045\u00b0(T), speed eleven knots.",
+    "fix": "the target's position, not SALMON's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.45,
+     29.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "tanker position",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-10-30T08:22Z",
+    "lat_raw": "30-08N",
+    "lon_raw": "132-33E",
+    "local": "1944-10-30 1722(I)",
+    "page": "rg38-74841537/p12",
+    "note": "Sent message giving tanker's position as lat. 30\u00b0-08'N. long. 132\u00b0-33'E., and stating that she is circling at twelve knots bearing 170\u00b0(T), distant 24,000 yards from us.",
+    "fix": "the target's position, not SALMON's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.55,
+     30.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-10-30T11:01Z",
+    "lat_raw": "30-08 N",
+    "lon_raw": "132-33 E",
+    "local": "1944-10-30 2001(I)",
+    "page": "rg38-74841537/p23",
+    "note": "Torpedo attack form: 'Large tanker escorted by four PC escorts.' Ships sunk: None. Ships damaged: 'One large tanker.' 'Saw one torpedo hit forward, heard another.'",
+    "fix": "the form's position is the tanker's 1722 position (p12), not SALMON's at firing, about 4,000 yards off"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.55,
+     30.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "0500 position",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-30T20:00Z",
+    "lat_raw": "29-25N",
+    "lon_raw": "132-45E",
+    "local": "1944-10-31 0500(I)",
+    "page": "rg38-74841537/p16",
+    "note": "Sent message on wolf pack frequency giving our 0500 I position as lat. 29\u00b0-25'N. long. 132\u00b0-45'E., course 130\u00b0(T), speed 12 knots, unable to dive. Position is doubtful because of our many maneuvers, part of the time without a compass ...",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.75,
+     29.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "1100 position",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-31T02:00Z",
+    "lat_raw": "28-25N",
+    "lon_raw": "134-27E",
+    "local": "1944-10-31 1100(I)",
+    "page": "rg38-74841537/p16",
+    "note": "Sent message giving our 1100 I position as lat. 28\u00b0-25'N. long. 134\u00b0-27'E., course 130\u00b0(T), speed fifteen knots.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.45,
+     28.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "stopped",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-10-31T11:20Z",
+    "lat_raw": "26-34N",
+    "lon_raw": "136-16E",
+    "local": "1944-10-31 2020(I)",
+    "page": "rg38-74841537/p16",
+    "note": "Sent message that we are stopped at lat. 26\u00b0-34'N. long. 136\u00b0-16'E., and have SJ interference bearing 130\u00b0(T) from us.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.2667,
+     26.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Saipan",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-11-03T10:50Z",
+    "lat_raw": "15-14N",
+    "lon_raw": "145-45E",
+    "local": "1944-11-03 1950(I)",
+    "page": "rg38-74841537/p17",
+    "note": "Moored alongside U.S.S. FULTON in TANAPAG Harbor, SAIPAN.",
+    "fix": "port position (Tanapag, placed), not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.75,
+     15.2333
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1270 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 10,
+    "start": "1943-11-17T22:45Z",
+    "end": "1944-01-05T16:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -161.7167,
+      24.8
+     ],
+     [
+      -162.8833,
+      24.6167
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      143.8167,
+      32.45
+     ],
+     [
+      143.65,
+      32.6167
+     ],
+     [
+      143.6333,
+      32.6333
+     ],
+     [
+      140.2,
+      31.65
+     ],
+     [
+      134.1667,
+      31.35
+     ],
+     [
+      132.3333,
+      31.6667
+     ],
+     [
+      132.55,
+      30.9167
+     ],
+     [
+      132.9,
+      30.9333
+     ],
+     [
+      132.1,
+      31.7667
+     ],
+     [
+      132.1,
+      31.7667
+     ],
+     [
+      132.1,
+      31.7667
+     ],
+     [
+      132.5833,
+      32.6333
+     ],
+     [
+      132.0667,
+      32.6333
+     ],
+     [
+      139.2,
+      32.1333
+     ],
+     [
+      139.4833,
+      32.3667
+     ],
+     [
+      139.7667,
+      32.3167
+     ],
+     [
+      -165.8667,
+      21.4333
+     ],
+     [
+      -157.9667,
+      21.25
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-17T22:45Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1943-11-17 1315(VW)",
+    "page": "rg38-78294102/p02",
+    "note": "'Departed Pearl Harbor in company with U.S.S. GUNNEL. PC596 acting as escort.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-18T18:20Z",
+    "lat_raw": "24-48N",
+    "lon_raw": "161-43W",
+    "local": "1943-11-18 0820(W)",
+    "page": "rg38-78294102/p30",
+    "note": "Unknown, 8 miles, 1500 ft, course 280, S. 'Friendly'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -161.7167,
+     24.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-19T00:00Z",
+    "lat_raw": "24-37N",
+    "lon_raw": "162-53W",
+    "local": "1943-11-18 1400(W)",
+    "page": "rg38-78294102/p30",
+    "note": "PB2Y2, 16 miles, 1500 ft, course 100, S. 'Friendly'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -162.8833,
+     24.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-21T21:07Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-11-21 1007(X)",
+    "page": "rg38-78294102/p02",
+    "note": "'Moored in nest alongside U.S.S. BUSHNELL at Midway. Fueled to capacity...'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-11-22T04:11Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1943-11-21 1611(Y)",
+    "page": "rg38-78294102/p03",
+    "note": "'Underway from alongside BUSHNELL proceeding under air escort until sunset.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-03T13:48Z",
+    "lat_raw": "32-27N",
+    "lon_raw": "143-49E",
+    "local": "1943-12-03 2348(K)",
+    "page": "rg38-78294102/p27",
+    "note": "Unknown, range 9500, 320/18, R. 'Contacts 1 to 4 were elements of a carrier cruiser destroyer group as later verified by periscope observation.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.8167,
+     32.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-03T13:52Z",
+    "lat_raw": "32-27N",
+    "lon_raw": "143-49E",
+    "local": "1943-12-03 2352(K)",
+    "page": "rg38-78294102/p27",
+    "note": "range 8500, 320/18, R (position ditto)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.8167,
+     32.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-03T13:53Z",
+    "lat_raw": "32-27N",
+    "lon_raw": "143-49E",
+    "local": "1943-12-03 2353(K)",
+    "page": "rg38-78294102/p27",
+    "note": "range 10000, 320/18, R. 'Same as above.' (position ditto)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.8167,
+     32.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-03T13:55Z",
+    "lat_raw": "32-27N",
+    "lon_raw": "143-49E",
+    "local": "1943-12-03 2355(K)",
+    "page": "rg38-78294102/p27",
+    "note": "range 6500, 320/18, R. 'Same as above.' (position ditto)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.8167,
+     32.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-03T14:12Z",
+    "lat_raw": "32-27N",
+    "lon_raw": "143-49E",
+    "local": "1943-12-04 0012(K)",
+    "page": "rg38-78294102/p32",
+    "note": "'Large radar pip. Later determined during daylight periscope attack to be Aircraft Carrier.' Ship damaged: 'CV (unidentified)'. 'Radar attack in zero visibility with mountainous seas... Fired four bow tubes using total of 10 degrees spread at 2000 yard range. Heard first and fourth torpedoes hit.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.8167,
+     32.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-03T16:30Z",
+    "lat_raw": "32-29N",
+    "lon_raw": "143-51E",
+    "local": "1943-12-04 0230(K)",
+    "page": "rg38-78294102/p27",
+    "note": "range 8400, 300/2, R. 'Crippled CV'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.85,
+     32.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-03T19:53Z",
+    "lat_raw": "32-37N",
+    "lon_raw": "143-39E",
+    "local": "1943-12-04 0553(K)",
+    "page": "rg38-78294102/p33",
+    "note": "'Radar pip. Periodic edge on the pip indicated possibility of two targets very close together.' Ship damaged: 'CV (unidentified) - This is same ship that was damaged in attack #1.' Target course 300, speed 1 knot, range 3,200; own ship on surface",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.65,
+     32.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-03T21:48Z",
+    "lat_raw": "32-37N",
+    "lon_raw": "143-39E",
+    "local": "1943-12-04 0748(K)",
+    "page": "rg38-78294102/p27",
+    "note": "CV, range 10000, 230/0, P. 'Stopped and dead in water.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.65,
+     32.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-03T23:12Z",
+    "lat_raw": "32-37N",
+    "lon_raw": "143-39E",
+    "local": "1943-12-04 0912(K)",
+    "page": "rg38-78294102/p27",
+    "note": "DD, range 7000, P. 'Standing by CV.' (position ditto)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.65,
+     32.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-03T23:40Z",
+    "lat_raw": "32-38N",
+    "lon_raw": "143-38E",
+    "local": "1943-12-04 0940(K)",
+    "page": "rg38-78294102/p34",
+    "note": "Ship sunk: 'CV (unidentified). This is same ship that was damaged during attacks #1 and #2.' 'Carrier was sighted dead in the water range 10,000 yards... fired three stern tubes... Heard two hits followed by tremendous breaking up noises. Carrier not in sight nine minutes later.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.6333,
+     32.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-03T23:51Z",
+    "lat_raw": "32-38N",
+    "lon_raw": "143-38E",
+    "local": "1943-12-04 0951(K)",
+    "page": "rg38-78294102/p27",
+    "note": "CA, range 4000, 200/18, P. 'Possibly attempting to tow CV.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.6333,
+     32.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-04T10:40Z",
+    "lat_raw": "32-39N",
+    "lon_raw": "143-16E",
+    "local": "1943-12-04 2040(K)",
+    "page": "rg38-78294102/p27",
+    "note": "Unknown, range 1800, 130/9, R. 'Not seen from bridge at 1800 yards in fair visibility.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.2667,
+     32.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Sumisu Shima",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-05T13:00Z",
+    "lat_raw": "31-39N",
+    "lon_raw": "140-12E",
+    "typed": " ",
+    "local": "1943-12-05 2300(K)",
+    "page": "rg38-78294102/p08",
+    "note": "'Made landfall on SUMISU SHIMA bearing 210 T, distant 15 miles. Tuned SJ radar.'",
+    "fix": "placed 15 nm on 030 T from Sumisu Shima (31-26N 140-03E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2,
+     31.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-05T14:24Z",
+    "lat_raw": "31-34N",
+    "lon_raw": "139-59E",
+    "local": "1943-12-06 0024(K)",
+    "page": "rg38-78294102/p27",
+    "note": "Unknown, range 10000, S. 'Patrolling close to SUMISU SHIMA.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9833,
+     31.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-06T16:30Z",
+    "lat_raw": "30-58N",
+    "lon_raw": "136-03E",
+    "local": "1943-12-07 0230(K)",
+    "page": "rg38-78294102/p28",
+    "note": "Lighted Sampan, range 8000, S. 'Fishing Sampan'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.05,
+     30.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-07T04:40Z",
+    "lat_raw": "31-21N",
+    "lon_raw": "134-10E",
+    "local": "1943-12-07 1440(K)",
+    "page": "rg38-78294102/p30",
+    "note": "ZEKE, 1/2 mile, 300 ft, course 160, S. 'Bombed and Strafed'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.1667,
+     31.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 12",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-09T06:09Z",
+    "lat_raw": "32-27N",
+    "lon_raw": "132-59E",
+    "typed": "32-27N 13?-59E",
+    "local": "1943-12-09 1509(I)",
+    "page": "rg38-78294102/p28",
+    "note": "A/S Sampan, range 6000, 160/6 (200 rpm), P. 'Typical A/S Sampan silhouette'",
+    "fix": "the third digit of the longitude is overstruck; 132, as contacts 13-15"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.9833,
+     32.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 13",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-10T09:20Z",
+    "lat_raw": "32-30N",
+    "lon_raw": "132-38E",
+    "local": "1943-12-10 1820(I)",
+    "page": "rg38-78294102/p28",
+    "note": "Unknown, range 9500, 165/9, R. 'Apparently good size A/S vessel. Lost contact suddenly at 11000 yards.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.6333,
+     32.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 14",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-10T21:55Z",
+    "lat_raw": "32-16N",
+    "lon_raw": "132-43E",
+    "local": "1943-12-11 0655(I)",
+    "page": "rg38-78294102/p28",
+    "note": "Patrol Boat, range 6000, 160/8 (270 rpm), P. 'Resembled converted yacht'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.7167,
+     32.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 15",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-12T11:26Z",
+    "lat_raw": "32-08N",
+    "lon_raw": "132-49E",
+    "local": "1943-12-12 2026(I)",
+    "page": "rg38-78294102/p28",
+    "note": "Unknown, range 8500, 090/13 to 160/13, R. 'Lost contact suddenly at 10000 yards.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.8167,
+     32.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 16",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-13T02:54Z",
+    "lat_raw": "31-41N",
+    "lon_raw": "132-16E",
+    "local": "1943-12-13 1154(I)",
+    "page": "rg38-78294102/p28",
+    "note": "Unknown, range 30000, 170/9, P. 'Smoke of three ships'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.2667,
+     31.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-13T04:25Z",
+    "lat_raw": "31-40N",
+    "lon_raw": "132-20E",
+    "local": "1943-12-13 1325(I)",
+    "page": "rg38-78294102/p30",
+    "note": "NELL, 8 miles, 1200 ft, circling, S. 'Circling over convoy.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.3333,
+     31.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 17",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-13T10:17Z",
+    "lat_raw": "30-55N",
+    "lon_raw": "132-37E",
+    "local": "1943-12-13 1917(I)",
+    "page": "rg38-78294102/p28",
+    "note": "2 AK's, 1 DD, 1 small escort, range 20000, 170/9, R. 'Same group as contact #16.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.6167,
+     30.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-13T14:06Z",
+    "lat_raw": "30-55N",
+    "lon_raw": "132-33E",
+    "local": "1943-12-13 2306(I)",
+    "page": "rg38-78294102/p35",
+    "note": "'Two AK's in line of bearing. Near AK similar to ADEN MARU... Far AK similar to TOKIWA or LIMA MARU.' Ship sunk: 'AK - ADEN MARU type, 5,839 tons.' Ship damaged: 'AK - TOKIWA MARU type, 7,098 tons.' 'Fired four torpedoes, heard two hits... Found ADEN MARU missing and TAKIWA MARU dead in water upon surfacing.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.55,
+     30.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 18",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-13T17:18Z",
+    "lat_raw": "30-30N",
+    "lon_raw": "132-42E",
+    "local": "1943-12-14 0218(I)",
+    "page": "rg38-78294102/p28",
+    "note": "1 AK, 1 DD, 4 small escorts, range 13500, 'AK stopped others various', R. 'Damaged AK from attack on contact #17'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.7,
+     30.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 19",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-14T02:20Z",
+    "lat_raw": "30-55N",
+    "lon_raw": "132-56E",
+    "local": "1943-12-14 1120(I)",
+    "page": "rg38-78294102/p28",
+    "note": "OTORI DD, range 4000, 235/23, P. 'Headed for position of our last attack.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.9333,
+     30.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-14T04:01Z",
+    "lat_raw": "30-56N",
+    "lon_raw": "132-54E",
+    "local": "1943-12-14 1301(I)",
+    "page": "rg38-78294102/p30",
+    "note": "KATE, 3 miles, 500 ft, course 250, S. 'Searching area of last attack.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.9,
+     30.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 20",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-14T05:39Z",
+    "lat_raw": "30-53N",
+    "lon_raw": "132-52E",
+    "local": "1943-12-14 1439(I)",
+    "page": "rg38-78294102/p28",
+    "note": "PY Type AS vessel, range 8000, 265/6, P. 'Resembled converted yacht.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.8667,
+     30.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-17T10:15Z",
+    "lat_raw": "31-46N",
+    "lon_raw": "132-06E",
+    "local": "1943-12-17 1915(I)",
+    "page": "rg38-78294102/p30",
+    "note": "Unknown, 7 miles, 1500 ft, course 315, S. 'V formation of 3 with running lights on.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.1,
+     31.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-17T10:40Z",
+    "lat_raw": "31-46N",
+    "lon_raw": "132-06E",
+    "local": "1943-12-17 1940(I)",
+    "page": "rg38-78294102/p30",
+    "note": "Unknown, 7 miles, 1500 ft, course 315, S. '3 two plane sections with running lights on.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.1,
+     31.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-17T10:50Z",
+    "lat_raw": "31-46N",
+    "lon_raw": "132-06E",
+    "local": "1943-12-17 1950(I)",
+    "page": "rg38-78294102/p30",
+    "note": "Unknown, 8 miles, 1500 ft, course 315, S. '2 V formations of 3 with running lights on.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.1,
+     31.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 21",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-20T13:45Z",
+    "lat_raw": "31-59N",
+    "lon_raw": "132-17E",
+    "local": "1943-12-20 2245(I)",
+    "page": "rg38-78294102/p29",
+    "note": "Hospital Ship, range 24500, 155/12, R & S. 'Properly lighted Hospital Ship.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.2833,
+     31.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Okino Shima light",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-20T17:30Z",
+    "lat_raw": "32-38N",
+    "lon_raw": "132-35E",
+    "typed": " ",
+    "local": "1943-12-21 0230(I)",
+    "page": "rg38-78294102/p19",
+    "note": "'Determined that the light is OKINO SHIMA and that we have been experiencing a 4.0 knot current during the past six hours' (0220: 'Sighted a flashing white light dead ahead.')",
+    "fix": "placed a few miles off the Okino Shima light (32-44N 132-33E), distance not typed, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.5833,
+     32.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 22",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-21T01:20Z",
+    "lat_raw": "32-38N",
+    "lon_raw": "132-04E",
+    "local": "1943-12-21 1020(I)",
+    "page": "rg38-78294102/p29",
+    "note": "6 AK, 2 OTORI DD, 1 AS, range 20000, '170/9 changing to 100/9', P. 'Two columns of 3 AK's each with OTORI on either bow & A/S ship on port quarter.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.0667,
+     32.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-21T02:33Z",
+    "lat_raw": "32-38N",
+    "lon_raw": "132-04E",
+    "local": "1943-12-21 1133(I)",
+    "page": "rg38-78294102/p36",
+    "note": "'Target was largest AK in convoy located in #2 position of far column. Target silhouette similar to AKAGI MARU... Deck cargo of large cases or crates similar to those used for automobiles.' Ship sunk: 'AK - AKAGI MARU type, 7,390 tons.' 'Fired 3 torpedoes, heard 2 good hits at correct time for torpedo run followed by breaking up noises.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.0667,
+     32.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 23",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-21T09:40Z",
+    "lat_raw": "32-17N",
+    "lon_raw": "132-30E",
+    "local": "1943-12-21 1840(I)",
+    "page": "rg38-78294102/p29",
+    "note": "Unknown, range 10000, 140/9, R. 'Believe he was an A/S vessel looking for us.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.5,
+     32.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 24",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-22T02:10Z",
+    "lat_raw": "31-20N",
+    "lon_raw": "135-10E",
+    "local": "1943-12-22 1110(I)",
+    "page": "rg38-78294102/p29",
+    "note": "Sampan, range 8000, 190/0, S. 'Typical large sampan painted white.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.1667,
+     31.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 25",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1943-12-22T23:35Z",
+    "lat_raw": "32-07N",
+    "lon_raw": "139-05E",
+    "local": "1943-12-23 0835(I)",
+    "page": "rg38-78294102/p29",
+    "note": "Sampan, range 10000, 070/2, 'High P while on surface'. 'Typical large sampan painted white.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.0833,
+     32.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-23T00:29Z",
+    "lat_raw": "32-08N",
+    "lon_raw": "139-12E",
+    "local": "1943-12-23 0929(I)",
+    "page": "rg38-78294102/p30",
+    "note": "PETE, 5 miles, 1000 ft, S. 'Probably called to area by sampan against whom we were preparing to use our deck guns.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2,
+     32.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Aoga Shima",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-23T04:00Z",
+    "lat_raw": "32-22N",
+    "lon_raw": "139-29E",
+    "typed": " ",
+    "local": "1943-12-23 1300(I)",
+    "page": "rg38-78294102/p23",
+    "note": "'Sighted AOGA SHIMA bearing 070T, distant fifteen miles. Since 0600 this morning we have had a current setting us 065T at a drift of 3.6 knots.'",
+    "fix": "placed 15 nm on 250 T from Aoga Shima (32-27N 139-46E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.4833,
+     32.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Aoga Shima",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1943-12-23T08:40Z",
+    "lat_raw": "32-19N",
+    "lon_raw": "139-46E",
+    "typed": " ",
+    "local": "1943-12-23 1740(I)",
+    "page": "rg38-78294102/p23",
+    "note": "'Surfaced with AOGA SHIMA bearing 000T, distant 8 miles.'",
+    "fix": "placed 8 nm south of Aoga Shima (32-27N 139-46E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7667,
+     32.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-03T22:54Z",
+    "lat_raw": "21-26N",
+    "lon_raw": "165-52W",
+    "local": "1944-01-03 1154(X)",
+    "page": "rg38-78294102/p31",
+    "note": "PBY, 9 miles, 2000 ft, course 070, S. 'Friendly'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -165.8667,
+     21.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 26",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-04T21:58Z",
+    "lat_raw": "21-00N",
+    "lon_raw": "161-44W",
+    "local": "1944-01-04 1158(W)",
+    "page": "rg38-78294102/p29",
+    "note": "AK, range 30000, 350/10, S. 'Assumed friendly'",
+    "fix": "last digit of the time illegible; the narrative (p24) times the sighting 1158 W"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -161.7333,
+     21.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 27",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-01-05T08:05Z",
+    "lat_raw": "20-55N",
+    "lon_raw": "160-03W",
+    "local": "1944-01-04 2235(VW)",
+    "page": "rg38-78294102/p29",
+    "note": "2 CVE, 4 DD, range 18000, 265/15, R. 'Friendly'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -160.05,
+     20.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-01-05T16:00Z",
+    "lat_raw": "21-15N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-01-05 0630(VW)",
+    "page": "rg38-78294102/p24",
+    "note": "'Made rendezvous with PC 1081 and proceeded to moor Subase Pearl Harbor.'",
+    "fix": "placed off the Pearl Harbor entrance at the rendezvous, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.25
+    ]
+   }
+  }
+ ]
+}

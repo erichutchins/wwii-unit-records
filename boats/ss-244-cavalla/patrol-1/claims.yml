@@ -1,0 +1,13 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# CAVALLA's form and the Japanese records are all in zone I.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    CAVALLA fired six bow torpedoes at 1118 I at a SHOKAKU-class carrier taking on aircraft and timed the first three
+    as hits; the First Mobile Fleet's report has Shōkaku torpedoed at 1120 with four hits and sunk at 1401. CAVALLA
+    heard four terrific explosions in the direction of the attack at 1408-1411 and claimed the carrier damaged or
+    probably sunk. The 106 depth charges she counted over the next three hours are in depths.csv
+  janac:
+    - {ship: SHOKAKU, date: 1944-06-19, type: Aircraft Carrier, tons: "30,000", lat_raw: 11-50N, lon_raw: 137-57E,
+       agent: CAVALLA, probable: false, ref: janac:3/p12, appendix: janac:6/p9}

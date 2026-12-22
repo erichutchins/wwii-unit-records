@@ -1,0 +1,51 @@
+# The Japanese record of CREVALLE's Third War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the Navy General Staff's monthly tables of ships sunk (第三段作戦 船舶被害沈没之部, filed in its day-by-day summary,
+# jacar:C16120659600, C16120659700; convoys/attacked-ships.csv) and the 1st Surface Escort Division's May 1944 chart of
+# convoy MI-02 (jacar:C08030140700; convoys/marks.csv). Zone I (Tokyo time); CREVALLE's report names no zone (H assumed).
+- id: J01
+  source: jacar:C16120659600
+  page: p04
+  ship: Kashiwa Maru (柏丸), Army, 970 tons
+  event: sank
+  date: 1944-04-25
+  time: '1330'
+  zone: I
+  lat_raw: ?-11N
+  lon_raw: 11?-?E
+  place: sea NE of Borneo
+  original: 25 1330 (?-11N 11?-?E)(ボルネオ東北海面) 柏丸 比蘭 陸軍 970 足摺 被雷撃沈没
+  translation: >-
+    25th, 1330, (?-11N 11?-?E) (sea NE of Borneo), Kashiwa Maru, Philippines-Netherlands Indies area, Army, 970 t,
+    escort Ashizuri, torpedoed and sunk
+  note: April's table of ships sunk, filed in the May part. The position figures are partly illegible
+- id: J02
+  source: jacar:C16120659700
+  page: p02
+  ship: Nisshin Maru (日新丸), tanker, 16,801 tons
+  event: sank
+  date: 1944-05-06
+  time: '0803'
+  zone: I
+  lat_raw: 7-19.5N
+  lon_raw: 116-25.5E
+  original: 6 0803 7-19.5N 116-25.5E 日新丸 菲蘭 民間(油) 16801 鷺 淡路 哨28 〃
+  translation: >-
+    6th, 0803, 7-19.5N 116-25.5E, Nisshin Maru, Philippines-Netherlands Indies area, civil (tanker), 16,801 t, escorts
+    Sagi, Awaji and Patrol Boat 28: sunk
+  note: May's table of ships sunk, filed in the June part
+- id: J03
+  source: jacar:C08030140700
+  page: p29
+  ship: Nisshin Maru (日新丸)
+  event: sank
+  date: 1944-05-06
+  time: '0810'
+  zone: I
+  lat_raw: N7-19
+  lon_raw: E111-52
+  original: 6日0810 {N7-19 E111-52} 日新丸(沈没)
+  translation: 6th, 0810, Nisshin Maru (sunk)
+  note: >-
+    A filled mark on the 1st Surface Escort Division's chart of convoy MI-02 (Miri to Manila). The longitude as
+    written (111-52) is about 270 miles west of the summary's 116-25.5E and of CREVALLE's attack, and is taken as a
+    slip; the time agrees with the summary's within seven minutes

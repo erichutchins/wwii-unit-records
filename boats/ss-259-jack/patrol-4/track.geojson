@@ -7,7 +7,7 @@
     "kind": "track",
     "patrol": 4,
     "start": "1944-04-06T05:30Z",
-    "end": "1944-04-27T20:10Z"
+    "end": "1944-05-10T04:00Z"
    },
    "geometry": {
     "type": "LineString",
@@ -83,6 +83,10 @@
      [
       124.1,
       17.5667
+     ],
+     [
+      115.7333,
+      -32.05
      ]
     ]
    }
@@ -690,6 +694,30 @@
     "coordinates": [
      124.1,
      17.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Fremantle",
+    "patrol": 4,
+    "on_track": true,
+    "utc": "1944-05-10T04:00Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "typed": " ",
+    "local": "1944-05-10 1200(H)",
+    "page": "rg38-74824805/p12",
+    "note": "\"Made contact with escort vessel at rendezvous and proceeded to Fremantle.\" (no time typed; port position)",
+    "fix": "port position, not typed; time not typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
     ]
    }
   }

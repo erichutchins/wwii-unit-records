@@ -1,0 +1,95 @@
+# The Japanese record of RASHER's Fifth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources, both already transcribed in convoys/: the Navy General Staff's day-by-day summary of escort and
+# anti-submarine events, August 1944 (jacar:C16120659900; convoys/attacked-ships.csv), and the 1st Surface Escort
+# Division's August 1944 diary, whose convoy chart for HI-71 marks each loss with its time and position
+# (jacar:C08030141400 p45; convoys/marks.csv). Zone I (Tokyo time) throughout.
+- id: J01
+  source: jacar:C16120659900
+  page: p02
+  ship: Shirogane Maru? (白金丸?)
+  event: sank
+  date: 1944-08-06
+  time: '0313'
+  zone: I
+  original: 白金丸(A徴傭450t 軍需品)ルソン島西方敵潜ノ雷撃ニテ沈没
+  translation: 'Army-requisitioned ? Maru (450 t?, military stores) torpedoed and sunk by an enemy submarine west of Luzon'
+  note: >-
+    The name's first character and the tonnage's first figure are unclear (450 or 4450). JANAC's SHIROGANESAN MARU
+    (白金山丸?), 4,739 tons, would fit a reading 白金山丸 and 4450
+- id: J02
+  source: jacar:C08030141400
+  page: p45
+  ship: Taiyō (大鷹)
+  convoy: HI-71
+  event: sank
+  date: 1944-08-18
+  time: '2225'
+  zone: I
+  lat_raw: 18-12N
+  lon_raw: 120-22E
+  original: 18日2225 N18-12 E120-22 大鷹(沈没)
+  translation: '18th 2225, Taiyō (sunk)'
+  note: >-
+    The escort carrier. The Navy General Staff's summary (jacar:C16120659900 p03) has her torpedoed at 2228 off the
+    west coast of Luzon while escorting a convoy, and sunk in about 20 minutes
+- id: J03
+  source: jacar:C08030141400
+  page: p45
+  ship: Teia Maru (帝亜丸)
+  convoy: HI-71
+  event: sank
+  date: 1944-08-18
+  time: '2310'
+  zone: I
+  lat_raw: 18-06N
+  lon_raw: 121-17E
+  original: 18日2310 N18-06 E121-17 帝亜丸(沈没)
+  translation: '18th 2310, Teia Maru (sunk)'
+  note: >-
+    The longitude is read with doubt (E121 or E120); E121-17 is ashore in Luzon, E120-17 is 4 nm from RASHER's
+    Attack 3. The summary's convoy table (jacar:C16120659900 p04) lists her, 17,537 tons, as missing
+- id: J04
+  source: jacar:C08030141400
+  page: p45
+  ship: Noshiro Maru (能代丸)
+  convoy: HI-71
+  event: torpedoed
+  date: 1944-08-19
+  time: '0032'
+  zone: I
+  lat_raw: 18-10N
+  lon_raw: 119-55E
+  original: 19日0032 N18-10 E119-55 能代丸(中破)
+  translation: '19th 0032, Noshiro Maru (moderately damaged)'
+  note: >-
+    The summary (jacar:C16120659900 p03) has her heavily damaged early on the 19th, perhaps aground (擱坐?), and
+    reaching Manila escorted by CD 11
+- id: J05
+  source: jacar:C08030141400
+  page: p45
+  ship: Awa Maru (阿波丸)
+  convoy: HI-71
+  event: torpedoed
+  date: 1944-08-19
+  time: '0033'
+  zone: I
+  lat_raw: 1?-0?N
+  lon_raw: 120-00E
+  original: 19日0033 N1?-0? E120-00 阿波丸(小破)
+  translation: '19th 0033, Awa Maru (slightly damaged)'
+- id: J06
+  source: jacar:C08030141400
+  page: p45
+  ship: Teiyō Maru (帝洋丸)
+  convoy: HI-71
+  event: sank
+  date: 1944-08-19
+  time: '0510'
+  zone: I
+  lat_raw: 17-?0N
+  lon_raw: 11?-30E
+  original: 19日0510 N17-?0 E11?-30 帝洋丸(沈没)
+  translation: '19th 0510, Teiyō Maru (sunk)'
+  note: >-
+    The summary (jacar:C16120659900 p03) has her hit by three torpedoes at 0510 on the 19th. RASHER's last attack was
+    at 2335 H (0035 I); BLUEFISH and SPADEFISH were attacking the convoy later that night

@@ -1,0 +1,1983 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1943-10-03T08:30Z",
+    "end": "1943-11-24T05:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      130.8333,
+      -12.4667
+     ],
+     [
+      128.95,
+      -9.05
+     ],
+     [
+      127.9167,
+      -3.8833
+     ],
+     [
+      127.7333,
+      -3.6
+     ],
+     [
+      127.7333,
+      -3.5833
+     ],
+     [
+      127.7667,
+      -3.8167
+     ],
+     [
+      127.6833,
+      -3.7833
+     ],
+     [
+      127.6833,
+      -3.7833
+     ],
+     [
+      125.4667,
+      -3.8
+     ],
+     [
+      127.4667,
+      3.9333
+     ],
+     [
+      127.5833,
+      2.3333
+     ],
+     [
+      121.1333,
+      1.525
+     ],
+     [
+      120.4833,
+      1.4167
+     ],
+     [
+      120.275,
+      1.2167
+     ],
+     [
+      119.4,
+      0.8417
+     ],
+     [
+      119.3833,
+      0.4167
+     ],
+     [
+      118.1667,
+      -0.5833
+     ],
+     [
+      119.8333,
+      0.75
+     ],
+     [
+      119.9333,
+      0.8167
+     ],
+     [
+      120.7667,
+      1.4167
+     ],
+     [
+      120.8167,
+      2.0167
+     ],
+     [
+      120.05,
+      3.7833
+     ],
+     [
+      118.5,
+      3.5
+     ],
+     [
+      119.5,
+      0.9167
+     ],
+     [
+      119.7167,
+      0.9167
+     ],
+     [
+      119.7333,
+      0.3667
+     ],
+     [
+      119.25,
+      0.8167
+     ],
+     [
+      119.0667,
+      0.65
+     ],
+     [
+      119.0667,
+      0.65
+     ],
+     [
+      119.3,
+      0.85
+     ],
+     [
+      119.2083,
+      0.7833
+     ],
+     [
+      124.6333,
+      2.35
+     ],
+     [
+      115.65,
+      -17.6833
+     ],
+     [
+      115.65,
+      -17.7333
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Darwin",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-03T08:30Z",
+    "lat_raw": "12-28S",
+    "lon_raw": "130-50E",
+    "typed": " ",
+    "local": "1943-10-03 1630(H)",
+    "page": "rg38-74835404/p03",
+    "note": "'Underway from Darwin ... On completion, at 1630, set course for patrol area. \"HOW\" times used for patrol report.'",
+    "fix": "Darwin, placed (assumed); 1630 is when she set course after exercises"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.8333,
+     -12.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-03T21:25Z",
+    "lat_raw": "09-03S",
+    "lon_raw": "128-57E",
+    "local": "1943-10-04 0525(H)",
+    "page": "rg38-74835404/p15",
+    "note": "'4 Engine Bomber (Jap?). 6-7 Mi. 180\u00b0. SD. On port beam, opposite course, low altitude.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.95,
+     -9.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-05T18:00Z",
+    "lat_raw": "04-01.3S",
+    "lon_raw": "127-44.5E",
+    "local": "1943-10-06 0200(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 1: Small Craft. 15 Mi. ?. R. Lost at 4200 yds ... harbor.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.7417,
+     -4.0217
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-06T00:28Z",
+    "lat_raw": "03-53S",
+    "lon_raw": "127-55E",
+    "local": "1943-10-06 0828(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 2: Patrol Boat. 6 Mi. 180\u00b0. P. Out of Ambon patrolling 8 to 10 miles off mouth of harbor.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.9167,
+     -3.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-06T01:34Z",
+    "lat_raw": "03-53S",
+    "lon_raw": "127-55E",
+    "local": "1943-10-06 0934(H)",
+    "page": "rg38-74835404/p15",
+    "note": "'Jap Transport. 3 Mi. Circl'g. P. Landed at Ambon.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.9167,
+     -3.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-08T01:10Z",
+    "lat_raw": "03-44S",
+    "lon_raw": "127-50E",
+    "local": "1943-10-08 0910(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 3: Schooner 2 Masted. ?5 Mi. 230\u00b0. P. Off Ambon Harbor.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.8333,
+     -3.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-08T13:00Z",
+    "lat_raw": "03-32S",
+    "lon_raw": "127-29E",
+    "local": "1943-10-08 2100(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 4: Patrol Boat. 6 Mi. 130\u00b0. SN. Apparently bound for Ambon - Avoided.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4833,
+     -3.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-08T16:30Z",
+    "lat_raw": "03-07S",
+    "lon_raw": "127-36E",
+    "local": "1943-10-09 0030(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 5: 2 Freighters. 7 Mi. 180\u00b0. SN. Attacked.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6,
+     -3.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-08T21:10Z",
+    "lat_raw": "03-36S",
+    "lon_raw": "127-44E",
+    "local": "1943-10-09 0510(H)",
+    "page": "rg38-74835404/p16",
+    "note": "'Torpedo Attack No: One ... Time: 0510 (How). Date: 9 Oct. 1943 ... 1000-2500 tons - Freighter Passenger ... Leading unescorted two ship convoy, night sighting by smoke - dawn attack ... Ship(s) Damaged: None - missed.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.7333,
+     -3.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-08T21:11Z",
+    "lat_raw": "03-35S",
+    "lon_raw": "127-44E",
+    "local": "1943-10-09 0511(H)",
+    "page": "rg38-74835404/p18",
+    "note": "'Torpedo Attack No. Two ... Time: 0511 (How) Date: 9 Oct. 1943 ... 3000-5000 ton freighter partially loaded ... Ship(s) Sunk. One - 3000-5000 ton freighter ... Two hits seen and heard - one amidships, one forward. Observed to sink.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.7333,
+     -3.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-09T03:15Z",
+    "lat_raw": "03-42S",
+    "lon_raw": "127-36E",
+    "local": "1943-10-09 1115(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 6: Patrol Boat. 3 Mi. 270\u00b0. P. Avoided.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6,
+     -3.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-13T03:48Z",
+    "lat_raw": "03-49S",
+    "lon_raw": "127-46E",
+    "local": "1943-10-13 1148(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 7: Patrol Boat. 6 Mi. 030\u00b0. P. Bound for Ambon - Avoided.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.7667,
+     -3.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-13T05:10Z",
+    "lat_raw": "03-49S",
+    "lon_raw": "127-47E",
+    "local": "1943-10-13 1310(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 8: 4 Merchant. 15 Mi. 260\u00b0. P. Attacked, two escorts, plane escort out of Ambon.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.7833,
+     -3.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-13T06:10Z",
+    "lat_raw": "03-49S",
+    "lon_raw": "127-46E",
+    "typed": "03-49S 127-04E",
+    "local": "1943-10-13 1410(H)",
+    "page": "rg38-74835404/p15",
+    "note": "'Float Type. 8 Mi. Var. P. Air escort 4 ship convoy.'",
+    "fix": "lon typed 127\u00b0 4'; the convoy (ship contact 8, 1310) was at 127\u00b0 47' and the attack at 1505, so read as 127\u00b0 46' (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.7667,
+     -3.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-13T07:05Z",
+    "lat_raw": "03-47S",
+    "lon_raw": "127-41E",
+    "local": "1943-10-13 1505(H)",
+    "page": "rg38-74835404/p20",
+    "note": "'Torpedo Attack No. 3 ... Time: 1505 (How) Date: 13 Oct. 1943 ... 3000-5000 ton freighter ... Four ship convoy medium sized tramp freighters. Two escorts, one PC, one undetermined. One float type plane escort ... Ship(s) Damaged or Probably Sunk 3000-5000 ton medium sized freighter - loaded.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6833,
+     -3.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-13T07:05Z",
+    "lat_raw": "03-47S",
+    "lon_raw": "127-41E",
+    "local": "1943-10-13 1505(H)",
+    "page": "rg38-74835404/p22",
+    "note": "'Torpedo Attack No. Four ... Time: 1505 (How) Date: 13 Oct. 1943 ... Ship(s) Damaged or Probably Sunk. 3000-5000 ton medium sized freighter - Loaded ... Two hits heard and felt. One probable hit and one premature.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6833,
+     -3.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dive",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-13T21:00Z",
+    "lat_raw": "03-48S",
+    "lon_raw": "125-28E",
+    "local": "1943-10-14 0500(H)",
+    "page": "rg38-74835404/p05",
+    "note": "'Submerged at 0500, Lat. 03\u00b0 48'S., Long. 125\u00b0 28'E. Had good star fix.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.4667,
+     -3.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-14T23:10Z",
+    "lat_raw": "00-30S",
+    "lon_raw": "126-40E",
+    "local": "1943-10-15 0710(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 9: Schooner. 8 Mi. 030\u00b0. SD. Molukka Passage - Avoided.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.6667,
+     -0.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dive",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-15T21:00Z",
+    "lat_raw": "03-56N",
+    "lon_raw": "127-28E",
+    "local": "1943-10-16 0500(H)",
+    "page": "rg38-74835404/p05",
+    "note": "'Submerged at daybreak in Lat. 03\u00b0 56'N., Long. 127\u00b0 28'E.'",
+    "fix": "no time typed: daybreak, 0500 assumed (her dives on the 14th, 22nd and 23rd are at 0500-0508)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4667,
+     3.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dive",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-16T21:00Z",
+    "lat_raw": "02-20N",
+    "lon_raw": "127-35E",
+    "local": "1943-10-17 0500(H)",
+    "page": "rg38-74835404/p05",
+    "note": "'Submerged at daybreak off North Loloda Islands in Lat. 02\u00b0 20'N., Long. 127\u00b0 35'E.'",
+    "fix": "no time typed: daybreak, 0500 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.5833,
+     2.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-18T02:52Z",
+    "lat_raw": "02-27N",
+    "lon_raw": "125-45E",
+    "local": "1943-10-18 1052(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 10: Small Craft. 5 Mi. 355\u00b0. SD. Avoided.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.75,
+     2.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-19T21:05Z",
+    "lat_raw": "02-27N",
+    "lon_raw": "125-45E",
+    "local": "1943-10-20 0505(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 11: Patrol Boat. 6 Mi. 336\u00b0. SD. Dove to avoid.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.75,
+     2.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-21T08:50Z",
+    "lat_raw": "02-04N",
+    "lon_raw": "123-25E",
+    "local": "1943-10-21 1650(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 12: Small Craft. 7 Mi. 200\u00b0. SD. Avoided.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.4167,
+     2.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dive",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-21T21:08Z",
+    "lat_raw": "01-31.5N",
+    "lon_raw": "121-08E",
+    "typed": "01-31.5N 12?-08E",
+    "local": "1943-10-22 0508(H)",
+    "page": "rg38-74835404/p05",
+    "note": "'Submerged at 0508 in position Lat. 1\u00b0 31.5'N., Long. 12? 08'E., off the north coast of Celebes.'",
+    "fix": "the longitude's last degree figure is cut off at the page edge; 121 fits the north coast of Celebes and the next day's 120-29E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.1333,
+     1.525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dive",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-22T21:02Z",
+    "lat_raw": "01-25N",
+    "lon_raw": "120-29E",
+    "local": "1943-10-23 0502(H)",
+    "page": "rg38-74835404/p05",
+    "note": "'Dived for submerged patrol at 0502 in position Lat. 01\u00b0 25'N., Long. 120\u00b0 29'E., patrolling shipping routes.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4833,
+     1.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-22T22:15Z",
+    "lat_raw": "01-23N",
+    "lon_raw": "120-30.5E",
+    "local": "1943-10-23 0615(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 13: Converted Yacht. 5 Mi. 230\u00b0. P. Avoided.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.5083,
+     1.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dive",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-23T21:00Z",
+    "lat_raw": "01-13N",
+    "lon_raw": "120-16.5E",
+    "local": "1943-10-24 0500(H)",
+    "page": "rg38-74835404/p06",
+    "note": "'Dived for submerged patrol at 0500 in position Lat. 01\u00b0 13'N., Long. 120\u00b0 16.5'E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.275,
+     1.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-23T21:30Z",
+    "lat_raw": "01-16N",
+    "lon_raw": "120-16E",
+    "local": "1943-10-24 0530(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 14: Sailing Vessel. 6 Mi. 090\u00b0. P. Avoided.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2667,
+     1.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dive",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-24T21:00Z",
+    "lat_raw": "00-50.5N",
+    "lon_raw": "119-24E",
+    "local": "1943-10-25 0500(H)",
+    "page": "rg38-74835404/p06",
+    "note": "'Submerged in position Lat. 00\u00b0 50.5'N., Long. 119\u00b0 24'E.'",
+    "fix": "no time typed: her morning dives are at 0500-0508, 0500 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.4,
+     0.8417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "ship sighted",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-26T14:12Z",
+    "lat_raw": "00-25N",
+    "lon_raw": "119-23E",
+    "local": "1943-10-26 2212(H)",
+    "page": "rg38-74835404/p06",
+    "note": "'At 2212 sighted ship position Lat. 0\u00b0 25'N., Long. 119\u00b0 23'E. Commenced approach. Sighted at 5400 yards by radar.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.3833,
+     0.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-26T14:12Z",
+    "lat_raw": "00-25N",
+    "lon_raw": "119-23E",
+    "local": "1943-10-26 2212(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 15: Undentified - Possible Sub.. 3 Mi. 220\u00b0. R. Chased could not overtake.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.3833,
+     0.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-27T00:21Z",
+    "lat_raw": "00-46N",
+    "lon_raw": "118-46E",
+    "typed": "06-46N 118-46E",
+    "local": "1943-10-27 0821(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 16: Schooner. 7 Mi. 320\u00b0. P. Avoided.'",
+    "fix": "target's position; lat typed 6\u00b0 46' N among rows at 0\u00b0 4x' N, read as 0\u00b0 46' N"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.7667,
+     0.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-27T00:46Z",
+    "lat_raw": "00-47N",
+    "lon_raw": "118-47E",
+    "local": "1943-10-27 0846(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 17: Sailing Vessel. 5 Mi. 050\u00b0. P. Avoided.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.7833,
+     0.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 18",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-28T21:30Z",
+    "lat_raw": "00-43N",
+    "lon_raw": "118-04.5E",
+    "local": "1943-10-29 0530(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 18: Sailing Vessel. 4 Mi. Var. N.E.. P. Avoided.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.075,
+     0.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 19",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-28T22:49Z",
+    "lat_raw": "00-43N",
+    "lon_raw": "118-04E",
+    "local": "1943-10-29 0649(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 19: Converted Yacht. 4 Mi. 225\u00b0. P. Passed by.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.0667,
+     0.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "patrolling",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-29T04:00Z",
+    "lat_raw": "00-35S",
+    "lon_raw": "118-10E",
+    "local": "1943-10-29 1200(H)",
+    "page": "rg38-74835404/p06",
+    "note": "'(29th, 30th) Patrolling routes to Balikpapan from Truk - Pelew in position Lat. 00\u00b0 35'S., Long. 118\u00b0 10'E.'",
+    "fix": "no time typed; the position covers the 29th and 30th, entered at noon on the 29th (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.1667,
+     -0.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dive",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-30T21:00Z",
+    "lat_raw": "00-45N",
+    "lon_raw": "119-50E",
+    "local": "1943-10-31 0500(H)",
+    "page": "rg38-74835404/p06",
+    "note": "'Submerged Lat. 00\u00b0 45'N., Long. 119\u00b0 50'E., eight miles from North Watcher.'",
+    "fix": "no time typed: morning dive, 0500 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.8333,
+     0.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 20",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-31T06:23Z",
+    "lat_raw": "00-49N",
+    "lon_raw": "119-56E",
+    "local": "1943-10-31 1423(H)",
+    "page": "rg38-74835404/p12",
+    "note": "'Ship contact 20: Tanker. 9 Mi. 030\u00b0. P. Attacked, plane escort.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.9333,
+     0.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "masts sighted",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-10-31T06:29Z",
+    "lat_raw": "00-49N",
+    "lon_raw": "119-56E",
+    "local": "1943-10-31 1429(H)",
+    "page": "rg38-74835404/p06",
+    "note": "'At 1429 sighted masts of ships Lat. 00\u00b0 49'N., Long. 119\u00b0 56'E., very close to the shoreline.'",
+    "fix": "the target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.9333,
+     0.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-31T06:33Z",
+    "lat_raw": "00-49N",
+    "lon_raw": "119-56E",
+    "local": "1943-10-31 1433(H)",
+    "page": "rg38-74835404/p15",
+    "note": "'Float Type. 9 Mi. Var. P. Air escort tankers.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.9333,
+     0.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-31T14:04Z",
+    "lat_raw": "01-25N",
+    "lon_raw": "120-46E",
+    "local": "1943-10-31 2204(H)",
+    "page": "rg38-74835404/p24",
+    "note": "'Torpedo Attack No. Five ... Time: 2204 (How) Date: 31 Oct. 1943 ... Unidentified loaded tanker - old type, high stack aft ... Float type plane escort ... Ship(s) Sunk. One - 6000-8000 ton loaded tanker ... Two explosions seen and heard on bridge. Series of four or five explosions and violent burning from 2315 to 2345.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7667,
+     1.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dive",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-10-31T21:00Z",
+    "lat_raw": "02-01N",
+    "lon_raw": "120-49E",
+    "local": "1943-11-01 0500(H)",
+    "page": "rg38-74835404/p07",
+    "note": "'Patrolling traffic lanes - Truk - Pelew - Balikpapan. Submerged for day Lat. 2\u00b0 01'N., Long. 120\u00b0 49'E.'",
+    "fix": "no time typed: day's dive, 0500 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8167,
+     2.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "patrolling",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-02T04:00Z",
+    "lat_raw": "03-47N",
+    "lon_raw": "120-03E",
+    "local": "1943-11-02 1200(H)",
+    "page": "rg38-74835404/p07",
+    "note": "'Patrolling on surface. Routes to Tarikan in Lat. 3\u00b0 47'N., Long. 120\u00b0 03'E.'",
+    "fix": "no time typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.05,
+     3.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "patrolling",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-03T04:00Z",
+    "lat_raw": "03-30N",
+    "lon_raw": "118-30E",
+    "local": "1943-11-03 1200(H)",
+    "page": "rg38-74835404/p07",
+    "note": "'(3rd, 4th) Patrolling main routes to Tarakan in Lat. 3\u00b0 30'N., Long. 118\u00b0 30'E. Submerged during daylight, surface at night.'",
+    "fix": "no time typed; the position covers the 3rd and 4th, entered at noon on the 3rd (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.5,
+     3.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 21",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-04T08:40Z",
+    "lat_raw": "03-38N",
+    "lon_raw": "118-43E",
+    "local": "1943-11-04 1640(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Sail Boat. 5 Mi. 300\u00b0. P. Avoided.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.7167,
+     3.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "patrolling",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-05T11:00Z",
+    "lat_raw": "00-55N",
+    "lon_raw": "119-30E",
+    "local": "1943-11-05 1900(H)",
+    "page": "rg38-74835404/p07",
+    "note": "'Submerged for daylight patrol ... On surfacing, patrolling Makassar Strait. Lat. 00\u00b0 55'N., Long. 119\u00b0 30'E.'",
+    "fix": "no time typed: on surfacing, 1900 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.5,
+     0.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "patrolling",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-06T04:00Z",
+    "lat_raw": "00-55N",
+    "lon_raw": "119-43E",
+    "local": "1943-11-06 1200(H)",
+    "page": "rg38-74835404/p07",
+    "note": "'(6th, 7th) Patrolling in Lat. 00\u00b0 55'N., Long. 119\u00b0 43'E., observing shipping lanes between North Watcher and South Watcher.'",
+    "fix": "no time typed; the position covers the 6th and 7th, entered at noon on the 6th (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7167,
+     0.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 22",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-06T04:40Z",
+    "lat_raw": "00-20N",
+    "lon_raw": "119-45E",
+    "local": "1943-11-06 1240(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Sail Boat. 5 Mi. 030\u00b0. P. Avoided.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.75,
+     0.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 23",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-07T04:07Z",
+    "lat_raw": "00-20N",
+    "lon_raw": "119-43E",
+    "local": "1943-11-07 1207(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Trawler. 8 Mi. 030\u00b0. P. Passed by.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7167,
+     0.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 24",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-07T13:23Z",
+    "lat_raw": "00-07N",
+    "lon_raw": "119-21E",
+    "local": "1943-11-07 2123(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Unidentified.. 9 Mi.. 235\u00b0. SN. Avoided after backing and filling, looked like PC.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.35,
+     0.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 25",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-07T23:00Z",
+    "lat_raw": "00-21N",
+    "lon_raw": "119-43E",
+    "local": "1943-11-08 0700(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'500 ton tramp.. 7 Mi. 185\u00b0. P. Let go.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7167,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 26",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-07T23:45Z",
+    "lat_raw": "00-21N",
+    "lon_raw": "119-43E",
+    "local": "1943-11-08 0745(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Sailing vessel.. 1 Mi. . P. Avoided'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7167,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 27",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-08T06:40Z",
+    "lat_raw": "00-22N",
+    "lon_raw": "119-44E",
+    "local": "1943-11-08 1440(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Tanker.. 8 Mi. 030\u00b0. P. Attacked.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7333,
+     0.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 28",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-08T06:55Z",
+    "lat_raw": "00-22N",
+    "lon_raw": "119-44E",
+    "local": "1943-11-08 1455(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'PC Patrol Boat. 7 Mi. 030\u00b0. P. Escorting tanker.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7333,
+     0.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-08T07:44Z",
+    "lat_raw": "00-22N",
+    "lon_raw": "119-44E",
+    "local": "1943-11-08 1544(H)",
+    "page": "rg38-74835404/p26",
+    "note": "'Torpedo Attack No. Six ... Time: 1544 (How) Date: 8 Nov. 1943 ... 600-8000 ton loaded tanker - old type, high stack aft ... PC patrol boat escort ... Ship(s) Damaged or Probably Sunk. One - 6000-8000 ton tanker, loaded.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.7333,
+     0.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "contact",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-08T14:30Z",
+    "lat_raw": "00-49N",
+    "lon_raw": "119-15E",
+    "local": "1943-11-08 2230(H)",
+    "page": "rg38-74835404/p08",
+    "note": "'2230 sighted two ships, CONTACT #29, in Lat. 00\u00b0 49'N., Long. 119\u00b0 15'E., estimated range nine miles.'",
+    "fix": "taken as own position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.25,
+     0.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 29",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-08T15:30Z",
+    "lat_raw": "00-49N",
+    "lon_raw": "119-15E",
+    "local": "1943-11-08 2330(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'2 Tankers, 1 DD. 7 Mi. 220\u00b0. SN. Attacked.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41); the narrative (p08) has 2230 for contact #29"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.25,
+     0.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 30",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-08T16:42Z",
+    "lat_raw": "00-39N",
+    "lon_raw": "119-04E",
+    "local": "1943-11-09 0042(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Unidentified. 6 Mi. 030\u00b0. SN. Reversed course and dove for attack on tanker.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.0667,
+     0.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-08T17:20Z",
+    "lat_raw": "00-39N",
+    "lon_raw": "119-04E",
+    "local": "1943-11-09 0120(H)",
+    "page": "rg38-74835404/p28",
+    "note": "'Torpedo Attack No. Seven ... Time: 0120 (How) Date: 9 Nov. 1943 ... Large unidentified tanker - not loaded. Two large tankers - with destroyer (large) escort ... Ship(s) Sunk: None ... None - possible damage ... Heard four heavy rumbling noises at 0145.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.0667,
+     0.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 8",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-08T17:21Z",
+    "lat_raw": "00-39N",
+    "lon_raw": "119-04E",
+    "local": "1943-11-09 0121(H)",
+    "page": "rg38-74835404/p30",
+    "note": "'Torpedo Attack No. Eight ... Time: 0121 Date: 9 Nov. 1943 ... Large unidentified tanker - not loaded ... Ship(s) Sunk: None. Ship(s) Damaged: None - possible damage.'",
+    "fix": "zone not typed on this sheet; How as on Attack 7's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.0667,
+     0.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dive",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-08T20:59Z",
+    "lat_raw": "00-51N",
+    "lon_raw": "119-18E",
+    "local": "1943-11-09 0459(H)",
+    "page": "rg38-74835404/p08",
+    "note": "'At 0459 submerged for day, Lat. 00\u00b0 51'N., Long. 119\u00b0 18'E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.3,
+     0.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 31",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-08T23:02Z",
+    "lat_raw": "00-53N",
+    "lon_raw": "119-19E",
+    "local": "1943-11-09 0702(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'PC Patrol Boat. 5 Mi. Var.. P. Echo ranging, searching area avoided.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.3167,
+     0.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 32",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-09T02:55Z",
+    "lat_raw": "00-47N",
+    "lon_raw": "119-12.5E",
+    "local": "1943-11-09 1055(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Unidentified. 7 Mi. 030\u00b0. P. Plane escort.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41); lon typed 119\u00b0 125, read as 12.5'"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.2083,
+     0.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-09T02:55Z",
+    "lat_raw": "00-47N",
+    "lon_raw": "119-12.5E",
+    "local": "1943-11-09 1055(H)",
+    "page": "rg38-74835404/p15",
+    "note": "'Unidentified. 8 Mi. Var. P. Air escort for 1 ship.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.2083,
+     0.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 34",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-09T15:08Z",
+    "lat_raw": "00-53S",
+    "lon_raw": "119-04E",
+    "local": "1943-11-09 2308(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Unidentified. 6 Mi. 000\u00b0. SN. Avoided.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.0667,
+     -0.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 35",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-10T02:35Z",
+    "lat_raw": "01-26S",
+    "lon_raw": "118-57E",
+    "local": "1943-11-10 1035(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Old type (4 stack ?) Destroyer. 5 Mi. 010\u00b0. P. Avoided, Searching area, echo ranging - possible cruiser.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.95,
+     -1.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 36",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-10T12:06Z",
+    "lat_raw": "01-17S",
+    "lon_raw": "118-31E",
+    "local": "1943-11-10 2006(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Patrol Boat. 8 Mi. 160\u00b0. SN. Avoided.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.5167,
+     -1.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 37",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-10T17:30Z",
+    "lat_raw": "00-42S",
+    "lon_raw": "118-11E",
+    "typed": "00-42E 118-11E",
+    "local": "1943-11-11 0130(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Patrol Boat. 4 Mi. Var.. SN. Tried to evade, dove.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41); lat typed 00\u00b0 42' E, read as S like the rows around it"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.1833,
+     -0.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 38",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-10T23:19Z",
+    "lat_raw": "01-65S",
+    "lon_raw": "118-14E",
+    "local": "1943-11-11 0719(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Patrol Boat. 1 Mi. 340\u00b0. P. Searching area, sighted and heard intermittently.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41); lat minutes typed 65, unresolved"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.2333,
+     -2.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 39",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-11T13:59Z",
+    "lat_raw": "01-03S",
+    "lon_raw": "118-31E",
+    "local": "1943-11-11 2159(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Patrol Boat. 5 Mi. 075\u00b0. SN. Chased by and out ran.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.5167,
+     -1.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 40",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-11T14:02Z",
+    "lat_raw": "01-03S",
+    "lon_raw": "118-31E",
+    "local": "1943-11-11 2202(H)",
+    "page": "rg38-74835404/p13",
+    "note": "'Patrol Boat or Sub.. 6 Mi. 020\u00b0. SN. Avoided.'",
+    "fix": "target's position; the table's numbers are cut off at the page edge, counted on from p12 to 40 (p14 starts at 41)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.5167,
+     -1.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 41",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-11T19:33Z",
+    "lat_raw": "00-20N",
+    "lon_raw": "118-46E",
+    "local": "1943-11-12 0333(H)",
+    "page": "rg38-74835404/p14",
+    "note": "'Unidentified. 7 Mi. 220\u00b0. SN. Dove to avoid.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.7667,
+     0.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 43",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-12T12:34Z",
+    "lat_raw": "01-13N",
+    "lon_raw": "119-15E",
+    "typed": "01-13I 119-15E",
+    "local": "1943-11-12 2034(H)",
+    "page": "rg38-74835404/p14",
+    "note": "'Patrol Boat. 6 Mi. 180\u00b0. SN. Avoided.'",
+    "fix": "target's position; hemisphere typed I, read as N (the rows before are N)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.25,
+     1.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-13T21:35Z",
+    "lat_raw": "02-21N",
+    "lon_raw": "124-38E",
+    "local": "1943-11-14 0535(H)",
+    "page": "rg38-74835404/p15",
+    "note": "'Unidentified. 5 Mi. 000\u00b0. SD. Dove to avoid.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.6333,
+     2.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 44",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-14T10:57Z",
+    "lat_raw": "02-27N",
+    "lon_raw": "125-25E",
+    "local": "1943-11-14 1857(H)",
+    "page": "rg38-74835404/p14",
+    "note": "'Fishing Boat. 1.5 Mi. 250\u00b0. R&SN. Avoided.'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.4167,
+     2.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 45",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-11-16T03:07Z",
+    "lat_raw": "05-40S",
+    "lon_raw": "125-35E",
+    "local": "1943-11-16 1107(H)",
+    "page": "rg38-74835404/p14",
+    "note": "'Fishing Boat. 6 Mi. ?. SD. Avoided'",
+    "fix": "target's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.5833,
+     -5.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 8",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-20T07:12Z",
+    "lat_raw": "17-41S",
+    "lon_raw": "115-39E",
+    "local": "1943-11-20 1512(H)",
+    "page": "rg38-74835404/p15",
+    "note": "'Patrol Bomber - Unidentified. 4 Mi. 180\u00b0. Dove to avoid. Attacked with 2-3 bombs.'",
+    "fix": "the narrative (p10) has 1514, 17\u00b0 44'S"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.65,
+     -17.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "bombed",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-20T07:14Z",
+    "lat_raw": "17-44S",
+    "lon_raw": "115-39E",
+    "local": "1943-11-20 1514(H)",
+    "page": "rg38-74835404/p10",
+    "note": "'At 1514 we were bombed, when at 47 feet, by an unidentified patrol bomber in Lat. 17\u00b0 44'S., Long. 115\u00b0 39'E., while submerging.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.65,
+     -17.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrived Fremantle",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1943-11-24T05:00Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "typed": " ",
+    "local": "1943-11-24 1300(H)",
+    "page": "rg38-74835404/p10",
+    "note": "'1300 arrived Freemantle.'",
+    "fix": "placed at Fremantle (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}

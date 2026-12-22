@@ -1,0 +1,15 @@
+# USS TROUT (SS-202). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: TROUT
+hull: SS-202
+class: Tambor        # the report does not name her class; the hull numbers SS-198 to SS-203 (Tambor class), as for THRESHER
+# no silhouette yet: silhouettes/silhouettes.yml has no Tambor profile (gato and balao only), as for THRESHER
+kind: submarine
+plain: "a fleet submarine of the Tambor class, on her second war patrol, which took anti-aircraft ammunition into besieged Corregidor and brought out 20 tons of gold, silver and securities (Jan-Mar 1942), and her third, off the Kii Suido (Mar-May 1942)"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 20 kn (Tambor); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 2, name: Second War Patrol, dates: 12 Jan 1942 – 3 Mar 1942 }
+    - { n: 3, name: Third War Patrol, dates: 24 Mar 1942 – 17 May 1942 }

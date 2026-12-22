@@ -1,0 +1,81 @@
+# The Japanese record of CREVALLE's Fourth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources, all already transcribed in convoys/: the 1st Surface Escort Division's July 1944 diary, whose convoy charts
+# mark each loss with its time and position (jacar:C08030141100; convoys/marks.csv), and the Navy General Staff's
+# day-by-day summary of escort and anti-submarine events, July 1944 (jacar:C16120659800; convoys/attacked-ships.csv).
+# Zone I (Tokyo time) throughout; CREVALLE kept zone H (-8), an hour behind.
+- id: J01
+  source: jacar:C08030141100
+  page: p28
+  ship: Ōtoriyama Maru (大鳥山丸), Aki Maru (安藝丸), Tōzan Maru (東山丸), Kiyokawa Maru (聖川丸)
+  convoy: HI-68
+  event: sank
+  date: 1944-07-26
+  time: 0300-0542
+  zone: I
+  lat_raw: 17-56N / 18-28N
+  lon_raw: 118-07E / 118-08E
+  original: 自26日0300 N17-56 E118-07 至26日0542 N18-28 E118-08 大鳥山、安藝、東山 (沈没) 聖川 (小破)
+  translation: 'from the 26th 0300 N17-56 E118-07 to the 26th 0542 N18-28 E118-08: Ōtoriyama, Aki, Tōzan (sunk), Kiyokawa
+    (slightly damaged)'
+  note: >-
+    A filled mark on the Manila–Takao leg of HI-68's chart; the same entry as FLASHER patrol 3's J04. FLASHER, ANGLER
+    and CREVALLE attacked the convoy that night
+- id: J02
+  source: jacar:C16120659800
+  page: p08
+  ship: Aki Maru (安藝丸), Army, 11,409 tons, empty
+  convoy: HI-68
+  event: damaged
+  date: 1944-07-26
+  time: '0543'
+  zone: I
+  place: north-west of Luzon (ルソン島NW)
+  original: 安藝丸(A徴傭11409t 空船)ルソン島NWニ於テ被害ヲ受ク
+  translation: Army-requisitioned Aki Maru (11,409 t, empty) was damaged north-west of Luzon
+  note: >-
+    Result column 詳細不明 (details unknown). The chart (J01) counts her among the ships sunk
+- id: J03
+  source: jacar:C16120659800
+  page: p08
+  ship: Tōzan Maru (東山丸), civil, 8,666 tons, 110 troops aboard
+  convoy: HI-68
+  event: damaged
+  date: 1944-07-26
+  zone: I
+  place: north-west of Luzon (ルソン島NW)
+  original: 東山丸(C徴傭8666t 部隊110名乗船)ハルソン島NWニテ敵潜ノ雷撃ヲ受ク
+  translation: Civil-requisitioned Tōzan Maru (8,666 t, 110 troops aboard) was torpedoed by an enemy submarine north-west
+    of Luzon
+  note: >-
+    Result column 炎上 (on fire); no time and no outcome on the line. The chart (J01) counts her among the ships sunk.
+    Reading of the name (Tōzan or Higashiyama) uncertain
+- id: J04
+  source: jacar:C08030141100
+  page: p35
+  ship: Hakubasan Maru (白馬山丸)
+  convoy: MI-10
+  event: sank
+  date: 1944-07-28
+  time: '1030'
+  zone: I
+  lat_raw: N16-23
+  lon_raw: E119-40
+  original: 28日1030 N16-23 E119-40 白馬山(沈没)
+  translation: 28th 1030, N16-23 E119-40, Hakubasan (sunk)
+  note: >-
+    A filled mark on the MI-10 line from Manila
+- id: J05
+  source: jacar:C16120659800
+  page: p08
+  ship: Hakubasan Maru (白馬山丸), civil, 6,650 tons; cargo heavy oil 7,357 kl, rubber 710 t
+  convoy: MI-10
+  event: sank
+  date: 1944-07-28
+  time: '1030'
+  zone: I
+  place: west of Luzon (ルソン島西方)
+  original: 白馬山丸(C徴傭6650t 積荷重油7357竏 ゴム710t)ハルソン島西方ニテ敵潜ノ雷撃ヲウク
+  translation: Civil-requisitioned Hakubasan Maru (6,650 t; cargo heavy oil 7,357 kl, rubber 710 t) was torpedoed by an
+    enemy submarine west of Luzon
+  note: >-
+    Result column 沈没 (sunk). The unit after 7357 is read as 竏 (kilolitres), uncertain

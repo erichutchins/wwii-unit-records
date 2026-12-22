@@ -1,0 +1,83 @@
+# The Japanese record of DRUM's Eleventh War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the 1st Surface Escort Division's diary for October 1944 (jacar:C08030141600): its list of ships sunk by
+# submarines with tonnage, day, time, position and convoy (p52), its list of ships damaged (p53) and its convoy chart
+# (p60); and the Navy General Staff's day-by-day summary for October 1944 (jacar:C16120660100 p07). All as read into
+# convoys/marks.csv and convoys/attacked-ships.csv. Zone I (Tokyo time), DRUM's. The list's handwriting is small and
+# faint at JACAR's resolution: times and positions are as far as they can be read.
+- id: J01
+  source: jacar:C08030141600
+  page: p52
+  ship: Shigisan Maru (信貴山丸), 4,725 tons
+  convoy: 春風 (the Harukaze convoy, マタ30, Manila to Takao)
+  event: sank
+  date: 1944-10-24
+  time: '?2??'
+  zone: I
+  lat_raw: N20-??
+  lon_raw: E118-3?
+  place: west of the Bashi Channel, Luzon Strait
+  original: 信貴山丸(4725) 24日 … 春風
+  translation: Shigisan Maru (4,725 tons), 24th, … Harukaze convoy; sunk by submarine
+  note: >-
+    One of about ten ships the list has lost from the Harukaze convoy on the 24th to SEADRAGON, ICEFISH, SNOOK, SAWFISH
+    and DRUM (boats/ss-194-seadragon/patrol-11). The chart (p60) names her among the convoy's ships sunk from the
+    small hours of the 24th
+- id: J02
+  source: jacar:C08030141600
+  page: p52
+  ship: Daishō Maru (大彰丸), 6,886 tons
+  convoy: マモ05
+  event: sank
+  date: 1944-10-26
+  time: '0315?'
+  zone: I
+  lat_raw: N19-30
+  lon_raw: E120-44
+  place: north of Luzon
+  original: 大彰丸(6886) 26日0315? N19-30 E120-44 マモ05
+  translation: Daishō Maru (6,886 tons), 26th 0315?, N19-30 E120-44, convoy MAMO-05; sunk by submarine
+  note: The day may be read 25 or 26 (marks.csv)
+- id: J03
+  source: jacar:C08030141600
+  page: p60
+  convoy: モマ05 (written so on the chart; the list on p52 has マモ05)
+  event: sank
+  date: 1944-10-26
+  time: '0355'
+  zone: I
+  place: from N1?-5? E12?-4? to N19-?? E12?-?? (not legible)
+  original: 自26日0355 N1?-5? E12?-4? 至26日1?2? N19-?? E12?-?? 大彰丸、泰洋丸(沈没) 大?丸、辰浦丸(中破)
+  translation: >-
+    From the 26th 0355 to the 26th 1?2?: Daishō Maru and Taiyō Maru (sunk); Dai? Maru and Tatsuura Maru (moderately
+    damaged)
+- id: J04
+  source: jacar:C16120660100
+  page: p07
+  ship: Taiyō Maru? (泰洋丸?), A' cargo ship, 4,168 tons, and Taihaku Maru? (大博丸?), A' cargo ship, 6,886 tons
+  event: sank
+  date: 1944-10-26
+  time: '0655'
+  zone: I
+  place: north of Luzon
+  original: 0655 ✓泰洋丸?（A'貨4168t 部隊2750 舟艇32 馬26 車21）大博丸?（A'貨6886t 部隊3150 舟艇35 車30 馬150）｜ ルソン北方ニ於テ潜∞ 沈没
+  translation: >-
+    0655: Taiyō Maru? (4,168 t, 2,750 troops, 32 boats, 26 horses, 21 vehicles) and Taihaku Maru? (6,886 t, 3,150
+    troops, 35 boats, 30 vehicles, 150 horses) torpedoed by a submarine north of Luzon; sunk
+  note: >-
+    The summary's 6,886-ton ship is the escort division's Daishō Maru (J02) by tonnage; 大博 and 大彰 are close in the
+    hand. JANAC lists both a TAISHO MARU and a TAIHAKU MARU of 6,886 tons sunk by DRUM at the same position
+    (janac:4/p73), probably one ship counted twice
+- id: J05
+  source: jacar:C08030141600
+  page: p53
+  ship: Tatsuura Maru? (辰浦丸?)
+  convoy: マモ05
+  event: torpedoed; moderately damaged
+  date: 1944-10-26
+  time: '0?05'
+  zone: I
+  lat_raw: N19-07
+  lon_raw: E120-4?
+  place: north of Luzon
+  original: (中破) 辰浦丸? 26日0?05 N19-07 E120-4? マモ05
+  translation: (moderately damaged) Tatsuura Maru?, 26th 0?05, N19-07 E120-4?, convoy MAMO-05

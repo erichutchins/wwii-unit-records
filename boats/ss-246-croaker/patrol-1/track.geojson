@@ -1,0 +1,1216 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1944-07-19T23:00Z",
+    "end": "1944-08-23T07:08Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -160.55,
+      23.65
+     ],
+     [
+      -161.65,
+      24.75
+     ],
+     [
+      -163.2667,
+      25.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      141.0833,
+      29.9333
+     ],
+     [
+      141.0333,
+      29.9333
+     ],
+     [
+      129.6,
+      29.3333
+     ],
+     [
+      129.5,
+      30.75
+     ],
+     [
+      129.9667,
+      32.0833
+     ],
+     [
+      129.8333,
+      32.1667
+     ],
+     [
+      130.0917,
+      31.8333
+     ],
+     [
+      129.8833,
+      32.1667
+     ],
+     [
+      129.8917,
+      32.15
+     ],
+     [
+      129.8333,
+      32.0833
+     ],
+     [
+      128.95,
+      32.0667
+     ],
+     [
+      129.0,
+      32.05
+     ],
+     [
+      128.1667,
+      32.5833
+     ],
+     [
+      123.6833,
+      32.8333
+     ],
+     [
+      123.65,
+      32.95
+     ],
+     [
+      123.9167,
+      33.1
+     ],
+     [
+      125.2,
+      37.4167
+     ],
+     [
+      125.1833,
+      36.6833
+     ],
+     [
+      125.9167,
+      36.15
+     ],
+     [
+      126.1667,
+      35.6333
+     ],
+     [
+      128.6167,
+      32.3667
+     ],
+     [
+      128.8167,
+      31.9833
+     ],
+     [
+      129.4833,
+      29.4333
+     ],
+     [
+      134.9167,
+      29.4
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-07-19T23:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-07-19 1330(VW)",
+    "page": "rg38-74812736/p03",
+    "note": "'Departed PEARL HARBOR with PC 486 as escort.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-07-20T17:30Z",
+    "lat_raw": "23-39N",
+    "lon_raw": "160-33W",
+    "local": "1944-07-20 0630(X)",
+    "page": "rg38-74812736/p15",
+    "note": "'1 PBY, Pat, R, 16 miles, elevation 1\u00b0; surf, 14.2 kts, course 290' (zone typed X)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -160.55,
+     23.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-07-21T00:30Z",
+    "lat_raw": "24-45N",
+    "lon_raw": "161-39W",
+    "typed": "24-45 161-39",
+    "local": "1944-07-20 1330(X)",
+    "page": "rg38-74812736/p15",
+    "note": "'1 PBY, Pat, Sight, 15 miles; surf, 12.4 kts, course 290' (zone typed X)",
+    "fix": "hemisphere letters not typed; N and W from Air 1 the same day"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -161.65,
+     24.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-07-21T06:25Z",
+    "lat_raw": "25-12N",
+    "lon_raw": "163-16W",
+    "typed": "25-12 163-16",
+    "local": "1944-07-20 1925(X)",
+    "page": "rg38-74812736/p15",
+    "note": "'1 PBY, Pat, Sight, 12 miles; surf, 12.4 kts, course 290' (zone typed X)",
+    "fix": "hemisphere letters not typed; N and W from Air 1 the same day"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -163.2667,
+     25.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-07-23T21:30Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-07-23 0930(Y)",
+    "page": "rg38-74812736/p03",
+    "note": "'Arrived MIDWAY. Topped off with fuel and water.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-07-24T03:20Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-07-23 1520(Y)",
+    "page": "rg38-74812736/p03",
+    "note": "'Departed MIDWAY with air escort.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-07-31T21:30Z",
+    "lat_raw": "29-56N",
+    "lon_raw": "140-05E",
+    "local": "1944-08-01 0630(I)",
+    "page": "rg38-74812736/p14",
+    "note": "'S/M(US), 14000, 270, 10, P. Surface Patrol PINTADO?'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0833,
+     29.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-07-31T21:45Z",
+    "lat_raw": "29-56N",
+    "lon_raw": "141-05E",
+    "typed": "29-56 141-05E",
+    "local": "1944-08-01 0645(I)",
+    "page": "rg38-74812736/p15",
+    "note": "'1 DAVE, Pat, Sight, 10 miles, plane 10 mi 280 rel when it detected S/M; surf, 13.0 kts, course 240'",
+    "fix": "hemisphere letter of the latitude not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.0833,
+     29.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-07-31T23:30Z",
+    "lat_raw": "29-56N",
+    "lon_raw": "141-02E",
+    "typed": "29-56 141-02",
+    "local": "1944-08-01 0830(I)",
+    "page": "rg38-74812736/p15",
+    "note": "'1 MAVIS, Pat, Sight, 6 miles; per, 3 kts, course 325'",
+    "fix": "hemisphere letters not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.0333,
+     29.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-01T09:20Z",
+    "lat_raw": "29-40N",
+    "lon_raw": "140-00E",
+    "local": "1944-08-01 1820(I)",
+    "page": "rg38-74812736/p14",
+    "note": "'2 S/M (US), 12000, 000, 12, SD. Surfaced. PINTADO, SHARK?'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0,
+     29.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "pass south of Akuseki Jima",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-03T13:00Z",
+    "lat_raw": "29-20N",
+    "lon_raw": "129-36E",
+    "typed": " ",
+    "local": "1944-08-03 2200(I)",
+    "page": "rg38-74812736/p05",
+    "note": "'Commenced transit of pass south of AKUSEKI JIMA in bright moonlight.'",
+    "fix": "placed in the pass south of Akuseki Jima (29-27N 129-36E) (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.6,
+     29.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Kusakaki Jima",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-04T03:00Z",
+    "lat_raw": "30-45N",
+    "lon_raw": "129-30E",
+    "typed": " ",
+    "local": "1944-08-04 1200(I)",
+    "page": "rg38-74812736/p05",
+    "note": "'Conducted submerged patrol off KUSAKAKI JIMA.' (no time typed; noon assumed)",
+    "fix": "placed off Kusakaki Jima (30-50N 129-27E); time not typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5,
+     30.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off southern tip of Amakusa Shimo Shima",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-05T03:00Z",
+    "lat_raw": "32-05N",
+    "lon_raw": "129-58E",
+    "typed": " ",
+    "local": "1944-08-05 1200(I)",
+    "page": "rg38-74812736/p05",
+    "note": "'Conducted submerged patrol off southern tip of AMAKUSA SHIMO SHIMA. Numerous sampans fished near us throughout the day.' (no time typed; noon assumed)",
+    "fix": "placed off the southern tip of Amakusa Shimo Shima (32-08N 130-02E); time not typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.9667,
+     32.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-06T00:25Z",
+    "lat_raw": "32-10N",
+    "lon_raw": "129-50E",
+    "local": "1944-08-06 0825(H)",
+    "page": "rg38-74812736/p14",
+    "note": "'DD or CM, 1700, 170, 14, P. Unable to obtain firing position.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.8333,
+     32.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-06T09:44Z",
+    "lat_raw": "32-10N",
+    "lon_raw": "129-50E",
+    "local": "1944-08-06 1744(H)",
+    "page": "rg38-74812736/p14",
+    "note": "'Coastal Freighter, 14000, 180, 8, P. Attacks #1 & 2.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.8333,
+     32.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-06T10:20Z",
+    "lat_raw": "32-10N",
+    "lon_raw": "129-50E",
+    "local": "1944-08-06 1820(H)",
+    "page": "rg38-74812736/p17",
+    "note": "'Fired four stern tubes at freighter, range 700 yards ... No hits.' (torpedo attack form; the narrative p06)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.8333,
+     32.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-06T11:59Z",
+    "lat_raw": "31-50N",
+    "lon_raw": "130-05.5E",
+    "local": "1944-08-06 1959(H)",
+    "page": "rg38-74812736/p19",
+    "note": "'Fired three up-the-stern shots with gyro angles on or near zero. No hits.' (torpedo attack form, in Koshiki Kaikyo; narrative 1959-2007, p06)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0917,
+     31.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-07T03:00Z",
+    "lat_raw": "32-09N",
+    "lon_raw": "129-53E",
+    "local": "1944-08-07 1100(H)",
+    "page": "rg38-74812736/p14",
+    "note": "'KUMA CL, 14000, 310, 14, P. Attack #3. Sunk.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.8833,
+     32.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-07T03:00Z",
+    "lat_raw": "32-10N",
+    "lon_raw": "129-53E",
+    "typed": "32-10 129-53",
+    "local": "1944-08-07 1100(H)",
+    "page": "rg38-74812736/p15",
+    "note": "'1 NELL, Esc, Sight, 8 miles; per, 3 kts, course 270'",
+    "fix": "hemisphere letters not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.8833,
+     32.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-07T03:21Z",
+    "lat_raw": "32-09N",
+    "lon_raw": "129-53.5E",
+    "local": "1944-08-07 1121(H)",
+    "page": "rg38-74812736/p21",
+    "note": "'Fired four stern tubes at cruiser ... Observed through the periscope a terrific explosion on starboard side abreast the mainmast.' (torpedo attack form; the narrative p07)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.8917,
+     32.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-07T03:32Z",
+    "lat_raw": "32-08N",
+    "lon_raw": "129-53E",
+    "local": "1944-08-07 1132(H)",
+    "page": "rg38-74812736/p14",
+    "note": "'SC Escort, 5000, 350, 14, P.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.8833,
+     32.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-07T10:04Z",
+    "lat_raw": "32-05N",
+    "lon_raw": "129-50E",
+    "typed": "32-05 129-50",
+    "local": "1944-08-07 1804(H)",
+    "page": "rg38-74812736/p15",
+    "note": "'1 DAVE, H, Sight, 5 miles; per, 3 kts, course 270'",
+    "fix": "hemisphere letters not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.8333,
+     32.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-07T14:40Z",
+    "lat_raw": "32-04N",
+    "lon_raw": "128-57E",
+    "typed": "32-04 128-57",
+    "local": "1944-08-07 2240(H)",
+    "page": "rg38-74812736/p16",
+    "note": "'1 --, H, SJ-PPI, 6 miles; surf, 6 kts, course 240' (listed after Air 9)",
+    "fix": "hemisphere letters not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.95,
+     32.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "rendezvous with PINTADO",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-07T15:00Z",
+    "lat_raw": "32-03N",
+    "lon_raw": "129-00E",
+    "typed": " ",
+    "local": "1944-08-07 2300(H)",
+    "page": "rg38-74812736/p08",
+    "note": "'Effected rendezvous with PINTADO and exchanged information.'",
+    "fix": "placed by Air 8 (32-04N 128-57E, 20 minutes before); the plan of action's rendezvous, 32\u00b000'N 129\u00b010'E (p04, advanced to 7 August p05), is 9 nm east (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0,
+     32.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-09T06:18Z",
+    "lat_raw": "32-35N",
+    "lon_raw": "128-10E",
+    "local": "1944-08-09 1418(H)",
+    "page": "rg38-74812736/p16",
+    "note": "'1 NELL, Pat, Sight P, 4 miles, elevation 3\u00b0; per, 3 kts, course 270'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.1667,
+     32.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "floating mine",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-09T06:44Z",
+    "lat_raw": "32-32N",
+    "lon_raw": "125-59.5E",
+    "local": "1944-08-09 1444(H)",
+    "page": "rg38-74812736/p08",
+    "note": "'Sighted a floating mine in latitude 32\u00b0-32'N, longitude 125\u00b059.5'E.' (the mine's position)",
+    "fix": "110 nm west of Air 9's position (32-35N 128-10E) 26 minutes earlier, the boat then at periscope depth at 3 knots; one of the two is mistyped, so the mine is kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.9917,
+     32.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "floating mine",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-09T23:15Z",
+    "lat_raw": "32-50N",
+    "lon_raw": "123-41E",
+    "local": "1944-08-10 0715(H)",
+    "page": "rg38-74812736/p08",
+    "note": "'Sighted a floating mine, latitude 32\u00b050'N, longitude 123\u00b041'E.' (on the lifeguard station; the boat close by)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.6833,
+     32.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "floating mine",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-10T03:50Z",
+    "lat_raw": "32-57N",
+    "lon_raw": "123-39E",
+    "local": "1944-08-10 1150(H)",
+    "page": "rg38-74812736/p08",
+    "note": "'Sighted a floating mine, latitude 32\u00b057'N, longitude 123\u00b039'E.' (the boat close by)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.65,
+     32.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-10T13:00Z",
+    "lat_raw": "33-06N",
+    "lon_raw": "123-55E",
+    "typed": "33-06 123-55",
+    "local": "1944-08-10 2100(H)",
+    "page": "rg38-74812736/p16",
+    "note": "'4 --, Unk, SD, 5 miles; surf, 6 kts, course 058; 2 min since last radar search'",
+    "fix": "hemisphere letters not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.9167,
+     33.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-11T16:42Z",
+    "lat_raw": "35-47N",
+    "lon_raw": "126-10E",
+    "local": "1944-08-12 0042(H)",
+    "page": "rg38-74812736/p14",
+    "note": "'Unk, 18000, 015, 10.5, SJ.' (the narrative has this approach at 0042 on 13 August, p09)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.1667,
+     35.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 8",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-12T17:37Z",
+    "lat_raw": "35-47N",
+    "lon_raw": "126-12E",
+    "local": "1944-08-13 0137(H)",
+    "page": "rg38-74812736/p14",
+    "note": "'PC Escort, 9000, 200, Var., SJ.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.2,
+     35.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 9",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-12T20:22Z",
+    "lat_raw": "36-04N",
+    "lon_raw": "125-55E",
+    "local": "1944-08-13 0422(H)",
+    "page": "rg38-74812736/p14",
+    "note": "'Barge-Self Propelled, 8000, 180, 6, P.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.9167,
+     36.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 10",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-13T16:10Z",
+    "lat_raw": "37-25N",
+    "lon_raw": "125-12E",
+    "local": "1944-08-14 0010(H)",
+    "page": "rg38-74812736/p14",
+    "note": "'Eng.-Aft Freighter, 18000, 310, 8, SJ. Attack #4. Sunk.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.2,
+     37.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-13T17:25Z",
+    "lat_raw": "37-25N",
+    "lon_raw": "125-12E",
+    "local": "1944-08-14 0125(H)",
+    "page": "rg38-74812736/p23",
+    "note": "'Fired four bow tubes at freighter, range 1400 yards ... One hit blew stern off freighter.' (torpedo attack form; two more at 0135, the second hit sank her, p09)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.2,
+     37.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 11",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-13T21:40Z",
+    "lat_raw": "37-41N",
+    "lon_raw": "124-28E",
+    "local": "1944-08-14 0540(H)",
+    "page": "rg38-74812736/p14",
+    "note": "'A/S Trawler, 6000, 270, 130, P. Patrolling.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.4667,
+     37.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "floating mine",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-15T23:53Z",
+    "lat_raw": "36-41N",
+    "lon_raw": "125-11E",
+    "local": "1944-08-16 0753(H)",
+    "page": "rg38-74812736/p10",
+    "note": "'Periscope watch sighted floating mine, 300 yards ahead, latitude 36\u00b041'N, longitude 125\u00b011'E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.1833,
+     36.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 12",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-16T12:50Z",
+    "lat_raw": "36-11N",
+    "lon_raw": "125-57E",
+    "local": "1944-08-16 2050(H)",
+    "page": "rg38-74812736/p14",
+    "note": "'PC, 11000, 180, 9, SJ. Attack #5. Sunk.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.95,
+     36.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-16T13:46Z",
+    "lat_raw": "36-09N",
+    "lon_raw": "125-55E",
+    "local": "1944-08-16 2146(H)",
+    "page": "rg38-74812736/p25",
+    "note": "'fired one torpedo, range 1800 yards, depth setting 2 feet ... Target disintegrated with a terrific flash.' (torpedo attack form; a PC; the narrative p10)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.9167,
+     36.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 13",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-16T17:58Z",
+    "lat_raw": "35-45N",
+    "lon_raw": "126-11E",
+    "local": "1944-08-17 0158(H)",
+    "page": "rg38-74812736/p14",
+    "note": "'AO-10,000 ton, 18000, 195, 8, SJ. Attack #6. Sunk.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.1833,
+     35.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-16T19:20Z",
+    "lat_raw": "35-38N",
+    "lon_raw": "126-10E",
+    "local": "1944-08-17 0320(H)",
+    "page": "rg38-74812736/p27",
+    "note": "'Fired salvo of three torpedoes ... one hit one-quarter length inside the bow ... 0330 Fired three remaining torpedoes, one hit ... 0333 Target sank.' (torpedo attack form; the narrative p11)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.1667,
+     35.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 14",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-20T03:30Z",
+    "lat_raw": "32-46N",
+    "lon_raw": "127-15E",
+    "local": "1944-08-20 1130(H)",
+    "page": "rg38-74812736/p14",
+    "note": "'Convoy-Smoke, 20000, 270, 8, P. Sighted smoke only.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.25,
+     32.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 11",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-20T18:44Z",
+    "lat_raw": "32-22N",
+    "lon_raw": "128-37E",
+    "typed": "32-22 128-37",
+    "local": "1944-08-21 0244(H)",
+    "page": "rg38-74812736/p16",
+    "note": "'1 --, Pat, SD, 6 miles; surf, 6 kts, course 200'",
+    "fix": "hemisphere letters not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.6167,
+     32.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 12",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-21T10:17Z",
+    "lat_raw": "31-59N",
+    "lon_raw": "128-49E",
+    "typed": "31-59 128-49",
+    "local": "1944-08-21 1817(H)",
+    "page": "rg38-74812736/p16",
+    "note": "'1 MAVIS, Pat, Sight P, 5 miles, elevation 8\u00b0; per, 3 kts'",
+    "fix": "hemisphere letters not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.8167,
+     31.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 13",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-21T23:40Z",
+    "lat_raw": "29-26N",
+    "lon_raw": "129-29E",
+    "typed": "29-26 129-29",
+    "local": "1944-08-22 0740(H)",
+    "page": "rg38-74812736/p16",
+    "note": "'1 DAVE, Esc, Sight P, 6 miles, elevation 7\u00b0; per, 3 kts, course 190'",
+    "fix": "hemisphere letters not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4833,
+     29.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 15",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1944-08-21T23:53Z",
+    "lat_raw": "29-26N",
+    "lon_raw": "129-24E",
+    "local": "1944-08-22 0753(H)",
+    "page": "rg38-74812736/p14",
+    "note": "'10 AK's Convoy, 14000, 040, 8, P.' (the narrative types the convoy at 29\u00b027'N 129\u00b025'E, p12)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4,
+     29.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 14",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1944-08-23T07:08Z",
+    "lat_raw": "29-24N",
+    "lon_raw": "134-55E",
+    "typed": "29-24 134-5?",
+    "local": "1944-08-23 1508(H)",
+    "page": "rg38-74812736/p16",
+    "note": "'2 --, Pat, Sight, 7 miles; surf, 14 kts, course 190; 15 min since last radar search' (the narrative has two planes at 1508 on 24 August, p12)",
+    "fix": "hemisphere letters not typed; last figure of the longitude cut off at the page edge, 5 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.9167,
+     29.4
+    ]
+   }
+  }
+ ]
+}

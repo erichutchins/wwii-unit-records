@@ -1,0 +1,14 @@
+# USS SEADRAGON (SS-194). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: SEADRAGON
+hull: SS-194
+class: Sargo        # the report doesn't name her class; SS-188 to SS-197 are the Sargo class, as boats/ss-188-sargo
+# no silhouette yet: silhouettes/silhouettes.yml has no Sargo profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Sargo class: her eleventh war patrol, September-November 1944, with SHARK and BLACKFISH west of the Bashi Channel, where she fired at a carrier group by night on 22 October and on 24 October attacked a convoy three times in the afternoon of the day the Harukaze convoy was cut up"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Sargo class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 11, name: Eleventh War Patrol, dates: 23 Sep 1944 – 8 Nov 1944, area: "Pearl Harbor by Saipan (3-5 October) and a typhoon to the Bashi Channel, then west of it in the coordinated attack group with SHARK and BLACKFISH (9-26 October); a search north-east of Luzon for Third Fleet aviators with SAWFISH and DRUM (27-29 October); back to Midway" }

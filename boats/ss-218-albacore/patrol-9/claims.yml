@@ -1,0 +1,13 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# ALBACORE's form and the Japanese report are both in zone I.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    ALBACORE fired six bow torpedoes at 0809-32 I at a SHOKAKU-class carrier and timed one hit at 0811-27; the
+    First Mobile Fleet's report has Taihō torpedoed at 0810, one hit, just after launching her first strike. ALBACORE
+    heard heavy explosions at 0855, 0900 and 0904 and claimed the carrier only damaged; the report has her blow up
+    at 1432 and sink at 1628. ALBACORE passed through an oil slick of about 10 square miles there the next morning
+  janac:
+    - {ship: TAIHO, date: 1944-06-19, type: Aircraft Carrier, tons: "31,000", lat_raw: 12-22N, lon_raw: 137-04E,
+       agent: ALBACORE, probable: false, ref: janac:3/p12, appendix: janac:6/p1}

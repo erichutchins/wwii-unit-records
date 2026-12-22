@@ -1508,6 +1508,30 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1944-07-17T03:00Z",
+    "lat_raw": "32-08N",
+    "lon_raw": "128-45E",
+    "typed": "L-32-08 N Lo-128-45E",
+    "local": "1944-07-17 1200(I)",
+    "page": "rg38-74856406/p30",
+    "note": "Ship contacts: 3 Armed Trawlers, 2 Mi., C-235 S-8; \"Avoided.\" (no time typed)",
+    "fix": "ship-contact positions are the target's; \"L-\"/\"Lo-\" prefixes typed; no time typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.75,
+     32.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "air",
     "ref": "Air 30",
     "patrol": 7,

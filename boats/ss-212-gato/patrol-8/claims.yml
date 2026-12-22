@@ -1,0 +1,15 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GATO's report states its times as zone minus eleven (L); the summary keeps zone I (-9). JANAC (janac:6/p15) credits GATO
+# with DAIGEN MARU NO 3 (26 February, Attack 2) and OKINOYAMA MARU NO 3 (12 March, Gun Attack 3); the summary has nothing
+# for the second.
+- attack: Attack 2
+  record: J01
+  relation: probable
+  note: >-
+    GATO's attack form has Attack 2 at 2031 L (1831 I) on 26 February at 0-35S 139-02E, on a convoy of four cargo ships
+    and two escorts north of Hollandia (ships table p33: 'Sank 2 AK'). The summary's list of ships sunk has No. 3 Daigen
+    Maru(?) torpedoed by a submarine north of Hollandia at 1833 I the same day, at 1-51N 139-0E: two minutes apart, the
+    same longitude, the latitude 2 degrees 26 minutes north of GATO's. Probable, for the latitude and the uncertain name
+  janac:
+    - {ship: DAIGEN MARU NO 3, date: 1944-02-26, type: Passenger-Cargo, tons: "5,256", lat_raw: 00-55S, lon_raw: 139-02E,
+       agent: United States Submarine, probable: false, ref: janac:4/p55, appendix: janac:6/p15}

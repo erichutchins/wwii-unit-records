@@ -1,0 +1,17 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GRAYBACK kept zone K (-10) in the area; the summary keeps zone I (-9). JANAC (janac:6/p16) credits GRAYBACK with GYOKUREI
+# MARU (18 December, Attack 1, janac:4/p48), the destroyer NUMAKAZE (19 December, Attack 2, janac:3/p8), KONAN MARU
+# (21 December, Attack 3, janac:4/p48) and KASHIWA MARU (21 December, Attack 4). The Navy General Staff's summary has only
+# Kashiwa Maru.
+- attack: Attack 4
+  record: J01
+  relation: hit
+  note: >-
+    GRAYBACK fired two bow torpedoes at 0604 K on 21 December at 30-24N 129-53-30E at the 'XAM' with a platform on her
+    stern, which had stopped near the last attack's targets, apparently picking up survivors; two minutes later a
+    terrific explosion and a huge cloud of very black smoke (p13). The summary has the net-layer Kashiwa Maru torpedoed
+    while hunting an enemy submarine west of Tanegashima, sunk; GRAYBACK's position is about 60 miles west of
+    Tanegashima. No time is written
+  janac:
+    - {ship: KASHIWA MARU, date: 1943-12-21, type: Converted Net Tender, tons: "515", lat_raw: 30-24N, lon_raw: 129-53E,
+       agent: United States Submarine, probable: false, ref: janac:4/p48, appendix: janac:6/p16}

@@ -1,0 +1,16 @@
+# USS ASPRO (SS-309). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: ASPRO
+hull: SS-309
+class: Balao         # the report doesn't name her class; the hull numbers SS-285 to SS-416 (Balao class), as boats/ss-308-apogon
+silhouette: balao
+kind: submarine
+plain: "a fleet submarine of the Balao class: her first war patrol, from Pearl Harbor by Midway to the east coast of Formosa and the Sakishima Gunto in November 1943 - January 1944, when she attacked a fifteen-ship convoy by night, and her fifth, from Fremantle by Darwin to the north-west coast of Luzon with HOE and CABRILLA in September - October 1944, and her seventh, on lifeguard off Nojima Saki and Sagami Nada in June - August 1945, when she rescued two aviators, one under bombing"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Balao class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 24 Nov 1943 – 1 Jan 1944, area: "Pearl Harbor and Midway to the east coast of Formosa (Karenko to Suo Wan, Hoka Sho, the approaches to Kiirun) and the Sakishima Gunto, back to Midway" }
+    - { n: 5, name: Fifth War Patrol, dates: 10 Sep 1944 – 25 Oct 1944, area: "Fremantle by Darwin, the Banda Sea and Sibutu Passage to the north-west coast of Luzon (Cape Bojeador, Darigayos Point) with HOE and CABRILLA, then Saipan and Pearl Harbor" }
+    - { n: 7, name: Seventh War Patrol, dates: 25 Jun 1945 – 13 Aug 1945, area: "Pearl Harbor to lifeguard stations off Nojima Saki, Sagami Nada and the east coast of Honshu; a tug sunk 25 July; aviators rescued 8 July and, under bombing, 3 August; back to Midway" }

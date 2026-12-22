@@ -1394,6 +1394,30 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1945-04-05T10:30Z",
+    "lat_raw": "21-24.9N",
+    "lon_raw": "137-24E",
+    "typed": "21-24.9N ",
+    "local": "1945-04-05 1930(I)",
+    "page": "rg38-74856464/p53",
+    "note": "Ship contacts (time DDHHMM): USS TRUTTA (SS421), 35 miles, 000, SJ interference; \"Exchanged calls and positions.\" (time not typed; 1930 from the narrative, p50; no longitude typed)",
+    "fix": "ship-contact positions are the target's; time and longitude from the narrative (1930) and the noon of 5 April (137-24.1E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.4,
+     21.415
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "noon",
     "ref": "Noon 04-06",
     "patrol": 9,

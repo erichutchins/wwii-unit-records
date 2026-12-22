@@ -1,0 +1,14 @@
+# USS HOE (SS-258). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: HOE
+hull: SS-258
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class: her third war patrol, off Davao Gulf and Mindanao (Jan-Mar 1944), sank the tanker Nissho Maru"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 3, name: Third War Patrol, dates: 26 Jan 1944 – 5 Mar 1944 }

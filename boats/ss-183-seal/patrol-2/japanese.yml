@@ -1,0 +1,23 @@
+# The Japanese record of SEAL's Second War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's daily summary of escort and anti-submarine events (大東亜戦争経過概要（護衛対潜関係）,
+# jacar:C16120656600, C16120656700; convoys/attacked-ships.csv). Its times are taken as zone I (-9), an hour ahead of
+# SEAL's H (-8).
+# Nothing in the summary answers SEAL's attacks: it has no submarine attack on 24 February (Attacks 1 and 2, the convoy
+# north of Lombok Strait, p09) and none in the Java Sea on 1 March (Attacks 4 and 5; its 1 March submarine lines are
+# Bantam Bay, St Nicholas Point and an anchorage, p10, C16120656700 p02). JANAC credits SEAL with nothing between
+# 1942-02-19 and 1942-04-09 (janac:6/p40), so no claims.yml is kept.
+# The one entry below is not an attack: it is the summary's line for the day SEAL saw a 'huge explosion' toward Kupang.
+- id: J01
+  source: jacar:C16120656700
+  page: p07
+  ship: "? Maru (夕張?丸), name uncertain"
+  event: sunk
+  date: 1942-03-27
+  place: Kupang, Tenau (クーパン テナウ)
+  original: 敵fbx3来襲 夕張?丸 直撃弾ニ依リ沈没
+  translation: three enemy bombers raided; ? Maru sunk by a direct hit
+  note: >-
+    No time is written. SEAL, surfaced at 10-42S 123-59E (about 40 nm south-east of Kupang) at 1930 H on 27 March, 'saw
+    huge explosion or volcanic eruption in direction of Kupeng on Timor Island ... white hot fragments arose followed by
+    large billowy flame which turned to black smoke' (rg38-133917896/p29). Whether this sinking is what she saw is not
+    known: the summary does not give the hour

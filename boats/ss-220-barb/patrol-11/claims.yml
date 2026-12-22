@@ -1,0 +1,50 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# The 8 January convoy is the 1st Escort Fleet's MOTA-30, attacked in turn by BARB, QUEENFISH and PICUDA; the Japanese
+# list puts one loss at BARB's first attack and one at her third. JANAC (janac:6/p3) credits BARB with ANYO MARU and
+# SANYO MARU at Attack 1's position and SHINYO MARU at Attack 3's: the Japanese list has the two ships at the other
+# attacks (辰洋丸 at the first, 安洋丸 at the third) and no SANYO MARU. Both are given here as they stand.
+# Times: BARB's forms are in zone H; the diary's are taken as zone I, one hour later on the clock.
+- attack: Attack 1A-B
+  record: J01
+  relation: probable
+  note: >-
+    BARB fired six bow tubes at 1723-30 and 1724-35 H and at 1726 H heard four hits, "the third of which was a
+    tremendous explosion" that QUEENFISH took for an ammunition ship blowing up (narrative, rg38-139900856/p08). That is
+    1826 I; the diary has 辰洋丸 sunk at 1830, at a position about 10 nm south-east of BARB's form. PICUDA was attacking the
+    same convoy from the other flank at about this time, so this pairing is by time and place, not proof of whose
+    torpedo it was. JANAC lists two ships for this attack's position, SANYO MARU and ANYO MARU, and 辰洋丸's own name
+    (SHINYO MARU) at Attack 3's; the diary has no SANYO MARU
+  janac:
+    - {ship: SHINYO MARU, date: 1945-01-08, type: Cargo, tons: "5,892", lat_raw: 24-31N, lon_raw: 120-28E,
+       agent: BARB, probable: false, ref: janac:4/p79, appendix: janac:6/p3}
+    - {ship: SANYO MARU, date: 1945-01-08, type: Tanker, tons: "2,854", lat_raw: 24-54N, lon_raw: 120-26E,
+       agent: BARB, probable: false, ref: janac:4/p79, appendix: janac:6/p3}
+- attack: Attack 1A-B
+  record: J02
+  relation: hit
+  note: >-
+    BARB's form claims a KAGA MARU class ship damaged by one torpedo amidships, seen on fire. The diary has 久川丸
+    lightly damaged at the same 1830 I, at N24-59 E120-25, within 5 nm of BARB's form
+- attack: Attack 3
+  record: J03
+  relation: hit
+  note: >-
+    Three hits at 2035 H "followed by a stupendous, earth shaking eruption" (rg38-139900856/p10): 2135 I. The diary
+    has 安洋丸 sunk at 2132 I, 8 nm east of the form's 24-31.5N 120-28.8E. Attack 2's hits (2015-2016 H, 2115-2116 I)
+    fall 16 minutes earlier and the diary has no loss at that time. JANAC puts ANYO MARU (the diary's tonnage, 9,256)
+    at Attack 1's position
+  janac:
+    - {ship: ANYO MARU, date: 1945-01-08, type: Passenger-Cargo, tons: "9,256", lat_raw: 24-54N, lon_raw: 120-26E,
+       agent: BARB, probable: false, ref: janac:4/p79, appendix: janac:6/p3}
+- attack: Attack 4B
+  record: J04
+  relation: hit
+  note: >-
+    BARB's eight torpedoes into the anchored convoy hit between 0406-02 and 0409-41 H (0506-0509 I); she claimed four
+    ships sunk, one of them blowing up "with a tremendous explosion" (rg38-139900856/p22). The diary lists one ship,
+    大恭丸, sunk at 0530 I at the anchorage, under marine accident, and the convoy chart marks her 自爆 (blew up). Twenty
+    minutes after the hits, at the same place: the Japanese record of BARB's attack, entered as an accident. Paired
+    to 4B as the attack that ended the run; the torpedoes of 4A and 4B ran together
+  janac:
+    - {ship: TAIKYO MARU, date: 1945-01-23, type: Cargo, tons: "5,244", lat_raw: 27-04N, lon_raw: 120-27E,
+       agent: BARB, probable: false, ref: janac:4/p82, appendix: janac:6/p3}

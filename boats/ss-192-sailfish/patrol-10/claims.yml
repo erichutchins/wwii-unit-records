@@ -1,0 +1,48 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# SAILFISH's attacks on Chūyō are in zone K (-10), an hour ahead of the summary's zone I; from 9 December she kept I.
+# JANAC (janac:6/p36) credits SAILFISH with CHUYO, TOTAI MARU and UYO MARU. Attack 4's second ship, claimed damaged
+# (a TOKIWA MARU type, p35), has no Japanese record found.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    SAILFISH fired four bow torpedoes by radar at 0012 K on 4 December, in a typhoon with zero visibility, at the
+    largest pip of a group of carrier, cruiser and destroyers, and heard the first and fourth hit (p32). That is 2312 I
+    on 3 December; the summary has Chūyō torpedoed forward at 2310 I, 180 nm east of Hachijō Jima, two minutes earlier
+  janac:
+    - {ship: CHUYO, date: 1943-12-04, type: Escort Aircraft Carrier, tons: "20,000", lat_raw: 32-37N, lon_raw: 143-39E,
+       agent: United States Submarine, probable: false, ref: janac:3/p8, appendix: janac:6/p36}
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    SAILFISH's surface radar attack at 0553 K on 4 December (0453 I) on the same carrier, nearly stopped (p33). The
+    summary: 'torpedoed again early on the 4th'
+- attack: Attack 3
+  record: J01
+  relation: hit
+  note: >-
+    SAILFISH fired three stern tubes at 0940 K on the carrier dead in the water, heard two hits and 'tremendous breaking
+    up noises', and nine minutes later the carrier was not in sight (p34). That is 0840 I; the summary has Chūyō sink at
+    0845 I on the 4th
+- attack: Attack 4
+  record: J02
+  relation: hit
+  note: >-
+    SAILFISH fired four bow torpedoes at 2306 I on 13 December at two overlapping cargo ships of a convoy, heard two hits
+    and breaking-up noises, and claimed an ADEN MARU type sunk and a TOKIWA MARU type damaged (p35), at 30-55N 132-33E.
+    The summary has an army ship of 3,194 tons torpedoed by a submarine and sunk south of the Bungo Suido at 2300 I
+  janac:
+    - {ship: TOTAI MARU, date: 1943-12-13, type: Cargo, tons: "3,195", lat_raw: 30-55N, lon_raw: 132-33E,
+       agent: United States Submarine, probable: false, ref: janac:4/p48, appendix: janac:6/p36}
+- attack: Attack 5
+  record: J03
+  relation: hit
+  note: >-
+    SAILFISH fired three stern torpedoes at 1133 I on 21 December at the largest ship of a six-ship convoy with two
+    CHIDORI class escorts, heard two hits and breaking-up noises, and was held down by about 30 depth charges (p20-p21,
+    p36), at 32-38N 132-04E. The summary has a navy ship of 6,376 tons torpedoed and sunk near the south-west entrance
+    of the Bungo Suido at 1100 I, and the escort's claim of the submarine almost certainly sunk
+  janac:
+    - {ship: UYO MARU, date: 1943-12-21, type: Cargo, tons: "6,376", lat_raw: 32-38N, lon_raw: 132-04E,
+       agent: United States Submarine, probable: false, ref: janac:4/p48, appendix: janac:6/p36}

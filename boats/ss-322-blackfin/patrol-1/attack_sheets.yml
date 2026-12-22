@@ -1,0 +1,73 @@
+# The torpedo attack reports' words, as typed (section H, ATTACK DATA, report pages 22-25, scans p24-p27). Hand-edited;
+# the numbers are in attacks.csv. Units as typed: courses degrees (T), speeds kts, ranges yds, depths ft. Each sheet
+# types a firing interval of '10 sec' (Attack 2's last '12 sec') against every tube, the first included; attacks.csv
+# keeps them as typed. The type of spread is one value for the salvo (not per torpedo), so `spread` is left empty.
+# Times are zone H (-8), as typed. Power is not typed.
+
+- attack: Attack 1
+  time: 0822(H)
+  date: 1 November 1944
+  position: "Lat. 12o 54'N Long. 120o 10'E"
+  description: >-
+    One medium AK, with four small escorts. Three escorts were on starboard side the fourth being to port. Target and
+    screens were zig-zagging. Target was sighted through the periscope. Visibility was good.
+  sunk: 1 medium AK
+  determined_by: Four timed hits were heard. The U.S.S. RAY saw the target sink about three minutes after being hit.
+  target_line: "Target Draft 15' Course 028oT Speed 7.5 Range 1600 yds."
+  own_ship: "Speed 2 Course 145oT Depth 65' Angle 0o."
+  type_attack: >-
+    Picked up smoke on horizon by periscope from 60'. Went to battle stations and came to normal approach course.
+    Made approach according to doctrine. Arrived at firing point with torpedo run of 1500 yards, gyro angles 7 to 16
+    left, tracks 70 to 79 port. Took final bearing and commenced firing, putting first shot ½ spread aft of MOT and
+    walking shots forward. Last 2 shots went 2½ to 1½ spreads aft of MOT. Used a spread to cover 2 knot speed error of
+    MOT. From timing of hits estimate that shots 1, 2, 3 and 6 hit.
+  tubes: "#1 #2 #3 #4 #5 #6"
+  track: "76P 79P 79P 70P 70P 70P"
+  gyro: "347 344 344 353 353 353"
+  hits: "Hit Hit Hit Miss Miss Hit"
+  torpedoes: "Mark XVIII-1, serials 55044 56902 55302 54741 56306 55174; Mk. 8-5 exploders 9981 10576 10208 10592 10541 10461; actuation set contct, actual contct contct contct none none contct; Mk. 18-2 warheads, Torpex"
+  spread: 1½o Divergent.
+  sea: Small Waves.
+  overhaul: PH,TH
+  page: rg38-74805575/p24
+  table_page: rg38-74805575/p25
+  note: >-
+    The narrative (p09-p10): 'Commenced firing six fish' at 082150(H), sixth at 082241; three explosions 082318 to
+    082340 and a fourth at 082400; 0825(H) 'Target sank. (U.S.S. RAY despatch 150957 Nov. Serial Six).' Then 49 depth
+    charges in two and a half hours. The radio section (p29) records torpedo 55044 (tube 1) as charged and ventilated
+    after a small hydrogen explosion on 21 October, and 'This torpedo was fired on November 1 and scored hit.'
+
+- attack: Attack 2
+  time: 1013H
+  date: 7 November 1944
+  position: "Lat. 11 19N Long. 118 26E"
+  description: >-
+    Single tanker escorted by one destroyer and two vessels that looked like a cross between a DE and a PC. Sighted
+    target through the periscope. Visibility was good.
+  sunk: None.
+  damaged: One large AO.
+  determined_by: Heard one timed torpedo hit.
+  target_line: "Target Draft 25' Course 040oT Speed 14.5 Range 2200 yds."
+  own_ship: "Speed 2 Course 330oT Depth 65' Angle 0o"
+  type_attack: >-
+    Picked up masts of target by periscope from 55'. Estimated range 18,000 to 20,000 yards. ... Arrived at firing
+    point with 2200 yard torpedo run, gyro angles 1 to 14 left, track angles 96 to 109 starboard. ... Shortly before
+    firing were using 12 knot target speed, when sound reported target speeded up. TDC operator, on strength of sound
+    report and also last minute range analysis, cranked speed up to 14.5 knots. It is believed on hindsight that 12
+    knots would have resulted in more hits. From timing of single hit it is estimated that the fifth shot hit.
+  tubes: "#1 #2 #3 #5 #6"
+  track: "96S 100S 104S 109S 103½S"
+  gyro: "346 350 354 359 348½"
+  hits: "Miss Miss Miss Miss Hit"
+  torpedoes: "Mark XVIII-1, serials 56228 56808 56759 54783 55672; Mk. 8-5 exploders 10554 9900 10537 10581 10578; actuation set contct, actual none none none none contct; Mk. 18-2 warheads, Torpex"
+  spread: 2½o Divergent
+  sea: Small waves, occasional whitecaps.
+  overhaul: Submarine Base, Pearl Harbor,TH.
+  remarks: Tube #4 was not fired due to inability to raise "Tube Ready to Fire" lever.
+  page: rg38-74805575/p26
+  table_page: rg38-74805575/p27
+  note: >-
+    The narrative (p12) has firing begin at 101337(H) and five torpedoes done at 101419, one explosion at 101642 'which
+    checked with the torpedo run for #5 shot'; the target 'did not change course or speed'. Twelve depth charges
+    followed. JANAC credits nothing this day, and the Navy General Staff's November 1944 summary (jacar:C16120660200
+    p03) has no tanker damaged west of Palawan on 7 November.

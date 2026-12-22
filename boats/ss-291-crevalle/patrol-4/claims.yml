@@ -1,0 +1,58 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# CREVALLE kept zone H (-8); the Japanese records keep zone I (-9), an hour ahead. Attack 1 (25 July, 1444 H, four
+# stern torpedoes at a four-goal-post freighter of the same convoy in a rain squall) was believed to have missed astern
+# (p16, p36); nothing in the Japanese records answers it. The ADEN MARU type CREVALLE believed hit in Attack 4 is not in
+# either record.
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    Five bow torpedoes at 0430 H (0530 I) and four stern at 0433 H on 26 July at two large ships in HI-68's port section;
+    two hits on the after target, which blew up and sank at 0437 H, three on the forward one, which sank at 0510 H
+    (p19-p20). The form gives 18-28N 117-59E (p38). The chart's span of losses closes at 0542 I at N18-28 E118-08,
+    eight miles east. JANAC credits CREVALLE with AKI MARU there
+  janac:
+    - &aki {ship: AKI MARU, date: 1944-07-26, type: Passenger-Cargo, tons: "11,409", lat_raw: 18-28N, lon_raw: 117-59E,
+       agent: CREVALLE, probable: false, ref: janac:4/p63, appendix: janac:6/p11}
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    The summary has Aki Maru damaged north-west of Luzon at 0543 I, thirteen minutes after CREVALLE's torpedoes. CREVALLE
+    claimed two ships sunk, likened to KAGA MARU and AMAGISAN MARU (p38)
+  janac: [*aki]
+- attack: Attack 3
+  record: J01
+  relation: probable
+  note: >-
+    Four bow torpedoes at 1027 H (1127 I) on 26 July at a large ship lying to with two escorts circling her, 'similar to
+    AOBASAN MARU'; all four timed as hits, and she was heard breaking up (p21, p40, at 18-13N 117-56E). FLASHER had hit an
+    8,812-ton 'ASOSAN MARU type' that night and left her stopped; she heard explosions on its bearing at 1027-1030 H
+    (FLASHER patrol 3, claims.yml). Tōzan Maru is the convoy's other ship counted sunk; JANAC lists TOSAN MARU sunk at
+    18-13N 117-50E, agent a submarine, naming no boat
+  janac:
+    - &tosan {ship: TOSAN MARU, date: 1944-07-26, type: Passenger-Cargo, tons: "8,666", lat_raw: 18-13N, lon_raw: 117-50E,
+       agent: Submarine, probable: false, ref: janac:4/p63}
+- attack: Attack 3
+  record: J03
+  relation: probable
+  note: >-
+    The summary has Tōzan Maru torpedoed and on fire north-west of Luzon, with no time; a burning ship stopped with
+    escorts fits the target CREVALLE found at 0850 H
+  janac: [*tosan]
+- attack: Attack 4
+  record: J04
+  relation: hit
+  note: >-
+    Six bow torpedoes at 0938 H (1038 I) on 28 July at a convoy of about eight ships off Cape Bolinao, the target 'similar
+    to HAKUBASAN MARU'; two timed hits (p24, p42, at 16-18N 119-44E). The chart has Hakubasan Maru sunk at 1030 I at
+    N16-23 E119-40, eight minutes before CREVALLE's firing time and five miles off. CREVALLE claimed her damaged
+  janac:
+    - &hakubasan {ship: HAKUBASAN MARU, date: 1944-07-28, type: Passenger-Cargo, tons: "6,650", lat_raw: 16-18N,
+       lon_raw: 119-44E, agent: CREVALLE, probable: false, ref: janac:4/p64, appendix: janac:6/p11}
+- attack: Attack 4
+  record: J05
+  relation: hit
+  note: >-
+    The summary has Hakubasan Maru torpedoed and sunk west of Luzon at 1030 I, with a cargo of heavy oil and rubber
+  janac: [*hakubasan]

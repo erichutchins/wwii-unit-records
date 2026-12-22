@@ -1,0 +1,34 @@
+# The Japanese record of THRESHER's Eleventh War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the 1st Surface Escort Division's January 1944 convoy charts (jacar:C08030140300 p23, p25; convoys/marks.csv,
+# sailings.csv), which write days, not hours; and the Navy General Staff's January 1944 summary of escort and
+# anti-submarine events (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120659200; convoys/attacked-ships.csv), its times taken
+# as zone I (-9), an hour ahead of THRESHER's H.
+# Nothing is entered for 10 January (the trawler sunk by gunfire), for the carrier and destroyer of 15 January, or for
+# the tanker claimed damaged on 27 January (Attack 6): neither source has them.
+- id: J01
+  source: jacar:C08030140300
+  page: p25
+  ship: Tōhō Maru (東宝丸) and Tatsuno Maru (竜野丸), convoy 882 (Manila-Takao, four ships, escort Tomozuru)
+  event: sunk
+  date: 1944-01-15
+  place: on the Manila-Takao line, about the 15th
+  original: ⛼ 東宝丸 竜野丸
+  translation: (attack mark) Tōhō Maru, Tatsuno Maru
+  note: >-
+    A mark on the line of convoy 882 (sailed Manila 13 January, reached Takao about the 17th, four ships, escort
+    友鶴 Tomozuru) on the division's chart of the Philippines route north; the chart writes no hour or position.
+    The Navy General Staff's January summary does not list either ship
+- id: J02
+  source: jacar:C16120659200
+  page: p09
+  ship: Kikuzuki Maru (菊月丸, 1,266 tons) and Kōsei Maru (幸成丸, 2,205 tons), convoy 356 (Takao-Cap St Jacques)
+  event: sunk
+  date: 1944-01-27
+  time: '0100'
+  zone: I
+  place: about 60 miles south-west of Takao (高雄ノSW60′附近)
+  original: ✓高雄ノSW60′附近ニテ菊丹丸?(C 1266t)及幸成丸?(B 2205)潜ノ雷撃ヲ受ク | 両船沈没
+  translation: Kikuzuki Maru (C, 1,266 t) and Kōsei Maru (B, 2,205 t) torpedoed by a submarine about 60 miles SW of Takao; both sunk
+  note: >-
+    The month's list of ships sunk (p11) names them 菊月丸 and 幸成丸 at 0100. The 1st Surface Escort Division's chart
+    marks both on convoy 356 (Takao-Cap St Jacques, three ships, sailed 26 January; jacar:C08030140300 p23)

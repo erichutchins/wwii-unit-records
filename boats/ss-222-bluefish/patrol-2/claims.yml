@@ -1,0 +1,18 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# JANAC credits BLUEFISH with two ships on this patrol, both at the attack sheets' own positions: the tanker KYOKUEI MARU
+# on 8 November at 16-44N 116-22E (janac:4/p46) and the old destroyer SANAYE (Sanae) on 18 November at 4-52N 122-07E
+# (janac:3/p8; appendix janac:6/p7 for both). The report claimed five ships sunk and a tanker damaged from the six-ship
+# convoy of 8 November (p18) and the destroyer sunk and a tanker damaged on 18 November (p23). The Naval General Staff's
+# summary pairs the first tanker of Attack 1, which 'blew up and sank', with Kyokuei Maru, four minutes after the first
+# torpedoes. Its November pages have no line for Sanae; she is left with JANAC's credit only. Attacks 2-4, at a tanker
+# dead in the water, and the tanker of Attack 5 have no Japanese entry found.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    Firing began at 0357 H (0457 I) at 2,800 yards, two torpedoes at the leading tanker; 'The first ship fired at, which
+    was a tanker, blew up and sank' (p06). The summary has Kyokuei Maru sunk at 0500 I between Hainan and the Paracels,
+    which fits the sheet's 16-44N 116-22E
+  janac:
+    - {ship: KYOKUEI MARU, date: 1943-11-08, type: Tanker, tons: "10,570", lat_raw: 16-44N, lon_raw: 116-22E,
+       agent: United States Submarine, probable: false, ref: janac:4/p46, appendix: janac:6/p7}

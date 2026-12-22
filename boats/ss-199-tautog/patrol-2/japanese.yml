@@ -1,0 +1,40 @@
+# The Japanese record of TAUTOG's Second War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120656900, May 1942;
+# convoys/attacked-ships.csv). Zone I (Tokyo time); TAUTOG's narrative types "J" off Truk, entered as K (-10).
+- id: J01
+  source: jacar:C16120656900
+  page: p09
+  ship: Goyō Maru (五洋丸), Navy tanker
+  event: torpedoed, heavily damaged
+  date: 1942-05-15
+  zone: I
+  place: outside Truk's south pass
+  original: 五洋丸(海軍T) トラック南水道外ニテ敵潜ノ雷撃ヲウク 大破
+  translation: The Navy tanker Goyō Maru was torpedoed by an enemy submarine outside Truk's south pass; heavily damaged
+  note: >-
+    No time. Later lines (p09, the 17th; p11, the 22nd) say the abandoned hull was found west-south-west of Truk and
+    towed into Truk. JANAC lists GOYO MARU, tanker, 8,496 tons, as sunk by a submarine at 29-11N 124-45E in 1944
+- id: J02
+  source: jacar:C16120656900
+  page: p11
+  ship: Mikawa Maru (三河丸), Fourth Fleet transport
+  event: torpedoed, flooded, able to steam
+  date: 1942-05-22
+  time: '2200'
+  zone: I
+  place: 80 nm south-west of Truk
+  original: トラックノSW80′ニテ 4F Tc 三河丸ハ敵潜ノ雷撃ヲウク 浸水 自航可能
+  translation: >-
+    80 nm south-west of Truk, the Fourth Fleet transport Mikawa Maru was torpedoed by an enemy submarine; flooded, able
+    to steam on her own
+- id: J03
+  source: jacar:C16120656900
+  page: p11
+  ship: Shōka Maru (彰化丸), auxiliary transport, 4,400 tons
+  event: sank
+  date: 1942-05-25
+  zone: I
+  place: south of Woleai
+  original: aT 彰化丸(4400t)ハメレヨン島ノSニテ潜ノ攻撃ヲ受ク 彰化丸沈没
+  translation: The auxiliary transport Shōka Maru (4,400 t) was attacked by a submarine south of Woleai and sank
+  note: The crew drifted ashore (attacked-ships.csv). JANAC credits TAUTOG with SHOKA MARU at 4-07N 143-32E (janac:4/p31)

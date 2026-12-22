@@ -1,0 +1,25 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GRENADIER and the summary both keep zone I. JANAC (janac:6/p16) credits GRENADIER with TAIYO MARU only; the Soviet
+# Angarstroi, a neutral ship, is not in JANAC's list of Japanese losses.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    GRENADIER fired at 2121 I on 1 May at a large three-island freighter, course 295, at 31-47N 127-35E (p10, p14): one
+    hit under the after well deck, the propellers stopped, the ship settling by the stern; two more shots apparently
+    missed, and on surfacing at 2233 there was no sign of her. The summary has the Soviet steamer Angarstroi torpedoed
+    by a submarine at 2200 I, 278 degrees, 36 miles from Meshima, about 32-04N 127-39E (Meshima taken as 31-59N
+    128-21E, assumed), and sunk. The place is about 17 miles from GRENADIER's and the time 39 minutes later, which may
+    be when the ship went down or was reported; no other attack that night is in the summary or the report
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    GRENADIER fired four torpedoes from 19-31-58 to 19-32-51 I on 8 May at the liner leading a south-bound convoy,
+    identified as the Taiyo Maru, and heard two hits at 19-33-08 and 19-33-54 (p15), then was bombed and depth-charged
+    until the next evening. The summary has Taiyo Maru torpedoed at 1935 I, 205 degrees, 80 miles from Meshima light,
+    about 30-47N 127-41E, which is the contact table's 30-47N 127-39E (p11); the narrative's 30-40N 127-54E (p06), which
+    JANAC repeats, is 14 miles east of both
+  janac:
+    - {ship: TAIYO MARU, date: 1942-05-08, type: Transport, tons: "14,457", lat_raw: 30-40N, lon_raw: 127-54E,
+       agent: GRENADIER, probable: false, ref: janac:4/p31, appendix: janac:6/p16}

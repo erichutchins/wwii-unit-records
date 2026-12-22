@@ -1,0 +1,1079 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 7,
+    "start": "1943-10-23T09:00Z",
+    "end": "1943-11-22T09:53Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.5,
+      -27.0333
+     ],
+     [
+      156.675,
+      -21.2667
+     ],
+     [
+      157.3667,
+      -16.6333
+     ],
+     [
+      157.725,
+      -9.9833
+     ],
+     [
+      157.9667,
+      -9.8583
+     ],
+     [
+      158.1333,
+      -6.1667
+     ],
+     [
+      154.8333,
+      -1.9833
+     ],
+     [
+      154.7,
+      -1.7333
+     ],
+     [
+      152.45,
+      1.0
+     ],
+     [
+      151.5167,
+      1.0
+     ],
+     [
+      151.5167,
+      1.0
+     ],
+     [
+      132.8667,
+      1.55
+     ],
+     [
+      132.6667,
+      1.6167
+     ],
+     [
+      125.9167,
+      10.75
+     ],
+     [
+      123.8,
+      9.0833
+     ],
+     [
+      123.7333,
+      9.1
+     ],
+     [
+      123.7333,
+      9.1083
+     ],
+     [
+      123.75,
+      9.2167
+     ],
+     [
+      123.3667,
+      9.3167
+     ],
+     [
+      123.3,
+      9.0833
+     ],
+     [
+      120.3833,
+      13.3333
+     ],
+     [
+      120.4333,
+      13.4167
+     ],
+     [
+      120.4333,
+      13.4167
+     ],
+     [
+      125.3317,
+      8.985
+     ],
+     [
+      125.3333,
+      8.9833
+     ],
+     [
+      125.9167,
+      10.75
+     ],
+     [
+      127.5217,
+      3.5017
+     ],
+     [
+      127.5667,
+      3.7167
+     ],
+     [
+      126.5333,
+      0.0
+     ],
+     [
+      128.3833,
+      -7.4667
+     ],
+     [
+      130.8,
+      -12.45
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "departure Cape Moreton",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-23T09:00Z",
+    "lat_raw": "27-02S",
+    "lon_raw": "153-30E",
+    "typed": " ",
+    "local": "1943-10-23 2000(L)",
+    "page": "rg38-74827202/p64",
+    "note": "'Took departure from CAPE MORETON.'",
+    "fix": "placed off Cape Moreton (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.5,
+     -27.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "freighter sighted",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-24T19:35Z",
+    "lat_raw": "21-16S",
+    "lon_raw": "156-40.5E",
+    "typed": "21-16 S 156-40.5 E",
+    "local": "1943-10-25 0635(L)",
+    "page": "rg38-74827202/p64",
+    "note": "'Lat. 21-16 S; Long. 156-40.5 E. sighted tops of freighter on starboard beam, distant 16,000 yards, zigzagging on opposite course. Too distant to exchange recognition signals.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.675,
+     -21.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "waterspout",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-26T01:36Z",
+    "lat_raw": "16-38S",
+    "lon_raw": "157-22E",
+    "typed": "16-38 S 157-22 E",
+    "local": "1943-10-26 1236(L)",
+    "page": "rg38-74827202/p70",
+    "note": "'1236 L in Lat. 16-38 S; Long. 157-22 E. 26 October a waterspout appeared astern.' (weather section)",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     157.3667,
+     -16.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "plane sighted",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-27T19:49Z",
+    "lat_raw": "09-59S",
+    "lon_raw": "157-43.5E",
+    "typed": "9-59 S 157-43.5 E",
+    "local": "1943-10-28 0649(L)",
+    "page": "rg38-74827202/p64",
+    "note": "'Lat. 9-59 S; Long. 157-43.5 E; sighted unidentified plane, dived.' (not in the aircraft table)",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     157.725,
+     -9.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "plane 28 Oct 0649",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-10-27T19:49Z",
+    "lat_raw": "09-59S",
+    "lon_raw": "157-43.5E",
+    "typed": "9-59 S 157-43.5 E",
+    "local": "1943-10-28 0649(L)",
+    "page": "rg38-74827202/p64",
+    "note": "'sighted unidentified plane, dived.' (narrative; not in the aircraft table, which leaves out planes known to be friendly)",
+    "fix": "as typed; the same position is a narrative row"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     157.725,
+     -9.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "large plane sighted",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-27T22:18Z",
+    "lat_raw": "09-51.5S",
+    "lon_raw": "157-58E",
+    "typed": "9-51.5 S 157-58 E",
+    "local": "1943-10-28 0918(L)",
+    "page": "rg38-74827202/p64",
+    "note": "'Lat. 9-51.5 S; Long. 157-58 E; sighted large plane, altitude 2000 feet, range 4 miles, on easterly course, dived.' (not in the aircraft table)",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     157.9667,
+     -9.8583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "plane 28 Oct 0918",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-10-27T22:18Z",
+    "lat_raw": "09-51.5S",
+    "lon_raw": "157-58E",
+    "typed": "9-51.5 S 157-58 E",
+    "local": "1943-10-28 0918(L)",
+    "page": "rg38-74827202/p64",
+    "note": "'sighted large plane, altitude 2000 feet, range 4 miles, on easterly course, dived.' (narrative; not in the aircraft table, which leaves out planes known to be friendly)",
+    "fix": "as typed; the same position is a narrative row"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     157.9667,
+     -9.8583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "flying fortress sighted",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-30T03:48Z",
+    "lat_raw": "06-10S",
+    "lon_raw": "158-08E",
+    "typed": "6-10 S 158-08 E",
+    "local": "1943-10-30 1448(L)",
+    "page": "rg38-74827202/p65",
+    "note": "'Lat. 6-10 S; Long. 158-08 E; sighted flying fortress distance 6 miles, altitude 4000 feet, on westerly course.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.1333,
+     -6.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-10-31T19:33Z",
+    "lat_raw": "01-59S",
+    "lon_raw": "154-50E",
+    "typed": "1-59 S. 154-50 E.",
+    "local": "1943-11-01 0633(L)",
+    "page": "rg38-74827202/p71",
+    "note": "'Unident' 6 mi., SE, 2000', P",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.8333,
+     -1.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-01T01:46Z",
+    "lat_raw": "01-44S",
+    "lon_raw": "154-42E",
+    "typed": "1-44 S. 154-42 E.",
+    "local": "1943-11-01 1246(L)",
+    "page": "rg38-74827202/p71",
+    "note": "'MAVIS' 8 mi., SE, 500', P",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.7,
+     -1.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-01T21:59Z",
+    "lat_raw": "01-00N",
+    "lon_raw": "152-27E",
+    "typed": "1-00 N. 152-27 E.",
+    "local": "1943-11-02 0859(L)",
+    "page": "rg38-74827202/p71",
+    "note": "'Unident' 8 mi., W, 1000', S(D)",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.45,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-02T02:46Z",
+    "lat_raw": "01-00N",
+    "lon_raw": "151-31E",
+    "typed": "1-00 N. 151-31 E.",
+    "local": "1943-11-02 1346(L)",
+    "page": "rg38-74827202/p71",
+    "note": "'Unknown' 18 mi., R (the narrative: 'Radar contact on SD, 18 miles, when range closed to 12 miles, dived.')",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5167,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-02T02:54Z",
+    "lat_raw": "01-00N",
+    "lon_raw": "151-31E",
+    "typed": "1-00 N. 151-31 E.",
+    "local": "1943-11-02 1354(L)",
+    "page": "rg38-74827202/p71",
+    "note": "'JULIA' 2 mi., W, 1000', P: 'Assume same as contact 4.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.5167,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "life ring",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-06T03:00Z",
+    "lat_raw": "01-33N",
+    "lon_raw": "132-52E",
+    "typed": "1-33 N 132-52 E",
+    "local": "1943-11-06 1200(I)",
+    "page": "rg38-74827202/p66",
+    "note": "'Lat. 1-33 N; Long. 132-52 E; picked up large white circular canvas covered cork life ring with Japanese characters plus inscription \"NO 1 NANSIN MARU\".'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.8667,
+     1.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "buoyed flag",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-06T04:18Z",
+    "lat_raw": "01-37N",
+    "lon_raw": "132-40E",
+    "typed": "1-37 N 132-40 E",
+    "local": "1943-11-06 1318(I)",
+    "page": "rg38-74827202/p66",
+    "note": "'Lat. 1-37 N; Long. 132-40 E; picked up another buoyed flag.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.6667,
+     1.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Suluan Light abeam",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-09T08:15Z",
+    "lat_raw": "10-45N",
+    "lon_raw": "125-55E",
+    "typed": " ",
+    "local": "1943-11-09 1615(H)",
+    "page": "rg38-74827202/p66",
+    "note": "'Passed SULUAN Light abeam, entering SURIGAO Straits. Passing many sailboats.'",
+    "fix": "placed off Suluan Island (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.9167,
+     10.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "vessel sighted",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-10T12:35Z",
+    "lat_raw": "09-05N",
+    "lon_raw": "123-48E",
+    "typed": "9-05 N 123-48 E",
+    "local": "1943-11-10 2035(H)",
+    "page": "rg38-74827202/p66",
+    "note": "'Lat. 9-05 N; Long. 123-48 E; sighted vessel 345o relative, estimated range 12,000 yards. Changed course to put target astern, began tracking.' (the ship contact table gives the same position as the target's)",
+    "fix": "as typed; the narrative gives it as her own position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.8,
+     9.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-10T12:35Z",
+    "lat_raw": "09-05N",
+    "lon_raw": "123-48E",
+    "typed": "9-05 N. 123-48 E.",
+    "local": "1943-11-10 2035(H)",
+    "page": "rg38-74827202/p70",
+    "note": "'AO' 12,000 yds, 065/10, S(N): 'Target for attack #1.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.8,
+     9.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-10T13:22Z",
+    "lat_raw": "09-06N",
+    "lon_raw": "123-44E",
+    "typed": "9-06 N 123-44 E",
+    "local": "1943-11-10 2122(H)",
+    "page": "rg38-74827202/p71",
+    "note": "'Large AO, engines aft, about 10,000 tons. Escorted by three DE type escorts. Contact made on surface at night under excellent visibility conditions. Brilliant moonlight and mirror-like sea.' Four torpedoes, all missed. 'Ships sunk None.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.7333,
+     9.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "escorts sighted",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-10T13:45Z",
+    "lat_raw": "09-06.5N",
+    "lon_raw": "123-44.0E",
+    "typed": "9-06.5 N 123-44.0 E",
+    "local": "1943-11-10 2145(H)",
+    "page": "rg38-74827202/p67",
+    "note": "'Lat. 9-06.5 N; Long. 123-44.0 E; sighted 3 DE type escorts.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.7333,
+     9.1083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-10T13:45Z",
+    "lat_raw": "09-06.5N",
+    "lon_raw": "123-44E",
+    "typed": "9-06.5 N. 123-44 E.",
+    "local": "1943-11-10 2145(H)",
+    "page": "rg38-74827202/p70",
+    "note": "'(3) DE' 1,000 yds, Various/12-15, P(N): 'Probably escorting contact #1.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.7333,
+     9.1083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "contact astern",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-10T16:10Z",
+    "lat_raw": "09-13N",
+    "lon_raw": "123-45E",
+    "typed": "9-13 N 123-45 E",
+    "local": "1943-11-11 0010(H)",
+    "page": "rg38-74827202/p67",
+    "note": "'Lat. 9-13 N; Long. 123-45 E; contact astern on two vessels, probably DE's, range unknown.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.75,
+     9.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-10T16:10Z",
+    "lat_raw": "09-13N",
+    "lon_raw": "123-45E",
+    "typed": "9-13 N. 123-45 E.",
+    "local": "1943-11-11 0010(H)",
+    "page": "rg38-74827202/p70",
+    "note": "'(2) DE' 8,000 yds, 270/17, S(N): 'Probably same as contact #2.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.75,
+     9.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Dumaguete",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-10T17:52Z",
+    "lat_raw": "09-19N",
+    "lon_raw": "123-22E",
+    "typed": " ",
+    "local": "1943-11-11 0152(H)",
+    "page": "rg38-74827202/p67",
+    "note": "'Sighted well lighted town on beach. Lieut-Comdr. PARSONS identified it as DUMAGUETTE ... We had passed north of SIQUIJOR Island, thinking channel between SIGUIJOR and CEBU was entrance to SULU Sea.'",
+    "fix": "placed off Dumaguete (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.3667,
+     9.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Apo Island",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-10T19:15Z",
+    "lat_raw": "09-05N",
+    "lon_raw": "123-18E",
+    "typed": " ",
+    "local": "1943-11-11 0315(H)",
+    "page": "rg38-74827202/p67",
+    "note": "'Passed between APO Island and NEGROS, dodging fishing boats.'",
+    "fix": "placed between Apo Island and Negros (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.3,
+     9.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "patrol boat sighted",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-12T18:30Z",
+    "lat_raw": "13-20.0N",
+    "lon_raw": "120-23.0E",
+    "typed": "13-20.0 N 120-23.0 E",
+    "local": "1943-11-13 0230(H)",
+    "page": "rg38-74827202/p67",
+    "note": "'Lat. 13-20.0 N; Long. 120-23.0 E;.sighted patrol boat at 4600 yards. Closed beach, attempting to enter bay and drop party before patrol could close us.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3833,
+     13.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-12T18:30Z",
+    "lat_raw": "13-20N",
+    "lon_raw": "120-23E",
+    "typed": "13-20 N. 120-23 E.",
+    "local": "1943-11-13 0230(H)",
+    "page": "rg38-74827202/p70",
+    "note": "'Patrol Launch' 4,600 yds, 180/6-8, S(N)",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3833,
+     13.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Puluan Bay",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-12T19:08Z",
+    "lat_raw": "13-25N",
+    "lon_raw": "120-26E",
+    "typed": " ",
+    "local": "1943-11-13 0308(H)",
+    "page": "rg38-74827202/p68",
+    "note": "'At 1800 yards from west beach of PULUAN Bay, party in charge of Lieut-Comdr. C. PARSONS left ship in rubber boat.'",
+    "fix": "placed in Paluan Bay, north-west Mindoro (the report's PULUAN) (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4333,
+     13.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-12T19:36Z",
+    "lat_raw": "13-17N",
+    "lon_raw": "120-22E",
+    "typed": "13-17 N. 120-22 E.",
+    "local": "1943-11-13 0336(H)",
+    "page": "rg38-74827202/p70",
+    "note": "'Patrol Launch' 6,000 yds, Unknown/6-8, S(N)",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3667,
+     13.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "moored to schooner",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-13T10:15Z",
+    "lat_raw": "13-25N",
+    "lon_raw": "120-26E",
+    "typed": " ",
+    "local": "1943-11-13 1815(H)",
+    "page": "rg38-74827202/p68",
+    "note": "'Moored starboard side to Japanese registry schooner DONA JUANA MARU. Began unloading stores.'",
+    "fix": "placed in Paluan Bay (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4333,
+     13.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "aground off Nasipit",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-15T08:54Z",
+    "lat_raw": "08-59.1N",
+    "lon_raw": "125-19.9E",
+    "typed": "8-59.1 N 124-19.9 E",
+    "local": "1943-11-15 1654(H)",
+    "page": "rg38-74827202/p68",
+    "note": "'Lat. 8-59.1 N; Long. 124-19.9 E; aground forward on hard sand in west side of channel in 20 feet of water.'",
+    "fix": "longitude typed 124-19.9 E is in the sea off Misamis; Nasipit is at 125-20E (the narrative: 'proceeding into NASIPIT Harbor', then the dock at 1746): 125 taken"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.3317,
+     8.985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Nasipit dock",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-15T09:46Z",
+    "lat_raw": "08-59N",
+    "lon_raw": "125-20E",
+    "typed": " ",
+    "local": "1943-11-15 1746(H)",
+    "page": "rg38-74827202/p68",
+    "note": "'To the tune of \"Anchors Aweigh\" played by a uniformed Filipino band, moored starboard side to dock at NASIPIT, MINDANAO. Began unloading cargo.'",
+    "fix": "placed at Nasipit (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.3333,
+     8.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Suluan Light abeam",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-15T23:51Z",
+    "lat_raw": "10-45N",
+    "lon_raw": "125-55E",
+    "typed": " ",
+    "local": "1943-11-16 0751(H)",
+    "page": "rg38-74827202/p69",
+    "note": "'Passed SULUAN Light abeam.'",
+    "fix": "placed off Suluan Island (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.9167,
+     10.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "six marus sighted",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-18T04:24Z",
+    "lat_raw": "03-30.1N",
+    "lon_raw": "127-31.3E",
+    "typed": "3-30.1 N 127-31.3 E",
+    "local": "1943-11-18 1224(H)",
+    "page": "rg38-74827202/p69",
+    "note": "'Lat. 3-30.1 N; Long. 127-31.3 E; sighted tops of six MARUS on northerly course all smoking.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.5217,
+     3.5017
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 7,
+    "on_track": false,
+    "utc": "1943-11-18T04:24Z",
+    "lat_raw": "03-30N",
+    "lon_raw": "127-31E",
+    "typed": "3-30 N. 127-31 E.",
+    "local": "1943-11-18 1224(H)",
+    "page": "rg38-74827202/p70",
+    "note": "'(6) AK' 20,000 yds, North/9-10, S(D): 'Only tops visible.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.5167,
+     3.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-18T05:37Z",
+    "lat_raw": "03-43N",
+    "lon_raw": "127-34E",
+    "typed": "3-43 N. 127-34 E.",
+    "local": "1943-11-18 1337(H)",
+    "page": "rg38-74827202/p71",
+    "note": "'Unknown' 4 mi., R: 'May have been two or more planes, very large pip.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.5667,
+     3.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Equator",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-19T09:07Z",
+    "lat_raw": "00-00N",
+    "lon_raw": "126-32E",
+    "typed": " 126-32 E.",
+    "local": "1943-11-19 1707(H)",
+    "page": "rg38-74827202/p69",
+    "note": "'Crossed Equator at Long. 126-32 E.'",
+    "fix": "on the Equator, as the narrative says"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.5333,
+     0.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-21T02:56Z",
+    "lat_raw": "07-28S",
+    "lon_raw": "128-23E",
+    "typed": "7-28 S. 128-23 E.",
+    "local": "1943-11-21 1056(H)",
+    "page": "rg38-74827202/p71",
+    "note": "'Unident' 5 mi., SE, 500', S(D): 'Single engine monoplane seen head on.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.3833,
+     -7.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Darwin",
+    "patrol": 7,
+    "on_track": true,
+    "utc": "1943-11-22T09:53Z",
+    "lat_raw": "12-27S",
+    "lon_raw": "130-48E",
+    "typed": " ",
+    "local": "1943-11-22 1853(I)",
+    "page": "rg38-74827202/p69",
+    "note": "'Moored port side to Boom Jetty #2457, Darwin, Australia.'",
+    "fix": "placed at Darwin (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.8,
+     -12.45
+    ]
+   }
+  }
+ ]
+}

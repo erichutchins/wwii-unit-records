@@ -1,0 +1,14 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# GAR and the summary both keep zone I. JANAC (janac:6/p15) credits GAR with CHICHIBU MARU. The freighter missed three
+# times on 22 February (Attacks 1-3) has no Japanese record in the summary.
+- attack: Attack 4
+  record: J01
+  relation: hit
+  note: >-
+    GAR fired four torpedoes at 0652 I on 13 March at a large freighter about 6 miles west of Mikura Jima, made three
+    hits, saw smoke and flame amidships and her propellers stop seven minutes later (p03). The summary has Chichibu Maru
+    torpedoed south-west of Mikura Jima at 0650 I, on fire, sinking the next day. GAR judged the ship sunk at the
+    position typed in the narrative; the Japanese record has her afloat until the 14th
+  janac:
+    - {ship: CHICHIBU MARU, date: 1942-03-13, type: Cargo, tons: "1,520", lat_raw: 33-53N, lon_raw: 139-29E,
+       agent: GAR, probable: false, ref: janac:4/p30, appendix: janac:6/p15}

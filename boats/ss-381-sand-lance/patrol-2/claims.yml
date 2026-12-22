@@ -1,0 +1,61 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# SAND LANCE kept zone I (-9) in the area, as the summaries do. JANAC credits her with five ships on this patrol
+# (janac:4/p58-p59, janac:6/p37). Attack 3-B (11 May, two torpedoes at the gunboat, no hits) has no Japanese record:
+# the escorts of Ontakesan Maru are listed without loss.
+- attack: Attack 1
+  record: J01
+  relation: miss
+  note: >-
+    At 0314 I on 3 May SAND LANCE fired three torpedoes at a CHICAGO MARU type with one escort and missed (p35, p46),
+    then made an end around on the same ship
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    At 0434 I she fired three more at the same ship, one hit, and saw her sink in seventeen minutes (p35, p48). The
+    summary has Kenan Maru torpedoed and sunk off Saipan at 0410 I, just before entering, escort No. 3 Seki Maru
+  janac:
+    - {ship: KENAN MARU, date: 1944-05-03, type: Cargo, tons: "3,129", lat_raw: 15-29N, lon_raw: 145-42E,
+       agent: United States Submarine, probable: true, ref: janac:4/p58, appendix: janac:6/p37}
+- attack: Attack 3-A
+  record: J02
+  relation: hit
+  note: >-
+    At 1510 I on 11 May, north of Saipan, she fired four torpedoes at a KYUSYU MARU type freighter escorted by a
+    gunboat, four surface and four air escorts, and heard breaking-up noises (p36-p37, p50). The summary has
+    Ontakesan Maru, escorted by Kaibōkan No. 10 and one other, torpedoed and sunk north of Saipan at 1514 I
+  janac:
+    - {ship: MITAKESAN MARU, date: 1944-05-11, type: Passenger-Cargo, tons: "4,441", lat_raw: 14-58N,
+       lon_raw: 145-26E, agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p37}
+- attack: Attack 4
+  record: J03
+  relation: hit
+  note: >-
+    At 1427 I on 14 May, off Apra, she fired four torpedoes at the leading one of two loaded freighters heading for
+    Apra, two hits, and heard her break up (p37, p54). The summary has a 4,291-ton Army ship on her way into Guam
+    torpedoed and sunk at 1430 I
+  janac:
+    - {ship: KOHO MARU, date: 1944-05-14, type: Cargo, tons: "4,291", lat_raw: 13-42N, lon_raw: 144-43E,
+       agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p37}
+- attack: Attack 5
+  record: J04
+  relation: hit
+  note: >-
+    At 0025 I on 17 May she fired four stern torpedoes into a three-ship convoy with three escorts out of Saipan,
+    two hits; at 0052 she heard an explosion and a ship breaking up (p38, p56). The summary has Taian Maru, of a
+    three-ship convoy for Palau escorted by Minazuki and two subchasers, sunk 55 miles south-west of Saipan at 0050 I
+  janac:
+    - {ship: TAIKOKU MARU, date: 1944-05-17, type: Cargo, tons: "2,633", lat_raw: 14-57N, lon_raw: 144-47E,
+       agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p37}
+- attack: Attack 6
+  record: J05
+  relation: probable
+  note: >-
+    At 2114 I on 17 May, after trailing the convoy all day, she found two large ships stopped with three escorts,
+    fired four stern torpedoes while diving, and saw one ship burning along her length and half submerged an hour
+    later (p39, p58); at 1910 she had heard distant depth charging, TUNNY's attack on Hiyori Maru at 1845. The summary
+    lists Fukkō Maru of the same convoy as sunk, on fire from an unknown cause, at about 1230 I. The convoy, the ship
+    and JANAC's credit at the form's position agree; the summary's hour does not, by nine hours
+  janac:
+    - {ship: FUKKO MARU, date: 1944-05-17, type: Passenger-Cargo, tons: "3,834", lat_raw: 14-55N, lon_raw: 142-30E,
+       agent: United States Submarine, probable: false, ref: janac:4/p59, appendix: janac:6/p37}

@@ -1,0 +1,44 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# TAMBOR's narrative, tables and attack forms keep zone I (-9) in the area.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    TAMBOR fired two torpedoes at 0156 I on 29 January at a freighter of a northbound convoy at 27-22N 128-29E, off
+    Okinoerabu Jima, and saw both hit; the target started down by the bow (narrative p07, form p20). The summary has
+    Shuntai Maru torpedoed and sunk about 40 miles south-west of Amami O Shima at 0200 I, four minutes later. JANAC
+    credits TAMBOR with SHUNTAI MARU at the form's position
+  janac:
+    - {ship: SHUNTAI MARU, date: 1944-01-29, type: Cargo, tons: "2,253", lat_raw: 27-22N, lon_raw: 128-29E,
+       agent: United States Submarine, probable: false, ref: janac:4/p51, appendix: janac:6/p48}
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    TAMBOR fired three torpedoes at the leading freighter and three at the tanker at 0416 I on 3 February at 29-11N
+    124-45E, and saw two hits amidships in the freighter and one forward of the tanker's stack (narrative p09, form
+    p22). The summary has Ariake Maru sunk at 0416 I, the same minute, though at 28-13N 124-19E, about sixty miles
+    south-west. JANAC credits TAMBOR with ARIAKE MARU at the form's position
+  janac:
+    - {ship: ARIAKE MARU, date: 1944-02-03, type: Cargo, tons: "5,000", lat_raw: 29-11N, lon_raw: 124-45E,
+       agent: United States Submarine, probable: false, ref: janac:4/p52, appendix: janac:6/p48}
+- attack: Attack 2
+  record: J03
+  relation: hit
+  note: >-
+    The tanker, claimed probably sunk. The summary has Goyō Maru attacked at 0416 I at 28-53N 124-19E and left unable
+    to steam, in its list of ships damaged, not sunk; JANAC credits TAMBOR with GOYO MARU sunk at the form's position
+  janac:
+    - {ship: GOYO MARU, date: 1944-02-03, type: Tanker, tons: "8,496", lat_raw: 29-11N, lon_raw: 124-45E,
+       agent: United States Submarine, probable: false, ref: janac:4/p52, appendix: janac:6/p48}
+- attack: Attack 3
+  record: J04
+  relation: possible
+  note: >-
+    TAMBOR fired three torpedoes at the largest of four ships at 2052 I on 12 February at 27-43N 128-35E, north of
+    Okinoerabu Jima, heard one explosion and breaking-up noises (narrative p13, form p24). The summary has no ship
+    attacked there that day; the division's chart marks ?san Maru sunk on a Takao-Moji convoy line that month, with
+    no hour or place, and its statistics name 崙山丸? (2,735 tons). JANAC credits TAMBOR with RONSAN MARU
+  janac:
+    - {ship: RONSAN MARU, date: 1944-02-12, type: Passenger-Cargo, tons: "2,735", lat_raw: 27-43N, lon_raw: 128-35E,
+       agent: United States Submarine, probable: false, ref: janac:4/p52, appendix: janac:6/p48}

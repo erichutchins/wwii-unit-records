@@ -1,0 +1,1131 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 5,
+    "start": "1943-02-26T22:35Z",
+    "end": "1943-04-15T22:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -162.0667,
+      19.6417
+     ],
+     [
+      -169.4167,
+      16.6167
+     ],
+     [
+      -169.5067,
+      16.7217
+     ],
+     [
+      -169.5167,
+      16.7333
+     ],
+     [
+      -169.5167,
+      16.7333
+     ],
+     [
+      -170.8,
+      16.2
+     ],
+     [
+      167.3667,
+      9.5833
+     ],
+     [
+      169.1667,
+      7.5417
+     ],
+     [
+      169.8333,
+      6.0333
+     ],
+     [
+      169.8333,
+      6.0333
+     ],
+     [
+      167.7667,
+      8.6667
+     ],
+     [
+      164.8833,
+      8.1
+     ],
+     [
+      158.2167,
+      6.5667
+     ],
+     [
+      151.8667,
+      6.8333
+     ],
+     [
+      161.9167,
+      13.1333
+     ],
+     [
+      161.95,
+      13.1917
+     ],
+     [
+      -169.5167,
+      16.7333
+     ],
+     [
+      -169.5167,
+      16.7333
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl Harbor",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-02-26T22:35Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1943-02-26 1305(VW)",
+    "page": "rg38-74834522/p06",
+    "note": "'Departed PEARL HARBOR and joined escort off entrance. Set course for JOHNSTON ISLAND.'",
+    "fix": "Pearl Harbor, placed at the harbour (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-02-28T00:20Z",
+    "lat_raw": "19-38.5N",
+    "lon_raw": "162-04W",
+    "typed": "19-38.5 N 162-04 W.",
+    "local": "1943-02-27 1320(X)",
+    "page": "rg38-74834522/p24",
+    "note": "'Did not observe. Overcast. Contact on SD Radar, 3 miles.'",
+    "fix": "as typed; the table types zone X, the narrative's clocks were W until the evening (p06)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -162.0667,
+     19.6417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-03-01T17:55Z",
+    "lat_raw": "16-37N",
+    "lon_raw": "169-25W",
+    "typed": "16-37 N. 169-25 W",
+    "local": "1943-03-01 0655(X)",
+    "page": "rg38-74834522/p24",
+    "note": "'Friendly S.O.C. Air escort. Altitude about 3000 feet. Exchanged recognition signals.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.4167,
+     16.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Position",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-03-01T19:44Z",
+    "lat_raw": "16-43.3N",
+    "lon_raw": "169-30.4W",
+    "typed": "16-43-20 N. 169-30-26 W.",
+    "local": "1943-03-01 0844(X)",
+    "page": "rg38-74834522/p07",
+    "note": "'While entering the outer part of the Channel ... the anchor lost in 7 fathoms, coral bottom. Position 16-43-20 N. 169-30-26 W.'",
+    "fix": "as typed: 16-43-20 N. 169-30-26 W. (degrees, minutes, seconds) in minutes and decimals"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5067,
+     16.7217
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Johnston Island",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-03-01T20:12Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "typed": " ",
+    "local": "1943-03-01 0912(X)",
+    "page": "rg38-74834522/p07",
+    "note": "'Moored starboard side to SAND ISLAND.'",
+    "fix": "Johnston Island, placed at the island (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Johnston Island",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-03-02T01:10Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "typed": " ",
+    "local": "1943-03-01 1410(X)",
+    "page": "rg38-74834522/p08",
+    "note": "'Underway.'",
+    "fix": "Johnston Island, placed at the island (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-03-02T20:14Z",
+    "lat_raw": "16-12N",
+    "lon_raw": "170-48W",
+    "typed": "16-12 N. 170-48 W.",
+    "local": "1943-03-02 0914(X)",
+    "page": "rg38-74834522/p24",
+    "note": "'Friendly PBY Air patrol about 2000 feet. Exchanged recognition signals. Plane reported, \"No oil slick observed.\"'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -170.8,
+     16.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-03-07T22:03Z",
+    "lat_raw": "09-35N",
+    "lon_raw": "167-22E",
+    "typed": "9-35 N. 167-22 E.",
+    "local": "1943-03-08 0903(L)",
+    "page": "rg38-74834522/p24",
+    "note": "'Enemy Air Patrol Scouting Plane similar to NAKAJIMA 95, altitude 1000 feet. \"DAVE\" Bearing 180\u00b0 T. Distance about 8 miles, flying low.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.3667,
+     9.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-08T04:10Z",
+    "lat_raw": "09-34N",
+    "lon_raw": "167-12E",
+    "typed": "9-34 N. 167-12 E.",
+    "local": "1943-03-08 1510(L)",
+    "page": "rg38-74834522/p20",
+    "note": "'Unknown Two large puffs of smoke. Apparently from ships. Bearing 135 T. Appeared to be at North Pass KWAJALEIN'",
+    "fix": "the position typed in the contacts table, which reads as PORPOISE's own (the smoke bore 135\u00b0 T, 'Appeared to be at North Pass KAWAJALEIN'); kept off the track as a contact row"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.2,
+     9.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-09T05:28Z",
+    "lat_raw": "08-16N",
+    "lon_raw": "167-54E",
+    "typed": "8-1? N. 1?7-54 E.",
+    "local": "1943-03-09 1628(L)",
+    "page": "rg38-74834522/p20",
+    "note": "'Zig-Zag Base 140 T. Speed 8 - 12 knots. One AK about 2000 T. (Similar to 208-J Page 153). One escort. Resembled a converted yacht. Armed. Periscope approach failed.'",
+    "fix": "the target's position from the contacts table; latitude typed '8-1?' and longitude '1?7-54', faint: 8-16N 167-54E read (assumed); kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.9,
+     8.2667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-09T12:40Z",
+    "lat_raw": "07-32N",
+    "lon_raw": "168-27E",
+    "typed": "7-32 N. 168-27 E.",
+    "local": "1943-03-09 2340(L)",
+    "page": "rg38-74834522/p20",
+    "note": "'Same. Speed 9 knots. Same Radar Contact, Bearing 216 T, Range 10,950 yds.'",
+    "fix": "the target's position from the contacts table; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     168.45,
+     7.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-09T19:23Z",
+    "lat_raw": "07-33N",
+    "lon_raw": "169-02E",
+    "typed": "7-33 N. 169-02 E.",
+    "local": "1943-03-10 0623(L)",
+    "page": "rg38-74834522/p20",
+    "note": "'Same Same Periscope approach failed.'",
+    "fix": "the target's position from the contacts table; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.0333,
+     7.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-03-09T22:42Z",
+    "lat_raw": "07-32.5N",
+    "lon_raw": "169-10E",
+    "typed": "7-32.5 N. 169-10 E.",
+    "local": "1943-03-10 0942(L)",
+    "page": "rg38-74834522/p24",
+    "note": "'Enemy Air Patrol Float Type Seaplane NAKAJIMA 95, altitude about 3000 ft. \"DAVE\" Bearing 144\u00b0 T. From direction of JALUIT ATOLL.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.1667,
+     7.5417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-10T22:06Z",
+    "lat_raw": "05-52N",
+    "lon_raw": "169-46E",
+    "typed": "JALUIT ATOLL 5 mi. off S.E. entrance ",
+    "local": "1943-03-11 0906(L)",
+    "page": "rg38-74834522/p20",
+    "note": "'Patrol Boat. Sampan type. Armed. High mast with crow's nest. High bow and stern. Similar to be a Chinese Junk. About 100 tons. High speed screw. This patrol was sighted off and on all day. Patrolled from East Pt. to South Pt. JALUIT ATOLL.'",
+    "fix": "the target's place from the contacts table, placed five miles off the south-east entrance of Jaluit Atoll (about 5-45N to 6-20N, 169-25E to 169-50E), as typed (assumed); kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.7667,
+     5.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-11T05:40Z",
+    "lat_raw": "05-55N",
+    "lon_raw": "169-42E",
+    "typed": "S.E. entrance JALUIT ATOLL ",
+    "local": "1943-03-11 1640(L)",
+    "page": "rg38-74834522/p20",
+    "note": "'Two stack DD. 1200 ton escort. Seaplane Tender similar to KATORI Class CL, ONI-14, Page 53. Converted. ... DD and sampan Patrol searched area off entrance then tender came out and went ahead of escort.'",
+    "fix": "the target's place from the contacts table, placed at the south-east entrance of Jaluit Atoll (about 5-45N to 6-20N, 169-25E to 169-50E) (assumed); kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.7,
+     5.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-03-12T20:51Z",
+    "lat_raw": "06-02N",
+    "lon_raw": "169-50E",
+    "typed": "East Pt JALUIT ATOLL ",
+    "local": "1943-03-13 0751(L)",
+    "page": "rg38-74834522/p24",
+    "note": "'Enemy SOC Type. Similar to NAKAJIMA 95. Altitude about 1000 feet. \"DAVE\" Flying low over ATOLL and off S.E. entrance and N.E. entrance. Plane in sight until 0908.'",
+    "fix": "East Pt JALUIT ATOLL: placed about five miles off the eastern point of Jaluit Atoll (about 5-45N to 6-20N, 169-25E to 169-50E) (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.8333,
+     6.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-12T22:52Z",
+    "lat_raw": "06-02N",
+    "lon_raw": "169-50E",
+    "typed": "Off East Pt. JALUIT ATOLL ",
+    "local": "1943-03-13 0952(L)",
+    "page": "rg38-74834522/p21",
+    "note": "'Patrol Boat. Sampan type. See contact #5. Patrolled off East Pt. and N. E. entrance. Was seen and heard several times during day.'",
+    "fix": "the target's place from the contacts table, placed about five miles off the eastern point of Jaluit Atoll (about 5-45N to 6-20N, 169-25E to 169-50E) (assumed); kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.8333,
+     6.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-03-12T22:55Z",
+    "lat_raw": "06-02N",
+    "lon_raw": "169-50E",
+    "typed": "East Pt JALUIT ATOLL ",
+    "local": "1943-03-13 0955(L)",
+    "page": "rg38-74834522/p24",
+    "note": "'Enemy flying Boat similar to KAWANISHI 97, altitude about 1000 feet. \"MAVIS\" Flying low. Landed in JALUIT ATOLL Lagoon.'",
+    "fix": "East Pt JALUIT ATOLL: placed about five miles off the eastern point of Jaluit Atoll (about 5-45N to 6-20N, 169-25E to 169-50E) (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.8333,
+     6.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-14T19:18Z",
+    "lat_raw": "08-45N",
+    "lon_raw": "167-44E",
+    "typed": "KAWAJALEIN ATOLL at KAWAJALEIN ISLAND ",
+    "local": "1943-03-15 0618(L)",
+    "page": "rg38-74834522/p21",
+    "note": "'Six enemy AK or AP, 4000 to 6000 tons each. ... Inside KAWAJALEIN ATOLL. Appeared to be going alongside docks at KAWAJALEIN ISLAND. Apparently had recently arrived.'",
+    "fix": "the target's place from the contacts table, placed in the lagoon off Kwajalein Island (8-43N 167-44E), where the ships were (assumed); kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.7333,
+     8.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-03-14T19:25Z",
+    "lat_raw": "08-40N",
+    "lon_raw": "167-46E",
+    "typed": "KAWAJALIEN ISLAND ",
+    "local": "1943-03-15 0625(L)",
+    "page": "rg38-74834522/p24",
+    "note": "'Enemy Observation Plane, similar to NAKAJIMA 95, altitude 1000 feet. \"DAVE\" Appeared to be making search off entrance and just outside of lagoon.'",
+    "fix": "KAWAJALIEN ISLAND: placed about four miles south-east of Kwajalein Island (8-43N 167-44E) (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.7667,
+     8.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-15T17:35Z",
+    "lat_raw": "07-57N",
+    "lon_raw": "165-25E",
+    "typed": "7-57 I. 165-25 E.",
+    "local": "1943-03-16 0435(L)",
+    "page": "rg38-74834522/p21",
+    "note": "'Zig-zag. 310\u00b0T. Speed 8 - 12 knots. Enemy, small AK(M.F.M.) about 2500 tons. Possibly a \"decoy\" or \"Q\" ship. Not escorted. Contact by SJ Radar, bearing 245\u00b0T. Dist. 12,350 yds.'",
+    "fix": "the target's position from the contacts table; latitude typed '7-57 I.' for N.; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     165.4167,
+     7.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 9",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-03-15T21:24Z",
+    "lat_raw": "08-06N",
+    "lon_raw": "164-53E",
+    "typed": "8-0? N. 164-53 E.",
+    "local": "1943-03-16 0824(L)",
+    "page": "rg38-74834522/p24",
+    "note": "'Enemy Torpedo Bomber, low wing, one engine, similar to MITSUBISHI 97, altitude about 6000 feet. \"KATE\" Contact on SD Radar 8 miles, observed by lookout in sun about same time.'",
+    "fix": "latitude typed '8-0?', the second digit faint: 8-06N read (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     164.8833,
+     8.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Ponape",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-03-18T01:00Z",
+    "lat_raw": "06-34N",
+    "lon_raw": "158-13E",
+    "typed": " ",
+    "local": "1943-03-18 1200(L)",
+    "page": "rg38-74834522/p12",
+    "note": "'Standing to Westward passing 12 miles South of PONAPE.' (entry headed March 17-19, 1943)",
+    "fix": "placed twelve miles south of Ponape's south coast (about 6-46N 158-13E), as typed (assumed); no time typed, noon assumed (the entry is headed March 17-19, 1943; the 18th assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.2167,
+     6.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 10",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-21T11:02Z",
+    "lat_raw": "06-45N",
+    "lon_raw": "151-55E",
+    "typed": "6-45 N. 151-55 E.",
+    "local": "1943-03-21 2102(K)",
+    "page": "rg38-74834522/p21",
+    "note": "'Course 110\u00b0T Speed - about 8 knots. Enemy Patrol Boat PC type. Sighted at range of 10,000 to 12,000 yds. No radar contact.'",
+    "fix": "the target's position from the contacts table; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.9167,
+     6.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 11",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-21T17:24Z",
+    "lat_raw": "06-50N",
+    "lon_raw": "151-50E",
+    "typed": "6-50 N. 151-50 E",
+    "local": "1943-03-22 0324(K)",
+    "page": "rg38-74834522/p21",
+    "note": "'Course 290\u00b0 T Speed - about 8 knots. Same as above (10).'",
+    "fix": "the target's position from the contacts table; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.8333,
+     6.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 12",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-23T10:56Z",
+    "lat_raw": "07-05N",
+    "lon_raw": "150-40E",
+    "typed": "7-05 N 150-40 E.",
+    "local": "1943-03-23 2056(K)",
+    "page": "rg38-74834522/p21",
+    "note": "'Course 110\u00b0 T Speed - 8 kts. Enemy Patrol Boat PC type. Sighted at range of 10,000 yards. Picked up by radar bearing 235\u00b0 T, range 9,050 yards.'",
+    "fix": "the target's position from the contacts table; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.6667,
+     7.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-24T00:36Z",
+    "lat_raw": "07-15N",
+    "lon_raw": "150-50E",
+    "typed": "7-15 N 150-50 E",
+    "local": "1943-03-24 1036(K)",
+    "page": "rg38-74834522/p21",
+    "note": "'Course 090\u00b0 T. Spd. 10 kts. Enemy, one AK(M.F.M.). Escort, saw only crow's nest. Sighted through periscope at range 16,000 yds. (about), bearing 010\u00b0 T., headed for West Pass, Truk Atoll.'",
+    "fix": "the target's position from the contacts table; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.8333,
+     7.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13a",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-25T17:28Z",
+    "lat_raw": "07-00N",
+    "lon_raw": "151-25E",
+    "typed": "7-00 N. 151-25E.",
+    "local": "1943-03-26 0328(K)",
+    "page": "rg38-74834522/p23",
+    "note": "'Course-100\u00b0 T. Speed-8 to 10 knots. Patrol Boat. Range about 10,000 yds. Same as Contact #10. No Radar Contact'",
+    "fix": "the target's position from the contacts table; kept off the track; the table dates it 26 March, the narrative (p13) heads the day March 25"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.4167,
+     7.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-25T23:03Z",
+    "lat_raw": "07-00N",
+    "lon_raw": "151-38E",
+    "typed": "7-00N. 151-38 E.",
+    "local": "1943-03-26 0903(K)",
+    "page": "rg38-74834522/p22",
+    "note": "'Course 200\u00b0T. Speed-20 Knots Destroyer, NASHI Class Sighted by periscope 108\u00b0 T., range 8000 yds. Picked up by sound bearing 090\u00b0 T., at 0900'",
+    "fix": "the target's position from the contacts table; time typed '9093': 0903 (the remarks: 'Picked up by sound ... at 0900'); kept off the track; the table dates it 26 March, the narrative (p13) heads the day March 25"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6333,
+     7.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 15",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-26T00:00Z",
+    "lat_raw": "06-55N",
+    "lon_raw": "151-43E",
+    "typed": "6-55 N. 151-43 E.",
+    "local": "1943-03-26 1000(K)",
+    "page": "rg38-74834522/p22",
+    "note": "'Zig-Zag, 030\u00b0 T., Speed 10 Knots. Enemy Convoy. One armed freighter (M.F.K.M., three island); one medium size tanker, and patrol boat, PC Type. Headed for South Pass TRUK ATOLL.'",
+    "fix": "the target's position from the contacts table; kept off the track; the table dates it 26 March, the narrative (p13) heads the day March 25"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.7167,
+     6.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 16",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-26T01:30Z",
+    "lat_raw": "06-50N",
+    "lon_raw": "151-45E",
+    "typed": "6-50 N. 151-45 E.",
+    "local": "1943-03-26 1130(K)",
+    "page": "rg38-74834522/p22",
+    "note": "'Various Enemy Patrol. Patrol boat of \"CATCHER\" Type. High speed screw. This patrol was sighted and heard on sound off and on all day until about 1700.'",
+    "fix": "the target's position from the contacts table; kept off the track; the table dates it 26 March, the narrative (p13) heads the day March 25"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.75,
+     6.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 10",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-03-26T08:48Z",
+    "lat_raw": "06-50N",
+    "lon_raw": "151-52E",
+    "typed": "6-50 N. 151-52 E.",
+    "local": "1943-03-26 1848(K)",
+    "page": "rg38-74834522/p24",
+    "note": "'Could see only wing light, altitude about 2000 feet, distance 6-8 miles. Sighted upon surfacing at 1900. Observed searchlight display, several star shells and gun fire on TRUK. Activity stopped at about 1928.'",
+    "fix": "as typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.8667,
+     6.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 17",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-26T10:05Z",
+    "lat_raw": "06-51N",
+    "lon_raw": "152-11E",
+    "typed": "6-51 N. 152-11 E.",
+    "local": "1943-03-26 2005(K)",
+    "page": "rg38-74834522/p22",
+    "note": "'Zig-Zag, Course 140\u00b0 T. Speed-12 Knots. Destroyer, type unknown. Contact by SJ Radar, 347\u00b0 T., range 13,150 yds. Sighted at 2006. Dived, tracked by sound bearings only.'",
+    "fix": "the target's position from the contacts table; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.1833,
+     6.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 18",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-31T02:25Z",
+    "lat_raw": "06-50N",
+    "lon_raw": "155-08E",
+    "typed": "6-50 N. 155-08 E.",
+    "local": "1943-03-31 1225(K)",
+    "page": "rg38-74834522/p23",
+    "note": "'Course-270\u00b0 T. Zig-Zag Speed-14 knots Enemy AK about 1500 tons (M.F.M), funnel, bridge and after mast close together. Proved to be a \"Decoy\" or \"Q\" Ship. Not escorted.'",
+    "fix": "the target's position from the contacts table; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.1333,
+     6.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 19",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-03-31T04:02Z",
+    "lat_raw": "06-50N",
+    "lon_raw": "155-04E",
+    "typed": "6-50 N. 155-04 E.",
+    "local": "1943-03-31 1402(K)",
+    "page": "rg38-74834522/p23",
+    "note": "'Zig-Zag, Course-270\u00b0 T. Speed-14 knots. Enemy AP similar to MANILA MARU (208-J, Page 98) (M.F.M.). Escorted by two stack destroyer.'",
+    "fix": "the target's position from the contacts table; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.0667,
+     6.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Eniwetok",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-04-04T00:04Z",
+    "lat_raw": "13-08N",
+    "lon_raw": "161-55E",
+    "typed": " ",
+    "local": "1943-04-04 1104(L)",
+    "page": "rg38-74834522/p15",
+    "note": "'Surfaced approximately 100 miles North by West from ENIWETOK ATOLL to run on surface the rest of day.'",
+    "fix": "placed 100 miles North by West (349\u00b0) from Eniwetok Atoll (11-30N 162-15E), as typed (assumed); the attack an hour later was at 13-11.5N 161-57E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     161.9167,
+     13.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 20",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-04-04T00:06Z",
+    "lat_raw": "13-11.5N",
+    "lon_raw": "161-57E",
+    "typed": "13-11.5 N. 161-57 E.",
+    "local": "1943-04-04 1106(L)",
+    "page": "rg38-74834522/p23",
+    "note": "'Course-303\u00b0 T. Speed-8.5 kts. About 2000 to 3000 tons. See photograph. Raked bow, cruiser stern. M.F.M. Armed. Made successful attack and sank this ship with one torpedo hit sure'",
+    "fix": "the target's position from the contacts table; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     161.95,
+     13.1917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-04-04T00:56Z",
+    "lat_raw": "13-11.5N",
+    "lon_raw": "161-57E",
+    "typed": "13-11.5 N. 161-57 E.",
+    "local": "1943-04-04 1156(L)",
+    "page": "rg38-74834522/p25",
+    "note": "'Fired 3 torpedoes ... 1 hit ... sunk 3,000 tons AK (armed)' (the summary of attacks; the target's position, contact 20, sighted 1106)",
+    "fix": "as typed in the summary of attacks"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     161.95,
+     13.1917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 21",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-04-04T02:07Z",
+    "lat_raw": "13-11N",
+    "lon_raw": "162-02E",
+    "typed": "13-11 N. 162-02 E.",
+    "local": "1943-04-04 1307(L)",
+    "page": "rg38-74834522/p23",
+    "note": "'Various Speed-12-14 Knots. Patrol Boat (Converted seagoing Steam Trawler, armed forward and aft. Believed to have gone to scene of last attack and picked up survivors. PORPOISE avoided.'",
+    "fix": "the target's position from the contacts table; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     162.0333,
+     13.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 22",
+    "patrol": 5,
+    "on_track": false,
+    "utc": "1943-04-06T06:18Z",
+    "lat_raw": "14-09N",
+    "lon_raw": "167-13E",
+    "typed": "14-09 N. 167-13 E.",
+    "local": "1943-04-06 1718(L)",
+    "page": "rg38-74834522/p23",
+    "note": "'Zig-Zagging Course-135\u00b0 to 190\u00b0 T. Speed-12 to 14 knots. AK or AP M.K.F.K.M. not observed closely but appeared to be 6000 to 7000 tons. Sighted while on surface at extreme range. Attempted to get ahead for attack but failed.'",
+    "fix": "the target's position from the contacts table; kept off the track"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.2167,
+     14.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Johnston Island",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-04-12T21:52Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "typed": " ",
+    "local": "1943-04-12 1052(X)",
+    "page": "rg38-74834522/p18",
+    "note": "'Moored starboard side to dock at JOHNSTON ISLAND. Fueled sufficient to reach PEARL.'",
+    "fix": "Johnston Island, placed at the island (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Johnston Island",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-04-13T02:10Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-31W",
+    "typed": " ",
+    "local": "1943-04-12 1510(X)",
+    "page": "rg38-74834522/p18",
+    "note": "'Underway for PEARL.'",
+    "fix": "Johnston Island, placed at the island (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5167,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Pearl Harbor",
+    "patrol": 5,
+    "on_track": true,
+    "utc": "1943-04-15T22:00Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1943-04-15 1200(W)",
+    "page": "rg38-74834522/p18",
+    "note": "'Arrived Submarine Base, PEARL HARBOR, the 49th day.'",
+    "fix": "Pearl Harbor, placed at the harbour (assumed); no time typed, noon assumed (the narrative ends with the arrival on the 49th day, 15 April)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

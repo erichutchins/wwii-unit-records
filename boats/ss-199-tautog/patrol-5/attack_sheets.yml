@@ -1,0 +1,99 @@
+# TAUTOG's Fifth War Patrol has no attack data sheets: section 7, PARTICULARS OF ATTACKS (report pages 38-41, scans
+# p39 and p41 for lines 1-13, p42 and p43 for lines 14-20), gives one line per torpedo across two pages. Hand-edited;
+# the numbers are in attacks.csv, one row per line, the table's line number in `tube` with the tubes (Bow or Stern).
+# As typed: SS course over speed, target course over speed, bearing (Bg.T.), gyro, range, track, torpedo run, depth
+# setting dial ("zero" on every line), firing interval, time of explosion, offset (entered as `spread`, the aim off
+# the point of aim in degrees), remarks. Warheads are typed MKXV or MKXVI; the torpedo mark is not typed.
+# Times: the narrative's (zone H, -8); the table gives dates only. No positions are typed: positions.csv places each
+# attack (assumed).
+
+- attack: Attack 1
+  date: 12-25-42
+  lines: "1-3"
+  type_attack: Night Submerged Periscope
+  target: "5000 ton MARU (line 3: 'Believe A P')"
+  warheads: "MKXVI, MKXV, MKXV"
+  times_of_explosion: "1 min. 03 sec. (Hit); 1 min. 01 sec. (Hit); 6 min. (Miss)"
+  torpedo_run: "1650 1600 1650"
+  page: rg38-74854416/p39
+  table_page: rg38-74854416/p41
+  note: >-
+    The narrative (p09): fired at 0306, 0306-11 and 0306-32; 'One minute and three seconds after each of first two
+    torpedoes fired heard loud explosions. Third shot missed.' Line 1's own speed is faint ('3.?'); 3.5 as on lines
+    2-3. JANAC credits BANSHU MARU NO 2 (1,000 tons) to TAUTOG this day.
+
+- attack: Attack 2
+  date: 1-4-43
+  lines: "4-5"
+  type_attack: Night Surface
+  target: "10000 ton MARU"
+  warheads: "MKXVI, MKXVI"
+  times_of_explosion: "6 min. 12 sec. (Miss); 5 min. 34 sec. (Miss)"
+  torpedo_run: "3700 3700"
+  page: rg38-74854416/p39
+  table_page: rg38-74854416/p41
+  note: >-
+    The narrative (p18): 0450 'Fired one torpedo zero gyro angle', 0452 'Fired a second torpedo ... Heard explosions
+    6 minutes after the firing of each torpedo. (End of the run).' The table types the interval '2 min.'
+
+- attack: Attack 3
+  date: 1-9-43
+  lines: "6-8"
+  type_attack: Day Submerged
+  target: NATORI Class Cruiser
+  warheads: "MKXVI, MKXV, MKXV"
+  times_of_explosion: "2 min. 15 sec. (Hit); 5 min. + (Miss); 2 min. 05 sec. (Hit)"
+  torpedo_run: "3200 3000 3000"
+  page: rg38-74854416/p39
+  table_page: rg38-74854416/p41
+  note: >-
+    The narrative (p20-p21): '0941-45 Fired only tube ready ... Two minutes and fifteen seconds after firing of
+    torpedo, heard loud explosion. Cruiser's screws stopped immediately'; '0948 Fired two torpedoes spread 25 seconds
+    apart' (the table: interval '6 min. 45 sec.' then '30 sec.'). The Japanese summary has the minelayer Wakataka
+    torpedoed aft at 1043 I (0943 H) 18 nm 125° from Amboina light (japanese.yml J01).
+
+- attack: Attack 4
+  date: 1-11-43
+  lines: "9-13"
+  type_attack: Day Submerged
+  target: "5000 ton Naval Auxiliary"
+  warheads: "MKXV (all five)"
+  times_of_explosion: "? (7 explosions); ? (unidentified); 1 min. 56 sec. ('Observed to explode far side of target.'); ? (Miss); ? (Miss)"
+  torpedo_run: "2150 2150 2150 2650 2900"
+  page: rg38-74854416/p39
+  table_page: rg38-74854416/p41
+  note: >-
+    The narrative (p22): 'fired a 3 torpedo spread at 17-23-40', '17-26-00 Fired 4th torpedo', '17-29-30 ... Fired a
+    5th torpedo'; 'Five torpedoes had been fired, seven exactly similiar explosions heard, one actually causing a
+    geyser of water.' The table leaves lines 9-10 without Hit or Miss.
+
+- attack: Attack 5
+  date: 1-22-43
+  lines: "14-16"
+  type_attack: Night Submerged Periscope
+  target: "2 Island Freighter"
+  warheads: "MKXVI, MKXV, MKXV"
+  times_of_explosion: "43 sec. (Hit); 6 min. + (Miss); 45 sec. (Hit)"
+  torpedo_run: "1275 1300 1310"
+  page: rg38-74854416/p42
+  table_page: rg38-74854416/p43
+  note: >-
+    The narrative (p28): '23-20-20 Fired 1st torpedo of a three torpedo spread, range 1200 yds. Forty three seconds
+    later heard explosion ... 31 seconds after 1st explosion a second torpedo hit just aft of stack. Ship sank in one
+    minute and thirty seconds.' JANAC credits HASSHU MARU (1,873 tons).
+
+- attack: Attack 6
+  date: 1-23-43
+  lines: "17-20"
+  type_attack: Day Submerged
+  target: NATORI Class Cruiser
+  warheads: "MKXVI, MKXVI, MKXVI, MKXV"
+  times_of_explosion: "--- (all four); 'No torps exploded.'"
+  torpedo_run: "1500 1800 2000 2400"
+  page: rg38-74854416/p42
+  table_page: rg38-74854416/p43
+  note: >-
+    Target speed typed '20*': '* T.D.C. had 20 kts. on 1st torpedo, 22 kts on last three.' Ranges typed 'TDC'. The
+    narrative (p30): '0908 Fired 1st of a four torpedo spread. Cruiser had got by desired firing point and large gyro
+    angles were necessary.' The Japanese summary has Natori torpedoed off the south coast of Celebes on the 23rd, no
+    damage (japanese.yml J02).

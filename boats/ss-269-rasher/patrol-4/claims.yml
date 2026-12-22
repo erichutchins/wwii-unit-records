@@ -1,0 +1,25 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# RASHER's narrative and forms are in zone H (-8); the Japanese summary is in zone I (-9). JANAC (janac:6/p33) credits
+# RASHER with four ships on this patrol. Three have no Japanese record here: the Navy General Staff's May and June 1944
+# summaries (convoys/attacked-ships.csv) have nothing off Ceram on 11-12 May, off Talaud on 29-30 May or in the Celebes
+# Sea on 14 June.
+# - CHOI MARU, cargo, 1,074 tons, 11 May 1944, 3-30S 126-06E (janac:4/p59): Attack 6's position to the minute (the
+#   form claims an unidentified AK of 4,000 tons sunk).
+# - ANSHU MARU, converted gunboat, 2,601 tons, 29 May 1944, 3-40S 126-58E (janac:4/p60): Attacks 8 and 9 at 3-40N
+#   126-58E (the forms claim an AK 'similar to SINSYU MARU' of 4,180 tons, damaged at 2012 H on the 29th and sunk at
+#   0054 H on the 30th). JANAC's S against RASHER's N.
+# - KOAN MARU, cargo, 3,183 tons, 14 June 1944, 4-31N 122-25E (janac:4/p61): Attacks 11-13's form position (an AK of
+#   the MATUMOTO MARU class of 7,025 tons claimed sunk, two more damaged).
+# RASHER's other claims (damage to an AP-AK and a naval auxiliary on 11 May, Attack 5; an AK off Ambon on 17 June,
+# Attack 14) have no JANAC credit and no Japanese record found.
+- attack: Attack 10
+  record: J01
+  relation: hit
+  note: >-
+    RASHER fired six torpedoes at 1640-55 H at what she took for the training ship ASAMA (ex OCA-1) escorted by an
+    AMATSUKAZE class destroyer, heard hits from 1641-25 H (1741 I) and at 1802 H saw only a burning masthead above the
+    surface (narrative p35-p36). The summary has the fleet oiler Shioya torpedoed by a submarine at 1740 I about 120 nm
+    NW of Menado, sunk with 107 rescued. JANAC credits RASHER with SHIOYA at the form's position
+  janac:
+    - {ship: SHIOYA, date: 1944-06-08, type: Tanker, tons: "4,000e", lat_raw: 3-04N, lon_raw: 124-03E,
+       agent: RASHER, probable: false, ref: janac:4/p60, appendix: janac:6/p33}

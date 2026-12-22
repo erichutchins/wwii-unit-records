@@ -1,0 +1,62 @@
+# The First War Patrol's torpedo attack reports (scan p11-p14), as typed. Hand-edited; the numbers are in attacks.csv.
+# Units as typed: courses degrees (T), speeds kts, ranges yds, depths ft. Each sheet is headed "(H)", the report's
+# section letter, not a zone; the times are typed I.
+
+- attack: Attack 1
+  time: "0201 I"
+  date: 27 Sept. 1943
+  position: "Lat. 8-22 N Long. 133-55 E."
+  description: >-
+    'CONVOY - three Marus and five escorts consisting of four small craft and one DD.' Ships sunk: 'None.' Damaged or
+    probably sunk: 'One and probably two. (1) GINYO MARU Type (8600T) 1 hit amidships. Another hit was observed but it
+    is not determined whether it hit the same ship or an overlapping ship, of about 4000 tons, astern.' Damage
+    determined by 'Observed hits on targets. Two explosions were seen from the bridge and heard below decks and on the
+    sound gear.'
+  tubes: "#1, #2, #4, #5, #6 (Mk 18)"
+  target: "Draft 25 Est. Course 150o Speed 8 Range 1800 (at firing)"
+  own: "Speed 10 Course 205o Depth Surface (at firing)"
+  type: Night surface - combined SJ Radar and visual from bridge.
+  track: "125P (all five)"
+  gyro: "7R, 6R, 2R, 0, 2L"
+  depth_set: "10"
+  hits: "Hit, Hit, Miss, Counter Mined, Premature"
+  interval: "11 sec, 25 sec, 11 sec, 8 sec"
+  spread: 1o Divergent
+  sea: Smooth
+  page: rg38-74826880/p11
+  note: >-
+    The torpedo data are on p12. Remarks: 'Attempted to fire No. 3 tube but there was a tube failure. Nos. 5 and 6
+    Fired prematurely approximately 200 yards ahead.' (the table calls No. 5 'Counter Mined'). Section J (p15): 'immediately
+    after the prematures 4 of the escorts closed in ... the initial barrage of seven depth charges ... only 4 more were
+    dropped and they at considerable distance (500 yards or more).' JANAC credits MUSKALLUNGE with nothing on this
+    patrol, and the Navy General Staff's daily summary for 27 September 1943 (jacar:C16120658500 p07,
+    convoys/attacked-ships.csv) has no ship attacked near Palau.
+
+- attack: Attack 2
+  time: "2124 I"
+  date: 2 Oct. 1943
+  position: "Lat. 11-26 N Long. 134-10 E"
+  description: >-
+    'Divided fire. First ship similar to TARUSIMA MARU (ONI 208J) Second ship similar to KOHUKU MARU.' Ships sunk:
+    'None determined.' Damaged or probably sunk: 'One, (TARUSIMA MARU Type) with one and possibly two hits. (4865
+    tons).' Damage determined by 'Observation and two properly timed torpedo explosions heard below decks and on sound
+    equipment.'
+  tubes: "#1 to #6 (Mk 18)"
+  target: "Draft 25 Course 330o Speed 7.5 Range 1800 (at firing)"
+  own: "Speed 14 Course 60o Depth Surface (at firing)"
+  type: Night surface - radar & visual from bridge.
+  track: "90P (all six)"
+  gyro: "4L, 6L, 7L, 4R, 4R, 2R"
+  depth_set: "16"
+  hits: "Hit, Possible Hit, Miss, Miss, Premature, Miss"
+  interval: "15 (typed under every tube, the first included)"
+  spread: 2o Divergent
+  sea: Moderate to heavy swells
+  page: rg38-74826880/p13
+  note: >-
+    The torpedo data are on p14. Remarks: 'Tube 5 fired normally but torpedo #53403 fired prematurely approximately 2-3
+    seconds later.' The convoy was contact 5 (p9: 'Escorts were one CHIDORI torpedo boat and one PC type'). Section J
+    (p15): 'One depth charge was dropped about 4 minutes after firing ... A total of 7 more depth-charges were dropped,
+    none close'. The squadron and force endorsements (p23, p25, not entered) credit damage. JANAC credits nothing, and
+    the Navy General Staff's daily summary for 2 October 1943 (jacar:C16120658600 p02) has no ship attacked east of the
+    Philippines.

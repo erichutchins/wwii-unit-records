@@ -1,0 +1,43 @@
+# The Japanese record of FLIER's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary of escort and anti-submarine events and its list of ships sunk,
+# June 1944 (jacar:C16120659700; in convoys/attacked-ships.csv), and the 1st Surface Escort Division's June 1944
+# chart of convoy MI-05 (jacar:C08030141000, in convoys/marks.csv). Zone I (Tokyo time); FLIER kept zone K (-10) west
+# of the Bonins, one hour ahead of I, and H (-8) off Luzon and Mindoro, one hour behind it. Nothing was found for
+# Attacks 3 and 4 (22-23 June, off Cape Calavite): neither the summary nor the division's charts list a loss there.
+- id: J01
+  source: jacar:C16120659700
+  page: p06
+  ship: Hakusan Maru (白山丸)
+  event: sank
+  date: 1944-06-04
+  zone: I
+  lat_raw: 22-45N
+  lon_raw: 136-50E
+  original: 旗風外4隻ノ護衛スル8隻船団ハ硫黄島SW海面(22-45N 136-50E)ニ於テ敵潜ノ雷撃ヲウク
+  translation: An eight-ship convoy escorted by Hatakaze(?) and four others was torpedoed by an enemy submarine in the sea SW of Iwo Jima (22-45N 136-50E)
+  note: the day line names Hakusan Maru as sunk; the escort leader's name is read with doubt
+- id: J02
+  source: jacar:C16120659700
+  page: p18
+  ship: Hakusan Maru (白山丸), Navy Ministry, 10,380 tons
+  event: sank
+  date: 1944-06-04
+  time: '0445'
+  zone: I
+  lat_raw: 22-45N
+  lon_raw: 136-50E
+  original: 4 0445頃 22-45N 136-50E 硫黄島SW 白山丸 太平洋 海軍省 10380 旗風外四隻 八隻船団ニテ航行中敵潜ノ雷撃
+  translation: June list of ships sunk - 4th, about 0445, 22-45N 136-50E, SW of Iwo Jima, Hakusan Maru, Pacific, Navy Ministry, 10,380 t, escorts Hatakaze and four others; torpedoed by an enemy submarine while sailing in an eight-ship convoy
+- id: J03
+  source: jacar:C08030141000
+  page: p36
+  ship: Mari?-maru (まり?丸)
+  event: damaged
+  date: 1944-06-13
+  time: '1555'
+  zone: I
+  lat_raw: N16-00
+  lon_raw: E119-41
+  original: 13日1555 {N16-00 E119-41} まり?丸(小破)
+  translation: 13th 1555, Mari?-maru (slightly damaged)
+  note: on the chart of convoy MI-05 (Moji to Miri); the third kana is read ふ or あ

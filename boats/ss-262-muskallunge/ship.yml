@@ -1,0 +1,14 @@
+# USS MUSKALLUNGE (SS-262). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: MUSKALLUNGE
+hull: SS-262
+class: Gato          # the report doesn't name her class; the hull numbers SS-212 to SS-284 (Gato class), as boats/ss-213-greenling
+silhouette: gato
+kind: submarine
+plain: "a fleet submarine of the Gato class: her first war patrol, from Pearl Harbor by Midway and the Marianas to the approaches to Palau (24 September - 8 October 1943), fired at two convoys at night on the surface, on 27 September and 2 October, and claimed hits on both, which neither JANAC nor the Navy General Staff's daily summaries record; her torpedoes ran prematurely in both attacks; then home by Wake, searching for downed aviators west of it"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 7 Sep 1943 – 25 Oct 1943 }

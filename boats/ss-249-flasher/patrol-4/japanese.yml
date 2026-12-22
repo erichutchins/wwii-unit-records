@@ -1,0 +1,77 @@
+# The Japanese record of FLASHER's Fourth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources, all already transcribed in convoys/: the Navy General Staff's day-by-day summary of escort and anti-submarine
+# events, September and October 1944 (jacar:C16120660000, C16120660100; convoys/attacked-ships.csv), and the 1st Surface
+# Escort Division's September and October 1944 diaries, whose convoy charts mark each loss with its time and position
+# (jacar:C08030141500, C08030141600; convoys/marks.csv). Zone I (Tokyo time) throughout; FLASHER kept zone H (-8).
+- id: J01
+  source: jacar:C16120660000
+  page: p06
+  ship: Saigon Maru (西貢丸), auxiliary minelayer (特設敷設艦), 5,350 tons
+  event: sank
+  date: 1944-09-18
+  time: '1049'
+  zone: I
+  place: the mouth of Manila Bay (マニラ湾口)
+  original: 1049 特設敷設艦 西貢丸 5350t 機雷700 爆雷100 マニラ湾口 潜∞ 沈
+  translation: 1049, auxiliary minelayer Saigon Maru, 5,350 t, carrying 700 mines and 100 depth charges, mouth of Manila
+    Bay, torpedoed by a submarine, sunk
+- id: J02
+  source: jacar:C08030141500
+  page: p54
+  ship: Ural Maru (うらる丸) and Tachibana Maru (橘丸)
+  convoy: MIMA-11
+  event: sank
+  date: 1944-09-27
+  time: '0425'
+  zone: I
+  lat_raw: 15-40N
+  lon_raw: 117-20E
+  original: 27日0425 N15-40 E117-20 うらる丸(沈没) 橘丸(小破)
+  translation: 27th 0425, Ural Maru (sunk), Tachibana Maru (slightly damaged)
+  note: >-
+    On the MIMA-11 (ミマ11) line, Miri to Manila. The same chart has Hokuon Maru (北音丸?, read with doubt) sunk at 1257 I
+    at N15-18 E117-17, the hour LAPON attacked the convoy
+- id: J03
+  source: jacar:C16120660000
+  page: p10
+  ship: Ural Maru (うらる丸), Army A, passenger-cargo, 6,400 tons; Tachibana Maru (たちばな丸), A', tanker, 6,500 tons;
+    Kita? Maru (北?丸), A', tanker, 5,600 tons
+  event: sank
+  date: 1944-09-27
+  time: '0930'
+  zone: I
+  place: the sea west of Luzon (ルソン島西方海面)
+  original: 0930 うらる丸（A貨客6400t）たちばな丸（A'油6500t）北?丸（A'油5600t）ルソン島西方海面ニ於テ潜ノ∞ ｜ 沈没 ／ 大小破
+  translation: 0930, Ural Maru (Army, passenger-cargo, 6,400 t), Tachibana Maru (tanker, 6,500 t), Kita? Maru (tanker,
+    5,600 t) torpedoed by a submarine in the sea west of Luzon; sunk / heavily and slightly damaged
+  note: >-
+    One entry for the day's attacks on the convoy; which tanker was heavily and which slightly damaged is not said
+- id: J04
+  source: jacar:C08030141600
+  page: p60
+  ship: Daiki Maru (大毅丸)
+  convoy: MATA-28
+  event: sank
+  date: 1944-10-04
+  time: '0920'
+  zone: I
+  lat_raw: 15-22N
+  lon_raw: 119-57E
+  original: 4日0920 N15-22 E119-57 大毅丸(沈没)
+  translation: 4th 0920, Daiki Maru (sunk)
+  note: >-
+    On the MATA-28 (マタ28) line, Manila to Takao, though the ship was southbound; the division's loss list (p52) puts her
+    under TAMA-27 at 0929 I, 6,??? tons, sunk by a submarine. The name's second character is read as 毅; JANAC's TAIBIN
+    MARU would be 大彬丸, a close shape
+- id: J05
+  source: jacar:C16120660100
+  page: p02
+  ship: Dai? Maru (大?丸), C (civil), 6,900 tons
+  event: sank
+  date: 1944-10-04
+  time: '0950'
+  zone: I
+  place: going south from San Fernando to Manila along the west coast of Luzon (ルソン西岸ノサンフェルナンドヨリマニラニ南下中)
+  original: 0950 大?丸（C 6900t）ルソン西岸ノサンフェルナンドヨリマニラニ南下中 潜∞ ｜ 沈
+  translation: 0950, Dai? Maru (civil, 6,900 t), going south from San Fernando to Manila along the west coast of Luzon,
+    torpedoed by a submarine, sunk

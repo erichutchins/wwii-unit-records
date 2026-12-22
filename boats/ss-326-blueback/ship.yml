@@ -1,0 +1,14 @@
+# USS BLUEBACK (SS-326). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: BLUEBACK
+hull: SS-326
+class: Balao
+silhouette: balao     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Balao class: her second war patrol (March - April 1945), from Subic Bay as the senior boat of a coordinated attack group off Cape Varella, Indochina, lifeguarding for Army bombers, sinking four sailing vessels by gunfire and missing two escorts with torpedoes, then by the Java Sea, the Flores Sea and Lombok Strait to Fremantle"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Balao); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 2, name: Second War Patrol, dates: 4 Mar – 17 Apr 1945, area: "Subic Bay to area C-3 off Cape Varella, Indochina (6 March - 3 April), commanding a coordinated attack group with BERGALL and BLACKFIN, later HAWKBILL, FLASHER and BLUEGILL; lifeguard and anti-submarine patrol, gun attacks on sailing vessels (12, 22 and 30 March) and torpedo attacks on escorts off Hon Doi (26 and 28 March); then by Karimata Strait, the Java and Flores Seas and Lombok Strait to Fremantle (17 April)" }

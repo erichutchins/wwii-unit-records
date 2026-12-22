@@ -1,0 +1,31 @@
+# The Japanese record of TAUTOG's Fifth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120657700, January 1943),
+# as already transcribed in convoys/attacked-ships.csv. Zone I (Tokyo time); TAUTOG's narrative is in zone H (-8),
+# an hour earlier on the clock. The December 1942 part (C16120657600) has no line for Timor or the Ombai Strait on 25
+# December, and the January part none for Saleier Strait on 22 January.
+- id: J01
+  source: jacar:C16120657700
+  page: p03
+  ship: Wakataka (若鷹), minelayer
+  event: torpedoed, damaged
+  date: 1943-01-09
+  time: '1043'
+  zone: I
+  place: 18 nm, 125°, from Amboina light
+  original: ✓アンボンL.H.125° 18′ニテ若鷹敵潜×1ノ攻撃ヲウク … 後部ニ魚雷一本命中 1343自力ニテアンボン入港応急修理 一週間ニテ応急修理
+  translation: >-
+    Wakataka attacked by an enemy submarine 18 nm, 125°, from Amboina light; one torpedo hit aft; reached Amboina
+    under her own power at 1343; a week's emergency repairs
+- id: J02
+  source: jacar:C16120657700
+  page: p08
+  ship: Natori (名取), light cruiser
+  event: attacked twice, no damage
+  date: 1943-01-23
+  zone: I
+  place: off the south coast of Celebes
+  original: 名取（16S）ガ球磨（16S）蒼鷹（23aBg）護衛ニテセレベス南岸ヲ接岸航行中前后2回敵潜ノ雷撃ヲ受ク … ✓被害ナシ 蒼鷹（23aBg）ハ潜×1ヲ確実ニ撃沈
+  translation: >-
+    Natori (16th Cruiser Division), escorted by Kuma and Ōtaka (23rd Air Base Group), running along the south coast of
+    Celebes, was torpedoed twice by an enemy submarine; no damage; Ōtaka claims one submarine certainly sunk
+  note: No time. The escort's name is read 蒼鷹 (Ōtaka) in convoys/attacked-ships.csv

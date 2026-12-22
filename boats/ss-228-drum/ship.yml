@@ -1,0 +1,14 @@
+# USS DRUM (SS-228). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: DRUM
+hull: SS-228
+class: Gato          # the report doesn't name her class; the hull numbers SS-212 to SS-284 (Gato class), as boats/ss-213-greenling
+silhouette: gato
+kind: submarine
+plain: "a fleet submarine of the Gato class: her eleventh war patrol, from Pearl Harbor by Saipan to the approaches of Surigao Strait and then Luzon Strait (Convoy College) in September-November 1944, in a coordinated attack group with SAWFISH and ICEFISH, when she attacked two convoys in the week of the Leyte landings"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 11, name: Eleventh War Patrol, dates: 9 Sep 1944 – 8 Nov 1944, area: "Pearl Harbor by Saipan (21-22 September) to a station off Suluan Island at the eastern approach to Surigao Strait (28 September - 13 October), then by Balintang Channel to Luzon Strait with SAWFISH and ICEFISH (two convoys attacked 24 and 26 October), a search for carrier pilots east of Luzon, and Majuro" }

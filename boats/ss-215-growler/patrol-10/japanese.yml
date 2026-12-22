@@ -1,0 +1,73 @@
+# The Japanese record of GROWLER's Tenth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources, both already transcribed in convoys/: the 1st Surface Escort Division's diaries for August and September
+# 1944, whose convoy charts mark each loss with its time and position (jacar:C08030141400, jacar:C08030141500;
+# convoys/marks.csv), and the Navy General Staff's day-by-day summary of escort and anti-submarine events
+# (jacar:C16120659900, jacar:C16120660000; convoys/attacked-ships.csv). Zone I (Tokyo time), the zone GROWLER kept.
+- id: J01
+  source: jacar:C08030141400
+  page: p52
+  ship: Rikkō Maru (力行丸)
+  convoy: MI-15
+  event: damaged
+  date: 1944-08-31
+  time: 0135?
+  zone: I
+  lat_raw: 21-30N
+  lon_raw: 121-19E
+  original: 31日0135? N21-30 E121-19 力行丸(中破)
+  translation: 31st, Rikkō Maru (moderately damaged)
+  note: >-
+    On the chart of convoy MI-15 (ミ15), with the minelayer Shirataka sunk at 0730, Ōkuni Maru at 0740 and Chiyoda
+    Maru at 0?30 the same morning. The Navy General Staff's summary (jacar:C16120659900 p06) has the ten-ship convoy
+    southbound from Takao torpedoed by submarines one after another between 0400 and 0800, and 力行丸 (a civil tanker,
+    9,181 t, 500 troops) considerably damaged. The hour on the chart is faint
+- id: J02
+  source: jacar:C08030141400
+  page: p52
+  ship: Shirataka (白鷹), minelayer
+  convoy: MI-15
+  event: sank
+  date: 1944-08-31
+  time: '0730'
+  zone: I
+  lat_raw: 20-5?N
+  lon_raw: 121-?7E
+  original: 31日0730 N20-5? E121-?7 白鷹(沈没)
+  translation: 31st 0730, Shirataka (sunk)
+  note: >-
+    The Navy General Staff's summary (jacar:C16120659900 p06) lists 白鷹 sunk in the same 0400-0800 entry. JANAC
+    credits SEALION (21-05N 121-26E, janac:6/p41)
+- id: J03
+  source: jacar:C08030141500
+  page: p45
+  ship: Hirado (平戸?), escort
+  convoy: HI-72
+  event: sank
+  date: 1944-09-12
+  time: '0340'
+  zone: I
+  lat_raw: N1?-??
+  lon_raw: E11?-??
+  original: 12日0340 平戸?(沈没)
+  translation: 12th 0340, Hirado(?) (sunk)
+  note: >-
+    On the chart of convoy HI-72 (ヒ72), the position in the gutter; the chart also marks Nankai Maru sunk at 0530 and
+    Shikinami at 0655. The Navy General Staff's summary (jacar:C16120660000 p04) has, at 0340, the convoy returning
+    from Shōnan attacked by submarines in succession about 250 nm east of Hainan: Hirado and Shikinami sunk, Nankai Maru
+    sunk, ?yō Maru (9,418 t, 1,800 passengers and 1,300 prisoners of war) unable to steam, Kachidoki Maru slightly
+    damaged
+- id: J04
+  source: jacar:C08030141500
+  page: p45
+  ship: Shikinami (敷波), destroyer
+  convoy: HI-72
+  event: sank
+  date: 1944-09-12
+  time: '0655'
+  zone: I
+  lat_raw: N1?-??
+  lon_raw: E11?-??
+  original: 12日0655 敷波(沈没)
+  translation: 12th 0655, Shikinami (sunk)
+  note: >-
+    The position in the gutter. Listed sunk with Hirado in the Navy General Staff's summary (jacar:C16120660000 p04)

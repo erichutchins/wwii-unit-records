@@ -1,0 +1,77 @@
+# The attack data sheets' words, as typed (section H, ATTACK DATA, pp. 36-42 of the report, scans p38-p44).
+# Hand-edited; the numbers are in attacks.csv. Units as typed: courses degrees (T), speeds kts, ranges yds, depths ft.
+# The sheets give HIT OR MISS and ERRATIC per torpedo; firing intervals in seconds (the first written 0).
+# Times are HOW (zone H, -8). The narrative's firing times differ from the sheets': attacks.csv keeps the sheet's
+# time for Attack 2 and the narrative's for Attack 1, whose sheet time is faint.
+
+- attack: Attack 1
+  time: "1?5? HOW"
+  date: 26 March 1945
+  position: "LAT. 12o39'N, LONG. 109o29.5'E"
+  description: >-
+    Attack was made on leading of two DE (or CHIDORI TB type) escorts. Contact was made by periscope sighting in hazy
+    and overcast weather. Target was a few hundred yards from and hugging the coast. This made it difficult for ST
+    radar to distinguish between land and target pips.
+  sunk: None.
+  damaged: None.
+  determined_by: None determined.
+  target_line: "Target Draft: 5 - 6 feet. Course: 1?0oT. Speed: 11-12 knots. Range: 2920 yds. (at firing)"
+  own_ship: "Speed: 4.5 knots. Course: 250oT. Depth: 58'. Trim angle: 0o (at firing)."
+  type_attack: >-
+    Periscope day attack was made using ST radar ranges. Due to low visibility only a few good observations were
+    possible prior to firing. TDC solution was checking right on. Original intention was to fire a spread of six
+    torpedoes, but poor visibility precluded obtaining a bearing before the last shot and with torpedo run
+    increasing, this torpedo was held.
+  tubes: "1 2 3 4 5"
+  track: 110P
+  gyro: "343o50' 342o30' 336o20' 334o30' 332o15'"
+  hits: "Miss (all five)"
+  sea: "2 to 3"
+  overhaul: PEARL
+  remarks: >-
+    Two of the five torpedoes were heard to circle over the boat. A single heavy explosion 13 minutes after firing
+    the first torpedo indicates that at least one torpedo ran out to sea and exploded at the end of run in deep
+    water. ... Erratic torpedoes probably account for failure to get any hits.
+  page: rg38-74806854/p38
+  table_page: rg38-74806854/p38
+  note: >-
+    The time is faint: '1?5?' (the contact table, p37, has the contact at 1847(H)). The narrative (p20): '1913 Finally
+    sighted and with S.T. periscope bearing and S.T. range 3000 yards fired five MK XVIII-1 torpedoes for 300%
+    coverage, set at 2 foot depth ... two torpedoes circled over crew's mess and after battery.' attacks.csv uses 1913.
+    The target course's middle digit is faint (130 or 180; 130 entered). The contact table gives the two DEs' course
+    as 250.
+
+- attack: Attack 2
+  time: "1015 HOW"
+  date: 28 March 1945
+  position: "LAT. 12o38.5'N, LONG. 109o28.5'E"
+  description: >-
+    This was a day periscope attack in clear weather. The original set-up was on a medium Maru hugging the coast
+    with eight escorts to seaward. A few minutes before reaching the firing point the target zigged away and steamed
+    between a small island and the mainland. The escorts continued to seaward of the island and the point of aim was
+    shifted to a DD who appeared to be fully alerted by BLACKFIN's approach made a few minutes earlier. ... this gave
+    us an excellent stern shot on the DD.
+  sunk: None.
+  damaged: None.
+  determined_by: None determined.
+  target_line: "Target Draft: 6 - 8 feet. Course: 0?5oT. Speed: 14 knots. Range: 1820 yds. (at firing)"
+  own_ship: "Speed: 4.5 knots. Course: 340oT. Depth: 60'. Trim angle: 0o (at firing)."
+  type_attack: >-
+    The DD target may have made contact just prior to firing. ... Only three stern tubes were available. With no
+    hydraulic power available due to hydraulic system casualty the tubes were flooded and outer doors opened by hand
+    a few minutes early. TDC and track agreed on data and the solution was checking.
+  tubes: "7 8 9"
+  track: 55P
+  gyro: "177o 173o 167o"
+  hits: "Miss (all three)"
+  sea: "1"
+  overhaul: PEARL
+  remarks: >-
+    The first torpedo was seen to broach soon after firing. The escort immediately turned towards and all torpedoes
+    missed ahead. ... Due to heavy depth charging thereafter, it is not known if there were any end of run
+    explosions.
+  page: rg38-74806854/p39
+  table_page: rg38-74806854/p40
+  note: >-
+    The narrative (p21) times the firing 1058: 'Took bead on large DD and fired three stern shots with 1000 yard run.'
+    The target course's middle digit is faint ('0?5'); the contact table (p37) has 035, entered.

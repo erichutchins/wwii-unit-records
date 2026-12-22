@@ -1,0 +1,37 @@
+# The Japanese record of SPEARFISH's Tenth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources: the Navy General Staff's January 1944 summary of escort and anti-submarine events (大東亜戦争経過概要（護衛対潜関係）,
+# jacar:C16120659200; convoys/attacked-ships.csv), its times taken as zone I (-9), an hour behind SPEARFISH's K (-10);
+# and the 1st Surface Escort Division's February 1944 convoy chart for the Malaya route north (jacar:C08030140300 p48;
+# convoys/marks.csv, sailings.csv), which writes days, not hours.
+# Nothing is entered for 11 February (Attack 4, a Takao-Manila convoy of at least eleven ships; the division's chart
+# has convoy タマ03, Takao-Manila, 15 ships, sailed 10 February, with no mark on it, p50) or for 12 February (Attack 5,
+# a convoy on course 045 at 20-31N 117-47E): neither source has a ship attacked there those days.
+- id: J01
+  source: jacar:C16120659200
+  page: p10
+  ship: Tamashima Maru (玉島丸), Navy Ministry (B), 5,560 tons
+  event: sunk
+  date: 1944-01-30
+  time: '1030'
+  zone: I
+  lat_raw: 21-12N
+  lon_raw: 149-18E
+  place: about 300 miles south-west of Marcus Island (南鳥島ノSW約300′)
+  original: 21-12N 149-18E 南鳥島ノSW約300′ニテ玉島丸(B 5560t)潜ノ雷撃ヲ受ク 海軍省 | 沈没
+  translation: Tamashima Maru (Navy Ministry, 5,560 t) torpedoed by a submarine at 21-12N 149-18E, about 300 miles SW of Marcus; sunk
+  note: >-
+    The month's list of ships sunk (p11) repeats it: 30 1030 21-12N 149-18E 玉島丸 海軍省 5560. One ship only; the
+    summary has no other ship lost near there that day
+- id: J02
+  source: jacar:C08030140300
+  page: p48
+  ship: Tatsuwa Maru (辰和丸), convoy サタ01 (Cap St Jacques-Takao)
+  event: slightly damaged
+  date: 1944-02-10
+  place: near Takao, on the convoy's line about the 10th-11th
+  original: ⛼ 辰和丸(小破)
+  translation: (attack mark) Tatsuwa Maru (slight damage)
+  note: >-
+    A mark on the line of convoy サタ01 (five ships, escort Karukaya (刈萱), sailed Cap St Jacques 1 February, reached
+    Takao about the 11th) on the division's chart of the Malaya route north; the chart writes no hour or position.
+    SPEARFISH called her target 'the Singapore-Takoa convoy', on base course 045 toward Takao

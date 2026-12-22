@@ -1,0 +1,813 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 11,
+    "start": "1944-04-18T02:00Z",
+    "end": "1944-05-21T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      159.0833,
+      47.3333
+     ],
+     [
+      158.3333,
+      47.8
+     ],
+     [
+      155.0333,
+      50.1667
+     ],
+     [
+      153.7167,
+      49.1167
+     ],
+     [
+      153.35,
+      48.0833
+     ],
+     [
+      153.275,
+      48.0767
+     ],
+     [
+      153.275,
+      48.0767
+     ],
+     [
+      153.5,
+      48.0667
+     ],
+     [
+      149.9333,
+      45.4667
+     ],
+     [
+      149.75,
+      45.3333
+     ],
+     [
+      149.75,
+      45.35
+     ],
+     [
+      144.4167,
+      42.8333
+     ],
+     [
+      141.3333,
+      41.8
+     ],
+     [
+      141.3167,
+      41.8
+     ],
+     [
+      141.2,
+      41.825
+     ],
+     [
+      141.7333,
+      41.8
+     ],
+     [
+      142.0,
+      41.6667
+     ],
+     [
+      143.4083,
+      40.725
+     ],
+     [
+      142.1667,
+      39.55
+     ],
+     [
+      142.0167,
+      40.0
+     ],
+     [
+      141.9667,
+      40.0167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "departed Midway",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-04-18T02:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-04-17 1400(Y)",
+    "page": "rg38-78471201/p02",
+    "note": "'1400 Y Departed MIDWAY for area, in accordance with Com SubPac Operation Order No. 130-44, proceeding at 2 engine speed via great circle course to PARAMUSHIRU.'",
+    "fix": "placed at Midway (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-04-24T23:07Z",
+    "lat_raw": "47-20N",
+    "lon_raw": "159-05E",
+    "local": "1944-04-25 0907(K)",
+    "page": "rg38-78471201/p14",
+    "note": "Aircraft contacts: '1. 4/25 0907K 47\u00b020'N 159\u00b005'E Single engine 3 miles 180\u00b0 Unknown R, SD'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.0833,
+     47.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-04-25T03:17Z",
+    "lat_raw": "47-48N",
+    "lon_raw": "158-20E",
+    "local": "1944-04-25 1317(K)",
+    "page": "rg38-78471201/p14",
+    "note": "Aircraft contacts: '2. 4/25 1317K 47\u00b048'N 158\u00b020'E - - - 6 miles 135\u00b0 Unknown SD'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.3333,
+     47.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Shirinki To",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-04-26T04:12Z",
+    "lat_raw": "50-10N",
+    "lon_raw": "155-02E",
+    "typed": " ",
+    "local": "1944-04-26 1412(K)",
+    "page": "rg38-78471201/p03",
+    "note": "'1412 J Came to course 315\u00b0 to round SHIRINKI TO and patrol west coast of PARAMUSHIRU.'",
+    "fix": "placed south-east of Shirinki To (50-12N 154-58E) (assumed); zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.0333,
+     50.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-04-27T00:25Z",
+    "lat_raw": "50-43N",
+    "lon_raw": "155-53E",
+    "local": "1944-04-27 1025(K)",
+    "page": "rg38-78471201/p12",
+    "note": "Ship contacts: '1. 4/27 1025 J 50\u00b043'N 155\u00b053'E 2 trawlers about 350 Tons 14,000 yards 045\u00b0, 8 kts P Took pictures'",
+    "fix": "zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.8833,
+     50.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-04-28T00:30Z",
+    "lat_raw": "50-39N",
+    "lon_raw": "155-53E",
+    "local": "1944-04-28 1030(K)",
+    "page": "rg38-78471201/p12",
+    "note": "Ship contacts: '2. 4/28 1030 J 50\u00b039'N 155\u00b053'E 1 motor sampan, 60 Tons. 10,000 yards. Various P'",
+    "fix": "zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.8833,
+     50.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-04-30T12:55Z",
+    "lat_raw": "50-35N",
+    "lon_raw": "154-27E",
+    "local": "1944-04-30 2255(K)",
+    "page": "rg38-78471201/p12",
+    "note": "Ship contacts: '3. 4/30 2255J 50\u00b035'N 154\u00b027'E AK 16,000 yards. 050\u00b0, 11kts R Russian'",
+    "fix": "zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.45,
+     50.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-01T07:36Z",
+    "lat_raw": "49-07N",
+    "lon_raw": "153-43E",
+    "local": "1944-05-01 1736(K)",
+    "page": "rg38-78471201/p14",
+    "note": "Aircraft contacts: '4. 5/1 1736J 49\u00b007'N 153\u00b043'E Single engine - ZEKE? 3 miles 000\u00b0 Unknown SD Based MATSUWA.'",
+    "fix": "zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.7167,
+     49.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "5 miles east of Matsuwa To",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-01T17:27Z",
+    "lat_raw": "48-05N",
+    "lon_raw": "153-21E",
+    "typed": " ",
+    "local": "1944-05-02 0327(K)",
+    "page": "rg38-78471201/p04",
+    "note": "'0327 J Dove 5 miles east of MATSUWA TO. Closed to look it over.'",
+    "fix": "placed 5 miles east of Matsuwa To (48-05N 153-13E) (assumed); zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.35,
+     48.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-05-01T21:37Z",
+    "lat_raw": "48-04N",
+    "lon_raw": "153-15E",
+    "typed": " ",
+    "local": "1944-05-02 0737(K)",
+    "page": "rg38-78471201/p12",
+    "note": "Ship contacts: '4. 5/2 0737 J At anchor MATSUWA TO RYOYO MARU 5,000 yards. Anchored. P Torp. Attack #1 & #2.'",
+    "fix": "placed at the south tip of Matsuwa To, between Banjo To and Matsuwa (assumed); zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.25,
+     48.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-02T01:36Z",
+    "lat_raw": "48-04.6N",
+    "lon_raw": "153-16.5E",
+    "local": "1944-05-02 1136(K)",
+    "page": "rg38-78471201/p15",
+    "note": "'U.S.S. TAUTOG TORPEDO ATTACK NO. ONE PATROL NO. 11 Time: 1136 Date: 2 May 1944 Lat: 48\u00b004.6 Long: 153\u00b016.5E'",
+    "fix": "the narrative (p04) fires at 1123 J; zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.275,
+     48.0767
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-02T02:50Z",
+    "lat_raw": "48-04.6N",
+    "lon_raw": "153-16.5E",
+    "local": "1944-05-02 1250(K)",
+    "page": "rg38-78471201/p17",
+    "note": "'U.S.S. TAUTOG TORPEDO ATTACK NO. TWO PATROL NO. 11 Time: 1250. Date: 2 May 1944. Lat.: 48\u00b004.6N Long.: 153\u00b016.5E ... AK identified as RYOYO MARU ... Target settled until decks nearly awash.'",
+    "fix": "zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.275,
+     48.0767
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-02T06:05Z",
+    "lat_raw": "48-04N",
+    "lon_raw": "153-30E",
+    "local": "1944-05-02 1605(K)",
+    "page": "rg38-78471201/p14",
+    "note": "Aircraft contacts: '5. 5/2 1605J 48\u00b004'N 153\u00b030'E 2-engine LILY? 3 miles 135\u00b0 Unknown P Based MATSUWA.'",
+    "fix": "the narrative (p05) has the plane at 1705 J; zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.5,
+     48.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-03T02:28Z",
+    "lat_raw": "45-28N",
+    "lon_raw": "149-56E",
+    "local": "1944-05-03 1228(K)",
+    "page": "rg38-78471201/p19",
+    "note": "'U.S.S. TAUTOG TORPEDO ATTACK NO. 3 PATROL NO. 11 Time: 1228J. Date: 3 May 1944. Lat.: 45\u00b028'N Long.: 149\u00b056'E'",
+    "fix": "zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.9333,
+     45.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 6",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-03T04:20Z",
+    "lat_raw": "45-20N",
+    "lon_raw": "149-45E",
+    "local": "1944-05-03 1420(K)",
+    "page": "rg38-78471201/p14",
+    "note": "Aircraft contacts: '6. 5/3 1420J 45\u00b020'N 149\u00b045'E 10 miles 180\u00b0 Unknown SD'",
+    "fix": "the narrative (p06) has the plane at 1422 J; zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.75,
+     45.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 7",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-03T19:06Z",
+    "lat_raw": "45-21N",
+    "lon_raw": "149-45E",
+    "local": "1944-05-04 0506(K)",
+    "page": "rg38-78471201/p14",
+    "note": "Aircraft contacts: '7. 5/4 0506J 45\u00b021'N 149\u00b045'E 2-engine LILY? 6 miles 225\u00b0 Unknown SD 2 bombs.'",
+    "fix": "zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.75,
+     45.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-05-04T23:03Z",
+    "lat_raw": "42-15N",
+    "lon_raw": "144-02E",
+    "local": "1944-05-05 0903(K)",
+    "page": "rg38-78471201/p12",
+    "note": "Ship contacts: '6. 5/5 0903 J 42\u00b015'N 144\u00b002'E Probably Sampan 3,000 yards. 010\u00b0, 6kts. R Fog.'",
+    "fix": "zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.0333,
+     42.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "approaches to Kushiru",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-05T20:30Z",
+    "lat_raw": "42-50N",
+    "lon_raw": "144-25E",
+    "typed": " ",
+    "local": "1944-05-06 0630(K)",
+    "page": "rg38-78471201/p07",
+    "note": "'0630 J Fog lifted. Dove, patrolling approaches to KUSHIRU. The 100-fathom curve keeps us from making decent coverage'",
+    "fix": "placed off the 100-fathom curve south of Kushiro (42-59N 144-23E) (assumed); zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.4167,
+     42.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 7",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-05-07T12:03Z",
+    "lat_raw": "41-06N",
+    "lon_raw": "141-25E",
+    "typed": " ",
+    "local": "1944-05-07 2203(K)",
+    "page": "rg38-78471201/p12",
+    "note": "Ship contacts: '7. 5/7 2203 J Near beach 20 mi. So SHIRIYA SAKI Probably large MARU 36,000 yards. 010\u00b0, 10kts R Unable to get close before he rounded SHIRIYA SAKI'",
+    "fix": "placed near the beach 20 miles south of Shiriya Saki (41-26N 141-28E) (assumed); zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.4167,
+     41.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "7 miles east of Esan Saki",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-07T16:59Z",
+    "lat_raw": "41-48N",
+    "lon_raw": "141-20E",
+    "typed": " ",
+    "local": "1944-05-08 0259(K)",
+    "page": "rg38-78471201/p07",
+    "note": "'0259 J Radar contact at 14,000 yards on ship apparently headed out of TSUGARU STRAIT and beginning to round ESAN SAKI. (ship contact #8) ... We were about 7 miles east of ESAN SAKI.'",
+    "fix": "placed 7 miles east of Esan Saki (41-48N 141-11E) (assumed); zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.3333,
+     41.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dove off Esan Saki",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-07T17:40Z",
+    "lat_raw": "41-48N",
+    "lon_raw": "141-19E",
+    "typed": " ",
+    "local": "1944-05-08 0340(K)",
+    "page": "rg38-78471201/p07",
+    "note": "'0340 J Dove six miles off ESAN SAKI. Closed to patrol 3 to 4 miles off point.'",
+    "fix": "placed six miles east of Esan Saki (assumed); zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.3167,
+     41.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-08T00:27Z",
+    "lat_raw": "41-49.5N",
+    "lon_raw": "141-12E",
+    "local": "1944-05-08 1027(K)",
+    "page": "rg38-78471201/p21",
+    "note": "'U.S.S. TAUTOG TORPEDO ATTACK NO. 4 PATROL NO. 11 Time: 1027 J. 8 May 1944. Lat; 41\u00b049.5'N Long: 141\u00b012E'",
+    "fix": "zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.2,
+     41.825
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "25 miles east of Esan Saki",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-08T08:00Z",
+    "lat_raw": "41-48N",
+    "lon_raw": "141-44E",
+    "typed": " ",
+    "local": "1944-05-08 1800(K)",
+    "page": "rg38-78471201/p27",
+    "note": "Density layers: 'May 8 1800J 25 miles East of ESAN SAKI 220 ft. +8\u00b0, 40 to 100 ft. 37\u00b0-45\u00b0'",
+    "fix": "placed 25 miles east of Esan Saki (assumed); zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.7333,
+     41.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 8",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-08T09:45Z",
+    "lat_raw": "41-40N",
+    "lon_raw": "142-00E",
+    "local": "1944-05-08 1945(K)",
+    "page": "rg38-78471201/p14",
+    "note": "Aircraft contacts: '8. 5/8 1945J 41\u00b040'N 142\u00b000'E 2-engine bomber 1 mile 045\u00b0 Unknown P A/S patrol, following attack #5.'",
+    "fix": "the table says attack #5; the narrative (p08) has the plane after Attack 4; zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0,
+     41.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 13",
+    "patrol": 11,
+    "on_track": false,
+    "utc": "1944-05-08T14:56Z",
+    "lat_raw": "41-51N",
+    "lon_raw": "143-25E",
+    "local": "1944-05-09 0056(K)",
+    "page": "rg38-78471201/p12",
+    "note": "Ship contacts: '13. 5/9 0056 J 41\u00b051'N 143\u00b025'E Small patrol vessel 8,000 yards. Lying to SN'",
+    "fix": "zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.4167,
+     41.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-08T19:02Z",
+    "lat_raw": "40-43.5N",
+    "lon_raw": "143-24.5E",
+    "local": "1944-05-09 0502(K)",
+    "page": "rg38-78471201/p23",
+    "note": "'U.S.S. TAUTOG TORPEDO ATTACK NO. 5 PATROL NO. 11 Time: 0502 J. Date: 9 May 1944. Lat.: 40\u00b043.5N Long.: 143\u00b024.5E'",
+    "fix": "zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.4083,
+     40.725
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "5 miles off Todo Saki",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-09T18:03Z",
+    "lat_raw": "39-33N",
+    "lon_raw": "142-10E",
+    "typed": " ",
+    "local": "1944-05-10 0403(K)",
+    "page": "rg38-78471201/p09",
+    "note": "'0403 J Dove 5 miles off TODO SAKI. Closed to 100 fathom curve, which is close to beach here.'",
+    "fix": "placed 5 miles east of Todo Saki (39-33N 142-04E) (assumed); zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1667,
+     39.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "4 miles off Kuro Saki",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-11T18:04Z",
+    "lat_raw": "40-00N",
+    "lon_raw": "142-01E",
+    "typed": " ",
+    "local": "1944-05-12 0404(K)",
+    "page": "rg38-78471201/p10",
+    "note": "'0404 J Dove 4 miles off KURO SAKI, with sampan in sight 5000 yards distant.'",
+    "fix": "placed 4 miles east of Kuro Saki (40-00N 141-56E) (assumed); zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.0167,
+     40.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-11T20:33Z",
+    "lat_raw": "40-01N",
+    "lon_raw": "141-58E",
+    "local": "1944-05-12 0633(K)",
+    "page": "rg38-78471201/p25",
+    "note": "'U.S.S. TAUTOG TORPEDO ATTACK NO. 6 PATROL NO. 11 Time: 0633 J. Date: 12 May 1944. Lat.: 40\u00b001'N Long.: 141\u00b058'E'",
+    "fix": "zone typed J (no such zone letter); K (-10) entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.9667,
+     40.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "moored Pearl",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-05-21T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-05-21 1200(VW)",
+    "page": "rg38-78471201/p10",
+    "note": "'May 21 Moored at Submarine Base, Pearl Harbor, T.H.'",
+    "fix": "placed at Pearl Harbor (assumed); no time or zone typed: noon and zone VW (Pearl Harbor) assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

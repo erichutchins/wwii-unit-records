@@ -1,0 +1,60 @@
+# The Japanese record of FLASHER's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary of escort and anti-submarine events and its monthly lists of ships
+# sunk, January and February 1944 (jacar:C16120659200, C16120659300; in convoys/attacked-ships.csv), and the 1st Surface
+# Escort Division's February 1944 convoy chart (jacar:C08030140300, in convoys/marks.csv). Zone I (Tokyo time);
+# FLASHER kept zone K (-10) north of Marcus and H (-8) off Mindoro, one hour behind I. Nothing was found for Attack 2
+# (5 February, JANAC's TAISHIN MARU) or Gun Attack 1.
+- id: J01
+  source: jacar:C16120659200
+  page: p05
+  ship: Yoshida Maru (吉田丸), 2,926 tons
+  event: sank
+  date: 1944-01-18
+  zone: I
+  lat_raw: 23-46N
+  lon_raw: 151-30E
+  original: ✓23-46N 151-30Eニ於テ吉田丸(B貨 2926t)ハ敵潜ノ雷撃ヲ受ク ｜ 沈没 護衛艦 第51ch 豊栄丸?
+  translation: Yoshida Maru (B cargo, 2,926 t) was torpedoed by an enemy submarine at 23-46N 151-30E; sunk; escorts Subchaser No. 51 and ?ei Maru
+- id: J02
+  source: jacar:C16120659200
+  page: p10
+  ship: Yoshida Maru (吉田丸), special transport, 2,926 tons
+  event: sank
+  date: 1944-01-18
+  time: '1843'
+  zone: I
+  lat_raw: 23-46N
+  lon_raw: 151-30E
+  original: 18 1843 23-46N 151-30E 吉田丸 特運 2926 … 第51駆潜艇 興義丸; 敵潜ノ雷撃
+  translation: January list of ships sunk - 18th, 1843, 23-46N 151-30E, Yoshida Maru, special transport, 2,926 t; Subchaser No. 51, Kōgi Maru; torpedoed by an enemy submarine
+- id: J03
+  source: jacar:C16120659300
+  page: p16
+  ship: Kinryō(?) Maru (民領丸? as read), Army, 2,193 tons
+  event: sank
+  date: 1944-02-14
+  time: '1500'
+  zone: I
+  lat_raw: 13-43N
+  lon_raw: 120-39E
+  original: 14 1500 13-43N 120-39E ミンドロ海峡北口 民領丸? 菲蘭陸軍 2193 敵潜 沈没
+  translation: February list of ships sunk - 14th, 1500, 13-43N 120-39E, north entrance of Mindoro Strait, ? Maru (Philippines, Army, 2,193 t), enemy submarine; sunk
+  note: the name is read with doubt; JANAC's KINRYO MARU of the same tonnage and place (janac:4/p52)
+- id: J04
+  source: jacar:C16120659300
+  page: p16
+  ship: Hokuan Maru (北安丸), Navy Ministry, 3,712 tons
+  event: sank
+  date: 1944-02-14
+  time: '0750'
+  zone: I
+  original: 0750 仝 北安丸 菲蘭海軍省 3712 沈没
+  translation: 0750, same place (north entrance of Mindoro Strait), Hokuan Maru (Philippines, Navy Ministry, 3,712 t); sunk
+- id: J05
+  source: jacar:C08030140300
+  page: p51
+  ship: Hokuan Maru (北安丸), convoy 3204
+  event: sank
+  date: 1944-02-14
+  original: ⛼ 北安丸
+  translation: Hokuan Maru, marked sunk by submarine on the convoy 3204 line

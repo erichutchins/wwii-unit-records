@@ -1,0 +1,783 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 3,
+    "start": "1944-01-26T22:30Z",
+    "end": "1944-03-05T03:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      139.7167,
+      10.3333
+     ],
+     [
+      139.6,
+      10.1667
+     ],
+     [
+      134.0,
+      5.4167
+     ],
+     [
+      134.0,
+      5.4167
+     ],
+     [
+      127.775,
+      6.65
+     ],
+     [
+      127.6833,
+      6.6167
+     ],
+     [
+      126.3667,
+      6.075
+     ],
+     [
+      126.3667,
+      6.075
+     ],
+     [
+      125.3833,
+      3.4667
+     ],
+     [
+      125.9833,
+      2.65
+     ],
+     [
+      126.8833,
+      3.075
+     ],
+     [
+      126.5667,
+      5.75
+     ],
+     [
+      126.1417,
+      5.7167
+     ],
+     [
+      125.9333,
+      5.7667
+     ],
+     [
+      126.0833,
+      5.925
+     ],
+     [
+      126.0833,
+      5.925
+     ],
+     [
+      126.2583,
+      3.525
+     ],
+     [
+      124.9167,
+      -8.3333
+     ],
+     [
+      120.1667,
+      -12.6667
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-26T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-01-26 1300(VW)",
+    "page": "rg38-74824288/p03",
+    "note": "'Departed Pearl Harbor for MIDWAY in company with USS SARGO in compliance with Operation Order #36-44.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-01-30T20:30Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-01-30 0930(X)",
+    "page": "rg38-74824288/p04",
+    "note": "'Moored alongside U.S.S. GREENLING at Submarine Base MIDWAY. Fueled to capacity...'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-01T01:07Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-01-31 1407(X)",
+    "page": "rg38-74824288/p04",
+    "note": "'Departed MIDWAY enroute patrol area. Held daily training dives and fire control drills.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "north of Ulithi",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-10T16:51Z",
+    "lat_raw": "10-20N",
+    "lon_raw": "139-43E",
+    "typed": " ",
+    "local": "1944-02-11 0451(M)",
+    "page": "rg38-74824288/p04",
+    "note": "'Arrived fourteen miles north of ULITHI ISLANDS to conduct reconnoitering next day.'",
+    "fix": "placed 14 nm north of Mogmog (10-06N 139-43E); assumed. Zone M as typed, though Ulithi keeps I or K and the ships were sighted by periscope at '0800 M'"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7167,
+     10.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "NW of Ulithi atoll",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-10T19:07Z",
+    "lat_raw": "10-10N",
+    "lon_raw": "139-36E",
+    "typed": " ",
+    "local": "1944-02-11 0707(M)",
+    "page": "rg38-74824288/p04",
+    "note": "'...determined we were being set to westward with a two knot current and were then northwest of the atoll about seven miles.'",
+    "fix": "placed about 7 nm NW of the atoll's northern reef; assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6,
+     10.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-02-10T20:00Z",
+    "lat_raw": "10-00N",
+    "lon_raw": "139-40E",
+    "typed": " ",
+    "local": "1944-02-11 0800(M)",
+    "page": "rg38-74824288/p14",
+    "note": "Ship contacts table, position column 'Lagoon at Ulithi Atoll': 2 AO, 1 AK, 3 DD, 3 miles, anchored; periscope. 'All ships later got underway and stood out pass North of Mangejang Is.'",
+    "fix": "placed in Ulithi lagoon; assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6667,
+     10.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "position",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-12T23:45Z",
+    "lat_raw": "5-25N",
+    "lon_raw": "134-00E",
+    "typed": "5\u00b0-25 N. 134\u00b0-00 E.",
+    "local": "1944-02-13 0945(K)",
+    "page": "rg38-74824288/p05",
+    "note": "'Lat. 5\u00b0-25 N. Long. 134\u00b0-00 E. 0945 K Sighted single plane (type unidentified) distant about ten miles.'",
+    "fix": "as typed with degree marks"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.0,
+     5.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-12T23:45Z",
+    "lat_raw": "5-25N",
+    "lon_raw": "134-00E",
+    "typed": "5-25 N 134-00 E",
+    "local": "1944-02-13 0945(K)",
+    "page": "rg38-74824288/p15",
+    "note": "Aircraft contacts table: unidentified, 10 miles, 345, 5000; sight.",
+    "fix": "as typed with a space or full stop before the letter"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.0,
+     5.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "smoke sighted",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-16T03:10Z",
+    "lat_raw": "6-39N",
+    "lon_raw": "127-46.5E",
+    "typed": "6\u00b0-39' N. 127\u00b0-46.5 E.",
+    "local": "1944-02-16 1210(I)",
+    "page": "rg38-74824288/p05",
+    "note": "'Sighted smoke, commenced tracking.'",
+    "fix": "as typed with degree marks"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.775,
+     6.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-02-16T03:10Z",
+    "lat_raw": "6-39N",
+    "lon_raw": "127-46.5E",
+    "typed": "6-39 N 127-46.5E",
+    "local": "1944-02-16 1210(I)",
+    "page": "rg38-74824288/p14",
+    "note": "Ship contacts table: 1 CM, 1 AP, 6 AK, 1 SC, 15 miles, 250, 9 knots; periscope. 'May have been more escorts on far side of convoy not sighted.'",
+    "fix": "as typed with a space or full stop before the letter"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.775,
+     6.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-16T05:39Z",
+    "lat_raw": "6-37N",
+    "lon_raw": "127-41E",
+    "typed": "6\u00b0-37 N 127-41 E",
+    "local": "1944-02-16 1439(I)",
+    "page": "rg38-74824288/p15",
+    "note": "Aircraft contacts table: RUFE, 2 miles, various, 500; periscope. 'Air escort for convoy.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6833,
+     6.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-16T14:35Z",
+    "lat_raw": "6-04.5N",
+    "lon_raw": "126-22E",
+    "typed": "06-04.5 N 126-22 E",
+    "local": "1944-02-16 2335(I)",
+    "page": "rg38-74824288/p16",
+    "note": "Attack data: two AK's in line of bearing on right hand side of seven ship convoy, similar to GENOA MARU; 'Ship's Sunk: 2 AK GENOA MARU type.' Course 245, speed 12, range 3,500; six torpedoes, three hits heard.",
+    "fix": "form dated 15 February; the narrative has the convoy and the explosions on the night of 16 Feb (p06)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.3667,
+     6.075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-16T14:36Z",
+    "lat_raw": "6-04.5N",
+    "lon_raw": "126-22E",
+    "typed": "06-04.5 N 126-22 E",
+    "local": "1944-02-16 2336(I)",
+    "page": "rg38-74824288/p17",
+    "note": "Attack data: two AK's in column, resembled BENGAL MARU; 'Ship Damaged: BENGAL MARU type.' Course 245, speed 12, range 3,500; two torpedoes at each, one hit. 'One of these ships observed to blow up at range of 18,000 yards...'",
+    "fix": "form dated 15 February; the narrative has the attack on the night of 16 Feb (p06)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.3667,
+     6.075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "SW of Sangi Island",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-21T14:46Z",
+    "lat_raw": "3-28N",
+    "lon_raw": "125-23E",
+    "typed": " ",
+    "local": "1944-02-21 2346(I)",
+    "page": "rg38-74824288/p09",
+    "note": "'10 miles southwest of SANGI ISLAND'",
+    "fix": "placed 10 nm SW of Sangihe Island's southwest point (about 3-35N 125-30E); assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.3833,
+     3.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "radar contact",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-21T18:30Z",
+    "lat_raw": "2-39N",
+    "lon_raw": "125-59E",
+    "typed": "02 - 39 N. 125 - 59 E.",
+    "local": "1944-02-22 0330(I)",
+    "page": "rg38-74824288/p09",
+    "note": "'Radar contact... believed to be a U.S. submarine.'",
+    "fix": "as typed with spaces"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.9833,
+     2.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-02-21T18:30Z",
+    "lat_raw": "2-39N",
+    "lon_raw": "125-59E",
+    "typed": "2-39 N 125-59E",
+    "local": "1944-02-22 0330(I)",
+    "page": "rg38-74824288/p14",
+    "note": "Ship contacts table: 1 SS, 1 mile; radar. 'Believe this was U.S.S/M making an approach on HOE.'",
+    "fix": "as typed with a space or full stop before the letter"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.9833,
+     2.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "position",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-22T10:48Z",
+    "lat_raw": "3-04.5N",
+    "lon_raw": "126-53E",
+    "typed": "3 - 045 N. 126 - 53 E.",
+    "local": "1944-02-22 1948(I)",
+    "page": "rg38-74824288/p09",
+    "note": "'3 - 045 N. 126 - 53 E.'",
+    "fix": "lat typed 3 - 045, read as 3-04.5 (decimal point dropped); assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.8833,
+     3.075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-02-22T10:48Z",
+    "lat_raw": "3-04.5N",
+    "lon_raw": "126-53E",
+    "typed": "3-04.5 N 126-53 E",
+    "local": "1944-02-22 1948(I)",
+    "page": "rg38-74824288/p14",
+    "note": "Ship contacts table: 1 SS, 5 1/2 miles; radar. 'Same as above contact.'",
+    "fix": "as typed with a space or full stop before the letter"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.8833,
+     3.075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Palmas Island bearing 175 range 11 miles",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-24T13:09Z",
+    "lat_raw": "5-45N",
+    "lon_raw": "126-34E",
+    "typed": " ",
+    "local": "1944-02-24 2209(I)",
+    "page": "rg38-74824288/p10",
+    "note": "'Picked up PALMAS ISLAND bearing 175\u00b0 range 11 miles.'",
+    "fix": "placed from Palmas (Miangas) Island, 5-34N 126-35E, on the bearing and range; assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.5667,
+     5.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "radar contact",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-24T15:03Z",
+    "lat_raw": "5-43N",
+    "lon_raw": "126-08.5E",
+    "typed": "5 - 43 N. 126 - 085 E.",
+    "local": "1944-02-25 0003(I)",
+    "page": "rg38-74824288/p10",
+    "note": "'Lat. 5 - 43 N. Long. 126 - 085 E. Radar contact bearing 244\u00b0 distant 24,000 yards. Maneuvered for attack position.'",
+    "fix": "lon typed 126 - 085, read as 126-08.5 (decimal point dropped); assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.1417,
+     5.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5",
+    "patrol": 3,
+    "on_track": false,
+    "utc": "1944-02-24T15:03Z",
+    "lat_raw": "5-43N",
+    "lon_raw": "126-08.5E",
+    "typed": "5-43 N 126-08.5N",
+    "local": "1944-02-25 0003(I)",
+    "page": "rg38-74824288/p14",
+    "note": "Ship contacts table: 3 DD, 3 AO, 12 miles, 355, 14 kts.; radar. 'All ships ZZ - 60\u00b0 to right & left of base course.'",
+    "fix": "lon typed with N for E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.1417,
+     5.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-24T16:04Z",
+    "lat_raw": "5-46N",
+    "lon_raw": "125-56E",
+    "typed": "05 - 46 N 125-56 E",
+    "local": "1944-02-25 0104(I)",
+    "page": "rg38-74824288/p18",
+    "note": "Attack data: one AO similar to GENYO MARU; 'Ship Damaged: GENYO MARU type.' Course 300, speed 14, range 3,600; four torpedoes, two hits; heavy explosion 0315 believed from him. (the narrative fires four stern tubes at 0115 I, p11)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.9333,
+     5.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-24T17:14Z",
+    "lat_raw": "5-55.5N",
+    "lon_raw": "126-05E",
+    "typed": "05-55.5 N 126-05 E",
+    "local": "1944-02-25 0214(I)",
+    "page": "rg38-74824288/p19",
+    "note": "Attack data: one AO similar to KUROSIO MARU; 'Ship Damaged: KUROSIO MARU. This ship may have been a whaler...' Course 355, speed 14, range 3,600; six bow tubes, three hits which stopped target.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.0833,
+     5.925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-24T17:36Z",
+    "lat_raw": "5-55.5N",
+    "lon_raw": "126-05E",
+    "typed": "05-55.5 N 126-05 E",
+    "local": "1944-02-25 0236(I)",
+    "page": "rg38-74824288/p20",
+    "note": "Attack data: same target as attack No. 4; 'Ship Sunk: KUROSIO MARU.' Stopped, range 2,800; four torpedoes, two hits, target sank in about thirty seconds.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.0833,
+     5.925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "radar contact, small vessel",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-26T12:29Z",
+    "lat_raw": "3-31.5N",
+    "lon_raw": "126-15.5E",
+    "typed": "03\u00b0-31.5 N. 126 - 15.5 E.",
+    "local": "1944-02-26 2129(I)",
+    "page": "rg38-74824288/p12",
+    "note": "'Uneventful except for radar contact on two very small vessels, avoided both. (1) 2129 I, 26 Feb. Lat. 03\u00b0-31.5 N. Long. 126 - 15.5 E.'",
+    "fix": "as typed with degree marks and spaces"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.2583,
+     3.525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Ombai Passage",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-02-28T17:37Z",
+    "lat_raw": "8-20S",
+    "lon_raw": "124-55E",
+    "typed": " ",
+    "local": "1944-02-29 0237(I)",
+    "page": "rg38-74824288/p12",
+    "note": "'(2) 0237 I, 29 Feb. OMBAI PASSAGE.' (radar contact on a very small vessel, avoided)",
+    "fix": "placed mid-channel in Ombai Passage between Alor and Wetar; assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.9167,
+     -8.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-03-01T05:02Z",
+    "lat_raw": "12-40S",
+    "lon_raw": "120-10E",
+    "typed": "12\u00b0-40S 120-10 E",
+    "local": "1944-03-01 1402(I)",
+    "page": "rg38-74824288/p15",
+    "note": "Aircraft contacts table: DAVE, 7 miles, 1000; sight.",
+    "fix": "table dates it 2-1-44; the narrative (p12) has 1402 I, 1 Mar"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.1667,
+     -12.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Fremantle",
+    "patrol": 3,
+    "on_track": true,
+    "utc": "1944-03-05T03:00Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "typed": " ",
+    "local": "1944-03-05 1100(H)",
+    "page": "rg38-74824288/p12",
+    "note": "'Arrived Fremantle.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# SKATE kept zone K (-10); the summary keeps zone I (-9), an hour behind. Attack 1 is the light cruiser Agano, which
+# SKATE took for a modernised KAKO-class heavy cruiser. Attacks 2-5 (1-5 March, a convoy of three medium ships south of
+# Palau and a second of two north of New Guinea) have no Japanese record and no JANAC credit.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    Four bow torpedoes at 1743 K (1643 I) on 16 February at 10-11.1N 151-42E, about 160 nm north of Truk, at a cruiser
+    with two escorts; three hits seen and a fourth heard (p04, p18). The summary has Agano torpedoed at 1645 I, two
+    minutes after her firing, two torpedoes amidships
+  janac:
+    - &agano {ship: AGANO, date: 1944-02-16, type: Light Cruiser, tons: "7,000", lat_raw: 10-11N, lon_raw: 151-42E,
+       agent: SKATE, probable: false, ref: janac:3/p9, appendix: janac:6/p43}
+- attack: Attack 1
+  record: J02
+  relation: hit
+  note: >-
+    Agano sank at 0145-0147 I (0245-0247 K) on the 17th. SKATE, closing to finish her, made a trim dive at 0238 K and
+    heard an explosion 'louder than many of them' during it; at 0252 K she surfaced to find no flames and a dense pall
+    of black smoke where the cruiser should have been (p05)
+  janac: [*agano]

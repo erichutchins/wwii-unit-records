@@ -1,0 +1,675 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1942-02-08T19:30Z",
+    "end": "1942-04-04T21:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.3667
+     ],
+     [
+      170.1333,
+      9.45
+     ],
+     [
+      167.6667,
+      9.0
+     ],
+     [
+      167.6667,
+      8.6
+     ],
+     [
+      155.0,
+      4.8
+     ],
+     [
+      152.5,
+      4.8333
+     ],
+     [
+      152.1333,
+      4.8667
+     ],
+     [
+      151.3333,
+      4.8667
+     ],
+     [
+      151.1667,
+      3.3167
+     ],
+     [
+      149.5167,
+      0.8667
+     ],
+     [
+      149.5167,
+      0.8667
+     ],
+     [
+      149.5167,
+      0.9333
+     ],
+     [
+      152.0,
+      6.0167
+     ],
+     [
+      156.0833,
+      4.6
+     ],
+     [
+      167.6667,
+      8.6
+     ],
+     [
+      170.75,
+      8.9167
+     ],
+     [
+      170.1333,
+      9.45
+     ],
+     [
+      -157.9667,
+      21.3667
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl Harbor",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-08T19:30Z",
+    "lat_raw": "21-22N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-02-08 1000(VW)",
+    "page": "rg38-74817095/p03",
+    "note": "'Left Pearl Harbor at 1000 for Patrol Area Twenty-five with instructions to reconnoiter Wotje and Kwajalein Atolls enroute.'",
+    "fix": "Pearl Harbor, placed (assumed); zone not typed: Pearl Harbor's (VW) assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Wotje sighted",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-16T19:00Z",
+    "lat_raw": "9-27N",
+    "lon_raw": "170-08E",
+    "typed": " ",
+    "local": "1942-02-17 0600(L)",
+    "page": "rg38-74817095/p03",
+    "note": "'At 0600 sighted Wotje Atoll... at a distance of six miles. GRAMPUS submerged. Commenced reconnoitering.'",
+    "fix": "six miles west of the Wotje anchorage the vessels table types (9-27.3N 170-13.5E), placed (assumed); zone -11 (L) from the radio section p15 (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.1333,
+     9.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-02-16T19:30Z",
+    "lat_raw": "9-27.3N",
+    "lon_raw": "170-13.5E",
+    "local": "1942-02-17 0630(L)",
+    "page": "rg38-74817095/p10",
+    "note": "'Patrol vessel, high bow and stern...' at anchor, Wotje (observed 0630-1300)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.225,
+     9.455
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-02-16T20:30Z",
+    "lat_raw": "9-27.3N",
+    "lon_raw": "170-13.5E",
+    "local": "1942-02-17 0730(L)",
+    "page": "rg38-74817095/p10",
+    "note": "'Small patrol vessel, trawler type, 200 tons.' At anchor, Wotje",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.225,
+     9.455
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-02-17T19:30Z",
+    "lat_raw": "8-33-15N",
+    "lon_raw": "167-43-00E",
+    "local": "1942-02-18 0630(L)",
+    "page": "rg38-74817095/p10",
+    "note": "'Tokiwa Class armored cruiser.' At anchor, Kwajalein (0630-1600); Ships 5-6 at the same position: two small patrol vessels; merchant ships, one 8000 tons, three 5000 tons, one 7000 tons, two tankers",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.7167,
+     8.5542
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Meck Island",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-17T21:05Z",
+    "lat_raw": "9-00N",
+    "lon_raw": "167-40E",
+    "typed": " ",
+    "local": "1942-02-18 0805(L)",
+    "page": "rg38-74817095/p03",
+    "note": "'At 0600 submerged sighted land and believed it to be Bigej... At 0805 decided lookout towers were on Meck Island and not Bigej. Headed South to observe Kwajalein.'",
+    "fix": "off Meck Island, Kwajalein Atoll, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.6667,
+     9.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Kwajalein anchorage",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-18T05:00Z",
+    "lat_raw": "8-36N",
+    "lon_raw": "167-40E",
+    "typed": " ",
+    "local": "1942-02-18 1600(L)",
+    "page": "rg38-74817095/p03",
+    "note": "'There were a total of ten ships at anchor in the harbor and all appeared to be armed.' (vessels table: observed 0630-1600)",
+    "fix": "off the anchorage the vessels table types (8-33-15N 167-43-00E), placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.6667,
+     8.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-02-18T08:55Z",
+    "lat_raw": "8-35N",
+    "lon_raw": "167-55E",
+    "local": "1942-02-18 1955(L)",
+    "page": "rg38-74817095/p11",
+    "note": "'Large submarine'; course 000 T. Narrative p03: 'sighted large submarine on the starboard beam... estimated distance three thousand yards... disappeared, evidently diving.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.9167,
+     8.5833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrived Area Twenty-five",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-24T02:00Z",
+    "lat_raw": "4-48-00N",
+    "lon_raw": "155-00-00E",
+    "local": "1942-02-24 1200(K)",
+    "page": "rg38-74817095/p04",
+    "note": "'Arrived in Area Twenty-five at Latitude 4-48'-00\" N., Longitude 155-00'00\" E.' (under 24-26 February)",
+    "fix": "time not typed, noon on the first day assumed; zone -10 (K) from the radio section p16 (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.0,
+     4.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "eastern lane",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-26T09:00Z",
+    "lat_raw": "4-50N",
+    "lon_raw": "152-30E",
+    "local": "1942-02-26 1900(K)",
+    "page": "rg38-74817095/p04",
+    "note": "'Patrolled the Eastern Lane until night of 26th February in Latitude 4-50' N., Longitude 152-30' E.'",
+    "fix": "'night of 26th', 1900 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.5,
+     4.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-26T14:20Z",
+    "lat_raw": "4-52N",
+    "lon_raw": "152-08E",
+    "local": "1942-02-27 0020(K)",
+    "page": "rg38-74817095/p04",
+    "note": "'Made surface attack, on Japanese liner of Asama Maru class... Fired three torpedoes... Missed due to fire control error. Dived after firing.' Vessels table Ship 8 (p11): 4-52-00N 152-08E, course 087, 12 knots, 16,975 tons",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.1333,
+     4.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 9",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-03-01T09:07Z",
+    "lat_raw": "4-50N",
+    "lon_raw": "157-20E",
+    "local": "1942-03-01 1907(K)",
+    "page": "rg38-74817095/p11",
+    "note": "'Japanese tanker, Tate Kawa Maru Class. 10,152 tons'; course 195, 15 knots",
+    "fix": "the table types 157-20E; the narrative's attack (p04) is at 151-20E"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     157.3333,
+     4.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-01T09:35Z",
+    "lat_raw": "4-52N",
+    "lon_raw": "151-20E",
+    "local": "1942-03-01 1935(K)",
+    "page": "rg38-74817095/p04",
+    "note": "'Made a surface and submerged periscope attack on a Japanese tanker of the Tate Kawa Maru class. Fired three torpedoes, two hits. Heard very loud explosion at 1950. Target sank between 1950 and 1952.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.3333,
+     4.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-02T00:06Z",
+    "lat_raw": "3-19N",
+    "lon_raw": "151-10E",
+    "local": "1942-03-02 1006(K)",
+    "page": "rg38-74817095/p04",
+    "note": "'Made a submerged attack on patrol vessel. Fired one torpedo. Torpedo sank.' Vessels table Ship 10 (p11): 0950, 3-05N 151-05E, course 178, 12 knots, 1200-1500 tons",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.1667,
+     3.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "merchantman sighted",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-02T21:00Z",
+    "lat_raw": "0-52N",
+    "lon_raw": "149-31E",
+    "local": "1942-03-03 0700(K)",
+    "page": "rg38-74817095/p04",
+    "note": "'At 0700 sighted Japanese merchantman. Made a periscope approach until 0810... At 1247 ahead of target, range 20,000 yards. Made quick dive' (vessels table Ship 11: 7000 tons, course 195, 10 knots)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.5167,
+     0.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-03T03:56Z",
+    "lat_raw": "0-52N",
+    "lon_raw": "149-31E",
+    "typed": " ",
+    "local": "1942-03-03 1356(K)",
+    "page": "rg38-74817095/p05",
+    "note": "'Fired four torpedoes at 1356 -- missed. Strong and erratic currents observed.'",
+    "fix": "no position typed: placed at the 0700 sighting position (assumed); the chase ran on the target's course 195 and the strong westerly set near the equator"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.5167,
+     0.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-04T13:20Z",
+    "lat_raw": "0-56N",
+    "lon_raw": "149-31E",
+    "local": "1942-03-04 2320(K)",
+    "page": "rg38-74817095/p05",
+    "note": "'Made a surface attack on large Japanese Tanker... At 2320 fired three torpedoes - two hits. Submerged after firing and five minutes later... surfaced to fire one more torpedo... Merchantman opened fire with gun in waist of ship. Dived... Conducted search on surfacing at 0117. Target had sunk in the meantime.' (narrative: Time 2237-0117)",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.5167,
+     0.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "south of Truk",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-07T02:00Z",
+    "lat_raw": "6-01N",
+    "lon_raw": "152-00E",
+    "local": "1942-03-07 1200(K)",
+    "page": "rg38-74817095/p05",
+    "note": "'Believe Truk - Raboul shipping leaves Truk on course 195 T... Decided to wait for him South of Truk'",
+    "fix": "time not typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.0,
+     6.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 13",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-03-10T07:55Z",
+    "lat_raw": "5-27N",
+    "lon_raw": "151-17E",
+    "local": "1942-03-10 1755(K)",
+    "page": "rg38-74817095/p11",
+    "note": "'Patrol vessel'; course 180",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.2833,
+     5.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 14",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-03-11T07:45Z",
+    "lat_raw": "5-40N",
+    "lon_raw": "151-40E",
+    "local": "1942-03-11 1745(K)",
+    "page": "rg38-74817095/p11",
+    "note": "'Patrol vessel - 800 tons'; course 225",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6667,
+     5.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "merchantman sighted",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-18T01:48Z",
+    "lat_raw": "4-36N",
+    "lon_raw": "156-05E",
+    "local": "1942-03-18 1148(K)",
+    "page": "rg38-74817095/p06",
+    "note": "'At 1148 patrolling on surface sighted a merchantman, range 16,000 yards... made quick dive for submerged attack... Continued attack for two hours and twenty-three minutes but unable to close range.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     156.0833,
+     4.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Kwajalein",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-23T01:00Z",
+    "lat_raw": "8-36N",
+    "lon_raw": "167-40E",
+    "typed": " ",
+    "local": "1942-03-23 1200(L)",
+    "page": "rg38-74817095/p06",
+    "note": "'Reconnoitered Kwajalein. Sighted seven ships at anchor and one seaplane in the air.'",
+    "fix": "off the anchorage the vessels table types (Ship 16, 8-33-15N 167-43-00E), placed (assumed); time not typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     167.6667,
+     8.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Maloelap",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-25T22:38Z",
+    "lat_raw": "8-55N",
+    "lon_raw": "170-45E",
+    "typed": " ",
+    "local": "1942-03-26 0938(L)",
+    "page": "rg38-74817095/p06",
+    "note": "'On diving in the morning had planned to dive ten miles West of Enijun Channel, Maloelap Atoll... we had been set to the North. At 0938 sighted merchantman of 3000 - 4000 tons' (vessels table Ship 17, p12: bearing 290, 18 miles from Enijun channel)",
+    "fix": "west of Maloelap Atoll, set north of the planned dive point, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.75,
+     8.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Wotje",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-27T01:00Z",
+    "lat_raw": "9-27N",
+    "lon_raw": "170-08E",
+    "typed": " ",
+    "local": "1942-03-27 1200(L)",
+    "page": "rg38-74817095/p07",
+    "note": "'Reconnoitered Wotje. Only three ships were observed anchored in harbor... On surfacing set course for Pearl Harbor'",
+    "fix": "off the anchorage the vessels table types (Ship 19, 9-27.3N 170-13.5E), placed (assumed); time not typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.1333,
+     9.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl Harbor",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-04-04T21:30Z",
+    "lat_raw": "21-22N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-04-04 1200(VW)",
+    "page": "rg38-74817095/p07",
+    "note": "'At 0510, 4 April contacted U.S.S. LITCHFIELD, escort to Pearl Harbor.'",
+    "fix": "Pearl Harbor, placed (assumed); arrival time not typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.3667
+    ]
+   }
+  }
+ ]
+}

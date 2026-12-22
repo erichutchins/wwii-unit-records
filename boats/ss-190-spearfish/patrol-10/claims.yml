@@ -1,0 +1,32 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# SPEARFISH's attack forms give GCT and her narrative zone K (-10) on 30 January and H (-8) in the South China Sea.
+# JANAC (janac:6/p45) credits SPEARFISH with TAMASHIMA MARU alone on this patrol: nothing for the second freighter and
+# the escort she claimed on 30 January, nor for Attacks 3-5. Attacks 4 and 5 have no Japanese record found.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    SPEARFISH fired four stern torpedoes at 1103 K (1003 I) on 30 January at the port wing ship of a convoy of three
+    merchantmen and timed two hits; at 1700 K the target was stopped and smoking (narrative p04). The summary has
+    Tamashima Maru torpedoed and sunk at 21-12N 149-18E at 1030 I, three miles from the form's position and 26
+    minutes after the hits. JANAC credits SPEARFISH with TAMASHIMA MARU (passenger-cargo, 3,560 tons, against the
+    summary's 5,560)
+  janac:
+    - {ship: TAMASHIMA MARU, date: 1944-01-30, type: Passenger-Cargo, tons: "3,560", lat_raw: 21-15N, lon_raw: 149-18E,
+       agent: SPEARFISH, probable: false, ref: janac:4/p52, appendix: janac:6/p45}
+- attack: Attack 2
+  record: J01
+  relation: possible
+  note: >-
+    SPEARFISH fired four bow torpedoes at 2233 K (2133 I) at the stopped ship with a second freighter and an escort
+    alongside, and saw 'both merchantmen literally disintegrate' (narrative p05). The summary has one ship lost that
+    day, sunk at 1030 I; it may have written the time of the first hits for a ship that went down at night. Nothing
+    Japanese names a second freighter or an escort
+- attack: Attack 3
+  record: J02
+  relation: possible
+  note: >-
+    SPEARFISH fired four bow torpedoes at 2146 H on 10 February at 21-53N 119-13E, about 60 miles south-west of Takao,
+    at a convoy on base course 045, and claimed a passenger freighter sunk and a freighter damaged (narrative p07-p08,
+    form p18). The division's chart has convoy サタ01 reaching Takao about the 11th with Tatsuwa Maru slightly damaged
+    near Takao; it writes no hour, and nothing Japanese has a ship sunk there

@@ -1,0 +1,355 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1942-10-21T02:00Z",
+    "end": "1942-11-25T12:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.7,
+      41.0667
+     ],
+     [
+      -9.35,
+      32.3833
+     ],
+     [
+      -9.45,
+      32.3
+     ],
+     [
+      -9.3167,
+      32.3
+     ],
+     [
+      -9.3,
+      32.3167
+     ],
+     [
+      -9.3,
+      32.3167
+     ],
+     [
+      -9.4,
+      32.4
+     ],
+     [
+      -9.9667,
+      31.3833
+     ],
+     [
+      -9.9667,
+      31.3833
+     ],
+     [
+      -5.2,
+      49.8
+     ],
+     [
+      -5.05,
+      55.85
+     ],
+     [
+      -4.7833,
+      56.0167
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Montauk Point",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-10-21T02:00Z",
+    "lat_raw": "41-04N",
+    "lon_raw": "71-42W",
+    "typed": " ",
+    "local": "1942-10-20 2200(Q)",
+    "page": "rg38-74802977/p03",
+    "note": "'2200 Queen, 20th - Took departure seven miles east of Montauk Point.'",
+    "fix": "placed 7 miles east of Montauk Point (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.7,
+     41.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Safi",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-11-05T08:00Z",
+    "lat_raw": "32-23N",
+    "lon_raw": "9-21W",
+    "typed": " ",
+    "local": "1942-11-05 0800(Z)",
+    "page": "rg38-74802977/p03",
+    "note": "'After sunrise tentatively identified Cape Kantin, Square Tower on Point de la Tour, and town of Safi. Cut using these fixed position six miles north west of Safi.'",
+    "fix": "placed 6 miles north-west of Safi; time assumed (after sunrise). times from 5 November entered as zone Z (Morocco, GMT; assumed: the dives at 0520 and surfacings at 1915 fit local time there, and the Safi bombardment opened at 0427); the report letters only the 20-22 October times (Queen)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.35,
+     32.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "10 miles west of Safi",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-11-05T23:00Z",
+    "lat_raw": "32-18N",
+    "lon_raw": "9-27W",
+    "typed": " ",
+    "local": "1942-11-05 2300(Z)",
+    "page": "rg38-74802977/p04",
+    "note": "'Proceeded southwest to a position ten miles west of Safi.'",
+    "fix": "placed 10 miles west of Safi; time assumed (after the 2100 fix)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.45,
+     32.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Safi",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-11-06T13:15Z",
+    "lat_raw": "32-18N",
+    "lon_raw": "9-19W",
+    "typed": " ",
+    "local": "1942-11-06 1315(Z)",
+    "page": "rg38-74802977/p04",
+    "note": "'Maintained position off Safi. At 1315 sighted coastal steamer on course 1?5\u00b0 true, eight miles off shore.'",
+    "fix": "placed 3 miles west of Safi harbour (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.3167,
+     32.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Point JR",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-11-07T21:00Z",
+    "lat_raw": "32-19N",
+    "lon_raw": "9-18W",
+    "typed": " ",
+    "local": "1942-11-07 2100(Z)",
+    "page": "rg38-74802977/p05",
+    "note": "'About 2100 assumed station on point JR 2.6 miles from Point de la Tour.' (2238: 'disembarked Lieutenant Duckworth, U.S. Army, and scouts')",
+    "fix": "placed 2.6 miles west of Point de la Tour (assumed; point JR is not described)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.3,
+     32.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-11-08T04:50Z",
+    "lat_raw": "32-19N",
+    "lon_raw": "9-18W",
+    "typed": " ",
+    "local": "1942-11-08 0450(Z)",
+    "page": "rg38-74802977/p06",
+    "note": "'Observed several aircraft overhead burning navigation lights - too large to be ship based.' (section 6: '3 Aircraft over task force at Safi. Not identified due to darkness.' p09)",
+    "fix": "at point JR (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.3,
+     32.3167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "clear of Safi",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-11-08T06:36Z",
+    "lat_raw": "32-24N",
+    "lon_raw": "9-24W",
+    "typed": " ",
+    "local": "1942-11-08 0636(Z)",
+    "page": "rg38-74802977/p06",
+    "note": "'0636 submerged and proceeded clear of area.' (after course 340\u00b0 and then west from 0555)",
+    "fix": "placed about 7 miles north-west of point JR (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.4,
+     32.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Cape Sim",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-11-09T03:00Z",
+    "lat_raw": "31-23N",
+    "lon_raw": "9-58W",
+    "typed": " ",
+    "local": "1942-11-09 0300(Z)",
+    "page": "rg38-74802977/p06",
+    "note": "'Arrived on patrol station at 0300 ... conducted periscope patrol on east-west courses from six miles off Cape Sim to fourteen miles off Cape Sim.'",
+    "fix": "placed 10 miles west of Cape Sim (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.9667,
+     31.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Cape Sim",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-11-14T03:30Z",
+    "lat_raw": "31-23N",
+    "lon_raw": "9-58W",
+    "typed": " ",
+    "local": "1942-11-14 0330(Z)",
+    "page": "rg38-74802977/p07",
+    "note": "'November 14th at 0330 departed Patrol Station for Base.'",
+    "fix": "placed at the Cape Sim station (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.9667,
+     31.3833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Lizard Head",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-11-23T12:00Z",
+    "lat_raw": "49-48N",
+    "lon_raw": "5-12W",
+    "typed": " ",
+    "local": "1942-11-23 1200(Z)",
+    "page": "rg38-74802977/p08",
+    "note": "'Contacted H.M. Trawler ?ilsdean ten miles south of Lizards Head and excorted towards Falmouth.'",
+    "fix": "placed 10 miles south of Lizard Head; no time typed (noon assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.2,
+     49.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Rothesay Bay",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-11-24T19:35Z",
+    "lat_raw": "55-51N",
+    "lon_raw": "5-03W",
+    "typed": " ",
+    "local": "1942-11-24 1935(Z)",
+    "page": "rg38-74802977/p08",
+    "note": "'1935 - Anchored Rothesay Bay.'",
+    "fix": "placed in Rothesay Bay (assumed); zone Z assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.05,
+     55.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Rosneath",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-11-25T12:00Z",
+    "lat_raw": "56-01N",
+    "lon_raw": "4-47W",
+    "typed": " ",
+    "local": "1942-11-25 1200(Z)",
+    "page": "rg38-74802977/p08",
+    "note": "'Arrived Base II, Rosneath, Scotland.'",
+    "fix": "placed at Rosneath; no time typed (noon assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.7833,
+     56.0167
+    ]
+   }
+  }
+ ]
+}

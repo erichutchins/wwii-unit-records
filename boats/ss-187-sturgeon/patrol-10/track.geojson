@@ -1,0 +1,1007 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 10,
+    "start": "1944-04-08T21:00Z",
+    "end": "1944-05-27T00:05Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.3
+     ],
+     [
+      -169.5333,
+      16.7333
+     ],
+     [
+      -169.5333,
+      16.7333
+     ],
+     [
+      163.2667,
+      21.75
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      142.35,
+      27.6167
+     ],
+     [
+      142.2,
+      27.3333
+     ],
+     [
+      141.8167,
+      27.6417
+     ],
+     [
+      141.7417,
+      27.75
+     ],
+     [
+      141.2667,
+      28.1667
+     ],
+     [
+      141.5333,
+      27.6333
+     ],
+     [
+      141.6833,
+      27.8667
+     ],
+     [
+      138.3333,
+      27.4
+     ],
+     [
+      141.9833,
+      27.6333
+     ],
+     [
+      141.7833,
+      27.85
+     ],
+     [
+      141.75,
+      27.8333
+     ],
+     [
+      141.65,
+      27.9667
+     ],
+     [
+      141.625,
+      27.9833
+     ],
+     [
+      141.6167,
+      27.9667
+     ],
+     [
+      141.625,
+      27.9917
+     ],
+     [
+      141.7333,
+      29.7333
+     ],
+     [
+      141.6667,
+      29.5
+     ],
+     [
+      141.725,
+      28.7
+     ],
+     [
+      138.7,
+      30.1167
+     ],
+     [
+      140.2667,
+      29.9167
+     ],
+     [
+      140.2917,
+      29.95
+     ],
+     [
+      152.5,
+      24.0
+     ],
+     [
+      153.6,
+      23.9333
+     ],
+     [
+      153.8833,
+      24.1667
+     ],
+     [
+      153.8833,
+      24.35
+     ],
+     [
+      154.0333,
+      24.3333
+     ],
+     [
+      154.1,
+      24.4333
+     ],
+     [
+      153.9667,
+      24.15
+     ],
+     [
+      154.05,
+      24.7
+     ],
+     [
+      -177.3667,
+      28.2
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-04-08T21:00Z",
+    "lat_raw": "21-18N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-04-08 1100(W)",
+    "page": "rg38-78471172/p02",
+    "note": "'Underway for Johnston Island and patrol area with surface escort.'",
+    "fix": "Pearl Harbor entrance, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "moored Johnston",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-04-11T05:25Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-32W",
+    "typed": " ",
+    "local": "1944-04-10 1925(W)",
+    "page": "rg38-78471172/p03",
+    "note": "'Moored at Johnston Island for fueling.'",
+    "fix": "Johnston Island, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5333,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Johnston",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-04-12T02:00Z",
+    "lat_raw": "16-44N",
+    "lon_raw": "169-32W",
+    "typed": " ",
+    "local": "1944-04-11 1500(X)",
+    "page": "rg38-78471172/p03",
+    "note": "'Underway for patrol area conducting training dives, fire-control problems and drills enroute.' (The zone is typed X; the day before was W.)",
+    "fix": "Johnston Island, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -169.5333,
+     16.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "trawler (sinking)",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-04-18T04:30Z",
+    "lat_raw": "21-45N",
+    "lon_raw": "163-16E",
+    "local": "1944-04-18 1530(L)",
+    "page": "rg38-78471172/p03",
+    "note": "'Sighted mast of small patrol boat or trawler at 8,000 yds ... Soon discovered ship had already been attacked, appeared to be abandoned, and was sinking.' 1600: two men taken from a rowboat a mile north of the wreck as prisoners; 1635: the wreck boarded, 'no Japs aboard, dead or alive'.",
+    "fix": "typed with the contact; taken as the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     163.2667,
+     21.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "moored Midway",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-04-22T19:56Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-04-22 0756(Y)",
+    "page": "rg38-78471172/p04",
+    "note": "'Moored at Submarine Base, Midway. Delivered two prisoners and one machine gun to the Commandant, Naval Operating Base, Midway.'",
+    "fix": "Midway, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Midway",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-04-27T03:30Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-04-26 1530(Y)",
+    "page": "rg38-78471172/p04",
+    "note": "'Underway for patrol area conducting training dives and fire-control drills enroute.'",
+    "fix": "Midway, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Yome Jima by radar",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-05T14:10Z",
+    "lat_raw": "27-37N",
+    "lon_raw": "142-21E",
+    "typed": " ",
+    "local": "1944-05-05 2310(I)",
+    "page": "rg38-78471172/p04",
+    "note": "'Made radar contact on Yome Jima at 23,000 yds. Heavy fog.'",
+    "fix": "placed about 11 miles north-east of Yome Jima (27-30N 142-13E, OpenStreetMap), approaching from the east (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.35,
+     27.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "between Yome and Ototo Jima",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-05T15:08Z",
+    "lat_raw": "27-20N",
+    "lon_raw": "142-12E",
+    "typed": " ",
+    "local": "1944-05-06 0008(I)",
+    "page": "rg38-78471172/p04",
+    "note": "'Passed between Yome Jima and Ototo Jima in heavy fog and entered Area 14 Queen.'",
+    "fix": "placed midway between Yome Jima (27-30N) and Ototo Jima (27-10N) (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.2,
+     27.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 1 fishing boat",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-05T18:49Z",
+    "lat_raw": "27-38.5N",
+    "lon_raw": "141-49E",
+    "local": "1944-05-06 0349(I)",
+    "page": "rg38-78471172/p04",
+    "note": "'Made radar contact bearing 204\u00b0T, range 4,000 yds ... Pip very small indicating probable fishing boat. Avoided. Contact No. 1.'",
+    "fix": "typed with the contact; taken as the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.8167,
+     27.6417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-05T20:15Z",
+    "lat_raw": "27-45N",
+    "lon_raw": "141-44.5E",
+    "local": "1944-05-06 0515(I)",
+    "page": "rg38-78471172/p04",
+    "note": "'Submerged in Lat 27-45N Long 141-44.5E. Visibility poor with occasional heavy fog.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.7417,
+     27.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "surfaced",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-06T09:51Z",
+    "lat_raw": "28-10N",
+    "lon_raw": "141-16E",
+    "local": "1944-05-06 1851(I)",
+    "page": "rg38-78471172/p04",
+    "note": "'Surfaced in Lat 28-10N Long 141-16E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.2667,
+     28.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-06T19:26Z",
+    "lat_raw": "27-38N",
+    "lon_raw": "141-32E",
+    "local": "1944-05-07 0426(I)",
+    "page": "rg38-78471172/p04",
+    "note": "'Submerged in Lat 27-38N Long 141-32E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.5333,
+     27.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "surfaced",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-07T09:53Z",
+    "lat_raw": "27-52N",
+    "lon_raw": "141-41E",
+    "local": "1944-05-07 1853(I)",
+    "page": "rg38-78471172/p04",
+    "note": "'Surfaced in Lat 27-52N Long 141-41E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6833,
+     27.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 2 periscope",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-08T15:58Z",
+    "lat_raw": "27-24N",
+    "lon_raw": "138-20E",
+    "local": "1944-05-09 0058(I)",
+    "page": "rg38-78471172/p05",
+    "note": "'Lookout reported periscope bearing 160\u00b0T, distance 500 yds. Cleared area on opposite course at full speed. Contact #2.' Then 'Patrolled to eastward on the surface in Lat 27-45N using high periscope.' (8 May: 'Patrolling on surface to the westward in Lat 28-30N.')",
+    "fix": "typed with the contact; taken as the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.3333,
+     27.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-09T19:20Z",
+    "lat_raw": "27-38N",
+    "lon_raw": "141-59E",
+    "local": "1944-05-10 0420(I)",
+    "page": "rg38-78471172/p05",
+    "note": "'Submerged in Lat 27-38N Long 141-59E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.9833,
+     27.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 3 convoy",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-10T01:55Z",
+    "lat_raw": "27-51N",
+    "lon_raw": "141-47E",
+    "local": "1944-05-10 1055(I)",
+    "page": "rg38-78471172/p05",
+    "note": "'Sighted convoy bearing 152\u00b0T, distance 10,000 yds. Contact #3 ... Convoy consists of three medium sized freighters, two small coasters, and two escorts. Base course 340\u00b0T, speed eleven knots'.",
+    "fix": "typed with the contact; taken as the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.7833,
+     27.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-10T02:22Z",
+    "lat_raw": "27-50N",
+    "lon_raw": "141-45E",
+    "local": "1944-05-10 1122(I)",
+    "page": "rg38-78471172/p14",
+    "note": "Torpedo Attack #1: 'Three medium freighters, two coasters, and two escorts ... Fired four torpedoes at leading medium freighter which was of the Tone Maru type.' Ship sunk: 'One 4,070 ton freighter of Tone Maru type' ... 'three explosions, two timed for torpedo hits'. Narrative (p05): 'Believe we got two hits in target and that it sank. This was born out by the ship count in a subsequent attack.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.75,
+     27.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 1",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-10T05:08Z",
+    "lat_raw": "27-58N",
+    "lon_raw": "141-39E",
+    "local": "1944-05-10 1408(I)",
+    "page": "rg38-78471172/p13",
+    "note": "S.O.C. single float, 10,000 yards, periscope: 'Submerged.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.65,
+     27.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 2",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-10T07:08Z",
+    "lat_raw": "27-59N",
+    "lon_raw": "141-37.5E",
+    "local": "1944-05-10 1608(I)",
+    "page": "rg38-78471172/p13",
+    "note": "Probably S.O.C., 20,000 yards, radar: 'Dove.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.625,
+     27.9833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 4 patrol boat",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-10T08:02Z",
+    "lat_raw": "27-58N",
+    "lon_raw": "141-37E",
+    "local": "1944-05-10 1702(I)",
+    "page": "rg38-78471172/p05",
+    "note": "'Sighted yacht type patrol boat bearing 357\u00b0T, range 12,000 yds on course 130\u00b0T. Turned away, intending to run around him. Contact #4.'",
+    "fix": "typed with the contact; taken as the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6167,
+     27.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 3",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-10T08:04Z",
+    "lat_raw": "27-59.5N",
+    "lon_raw": "141-37.5E",
+    "local": "1944-05-10 1704(I)",
+    "page": "rg38-78471172/p13",
+    "note": "Probably S.O.C., 20,000 yards, radar: 'Dove.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.625,
+     27.9917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 5 convoy",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-10T13:55Z",
+    "lat_raw": "29-44N",
+    "lon_raw": "141-44E",
+    "local": "1944-05-10 2255(I)",
+    "page": "rg38-78471172/p06",
+    "note": "'Made radar contact bearing 333\u00b0T, range 13,000 yds. Contact #5 ... Target has changed base course to 015\u00b0T, speed ten knots.'",
+    "fix": "typed with the contact; taken as the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.7333,
+     29.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attacks 2 and 3",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-10T18:34Z",
+    "lat_raw": "29-30N",
+    "lon_raw": "141-40E",
+    "local": "1944-05-11 0334(I)",
+    "page": "rg38-78471172/p15",
+    "note": "Torpedo Attacks #2 and #3: 'Same convoy attacked morning of 10 May 1944 ... fired the stern tubes at one freighter, swung right a few degrees and fired the bow tubes at the other.' Damage (p16): '1. Heard three hits, saw target completely wrecked and awash ... 2. Heard three explosions, saw at least one or two hits, ship dead in water smoking heavily'. Narrative (p06): 0334 stern tubes at 'a 5,700 ton freighter, similar to Daisin Maru'; 0337 bow tubes at 'a 4,000 ton freighter, similar to Kazan Maru'.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.6667,
+     29.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-11T02:41Z",
+    "lat_raw": "28-42N",
+    "lon_raw": "141-43.5E",
+    "local": "1944-05-11 1141(I)",
+    "page": "rg38-78471172/p07",
+    "note": "'Submerged in Lat 28-42N, Long 141-43.5E.' 1759: 'Surfaced and headed west in area 14 easy.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.725,
+     28.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Contact 6 radar",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-13T10:50Z",
+    "lat_raw": "30-07N",
+    "lon_raw": "138-42E",
+    "local": "1944-05-13 1950(I)",
+    "page": "rg38-78471172/p07",
+    "note": "'Radar contact bearing 109\u00b0T, 20,000 yds. Contact #6 ... Pip was plainly visible once and was not seen again'. The day: 'Patrolling to northward in areas 14 Q and 14 E in longitude 138-39E.'",
+    "fix": "typed with the contact; taken as the boat's position"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.7,
+     30.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 4",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-13T23:10Z",
+    "lat_raw": "29-55N",
+    "lon_raw": "140-16E",
+    "local": "1944-05-14 0810(I)",
+    "page": "rg38-78471172/p13",
+    "note": "Unidentified, 12,000 yards, radar: 'Dove.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2667,
+     29.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Plane 5",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-14T01:55Z",
+    "lat_raw": "29-57N",
+    "lon_raw": "140-17.5E",
+    "local": "1944-05-14 1055(I)",
+    "page": "rg38-78471172/p13",
+    "note": "Unidentified, 20,000 yards, radar: 'Dove.' The table's note: 'No attempt has been made to list contacts during Marcus attack.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2917,
+     29.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Marcus (18-19 May)",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-18T03:00Z",
+    "lat_raw": "24-00N",
+    "lon_raw": "152-30E",
+    "typed": "24N 152-30E",
+    "local": "1944-05-18 1200(I)",
+    "page": "rg38-78471172/p08",
+    "note": "'18, 19 May 1944. Patrolled submerged during daylight in vicinity Lat 24N Long 152-30E.' No time typed; noon on 18 May assumed.",
+    "fix": "no time typed; noon assumed; whole-degree latitude typed 24N"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.5,
+     24.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "SW of Marcus",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-19T18:00Z",
+    "lat_raw": "23-56N",
+    "lon_raw": "153-36E",
+    "typed": " ",
+    "local": "1944-05-20 0400(K)",
+    "page": "rg38-78471172/p08",
+    "note": "'On station thirty miles southwest of Marcus Island.' Lifeguard for the carrier strike on Marcus.",
+    "fix": "placed 30 miles south-west of Marcus Island (24-17N 153-58E) (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.6,
+     23.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Marcus by radar",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-19T23:37Z",
+    "lat_raw": "24-10N",
+    "lon_raw": "153-53E",
+    "typed": " ",
+    "local": "1944-05-20 0937(K)",
+    "page": "rg38-78471172/p08",
+    "note": "'Made radar contact on Marcus bearing 035\u00b0T, distance nine miles ... commenced circling island at eight miles.'",
+    "fix": "placed 9 miles 215\u00b0 from Marcus Island (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.8833,
+     24.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "rubber boat NW of Marcus",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-20T01:53Z",
+    "lat_raw": "24-21N",
+    "lon_raw": "153-53E",
+    "typed": " ",
+    "local": "1944-05-20 1153(K)",
+    "page": "rg38-78471172/p08",
+    "note": "'Sighted two men in rubber life boat five miles off northwest corner of island.' 1158 (p09): 'As we were maneuvering to pick up men, AA guns opened fire.' The two picked up: 'Ensign Thomas Altus WOODS, U.S.N.R. ... and MC PHERSON, Archie, Jr. ... ARM2c ... from VB-15' (p09).",
+    "fix": "placed 5 miles off the north-west corner of Marcus Island (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.8833,
+     24.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "raft NE of Marcus",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-20T07:48Z",
+    "lat_raw": "24-20N",
+    "lon_raw": "154-02E",
+    "typed": " ",
+    "local": "1944-05-20 1748(K)",
+    "page": "rg38-78471172/p09",
+    "note": "'Picked up BOARDMAN, Eastwood Howard, ... ARM2c V-6 U.S.N.R., from VT-14 and rubber raft. There was some firing from Marcus during the maneuver'. 1652: 'Headed for spot four miles northeast of island.'",
+    "fix": "placed 4 miles north-east of Marcus Island (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.0333,
+     24.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "12 miles 040 from Marcus",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-20T08:36Z",
+    "lat_raw": "24-26N",
+    "lon_raw": "154-06E",
+    "typed": " ",
+    "local": "1944-05-20 1836(K)",
+    "page": "rg38-78471172/p10",
+    "note": "'Commenced patrolling a line twelve miles from Marcus, from bearing 040\u00b0 to 090\u00b0T in hopes of picking up a signal light.' (1750: 'Steered for point twelve miles bearing 040 from Marcus.')",
+    "fix": "placed 12 miles 040\u00b0 from Marcus Island (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.1,
+     24.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "under fire south of Marcus",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-21T00:58Z",
+    "lat_raw": "24-09N",
+    "lon_raw": "153-58E",
+    "typed": " ",
+    "local": "1944-05-21 1058(K)",
+    "page": "rg38-78471172/p10",
+    "note": "'At a point 16,000 yards due south of the island, found ourselves under fire again. This was not AA, but, from the size of splashes, appeared to be three or four inch at a maximum range. Splashes were about 200 yards over ... Opened range to ten miles.'",
+    "fix": "placed 16,000 yards (8 miles) due south of Marcus Island"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.9667,
+     24.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "empty raft N of Marcus",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-22T07:56Z",
+    "lat_raw": "24-42N",
+    "lon_raw": "154-03E",
+    "typed": " ",
+    "local": "1944-05-22 1756(K)",
+    "page": "rg38-78471172/p11",
+    "note": "'Sighted life raft, distance 2,000 yards. Marcus bears 190 distance 25 miles ... Our jubilation soon turned to despair when we discovered the raft to be empty.'",
+    "fix": "placed 25 miles 010\u00b0 from Marcus Island (Marcus bears 190 from her)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     154.05,
+     24.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "moored Midway",
+    "patrol": 10,
+    "on_track": true,
+    "utc": "1944-05-27T00:05Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1944-05-26 1205(Y)",
+    "page": "rg38-78471172/p12",
+    "note": "'Moored at Submarine Base, Midway.'",
+    "fix": "Midway, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  }
+ ]
+}

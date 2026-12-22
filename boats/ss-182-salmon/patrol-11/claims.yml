@@ -1,0 +1,14 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# SALMON's form and the Japanese record are both in zone I.
+- attack: Attack 1
+  record: J01
+  relation: probable
+  note: >-
+    SALMON fired four torpedoes at 2001 I at a large tanker lying stopped with four escorts, saw one hit in the bow
+    and heard a second, and claimed her damaged. The summary has the tanker attacked three times between 1630 and
+    0030 and sunk: SALMON watched an earlier explosion in her stern at 1620, and her attack falls between that and the
+    last. JANAC credits the loss to a submarine, naming none. SALMON was then held down by about thirty charges and
+    fought the escorts on the surface (Gun Attack 1, 2118-2400 I); the charges are in depths.csv
+  janac:
+    - {ship: TAKANE MARU, date: 1944-10-30, type: Tanker, tons: "10,021", lat_raw: 30-14N, lon_raw: 132-50E,
+       agent: Submarine, probable: false, ref: janac:4/p74}

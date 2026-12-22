@@ -7,7 +7,7 @@
     "kind": "track",
     "patrol": 11,
     "start": "1944-01-16T22:35Z",
-    "end": "1944-03-02T03:30Z"
+    "end": "1944-03-05T21:30Z"
    },
    "geometry": {
     "type": "LineString",
@@ -79,6 +79,10 @@
      [
       -177.3667,
       28.2
+     ],
+     [
+      -157.9667,
+      21.35
      ]
     ]
    }
@@ -821,6 +825,30 @@
     "coordinates": [
      -177.3667,
      28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Pearl Harbor",
+    "patrol": 11,
+    "on_track": true,
+    "utc": "1944-03-05T21:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1944-03-05 1200(VW)",
+    "page": "rg38-74820143/p17",
+    "note": "\"Arrived at Pearl Harbor.\" (port position; no time typed)",
+    "fix": "port position; arrival time not typed, noon assumed (zone VW); zone not typed, VW (Pearl Harbor) assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
     ]
    }
   }

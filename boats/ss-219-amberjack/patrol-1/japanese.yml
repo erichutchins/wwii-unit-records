@@ -1,0 +1,70 @@
+# The Japanese record of AMBERJACK's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary (大東亜戦争経過概要（護衛対潜関係）), September 1942 (jacar:C16120657300)
+# and October 1942 (jacar:C16120657400); convoys/attacked-ships.csv. Handwritten; zone I (Tokyo time). AMBERJACK kept
+# zone K (-10) in these waters, an hour ahead of it.
+- id: J01
+  source: jacar:C16120657300
+  page: p05
+  ship: one Army transport (陸軍T×1), not named
+  event: attacked
+  date: 1942-09-18
+  time: 午前
+  zone: I
+  place: north of Buka Island (ブカ島北方; the first kana is cursive)
+  original: ブカ島北方ニテ陸軍T×1敵潜ノ攻撃ヲ受ク / 被害ナシ
+  translation: >-
+    One Army transport attacked by an enemy submarine north of Buka Island in the forenoon. No damage
+- id: J02
+  source: jacar:C16120657300
+  page: p06
+  ship: しろがね丸 (Shirogane Maru), transport (T), 3,000 tons
+  event: torpedoed
+  date: 1942-09-19
+  time: '1000'
+  zone: I
+  place: 30 degrees, 40 miles from Shortland (ショートランド)
+  original: しろがね丸（T 3000t）ショートランドノ30° 40′ニテ敵潜ノ雷撃ヲ受ク / 魚雷×1機械室ニ命中 1420 dニテ曳航開始 6KTニテ「ショートランド」泊地ニ向ヘリ
+  translation: >-
+    Shirogane Maru (transport, 3,000 tons) torpedoed by an enemy submarine 30 degrees, 40 miles from Shortland. One
+    torpedo hit in the engine room; a destroyer began towing her at 1420, heading for the Shortland anchorage at 6 knots
+- id: J03
+  source: jacar:C16120657300
+  page: p06
+  ship: seaplanes (fsy) and destroyers (d) of the hunt; the seaplanes from 山陽丸 (Sanyo Maru)
+  event: periscope bombed
+  date: 1942-09-19
+  time: '1315'
+  zone: I
+  place: (the same waters, under the Shirogane Maru line)
+  original: fsy及dニテ掃蕩制圧中 1315 fsyハ潜望鏡ヲ発見爆撃（山陽丸...） / 至近弾1ヲ得 効果不明
+  translation: >-
+    Sweeping and holding down with seaplanes and destroyers; at 1315 a seaplane sighted a periscope and bombed it (from
+    Sanyo Maru ...). One near miss; result unknown
+- id: J04
+  source: jacar:C16120657300
+  page: p06
+  ship: しろがね丸 (Shirogane Maru), Sasebo-attached transport (佐T)
+  event: beached
+  date: 1942-09-21
+  time: 午前
+  zone: I
+  place: Buin (ブイン), Bougainville
+  original: しろがね丸（佐T）ハブインニ坐洲セシメ...自動車等ノ搭載物ノ揚陸ヲ全部完了 / 天候悪化セザル限リ沈没ノ虞ナキモノ...
+  translation: >-
+    Shirogane Maru beached at Buin; the unloading of her cargo, motor vehicles and the rest, completed. Unless the
+    weather worsens she is not expected to sink (the remark's last words are uncertain)
+- id: J05
+  source: jacar:C16120657400
+  page: p03
+  ship: 第二図南丸 (No. 2 Tonan Maru), transport (T), 19,260 tons, and 天竜丸 (Tenryu Maru), transport (T), 4,860 tons
+  event: torpedoed at anchor
+  date: 1942-10-10
+  time: '1100'
+  zone: I
+  place: Kavieng anchorage (カビエン泊地), New Ireland
+  original: 第二図南丸（T 19260T）及天竜丸（T 4860T）敵潜ノ攻撃ヲウク（カビエン泊地ニテ横付揚搭中） 敵潜ハ泊地外ヨリ発射セルモノト認ム / 第二図南丸 機械室 魚雷×1 天竜丸 艦橋下 魚雷×1 沈没ノ虞アリ 救難ニ努ム
+  translation: >-
+    No. 2 Tonan Maru (transport, 19,260 tons) and Tenryu Maru (transport, 4,860 tons), lying alongside each other and
+    unloading in the Kavieng anchorage, attacked by an enemy submarine, which is believed to have fired from outside the
+    anchorage. No. 2 Tonan Maru one torpedo in the engine room, Tenryu Maru one torpedo under the bridge; in danger of
+    sinking; salvage in hand

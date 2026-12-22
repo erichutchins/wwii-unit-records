@@ -1,0 +1,25 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# JANAC credits GURNARD with one ship on this patrol: TAIKO MARU, cargo, 1,925 tons, on 11 July 1943 at 12-53N 131-49E,
+# Attack 4's position (janac:4/p43; appendix janac:6/p20). The report claimed ship #4 of a convoy sunk on 29 June
+# (Attack 1), a destroyer blown up and hits on two merchant ships on 1 July (Attack 2) and an aircraft carrier hit and
+# left listing 25° on 1 July (Attack 3). The Japanese records found have nothing for Attacks 1 and 2.
+- attack: Attack 3
+  record: J01
+  relation: probable
+  note: >-
+    Fired at 1126 I and 1131 I on 1 July at 7-39.8N 134-20.3E, about ten miles west of the Toagel Mlungui (west)
+    passage, at an 'Unidentified Aircraft Carrier' with air escort and no surface escort (p09-p10, p30); two hits
+    heard on the bow salvo, one on the stern shot, and the target seen listed about 25° and stopped. The 1st Surface
+    Escort Division's diary has the fleet oiler Tsurumi torpedoed off Palau's west channel that day and a subchaser
+    sent to search; it gives no time, and the report took her for a carrier. Probable, for the type and the missing time
+- attack: Attack 4
+  record: J02
+  relation: hit
+  note: >-
+    Fired at 0445 I and 0451 I on 11 July at 12-53N 131-49E; 'One torpedo hit #3 just abaft his bridge, another hit
+    the bow of #2 ... I'm sure this ship sank' (p15). The summary has Taiko Maru torpedoed and sunk 350 miles north-west
+    of Palau at 0500 I, nine minutes after the second salvo; the attack's position is about 360 miles north-west of
+    Palau
+  janac:
+    - {ship: TAIKO MARU, date: 1943-07-11, type: Cargo, tons: "1,925", lat_raw: 12-53N, lon_raw: 131-49E,
+       agent: United States Submarine, probable: false, ref: janac:4/p43, appendix: janac:6/p20}

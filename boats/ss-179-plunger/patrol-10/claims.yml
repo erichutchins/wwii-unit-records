@@ -1,0 +1,16 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# PLUNGER kept zone I (-9), as the summary does. Attacks 1-3 have no Japanese record entered: Attack 1 (31 January,
+# two hits on a laden freighter off Hamamatsu) has no JANAC credit; Attack 2 (2 February, four hits in a convoy off
+# Kantori-saki) is credited by JANAC with TOYO MARU NO 5 (2,193 t) and TOYO MARU NO 8 (2,191 t) at 33-32N 135-58E
+# (janac:4/p52, janac:6/p30), not in the summary; Attack 3 (15 February) missed.
+- attack: Attack 4
+  record: J01
+  relation: hit
+  note: >-
+    At 1227 I on 23 February (the sheet types 15 February) PLUNGER fired her last bow torpedo at a large three-goal-post
+    freighter in a southbound convoy 35 miles east of Tori-shima, saw her afire amidships and later heard what sounded
+    like her sinking (p13-p14, p27). The summary has an army transport, 君島丸?, sunk about 40 miles south-east of
+    Tori-shima between the 23rd and the 24th morning; JANAC credits PLUNGER with KIMISHIMA MARU at her attack position
+  janac:
+    - {ship: KIMISHIMA MARU, date: 1944-02-23, type: Cargo, tons: "5,193", lat_raw: 30-30N, lon_raw: 140-20E,
+       agent: United States Submarine, probable: false, ref: janac:4/p55, appendix: janac:6/p30}

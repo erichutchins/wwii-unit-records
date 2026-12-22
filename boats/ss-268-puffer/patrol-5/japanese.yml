@@ -1,0 +1,37 @@
+# The Japanese record of PUFFER's Fifth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources, both already transcribed in convoys/: the Navy General Staff's day-by-day summary of escort and
+# anti-submarine events, August 1944 (jacar:C16120659900; convoys/attacked-ships.csv), and the 1st Surface Escort
+# Division's August 1944 diary, whose Moji-Miri convoy chart marks each loss with its time and position
+# (jacar:C08030141400 p52; convoys/marks.csv). Zone I (Tokyo time) throughout; PUFFER kept zone H (-8), an hour behind.
+- id: J01
+  source: jacar:C16120659900
+  page: p01
+  ship: Sunosaki (洲ノ崎), fleet oiler
+  event: torpedoed
+  date: 1944-08-01
+  time: '1145'
+  zone: I
+  place: north-east of Borneo; beached at an anchorage on the south coast of Tawi Tawi
+  original: 洲ノ崎 ボルネオNEニテ敵潜ノ雷撃ヲ受ケホンガオ泊地(タウイタウイ島南岸)ニ擱坐
+  translation: Sunosaki was torpedoed by an enemy submarine north-east of Borneo and beached at Hongao(?) anchorage (south
+    coast of Tawi Tawi)
+  note: >-
+    The anchorage's name is read ホンガオ with doubt. The line gives no kind; Sunosaki was a fleet oiler (給油艦). JANAC
+    lists no loss
+- id: J02
+  source: jacar:C08030141400
+  page: p52
+  ship: Teikon Maru (帝坤丸?) and Jinpō Maru (神鳳丸)
+  convoy: MI-11
+  event: sank
+  date: 1944-08-12
+  time: '0733'
+  zone: I
+  lat_raw: 1?-15N
+  lon_raw: 12?-11E
+  original: 12日0733 N1?-15 E12?-11 帝?丸(沈没) 神鳳丸(小破)
+  translation: 12th 0733, Teikon(?) Maru (sunk), Jinpō Maru (slightly damaged)
+  note: >-
+    On the MI-11 line of the chart of convoys between Moji and Miri (門司 ミリ間), between Manila and Palawan. The first
+    name runs into the binding; its first character reads 帝 and the second is lost. The position's tens are lost in
+    the same way; N13-15 E120-11 lies 2 nm east of PUFFER's attack position

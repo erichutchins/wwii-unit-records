@@ -1,0 +1,44 @@
+# The Japanese record of TRITON's Third War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's April and May 1942 summaries of escort and anti-submarine events
+# (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120656800 and C16120656900; convoys/attacked-ships.csv), handwritten, their
+# times taken as zone I (-9), TRITON's own zone in the East China Sea.
+# Nothing is entered for the lighted vessel sunk by gunfire on 23 April east of the Bonins, the fishing vessels of
+# 15 May, or the submarine of 17 May (JANAC's I 164): the summaries have none of them (17 May, C16120656900 p09, has
+# only a battery explosion in I-24's midget submarine).
+- id: J01
+  source: jacar:C16120656800
+  page: p07
+  ship: Calcutta Maru (甲谷陀丸)
+  event: sunk
+  date: 1942-05-01
+  time: '0845'
+  zone: I
+  place: 240 miles 035° from Keelung (基隆港ノ35° 240′)
+  original: 甲谷陀丸 基隆港ノ35° 240′ニ於テ敵潜ノ雷撃ヲ受ク | 1500沈没 護衛艇(1Kg)之ヲ攻撃シ撃沈確実(潜×1)
+  translation: Calcutta Maru torpedoed by an enemy submarine 240 miles 035° from Keelung | sank 1500; the escort (1Kg) attacked it, submarine certainly sunk (one submarine)
+  note: >-
+    甲谷陀 is the Japanese spelling of Calcutta. The line under it regrets that she was lost while under escort.
+    240 miles 035° from Keelung is about 28-26N 124-19E, some 30 miles from TRITON's 0728 position
+- id: J02
+  source: jacar:C16120656900
+  page: p05
+  ship: Taiei Maru (大栄丸), Army transport (Ta)
+  event: sunk
+  date: 1942-05-06
+  time: '0621'
+  zone: I
+  place: 28-0N 123-37E
+  original: 大栄丸(Ta) 28-0N 123-37E ニ於テ敵潜ノ雷撃ヲウク | 沈没
+  translation: Taiei Maru (Army transport) torpedoed by an enemy submarine at 28-0N 123-37E | sunk
+  note: 栄 is written in a cursive hand
+- id: J03
+  source: jacar:C16120656900
+  page: p05
+  ship: Taigen Maru (大元丸), Army transport (Ta)
+  event: sunk
+  date: 1942-05-06
+  time: '0800'
+  zone: I
+  place: 28-40N 124-0E
+  original: 大元丸(Ta) 28-40N 124-0E ニ於テ敵潜ノ雷撃ヲ受ク | 沈没
+  translation: Taigen Maru (Army transport) torpedoed by an enemy submarine at 28-40N 124-0E | sunk

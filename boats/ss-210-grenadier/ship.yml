@@ -1,0 +1,15 @@
+# USS GRENADIER (SS-210). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: GRENADIER
+hull: SS-210
+class: Tambor       # the report doesn't name her class; SS-206 to SS-211 are the Gar class, a repeat of the Tambor class (boats/ss-206-gar)
+# no silhouette yet: silhouettes/silhouettes.yml has no Tambor profile (gato and balao only)
+kind: submarine
+plain: "a fleet submarine of the Gar group of the Tambor class: her second war patrol, from Pearl Harbor by Midway to the East China Sea in April and May 1942, when off the Danjo Islands she sank a Soviet steamer and the transport Taiyo Maru, then back to Midway for the battle in June; her third, from Pearl Harbor to the western reefs of Truk in July-August 1942, torpedoed a tanker on 30 July (no Japanese loss recorded) and went on to Fremantle"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20          # surfaced maximum, about 20 kn (Tambor class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 2, name: Second War Patrol, dates: 12 Apr – 10 Jun 1942, area: "Pearl Harbor by Midway (16 April) and the Nakano Shima passage to the East China Sea west of Kyushu: the Danjo Islands (the freighter of 1 May, the Taiyo Maru's convoy of 8 May), the Shanghai-Yokohama and Nagasaki-Formosa lanes, then south of the Bungo Suido; Midway 28 May and the patrol stations north-west of Midway during the battle (31 May - 6 June); back to Pearl Harbor" }
+    - { n: 3, name: Third War Patrol, dates: 13 Jul – 18 Sep 1942, area: "Pearl Harbor through the Marshalls to Area 15 off the western reefs of Truk (Tol, Aualap and Piaanu Passes: a tanker torpedoed 30 July), then by the Djailolo Passage, Manipa Strait and Kisar to Fremantle" }

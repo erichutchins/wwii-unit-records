@@ -7,7 +7,7 @@
     "kind": "track",
     "patrol": 9,
     "start": "1944-02-15T22:42Z",
-    "end": "1944-04-04T20:26Z"
+    "end": "1944-04-08T02:00Z"
    },
    "geometry": {
     "type": "LineString",
@@ -59,6 +59,10 @@
      [
       134.5333,
       7.1167
+     ],
+     [
+      134.5333,
+      7.1333
      ],
      [
       134.5333,
@@ -187,6 +191,10 @@
      [
       150.45,
       -10.3333
+     ],
+     [
+      153.0333,
+      -27.4667
      ]
     ]
    }
@@ -416,6 +424,30 @@
     "page": "rg38-74848422/p251",
     "note": "Ship contacts (date typed \"Mar. 5\"): Port Apra, GUAM: 2 AK, 10 Mi., Moored, P; \"Moored behind reef.\"",
     "fix": "ship-contact positions are the target's; placed at Port Apra, Guam (the table names the place, no position)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6333,
+     13.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 9,
+    "on_track": false,
+    "utc": "1944-03-05T02:00Z",
+    "lat_raw": "13-27N",
+    "lon_raw": "144-38E",
+    "typed": " ",
+    "local": "1944-03-05 1200(K)",
+    "page": "rg38-74848422/p253",
+    "note": "Aircraft contacts (date typed \"Mar.5\"): Off Port APRA: Many planes, Various, P-SN; \"There appeared to be much air activity in vicinity of Port APRA.\" (no time typed)",
+    "fix": "placed at Port Apra, Guam (the table names the place, no position); time not typed, noon assumed"
    },
    "geometry": {
     "type": "Point",
@@ -960,6 +992,30 @@
     "page": "rg38-74848422/p254",
     "note": "Aircraft contacts (date typed \"Mar.14\"): (12) ZEKE, 4 Mi., Various, P; \"In formation.\"",
     "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.5333,
+     7.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 21",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-03-15T03:00Z",
+    "lat_raw": "7-08N",
+    "lon_raw": "134-32E",
+    "typed": "7-08E 134-32E",
+    "local": "1944-03-15 1200(I)",
+    "page": "rg38-74848422/p255",
+    "note": "Aircraft contacts (date typed \"Mar.15\"): 2 MAVIS 5 BETTY 3 DAVE, Various, P; \"Vicinity MALAKAL HARBOR.\" (no time typed; latitude typed with E)",
+    "fix": "latitude typed 7-08E; N as the rows before; time not typed, noon assumed"
    },
    "geometry": {
     "type": "Point",
@@ -1821,6 +1877,30 @@
     "coordinates": [
      150.45,
      -10.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Brisbane",
+    "patrol": 9,
+    "on_track": true,
+    "utc": "1944-04-08T02:00Z",
+    "lat_raw": "27-28S",
+    "lon_raw": "153-02E",
+    "typed": " ",
+    "local": "1944-04-08 1200(K)",
+    "page": "rg38-74848422/p250",
+    "note": "\"April 8. Arrived BRISBANE, AUSTRALIA.\" (port position)",
+    "fix": "port position, not typed; time not typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     153.0333,
+     -27.4667
     ]
    }
   }

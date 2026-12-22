@@ -1,0 +1,45 @@
+# The Japanese record of DARTER's Fourth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary for October 1944 (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120660100;
+# convoys/attacked-ships.csv), its table of the First Striking Force's losses in the Leyte battle (p07) and its daily line
+# (p06). Zone I (Tokyo time), one hour later on the clock than DARTER's zone H. The 1st Surface Escort Division's October
+# loss list (jacar:C08030141600 p52-p53; convoys/marks.csv) has convoy ミ19's losses on the 14th (DACE's) and nothing on
+# the 12th, when DARTER claimed two tankers damaged in the same convoy; the summary has nothing in the Palawan Passage
+# that day or on the 19th (Attack 2, missed). Not yet read: the First Striking Force's action report for Operation Shō
+# (jacar:C08030714300) and Atago's and Takao's own records.
+- id: J01
+  source: jacar:C16120660100
+  page: p07
+  ship: Atago (愛宕), heavy cruiser, flagship of the First Striking Force
+  event: sank
+  date: 1944-10-23
+  time: '0634'
+  zone: I
+  place: 10 degrees, 85 miles from Balabac Island at the southern end of Palawan
+  original: 1YB 0634/23 愛宕 摩耶 沈没 ／ 高雄 航行不能 ｜ パラワン島南端「バラバック」島ノ10° 85′ ｜ 潜×3 ∞
+  translation: >-
+    First Striking Force, 0634 on the 23rd: Atago and Maya sunk; Takao disabled. 10 degrees, 85 miles from Balabac
+    Island at the southern end of Palawan. Three submarines, torpedoes
+  note: >-
+    One line for the three cruisers. Maya's own report has her hit at 0657 I and sunk at 0705 I (DACE's Attack 3, in
+    boats/ss-247-dace/patrol-5); the summary's 0634 is the first hit
+- id: J02
+  source: jacar:C16120660100
+  page: p07
+  ship: Takao (高雄), heavy cruiser
+  event: torpedoed; disabled
+  date: 1944-10-23
+  time: '0634'
+  zone: I
+  place: as J01
+  original: 1YB 0634/23 … 高雄 航行不能 ｜ パラワン島南端「バラバック」島ノ10° 85′ ｜ 潜×3 ∞
+  translation: 'First Striking Force, 0634 on the 23rd: … Takao disabled'
+- id: J03
+  source: jacar:C16120660100
+  page: p06
+  ship: Takao (高雄), heavy cruiser
+  event: torpedoed; making for Brunei at slow speed; arrived 1730 on the 25th
+  date: 1944-10-23
+  zone: I
+  place: west of Palawan
+  original: 朝 ✓高雄 パラワン島西方ニテ被雷 微速ニテブルネーニ向ヒツツアリ ｜ 1730/25 ブルネイ到着
+  translation: 'Morning: Takao torpedoed west of Palawan; heading for Brunei at slow speed. / Reached Brunei 1730 on the 25th'

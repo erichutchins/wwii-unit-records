@@ -1,0 +1,33 @@
+# The Japanese record of CREVALLE's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the 1st Surface Escort Division's diary for June-November 1943, its November chart of the Takao-Manila
+# convoys (jacar:C08030139900 p38; convoys/marks.csv, convoys/sailings.csv). The chart draws each convoy as a line
+# from Takao (N22-40) to Manila (N14-30) across the days of the month; its positions are approximate (概位々置線) and it
+# gives no times. The Navy General Staff's November 1943 summary (jacar:C16120658700 p05-p07) has nothing in the
+# Philippines on 10, 15, 18 or 26 November.
+- id: J01
+  source: jacar:C08030139900
+  page: p38
+  ship: Kyokkō Maru (旭光丸)
+  convoy: '777'
+  event: sank
+  date: 1943-11-13
+  zone: I
+  place: on convoy 777's line, Takao to Manila (sailed about the 11th, reached Manila about the 16th, escort Tomozuru 友鶴)
+  original: ⛫（旭光丸沈没）
+  translation: (submarine symbol) (Kyokkō Maru sunk)
+  note: >-
+    The symbol stands about the 13th-14th on the chart's day scale and a little under half way down the line from
+    Takao; the date is read from the chart's columns, not written
+- id: J02
+  source: jacar:C08030139900
+  page: p38
+  convoy: 臨時874 (a special convoy and convoy 874, Manila to Takao, escorts Tomozuru 友鶴 and Etorofu 擇捉)
+  event: claim
+  date: 1943-11-18
+  zone: I
+  place: near Manila, at the start of the line north to Takao
+  original: ⛫
+  translation: (submarine symbol, no words)
+  note: >-
+    A submarine symbol on the 18th at the Manila end of the northbound line; no ship is marked lost. The chart's ship
+    counts under the two convoys read 1 and 9

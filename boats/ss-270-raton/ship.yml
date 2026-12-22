@@ -1,0 +1,14 @@
+# USS RATON (SS-270). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: RATON
+hull: SS-270
+class: Gato
+kind: submarine
+silhouette: gato
+plain: "a fleet submarine of the Gato class, on her eighth war patrol in June - July 1945: from Guam through the Batan Passage to a lifeguard and patrol area south of Hong Kong (the Lema and Kaipong Islands) for the Fifth Air Force's strikes, with junks the only shipping seen and no attacks; to Subic Bay"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 8, name: Eighth War Patrol, dates: 22 Jun – 23 Jul 1945 }

@@ -1,0 +1,14 @@
+# USS COBIA (SS-245). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: COBIA
+hull: SS-245
+class: Gato
+kind: submarine
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+plain: "a Gato-class submarine on her first war patrol, from Pearl Harbor by Midway to the Bonin and Volcano Islands in June to August 1944: off Chichi Jima and Iwo Jima she sank the transport Nisshū Maru, carrying an Army tank regiment to Iwo Jima, and smaller ships by torpedo and gun, then went to Majuro"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 26 Jun – 14 Aug 1944, area: "Pearl Harbor and Midway (30 June), a picket trawler sunk by gunfire on the way west (Gun Attack 1, 6 July), the Volcano and Bonin Islands from Iwo Jima to Muko Jima (Attacks 1-6, 9 July - 5 August, Nisshū Maru on 18 July), Sumisu Shima and Tori Shima to the north, then past Marcus and Wake Islands to Majuro (14 August)" }

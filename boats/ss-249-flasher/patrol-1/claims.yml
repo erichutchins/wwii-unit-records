@@ -1,0 +1,45 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# FLASHER typed zone K (-10) on 18 January and H (-8) off Mindoro; the Japanese record keeps zone I (-9). JANAC
+# (janac:6/p13) credits her with YOSHIDA MARU (converted gunboat, 2,900 tons, 18 January, 23-50N 151-28E,
+# janac:4/p50), TAISHIN MARU (cargo, 1,723 tons, 5 February, 13-09N 120-24E, janac:4/p52: Attack 2, no Japanese
+# record found), KINRYO MARU (cargo, 2,193 tons, 14 February, 13-44N 120-40E) and HOKUAN MARU (cargo, 3,712 tons,
+# 14 February, 13-40N 120-27E, both janac:4/p52), all at her own attack positions.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    FLASHER fired four bow torpedoes at 1936 K (1836 I) on 18 January north of Marcus, saw one hit at 1937-30 and heard
+    a second, and watched the freighter sink at 2202 K (p04-p05, p24). The summary puts Yoshida Maru's sinking at
+    23-46N 151-30E, 4 nm from her form's position, with Subchaser No. 51 escorting
+  janac:
+    - {ship: YOSHIDA MARU, date: 1944-01-18, type: Converted Gunboat, tons: "2,900", lat_raw: 23-50N, lon_raw: 151-28E,
+       agent: United States Submarine, probable: false, ref: janac:4/p50, appendix: janac:6/p13}
+- attack: Attack 1
+  record: J02
+  relation: hit
+  note: the month's list gives 1843 I, seven minutes after her firing at 1836 I
+- attack: Attack 3
+  record: J03
+  relation: hit
+  note: >-
+    FLASHER fired four bow torpedoes at 0358 H (0458 I) on 14 February off Cape Santiago, saw one hit break the
+    freighter's back and heard it break up (p14-p15, p26). The month's list has a 2,193-ton Army ship sunk by a
+    submarine at 13-43N 120-39E, 1 nm from her form's position, but at 1500: the hour is ten hours from her attack
+    and may be a slip for 0500
+  janac:
+    - {ship: KINRYO MARU, date: 1944-02-14, type: Cargo, tons: "2,193", lat_raw: 13-44N, lon_raw: 120-40E,
+       agent: United States Submarine, probable: false, ref: janac:4/p52, appendix: janac:6/p13}
+- attack: Attack 4
+  record: J04
+  relation: hit
+  note: >-
+    FLASHER fired four bow torpedoes at 0648 H (0748 I) at the last of three merchantmen coming in from Calavite Pass,
+    saw two hits and the ship blazing and listing (p15-p16, p27). The list has Hokuan Maru sunk at the same place at
+    0750 I
+  janac:
+    - {ship: HOKUAN MARU, date: 1944-02-14, type: Cargo, tons: "3,712", lat_raw: 13-40N, lon_raw: 120-27E,
+       agent: United States Submarine, probable: false, ref: janac:4/p52, appendix: janac:6/p13}
+- attack: Attack 4
+  record: J05
+  relation: hit
+  note: the escort division's chart marks Hokuan Maru sunk on the line of convoy 3204

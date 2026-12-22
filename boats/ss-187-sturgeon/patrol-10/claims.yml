@@ -1,0 +1,16 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# STURGEON's narrative and forms are in zone I (-9) on station, the summary's zone. Attack 1 (1122 I on 10 May,
+# 27-50N 141-45E, a 4,070-ton freighter of the Tone Maru type claimed sunk, two hits timed) has no Japanese record
+# found and no JANAC credit. JANAC (janac:6/p47) credits STURGEON with SEIRYU MARU alone on this patrol.
+- attack: Attacks 2 and 3
+  record: J01
+  relation: hit
+  note: >-
+    STURGEON fired four stern torpedoes at 0334 I on 11 May at 'a 5,700 ton freighter, similar to Daisin Maru' (three
+    hits; 'Two minutes later it had completely disappeared') and four bow torpedoes at 0337 I at 'a 4,000 ton
+    freighter, similar to Kazan Maru', left 'dead in the water smoking heavily' (narrative p06). The summary has one
+    ship, Seiryū Maru, 1,904 tons, sunk by a submarine north of Chichi Jima at 0400 I. Which of the two targets she
+    was is not known. JANAC credits STURGEON with SEIRYU MARU at the form's position
+  janac:
+    - {ship: SEIRYU MARU, date: 1944-05-11, type: Cargo, tons: "1,904", lat_raw: 29-30N, lon_raw: 141-40E,
+       agent: STURGEON, probable: false, ref: janac:4/p59, appendix: janac:6/p47}

@@ -1,0 +1,678 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 2,
+    "start": "1942-04-24T18:39Z",
+    "end": "1942-06-10T19:50Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -166.9,
+      18.1833
+     ],
+     [
+      173.5333,
+      8.75
+     ],
+     [
+      171.3,
+      8.7
+     ],
+     [
+      171.1333,
+      8.4333
+     ],
+     [
+      170.9667,
+      8.6
+     ],
+     [
+      171.1,
+      8.35
+     ],
+     [
+      165.4667,
+      7.1667
+     ],
+     [
+      158.4667,
+      7.0833
+     ],
+     [
+      151.9,
+      7.0167
+     ],
+     [
+      151.85,
+      7.0667
+     ],
+     [
+      151.8333,
+      7.0333
+     ],
+     [
+      151.85,
+      7.0667
+     ],
+     [
+      151.6667,
+      7.1667
+     ],
+     [
+      148.275,
+      4.4167
+     ],
+     [
+      143.5333,
+      4.1167
+     ],
+     [
+      134.1167,
+      0.0
+     ],
+     [
+      129.4167,
+      0.4167
+     ],
+     [
+      127.4167,
+      -3.3333
+     ],
+     [
+      128.0,
+      -8.3333
+     ],
+     [
+      116.0,
+      -16.0
+     ],
+     [
+      115.7333,
+      -32.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "depart Pearl",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-04-24T18:39Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-04-24 0909(VW)",
+    "page": "rg38-74854299/p20",
+    "note": "'Departed Pearl Harbor in company with LITCHFIELD.'",
+    "fix": "port position, not typed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-04-26T20:25Z",
+    "lat_raw": "18-11N",
+    "lon_raw": "166-54W",
+    "local": "1942-04-26 1025(W)",
+    "page": "rg38-74854299/p27",
+    "note": "Enemy ships sighted: 'Periscope (Submarine)', northerly, 3 kts, '18-11 N 166-54 W'. Attack No. 1 (p29): No. 10 tube fired at 1027; a large water broil and orange grey smoke; patrol plane 44-P-1 reported wreckage and oil. JANAC credits RO 30 at the same position (janac:6/p49)",
+    "fix": "the contact position; the boat was close by"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -166.9,
+     18.1833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-01T22:10Z",
+    "lat_raw": "8-45N",
+    "lon_raw": "173-32E",
+    "typed": " ",
+    "local": "1942-05-02 0910(L)",
+    "page": "rg38-74854299/p29",
+    "note": "Aircraft sighted: 'Japanese 96 Landplane', '140 Mi. East of MALOELAP'",
+    "fix": "placed 140 nm east of Maloelap (8-45N 171-10E), assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     173.5333,
+     8.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Taroa landfall",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-02T17:35Z",
+    "lat_raw": "8-42N",
+    "lon_raw": "171-18E",
+    "typed": " ",
+    "local": "1942-05-03 0435(L)",
+    "page": "rg38-74854299/p20",
+    "note": "'Made landfall on TAROA Is. MALOELAP, made submerged approach.'",
+    "fix": "placed from the words, assumed (off Taroa)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.3,
+     8.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-03T01:50Z",
+    "lat_raw": "8-26N",
+    "lon_raw": "171-08E",
+    "typed": " ",
+    "local": "1942-05-03 1250(L)",
+    "page": "rg38-74854299/p21",
+    "note": "'Sighted Japanese type 96 patrol bomber south of AIRIK IS.' Table (p29): 'Over MALOELAP'",
+    "fix": "placed from the words, assumed (south of Airik)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.1333,
+     8.4333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "off Enijun Channel",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-03T08:25Z",
+    "lat_raw": "8-36N",
+    "lon_raw": "170-58E",
+    "typed": " ",
+    "local": "1942-05-03 1925(L)",
+    "page": "rg38-74854299/p21",
+    "note": "'Surfaced, stood out from reef then patrolled across ENYUN CHANNEL - WOTJE lane.'",
+    "fix": "placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     170.9667,
+     8.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Bigen landfall",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-04T17:30Z",
+    "lat_raw": "8-21N",
+    "lon_raw": "171-06E",
+    "typed": " ",
+    "local": "1942-05-05 0430(L)",
+    "page": "rg38-74854299/p21",
+    "note": "'Made landfall on BIGEN Is. AUR ATOLL, stood north'",
+    "fix": "placed from the words, assumed (off Bigen Island, Aur)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     171.1,
+     8.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-07T00:50Z",
+    "lat_raw": "7-00N",
+    "lon_raw": "165-28E",
+    "local": "1942-05-07 1150(L)",
+    "page": "rg38-74854299/p27",
+    "note": "Enemy ships sighted: 2000 ton freighter, course 135T, 15 kts, '7-00 N 165-28 E West of JALUIT'. Narrative (p21): pursuit abandoned",
+    "fix": "ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     165.4667,
+     7.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "smoke to the south",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-07T00:50Z",
+    "lat_raw": "7-10N",
+    "lon_raw": "165-28E",
+    "typed": " ",
+    "local": "1942-05-07 1150(L)",
+    "page": "rg38-74854299/p21",
+    "note": "'Sighted smoke on horizon to southward' (the freighter, typed at 7-00N 165-28E in the table, p27)",
+    "fix": "placed about 10 nm north of the freighter, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     165.4667,
+     7.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Ponape",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-08T14:55Z",
+    "lat_raw": "7-05N",
+    "lon_raw": "158-28E",
+    "typed": " ",
+    "local": "1942-05-09 0055(K)",
+    "page": "rg38-74854299/p22",
+    "note": "'Sighted PONAPE Island bearing 235, completely blacked out, and passed to northard.'",
+    "fix": "placed about 15 nm on 055 from Ponape (6-55N 158-13E), distance assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.4667,
+     7.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "South Is landfall",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-09T18:00Z",
+    "lat_raw": "7-01N",
+    "lon_raw": "151-54E",
+    "typed": " ",
+    "local": "1942-05-10 0400(K)",
+    "page": "rg38-74854299/p22",
+    "note": "'Made landfall on SOUTH Is., ROYALIST ATOLL and stood towards OTTA PASS.'",
+    "fix": "placed from the words, assumed (Royalist Islands, Kuop, 7-04N 151-56E)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.9,
+     7.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-16T03:21Z",
+    "lat_raw": "7-04N",
+    "lon_raw": "151-51E",
+    "typed": " ",
+    "local": "1942-05-16 1321(K)",
+    "page": "rg38-74854299/p30",
+    "note": "West of Royalist Atoll: fired two at a 10,000 ton freighter similar to KINKA MARU at 2300 yards; the first ran circular, the second hit; the steamer on Royalist Reef, stern under",
+    "fix": "zone typed J (no such zone letter); K (-10), Truk's zone, entered, assumed; placed from the words, assumed (west of Royalist Atoll)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.85,
+     7.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-16T20:48Z",
+    "lat_raw": "7-02N",
+    "lon_raw": "151-50E",
+    "typed": " ",
+    "local": "1942-05-17 0648(K)",
+    "page": "rg38-74854299/p30",
+    "note": "South of South Is. (position uncertain): fired two at an I-1 class submarine; a single detonation at 2m 10s",
+    "fix": "zone typed J (no such zone letter); K (-10), Truk's zone, entered, assumed; placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.8333,
+     7.0333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-17T01:01Z",
+    "lat_raw": "7-04N",
+    "lon_raw": "151-51E",
+    "typed": " ",
+    "local": "1942-05-17 1101(K)",
+    "page": "rg38-74854299/p30",
+    "note": "I-28, standing towards Truk from the south: two fired at 1101, one hit; a third at 1107 'hit just under the conning tower'; 'about 2 miles west of ROYALIST REEF' (p24). JANAC credits I 28 at 6-30N 152-00E (janac:6/p49)",
+    "fix": "zone typed J (no such zone letter); K (-10), Truk's zone, entered, assumed; placed 2 nm west of Royalist Reef, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.85,
+     7.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "south of Ollan",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-22T08:00Z",
+    "lat_raw": "7-10N",
+    "lon_raw": "151-40E",
+    "typed": " ",
+    "local": "1942-05-22 1800(K)",
+    "page": "rg38-74854299/p31",
+    "note": "'at periscope depth about 3 miles south of OLLAN Is., TRUK'; sighted two freighters departing Truk to the south",
+    "fix": "zone typed J (no such zone letter); K (-10), Truk's zone, entered, assumed; placed from the words, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.6667,
+     7.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-23T20:44Z",
+    "lat_raw": "4-25N",
+    "lon_raw": "148-16-30E",
+    "local": "1942-05-24 0644(K)",
+    "page": "rg38-74854299/p29",
+    "note": "Aircraft sighted: 'Japanese Unidentified', 'L 4-25 N 148-16-30 E' (narrative 0643: quick dive)",
+    "fix": "zone typed J (no such zone letter); K (-10), Truk's zone, entered, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.275,
+     4.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 8",
+    "patrol": 2,
+    "on_track": false,
+    "utc": "1942-05-25T06:31Z",
+    "lat_raw": "4-07N",
+    "lon_raw": "143-32E",
+    "local": "1942-05-25 1631(K)",
+    "page": "rg38-74854299/p28",
+    "note": "Enemy ships sighted: 3 island, 5,000 ton freighter, 310, 12 kts, '4-07 N 143-32 E'",
+    "fix": "zone typed J (no such zone letter); K (-10), Truk's zone, entered, assumed; ship-contact positions are the target's"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.5333,
+     4.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-25T09:30Z",
+    "lat_raw": "4-07N",
+    "lon_raw": "143-32E",
+    "typed": " ",
+    "local": "1942-05-25 1930(K)",
+    "page": "rg38-74854299/p32",
+    "note": "'fired second torpedo which hit just forward of the bridge... Six minutes later the stern stood straight up and the ship sank.' JANAC credits SHOKA MARU at 4-07N 143-32E (janac:4/p31)",
+    "fix": "zone typed J (no such zone letter); K (-10), Truk's zone, entered, assumed; placed at the target's 1631 position, assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.5333,
+     4.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "equator",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-27T21:21Z",
+    "lat_raw": "0-00",
+    "lon_raw": "134-07E",
+    "local": "1942-05-28 0621(I)",
+    "page": "rg38-74854299/p25",
+    "note": "'Crossed the equator in Longitude 134-07 E'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.1167,
+     0.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Djailolo Passage",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-30T03:00Z",
+    "lat_raw": "0-25N",
+    "lon_raw": "129-25E",
+    "typed": " ",
+    "local": "1942-05-30 1200(I)",
+    "page": "rg38-74854299/p26",
+    "note": "'Continued between SAYANG ISLAND and ... thence through DJAILOLO PASSAGE.' (30-31 May)",
+    "fix": "placed from the words, assumed (Djailolo Passage); day and time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4167,
+     0.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Manipa Strait",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-05-31T11:00Z",
+    "lat_raw": "3-20S",
+    "lon_raw": "127-25E",
+    "typed": " ",
+    "local": "1942-05-31 2000(I)",
+    "page": "rg38-74854299/p26",
+    "note": "'then through MANIPA STRAIT into the BANDA SEA.'",
+    "fix": "placed from the words, assumed; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4167,
+     -3.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Banda Sea",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-02T09:00Z",
+    "lat_raw": "8-20S",
+    "lon_raw": "128-00E",
+    "typed": " ",
+    "local": "1942-06-02 1800(I)",
+    "page": "rg38-74854299/p26",
+    "note": "'Ran between LAKOR Is. and ... submerged. On surfacing ... set course for Fremantle.'",
+    "fix": "placed from the words, assumed (near Lakor); time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.0,
+     -8.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "route to Fremantle",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-06T04:00Z",
+    "lat_raw": "16-00S",
+    "lon_raw": "116-00E",
+    "typed": " ",
+    "local": "1942-06-06 1200(H)",
+    "page": "rg38-74854299/p26",
+    "note": "'Enroute to Fremantle, ran submerged during daylight until 300 miles from TIMOR then on the surface.' (3-10 June)",
+    "fix": "route assumed, not typed: a waypoint clear of the north-west coast of Australia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.0,
+     -16.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrive Fremantle",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-06-10T19:50Z",
+    "lat_raw": "32-03S",
+    "lon_raw": "115-44E",
+    "typed": " ",
+    "local": "1942-06-11 0350(H)",
+    "page": "rg38-74854299/p26",
+    "note": "'Exchanged recognition signals with escort vessel (?-250) and stood in to Fremantle.' (zone letter illegible)",
+    "fix": "port position, not typed; zone letter illegible, H assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.7333,
+     -32.05
+    ]
+   }
+  }
+ ]
+}

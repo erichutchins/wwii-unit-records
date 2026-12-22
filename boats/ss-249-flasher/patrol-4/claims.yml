@@ -1,0 +1,55 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# FLASHER kept zone H (-8); the Japanese records keep zone I (-9), an hour ahead. Attack 4 (6 October, 0704 H, four stern
+# torpedoes at a southbound convoy off Palauig Point) missed and drew no depth charges (p23); nothing Japanese marks it.
+# Attack 3's second target, claimed probably sunk, has no Japanese entry.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    Five torpedoes at 0947 H (1047 I) on 18 September at a crowded new ship with four destroyers and a float plane off
+    the approaches to Manila; four timed hits and breaking-up noises fourteen minutes later (p08, p47). The summary has the
+    auxiliary minelayer Saigon Maru sunk by a submarine at the mouth of Manila Bay at 1049 I, two minutes after the hits
+  janac:
+    - {ship: SAIGON MARU, date: 1944-09-18, type: Converted Light Cruiser, tons: "5,350", lat_raw: 14-11N,
+       lon_raw: 120-02E, agent: FLASHER, probable: false, ref: janac:4/p68, appendix: janac:6/p13}
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    Four torpedoes at 0724 H (0824 I) on 27 September at the leading ship of the near column, a medium transport with
+    three passenger decks; two timed hits and very loud breaking-up noises at 0734 H (p14-p15, p49). The chart marks Ural
+    Maru sunk at N15-40 E117-20, FLASHER's latitude to the half-minute, but at 0425 I, four hours before her hits; the
+    summary has the convoy's losses at 0930 I
+  janac:
+    - &ural {ship: URAL MARU, date: 1944-09-27, type: Transport, tons: "6,374", lat_raw: 15-40N, lon_raw: 117-18E,
+       agent: FLASHER, probable: false, ref: janac:4/p69, appendix: janac:6/p13}
+- attack: Attack 2
+  record: J03
+  relation: hit
+  note: >-
+    The summary's single entry for the convoy: Ural Maru, Army passenger-cargo, 6,400 tons, sunk west of Luzon
+  janac: [*ural]
+- attack: Attack 2
+  record: J03
+  relation: possible
+  note: >-
+    FLASHER's second hit, forty-four seconds after the first, was on 'an unknown MARU ... or on a ship in' the far column,
+    where she saw two tankers (p49). The chart has Tachibana Maru slightly damaged with Ural Maru; the summary has two
+    tankers damaged. LAPON attacked the same convoy about noon, so either damage may be hers. JANAC has TACHIBANA MARU
+    sunk on 9 October 1944 at 19-33N 116-38E (janac:4/p70)
+- attack: Attack 3
+  record: J04
+  relation: hit
+  note: >-
+    Six bow torpedoes at 0750 H (0850 I) on 4 October at the two leading ships of a southbound convoy out of Santa Cruz;
+    one hit on the first, two on the second; at 0849 H (0949 I) FLASHER watched a damaged ship sink with a loud explosion
+    (p19-p20). The chart has Daiki Maru sunk at 0920 I at N15-22 E119-57, eight miles from the attack sheet's position
+  janac:
+    - &taibin {ship: TAIBIN MARU, date: 1944-10-04, type: Cargo, tons: "6,886", lat_raw: 15-26N, lon_raw: 119-49E,
+       agent: FLASHER, probable: false, ref: janac:4/p70, appendix: janac:6/p13}
+- attack: Attack 3
+  record: J05
+  relation: hit
+  note: >-
+    The summary gives 0950 I, the minute FLASHER saw the ship go down, and 6,900 tons, JANAC's TAIBIN MARU's size
+  janac: [*taibin]

@@ -29,6 +29,10 @@
       33.5333
      ],
      [
+      142.7167,
+      33.5167
+     ],
+     [
       139.4,
       33.35
      ],
@@ -91,6 +95,14 @@
      [
       134.2,
       33.2
+     ],
+     [
+      134.2333,
+      33.1333
+     ],
+     [
+      139.6667,
+      33.5
      ],
      [
       149.65,
@@ -248,6 +260,30 @@
     "coordinates": [
      143.9167,
      33.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-07-27T04:24Z",
+    "lat_raw": "33-31N",
+    "lon_raw": "142-43E",
+    "typed": "33-31 142-43",
+    "local": "1942-07-27 1424(K)",
+    "page": "rg38-74848422/p31",
+    "note": "Aircraft (enemy) (date typed \"27 July\"): Patrol, 15000, 1000, 90 (no time typed; the narrative p23: 1424 K \"Patrol plane sighted on port beam\")",
+    "fix": "hemispheres not typed (N, E); the table types no zone: K, as the narrative of 27 July; time from the narrative"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.7167,
+     33.5167
     ]
    }
   },
@@ -1376,6 +1412,54 @@
     "coordinates": [
      134.2,
      33.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Muroto Zaki",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-08-25T03:00Z",
+    "lat_raw": "33-08N",
+    "lon_raw": "134-14E",
+    "typed": " ",
+    "local": "1942-08-25 1200(I)",
+    "page": "rg38-74848422/p29",
+    "note": "\"A typhoon of moderate intensity passed west of area ... Caused vessel to broach when about 7 miles off Muroto Zaki.\" (25-28 August)",
+    "fix": "placed (assumed): about 7 miles off Muroto Zaki; day and time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.2333,
+     33.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Hachijo",
+    "patrol": 2,
+    "on_track": true,
+    "utc": "1942-08-29T11:00Z",
+    "lat_raw": "33-30N",
+    "lon_raw": "139-40E",
+    "typed": " ",
+    "local": "1942-08-29 2000(I)",
+    "page": "rg38-74848422/p29",
+    "note": "\"Patrolled line between HACHIJO SHIMA and MIKURA SHIMA for two days and one night.\" (29-30 August; departed the patrol area 0002 I on 29 August)",
+    "fix": "placed (assumed): between Hachijo Shima and Mikura Shima; time assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6667,
+     33.5
     ]
    }
   },

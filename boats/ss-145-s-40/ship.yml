@@ -1,0 +1,14 @@
+# USS S-40 (SS-145). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: S-40
+hull: SS-145
+class: S
+kind: submarine
+plain: "an S-class boat of 1923 (the S-1 group): her seventh war patrol, from Brisbane by Nouméa to the Gilberts off Tarawa and Makin and on to Pearl Harbor (19 October - 18 November 1942), with no enemy sighted; her ninth war patrol, from Dutch Harbor by Attu to the northern Kurils off Onekotan, Araido and Paramushiro (12 August - 10 September 1943), where she sighted a large merchant ship with a destroyer escort and a night contact but could not close, and came home early with her main power cables failing"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 14          # surfaced maximum, about 14 kn (S class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 7, name: Seventh War Patrol, dates: 19 Oct 1942 – 18 Nov 1942 }
+    - { n: 9, name: Ninth War Patrol, dates: 12 Aug 1943 – 10 Sep 1943 }

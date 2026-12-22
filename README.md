@@ -6,7 +6,7 @@
 [![The pages](https://img.shields.io/badge/see%20it-on%20the%20site-2b6cb0)](https://erichutchins.github.io/wwii-research-kit/site/)
 
 Where ships and units were in the Second World War, day by day, and what they did, transcribed from the records
-they kept at the time: <!--n:boats-->45<!--/n--> US submarines, <!--n:ships-->26<!--/n--> surface ships, <!--n:army_units-->33<!--/n--> Army units and two Seabee battalions, with the
+they kept at the time: <!--n:boats-->126<!--/n--> US submarines, <!--n:ships-->26<!--/n--> surface ships, <!--n:army_units-->33<!--/n--> Army units and two Seabee battalions, with the
 Japanese, German, British, French and Italian records of the same days beside them where those have been found.
 Every row cites its source, to the page where there is one.
 
@@ -34,7 +34,7 @@ each is.
 
 | Subjects | Dates | Record | How complete |
 |---|---|---|---|
-| <!--n:boats-->45<!--/n--> submarines, <!--n:patrols-->184<!--/n--> war patrols | Sep 1943 – Jun 1945 | War patrol reports | USS BANG's six patrols in full (positions, dives, density layers, attack sheets); <!--n:other_boats-->44<!--/n--> other boats for one or two patrols each, positions and attack sheets |
+| <!--n:boats-->126<!--/n--> submarines, <!--n:patrols-->354<!--/n--> war patrols | Sep 1943 – Jun 1945 | War patrol reports | USS BANG's six patrols in full (positions, dives, density layers, attack sheets); <!--n:other_boats-->125<!--/n--> other boats for one or two patrols each, positions and attack sheets |
 | <!--n:ships-->26<!--/n--> surface ships | Oct 1942 – Oct 1945 | War diaries | Four ships over months (a battleship, an escort carrier, a destroyer, a destroyer escort; South Dakota's 1943 is mostly untranscribed); nineteen ships of Task Force 58 for 5 to 7 April 1945 only |
 | The Pacific submarine force | October 1944 | Its war diary | Where every boat was on 1, 15 and 31 October, and the daily log |
 | <!--n:army_units-->33<!--/n--> Army units | 1940 – 1945 | Morning reports, unit histories and journals | Changes of station only; anti-aircraft batteries and a medical detachment from North Africa to Germany, an armored division and three of its battalions, and others for shorter spans ([`army/`](army/README.md)) |
@@ -126,7 +126,9 @@ labelled UTC.
   observations in the 1940s western Pacific, and today's coastline shows harbour works built since. Harbour
   positions are standard coordinates, not the records', and say so.
 - **Claims are kept as claims.** A sinking a submarine claimed and a loss the Japanese recorded are separate rows,
-  paired in `claims.yml` with the strength of the match in words.
+  paired in `claims.yml` with the strength of the match in words. A patrol's decorations (`awards.yml`) keep their
+  citations' claims as written: the Navy's assessment when the award was made, not JANAC's later credit. They name the
+  commanding officer only; every other award is kept by its kind and the holder's duty aboard.
 
 ## Layout
 
@@ -134,7 +136,7 @@ Hand-edited, the source of truth:
 
 | Folder | What |
 |---|---|
-| `boats/<hull>-<name>/` | A submarine: `ship.yml`, and one `patrol-N/` per war patrol (positions, attack sheets, the Japanese record of her attacks, claims; for BANG also depths, density layers and the FRUPAC radio-intelligence maps) |
+| `boats/<hull>-<name>/` | A submarine: `ship.yml`, and one `patrol-N/` per war patrol (positions, attack sheets, the Japanese record of her attacks, claims, the awards its citations give; for BANG also depths, density layers and the FRUPAC radio-intelligence maps) |
 | `ships/<hull>-<name>/` | A surface ship: `ship.yml`, `positions.csv` from her war diaries, a README |
 | `commands/comsubpac/` | The submarine force's war diary for October 1944 |
 | `convoys/<id>/` | A Japanese convoy: `convoy.md` |

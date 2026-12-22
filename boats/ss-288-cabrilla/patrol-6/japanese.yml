@@ -1,0 +1,117 @@
+# The Japanese record of CABRILLA's Sixth War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Sources, both already transcribed in convoys/: the Navy General Staff's day-by-day summary of escort and
+# anti-submarine events (jacar:C16120660000; convoys/attacked-ships.csv), and the 1st Surface Escort Division's
+# August-November 1944 diary, whose October notes list each ship sunk or damaged by submarines with day, time,
+# position and convoy (jacar:C08030141600 p51-p53) and whose convoy charts mark the losses (p60; convoys/marks.csv).
+# Zone I (Tokyo time) throughout; CABRILLA kept zone H (-8), an hour behind. Nothing in the October summary
+# (jacar:C16120660100 p02-p03) for 6-7 October off north-west Luzon.
+- id: J01
+  source: jacar:C16120660000
+  page: p10
+  ship: Kyokuhō Maru (旭邦丸), tanker, 10,100 tons; No. 2 Sansui Maru (第二山水丸), tanker, 5,200 tons
+  event: torpedoed by a submarine; sunk
+  date: 1944-10-01
+  time: '1100'
+  zone: I
+  place: off the Luzon coast north of Santa Cruz (ルソン島接岸（サンタクルーズ北方）)
+  original: 10-1 1100頃 旭邦丸（B油10100t 重油15000t）第二山水丸（A'油5200t 重油8100t）潜∞ ｜ 沈 0700サンタクルーズ出港 ルソン島接岸北上中
+  translation: >-
+    1 Oct, about 1100: Kyokuhō Maru (B tanker, 10,100 t, fuel oil 15,000 t) and No. 2 Sansui Maru (A' tanker,
+    5,200 t, fuel oil 8,100 t), submarine torpedo attack. Sunk; left Santa Cruz 0700, steaming north along the Luzon coast
+  note: >-
+    The escort division's diary (J02-J04) names the second ship Zuiyō Maru, 7,385 tons, and has No. 2 Sansui Maru
+    sunk on the 6th (J05); the summary seems to join the two days' losses
+- id: J02
+  source: jacar:C08030141600
+  page: p51
+  ship: Kyokuhō Maru (旭邦丸)
+  convoy: MIMA-11
+  event: sank
+  date: 1944-10-01
+  time: '1200'
+  zone: I
+  lat_raw: N1?-??
+  lon_raw: E119-44
+  original: 旭邦丸(10?00) 1日1200 N1?-?? E119-44 ミマ11
+  translation: Kyokuhō Maru (10?00 tons), 1st 1200, convoy MIMA-11 (list of ships sunk by enemy submarines)
+- id: J03
+  source: jacar:C08030141600
+  page: p51
+  ship: Zuiyō Maru (瑞洋丸)
+  convoy: MIMA-11
+  event: sank
+  date: 1944-10-01
+  time: '1200'
+  zone: I
+  lat_raw: N16-1?
+  lon_raw: E119-44
+  original: 瑞洋丸(7385) 1日1200 N16-1? E119-44 ミマ11
+  translation: Zuiyō Maru (7,385 tons), 1st 1200, convoy MIMA-11
+- id: J04
+  source: jacar:C08030141600
+  page: p60
+  ship: Kyokuhō Maru (旭邦丸) and Zuiyō Maru (瑞洋丸)
+  convoy: MIMA-11
+  event: sank
+  date: 1944-10-01
+  time: '1200'
+  zone: I
+  lat_raw: N16-10
+  lon_raw: E119-44
+  original: 1日1200 N16-10 E119-44 旭邦丸 瑞洋丸(沈没)
+  translation: 1st 1200, Kyokuhō Maru, Zuiyō Maru (sunk)
+- id: J05
+  source: jacar:C08030141600
+  page: p52
+  ship: No. 2 Sansui Maru (第2山水丸), 5,154 tons
+  event: sank
+  date: 1944-10-06
+  time: '1500'
+  zone: I
+  lat_raw: N17-30
+  lon_raw: E120-2?
+  original: 第2山水丸(5154) 6日1500 17-30N 120-2?E
+  translation: No. 2 Sansui Maru (5,154 tons), 6th 1500
+  note: >-
+    The convoy column is blank. JANAC reads the same name and tonnage as YAMAMIZU MARU NO 2 (山水 read Yamamizu)
+- id: J06
+  source: jacar:C08030141600
+  page: p60
+  ship: No. 2 Sansui Maru (第2山水丸); Hokurei Maru (北嶺丸)
+  event: sank
+  date: 1944-10-06
+  time: '1500'
+  zone: I
+  lat_raw: N17-30
+  lon_raw: E120-21
+  original: 6日1500 N17-30 E120-21 第2山水丸(沈没) 北嶺丸(中破)
+  translation: 6th 1500, No. 2 Sansui Maru (sunk); Hokurei Maru (moderately damaged)
+  note: >-
+    On the Manila-Takao chart near San Fernando; Hokurei Maru's damage is written under the mark
+- id: J07
+  source: jacar:C08030141600
+  page: p53
+  ship: Hokurei Maru (北嶺丸)
+  convoy: MIMA-11
+  event: torpedoed
+  date: 1944-10-06
+  time: '1500'
+  zone: I
+  place: off Vigan (ビガン沖)
+  original: (中破) 北嶺丸 6日1500 ビガン沖 ミマ11
+  translation: (moderately damaged) Hokurei Maru, 6th 1500 off Vigan, convoy MIMA-11
+- id: J08
+  source: jacar:C08030141600
+  page: p51
+  ship: 701st Air Group, medium attack aircraft from Aparri (701空 アパリ中攻)
+  event: claim
+  date: 1944-10-06
+  time: '1457'
+  zone: I
+  lat_raw: N17-29
+  lon_raw: E120-21
+  original: (4) 701空 アパリ中攻(確實) 6日1457 N17-29 E120-21
+  translation: (4) 701st Air Group, Aparri medium attack aircraft (certain), 6th 1457
+  note: >-
+    A claim to have sunk a submarine, in the diary's list of kills (敵潜撃沈数); the TAMA-28 chart (p59) has the
+    same box at 1459

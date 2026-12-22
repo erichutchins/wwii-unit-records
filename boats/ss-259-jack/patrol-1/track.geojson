@@ -304,6 +304,29 @@
    "type": "Feature",
    "properties": {
     "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1943-06-23T09:00Z",
+    "lat_raw": "34-57-30 N",
+    "lon_raw": "140-00-00 E",
+    "local": "1943-06-23 1900(K)",
+    "page": "rg38-74824730/p14",
+    "note": "Ships sighted: Patrol Trawlers, \"Many sighted at sunset.\" (no time typed)",
+    "fix": "ship-contact positions are the target's; no time typed, sunset assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0,
+     34.9583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
     "ref": "Ship 7",
     "patrol": 1,
     "on_track": false,

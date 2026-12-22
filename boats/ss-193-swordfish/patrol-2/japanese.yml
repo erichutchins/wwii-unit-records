@@ -1,0 +1,47 @@
+# The Japanese record of SWORDFISH's Second War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120656500 for January
+# 1942, C16120656600 for February; convoys/attacked-ships.csv). Zone I (Tokyo time); SWORDFISH's narrative types zone H (-8).
+- id: J01
+  source: jacar:C16120656500
+  page: p03
+  ship: Myōken Maru (妙見丸), auxiliary gunboat
+  event: sank
+  date: 1942-01-24
+  time: '1400'
+  zone: I
+  place: the anchorage north of Kema
+  original: 1400頃 ケマ北方錨地 潜ノ雷撃ヲウク 輸送船 萬城丸 aG 妙見丸 沈没
+  translation: >-
+    About 1400, at the anchorage north of Kema, torpedoed by a submarine: the transport Banjō Maru (?) and the auxiliary
+    gunboat Myōken Maru sunk
+  note: >-
+    The time is typed as about 1400 (頃). 潜 (submarine) and 雷撃 (torpedo attack) are faint. JANAC credits SWORDFISH with
+    MYOKEN MARU, cargo, 4,124 tons, at 1-22N 125-05E on 24 January (janac:6/p47)
+- id: J02
+  source: jacar:C16120656500
+  page: p03
+  ship: Banjō Maru? (萬城丸, the first character uncertain), transport
+  event: sank
+  date: 1942-01-24
+  time: '1400'
+  zone: I
+  place: the anchorage north of Kema
+  original: (the same line as J01)
+  translation: (as J01)
+  note: JANAC credits no boat with a second ship at Kema on 24 January
+- id: J03
+  source: jacar:C16120656600
+  page: p08
+  ship: Hon? Maru (本?丸, name partly illegible), on patrol
+  event: torpedoed; counter-attacked
+  date: 1942-02-19
+  zone: I
+  place: outside Manila Bay
+  original: 本?丸「マニラ」湾外ニテ哨戒中 敵潜ノ雷撃ヲ受ク 反撃 / 爆雷ニテ撃沈
+  translation: >-
+    Hon? Maru, on patrol outside Manila Bay, was torpedoed by an enemy submarine and counter-attacked; result column:
+    sunk (the submarine) by depth charges
+  note: >-
+    The row carries no time and sits in the block that opens with the 0100 landing on southern Bali, 19 February (the
+    day numeral 18 is written above it, 19 below it); convoys/attacked-ships.csv files it under the 18th. No damage
+    to the ship is written

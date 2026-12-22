@@ -1,0 +1,14 @@
+# USS AMBERJACK (SS-219). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: AMBERJACK
+hull: SS-219
+class: Gato
+kind: submarine
+silhouette: gato
+plain: "a Gato-class submarine on her first war patrol, from Pearl Harbor to Bougainville Strait, Kavieng and Espiritu Santo in September and October 1942: she torpedoed Shirogane Maru off Bougainville, sank Senkai Maru after a five-hour chase north of New Ireland and torpedoed the whale factory ship No. 2 Tonan Maru at anchor in Kavieng, then carried aviation gasoline and bombs to Tulagi"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 21          # surfaced maximum, about 21 kn (Gato class); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 3 Sep – 30 Oct 1942, area: "Pearl Harbor by Johnston Island to Kavieng (16 September), Buka and Bougainville Strait (Attack 1 on 18 September north of Buka, Shirogane Maru on 19 September, the grounding of 22 September, Kieta, the cruiser and battleship of 30 September), Tauu and the Kilinailau Islands, Buka Passage, Greenwich Island (5-6 October), Senkai Maru north of New Ireland (7 October), No. 2 Tonan Maru in Kavieng (10 October), Ocean Island (15-16 October), Espiritu Santo (19-22 October), Tulagi with gasoline and bombs (25 October) and Brisbane (30 October)" }

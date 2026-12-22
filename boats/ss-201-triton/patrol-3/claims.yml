@@ -1,0 +1,44 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# TRITON's narrative keeps zone I in the East China Sea; the summaries' times are taken as I.
+# JANAC (janac:6/p53) credits TRITON with an UNKNOWN MARU trawler of 1,000 tons (estimated) on 23 April at 28-22N
+# 153-18E, 'probably sunk' (janac:4/p31: Attack 1, the gun attack), and with I 164 (1,635 tons) on 17 May at 29-25N
+# 134-09E (janac:3/p2: Attack 8); neither has a Japanese record here.
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    TRITON fired two torpedoes at the leading freighter of a six-ship convoy with two torpedo-boat escorts at 0848 I
+    on 1 May near 28-06N 123-47E and hit (narrative p08); eight depth charges followed at 0855. The summary has
+    Calcutta Maru torpedoed at 0845, 240 miles 035° from Keelung, and her escort claiming the submarine sunk
+  janac:
+    - &calcutta {ship: CALCUTTA MARU, date: 1942-05-01, type: Passenger-Cargo, tons: "5,339", lat_raw: 28-07N,
+       lon_raw: 123-45E, agent: United States Submarine, probable: false, ref: janac:4/p31, appendix: janac:6/p53}
+- attack: Attack 3
+  record: J01
+  relation: probable
+  note: >-
+    TRITON came back to the damaged freighter, 'drifting to northwestward', and hit her with a stern torpedo at 1425 I;
+    'At 1645(I) freighter sank' (narrative p10). The summary has Calcutta Maru sinking at 1500
+  janac: [*calcutta]
+- attack: Attack 5
+  record: J03
+  relation: possible
+  note: >-
+    TRITON fired two torpedoes at the last, 'very large' ship of a second convoy at 0259 I on 6 May near 28-42N
+    123-50E and heard at least one hit (narrative p13). The summary has the Army transport Taigen Maru torpedoed and
+    sunk at 28-40N 124-0E, within ten miles, but at 0800, five hours later. JANAC gives TAIGEN MARU the position of
+    Attack 6 and TAIEI MARU this one
+  janac:
+    - {ship: TAIGEN MARU, date: 1942-05-06, type: Passenger-Cargo, tons: "5,660", lat_raw: 28-19N, lon_raw: 123-33E,
+       agent: United States Submarine, probable: false, ref: janac:4/p31, appendix: janac:6/p53}
+- attack: Attack 6
+  record: J02
+  relation: hit
+  note: >-
+    At 0613 I on 6 May at 28-19N 123-28E TRITON fired two torpedoes at the third freighter and two at the fourth of
+    the same convoy, and one hit the first target (narrative p14); she had sunk by 0720. The summary has the Army
+    transport Taiei Maru torpedoed and sunk at 0621 at 28-0N 123-37E. JANAC's appendix gives TAIGEN MARU 28-19N
+    123-38E and TAIEI MARU 28-42N 123-50E, the other way round from the summary
+  janac:
+    - {ship: TAIEI MARU, date: 1942-05-06, type: Cargo, tons: "2,209", lat_raw: 28-42N, lon_raw: 123-50E,
+       agent: United States Submarine, probable: false, ref: janac:4/p31, appendix: janac:6/p53}

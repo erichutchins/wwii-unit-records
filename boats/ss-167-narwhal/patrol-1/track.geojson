@@ -1,0 +1,855 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1942-02-02T22:30Z",
+    "end": "1942-03-28T22:30Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.35
+     ],
+     [
+      -161.8333,
+      23.6667
+     ],
+     [
+      -177.35,
+      28.2
+     ],
+     [
+      -177.35,
+      28.2
+     ],
+     [
+      166.6167,
+      19.5333
+     ],
+     [
+      166.7667,
+      19.4167
+     ],
+     [
+      166.8167,
+      19.3
+     ],
+     [
+      166.5667,
+      19.2167
+     ],
+     [
+      166.6167,
+      19.1333
+     ],
+     [
+      141.9167,
+      29.0
+     ],
+     [
+      138.25,
+      28.9167
+     ],
+     [
+      131.6667,
+      28.8333
+     ],
+     [
+      129.6667,
+      28.95
+     ],
+     [
+      129.1667,
+      28.6167
+     ],
+     [
+      128.1667,
+      28.75
+     ],
+     [
+      128.6167,
+      27.6833
+     ],
+     [
+      129.9167,
+      27.95
+     ],
+     [
+      133.0,
+      28.7167
+     ],
+     [
+      -171.9333,
+      25.0
+     ],
+     [
+      -167.7167,
+      23.6
+     ],
+     [
+      -163.5833,
+      22.1167
+     ],
+     [
+      -160.5333,
+      21.4167
+     ],
+     [
+      -157.9667,
+      21.35
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "left Pearl Harbor",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-02T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-02-02 1200(WX)",
+    "page": "rg38-134361636/p03",
+    "note": "'February 2 - Left Base.'",
+    "fix": "placed at Pearl Harbor (assumed); no time typed, noon assumed; zone WX (William Xray) from 3 Feb"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-03T21:45Z",
+    "lat_raw": "23-40N",
+    "lon_raw": "161-50W",
+    "typed": "23-40 N 161-50 W",
+    "local": "1942-02-03 1115(WX)",
+    "page": "rg38-134361636/p18",
+    "note": "'U.S. Navy Patrol Bomber.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -161.8333,
+     23.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "alongside Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-07T19:56Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-21W",
+    "typed": " ",
+    "local": "1942-02-07 0756(Y)",
+    "page": "rg38-134361636/p04",
+    "note": "'0756 Yoke, in coming alongside dock at Midway ... The ship grounded gently on the sand bottom at the head of the dock.'",
+    "fix": "placed at the Midway pier, Sand Island (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.35,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "departed Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-08T03:27Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-21W",
+    "typed": " ",
+    "local": "1942-02-07 1527(Y)",
+    "page": "rg38-134361636/p04",
+    "note": "'1527 Yoke departed Midway.'",
+    "fix": "placed at the Midway pier, Sand Island (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.35,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "15 miles north of Wake",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-14T08:00Z",
+    "lat_raw": "19-32N",
+    "lon_raw": "166-37E",
+    "typed": " ",
+    "local": "1942-02-14 1900(L)",
+    "page": "rg38-134361636/p05",
+    "note": "'Surfaced that night about fifteen miles north of Wake.'",
+    "fix": "placed 15 miles north of Wake, taken as 19-17N 166-37E; no time typed, 1900 assumed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6167,
+     19.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "12 miles northeast of Wake",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-14T19:33Z",
+    "lat_raw": "19-25N",
+    "lon_raw": "166-46E",
+    "typed": " ",
+    "local": "1942-02-15 0633(L)",
+    "page": "rg38-134361636/p05",
+    "note": "'0633 Love sighted sampan in position about 12 miles northeast of Wake on southerly course.'",
+    "fix": "placed 12 miles northeast of Wake, taken as 19-17N 166-37E (assumed); the narrative gives the sampan's position, taken as hers"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.7667,
+     19.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 1",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-02-14T19:33Z",
+    "lat_raw": "19-25N",
+    "lon_raw": "166-46E",
+    "typed": " ",
+    "local": "1942-02-15 0633(L)",
+    "page": "rg38-134361636/p17",
+    "note": "'12 Miles N.E. of Wake ... Sampan with foremast with crow's nest.'",
+    "fix": "placed 12 miles northeast of Wake, taken as 19-17N 166-37E (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.7667,
+     19.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Wake water tank 10 miles west",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-14T21:52Z",
+    "lat_raw": "19-18N",
+    "lon_raw": "166-49E",
+    "typed": " ",
+    "local": "1942-02-15 0852(L)",
+    "page": "rg38-134361636/p05",
+    "note": "'0852 Love sighted water tank on Wake Island distance about ten miles to westward.'",
+    "fix": "placed 10 miles east of the water tank on Wake Island (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.8167,
+     19.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "southwest of Wake boat landing",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-15T08:00Z",
+    "lat_raw": "19-13N",
+    "lon_raw": "166-34E",
+    "typed": " ",
+    "local": "1942-02-15 1900(L)",
+    "page": "rg38-134361636/p05",
+    "note": "'Surfaced after dark about 8000 yards southwest of boat landing area.'",
+    "fix": "placed 4 miles southwest of the boat landing, south coast of Wake; no time typed, 1900 assumed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.5667,
+     19.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "9 miles south of Wake",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-15T19:00Z",
+    "lat_raw": "19-08N",
+    "lon_raw": "166-37E",
+    "typed": " ",
+    "local": "1942-02-16 0600(L)",
+    "page": "rg38-134361636/p06",
+    "note": "'Dove in position estimated about nine miles south of island'",
+    "fix": "placed 9 miles south of Wake; dived at dawn, no time typed, 0600 assumed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6167,
+     19.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-02-16T04:00Z",
+    "lat_raw": "19-17N",
+    "lon_raw": "166-37E",
+    "typed": " ",
+    "local": "1942-02-16 1500(L)",
+    "page": "rg38-134361636/p18",
+    "note": "'Over Wake Island ... Appeared to be type 93 LIBM conducting training exercises.'",
+    "fix": "the planes' place, over Wake; she was about 4,000 yards offshore (p06)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6167,
+     19.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "blinker light sighted",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-25T10:30Z",
+    "lat_raw": "29-00N",
+    "lon_raw": "141-55E",
+    "typed": "29\u00b0-00'N 141\u00b0-55'E",
+    "local": "1942-02-25 1930(I)",
+    "page": "rg38-134361636/p07",
+    "note": "'At 1930 Inter, in Latitude 29-00N Longitude 141-55E a blinker signal light was sighted about 1200 yards on the port beam.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.9167,
+     29.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 2",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-02-25T10:30Z",
+    "lat_raw": "29-00N",
+    "lon_raw": "141-55E",
+    "typed": "29-00 N 141-55 E",
+    "local": "1942-02-25 1930(I)",
+    "page": "rg38-134361636/p17",
+    "note": "'Apparently a small patrol boat - only blinking light could be seen.'",
+    "fix": "the table types 0930; the narrative (p07) has the light at 1930 Inter"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.9167,
+     29.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 3",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-02-27T14:40Z",
+    "lat_raw": "28-55N",
+    "lon_raw": "138-15E",
+    "typed": "28-55 N 138-15 E",
+    "local": "1942-02-27 2340(I)",
+    "page": "rg38-134361636/p17",
+    "note": "'Tanker estimated about 7000 tons. Compares with KIYO MARU silhouette'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.25,
+     28.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-02-27T15:08Z",
+    "lat_raw": "28-55N",
+    "lon_raw": "138-15E",
+    "typed": "28\u00b0-55'N 138\u00b0-15'E",
+    "local": "1942-02-28 0008(I)",
+    "page": "rg38-134361636/p08",
+    "note": "'0008 Inter, attack No. 1, Latitude 28-55N Longitude 138-15E, fired two torpedoes ... Two heavy explosions and a sharp crack were heard. Ship was seen to settle and take heavy list'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.25,
+     28.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "D.R. position",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-02T17:30Z",
+    "lat_raw": "28-50N",
+    "lon_raw": "131-40E",
+    "typed": "28\u00b0-50'N 131\u00b0-40'E",
+    "local": "1942-03-03 0230(I)",
+    "page": "rg38-134361636/p09",
+    "note": "'Ship's position by D.R. was then latitude 28-50N Longitude 131-40E. This is 115 miles southeast of Suwanose Shima'",
+    "fix": "dead reckoning; no fix since 0410 I on 1 March"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.6667,
+     28.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "27 miles north of Amami",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-03T21:00Z",
+    "lat_raw": "28-57N",
+    "lon_raw": "129-40E",
+    "typed": " ",
+    "local": "1942-03-04 0600(I)",
+    "page": "rg38-134361636/p10",
+    "note": "'Dived in position 27 miles north of Amami and proceeded westward submerged'",
+    "fix": "placed 27 miles north of the northern end of Amami O Shima, taken as 28-30N 129-40E; dived at dawn, no time typed, 0600 assumed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.6667,
+     28.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 4",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-03-04T00:50Z",
+    "lat_raw": "29-05N",
+    "lon_raw": "129-34E",
+    "typed": "29-05 N 129-34 E",
+    "local": "1942-03-04 0950(I)",
+    "page": "rg38-134361636/p17",
+    "note": "'Small coal burning coastal steamer. Estimated 1500 tons.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.5667,
+     29.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 5",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-03-04T14:16Z",
+    "lat_raw": "28-37N",
+    "lon_raw": "129-10E",
+    "typed": "28-37 N 129-10 E",
+    "local": "1942-03-04 2316(I)",
+    "page": "rg38-134361636/p17",
+    "note": "'Freighter estimated 5000 tons. ... style that of Rokko Maru'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.1667,
+     28.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-04T14:40Z",
+    "lat_raw": "28-37N",
+    "lon_raw": "129-10E",
+    "typed": "28\u00b0-37'N 129\u00b0-10'E",
+    "local": "1942-03-04 2340(I)",
+    "page": "rg38-134361636/p10",
+    "note": "'At 2340, attack No. 2, Latitude 28-37N, Longitude 129-10E, fired longitudinal spread of four torpedoes. Two explosions heard 35 seconds after firing. ... At 2354 ship was observed to sink through periscope.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.1667,
+     28.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dived East China Sea",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-04T20:30Z",
+    "lat_raw": "28-45N",
+    "lon_raw": "128-10E",
+    "typed": "28\u00b0-45'N 128\u00b0-10'E",
+    "local": "1942-03-05 0530(I)",
+    "page": "rg38-134361636/p10",
+    "note": "'At 0530 dived in Latitude 28-45N, Longitude 128-10E and commenced submerged patrol. This position will be the high water mark of our advance into the East China Sea'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.1667,
+     28.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 6",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-03-05T14:48Z",
+    "lat_raw": "27-58N",
+    "lon_raw": "128-25E",
+    "typed": "27-58 N 128-25 E",
+    "local": "1942-03-05 2348(I)",
+    "page": "rg38-134361636/p17",
+    "note": "'Two DD apparently patrolling. Type not distinguished.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.4167,
+     27.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dived west of Tokuno Shima",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-05T20:18Z",
+    "lat_raw": "27-41N",
+    "lon_raw": "128-37E",
+    "typed": "27\u00b0-41'N 128\u00b0-37'E",
+    "local": "1942-03-06 0518(I)",
+    "page": "rg38-134361636/p11",
+    "note": "'At 0518 dived in position Latitude 27-41N, Longitude 128-37E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.6167,
+     27.6833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dived east of Kikai Shima",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-06T21:00Z",
+    "lat_raw": "27-57N",
+    "lon_raw": "129-55E",
+    "typed": "25\u00b0-57'N 129\u00b0-55'E",
+    "local": "1942-03-07 0600(I)",
+    "page": "rg38-134361636/p11",
+    "note": "'Dived in position Latitude 25-57N, Longitude 129-55E to patrol routes east of Kikai Shima. At 1006 Inter sighted Kikai Jima.'",
+    "fix": "latitude typed 25 is 140 miles south of Kikai Shima (28-19N 130-00E), which she sighted at 1006; 27 meant; dived at dawn, no time typed, 0600 assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.9167,
+     27.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ship 7",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-03-08T17:51Z",
+    "lat_raw": "28-43N",
+    "lon_raw": "133-00E",
+    "typed": "28-43 N 133-00 E",
+    "local": "1942-03-09 0251(I)",
+    "page": "rg38-134361636/p17",
+    "note": "'One enemy CV resembling SORYU class. 2 enemy DD either AMAGIRI or SHINONOME class.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.0,
+     28.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-08T18:16Z",
+    "lat_raw": "28-43N",
+    "lon_raw": "133-00E",
+    "typed": "28\u00b0-43'N 133\u00b0-00'E",
+    "local": "1942-03-09 0316(I)",
+    "page": "rg38-134361636/p12",
+    "note": "'0316 Inter, attack No. 3, Latitude 28-43N, Longitude 133-00E, fired two after torpedoes at enemy carrier. No explosions heard results believed negative.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.0,
+     28.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-25T18:09Z",
+    "lat_raw": "25-00N",
+    "lon_raw": "171-56W",
+    "typed": "25\u00b0-00'N 171\u00b0-56'W",
+    "local": "1942-03-25 0609(Y)",
+    "page": "rg38-134361636/p14",
+    "note": "'0609 Yoke sighted two PBY patrol planes, Latitude 25-00N, Longitude 171-56W on course 290T.'",
+    "fix": "the position is the boat's (her course 290)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -171.9333,
+     25.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-26T20:53Z",
+    "lat_raw": "23-36N",
+    "lon_raw": "167-43W",
+    "typed": "23\u00b0-36'N 167\u00b0-43'W",
+    "local": "1942-03-26 0953(X)",
+    "page": "rg38-134361636/p14",
+    "note": "'0953 Xray, latitude 23-36N, Longitude 167-43W sighted PBY patrol plane about four miles to southeastward'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -167.7167,
+     23.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "air",
+    "ref": "Air 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-27T18:40Z",
+    "lat_raw": "22-07N",
+    "lon_raw": "163-35W",
+    "typed": "22\u00b0-07'N 163\u00b0-35'W",
+    "local": "1942-03-27 0740(X)",
+    "page": "rg38-134361636/p15",
+    "note": "'0740 Xray, Latitude 22-07N, Longitude 163-35W sighted PBY patrol plane slightly on starboard bow at about four miles'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -163.5833,
+     22.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Kaula to northward",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-28T08:25Z",
+    "lat_raw": "21-25N",
+    "lon_raw": "160-32W",
+    "typed": " ",
+    "local": "1942-03-27 2125(X)",
+    "page": "rg38-134361636/p15",
+    "note": "'2125 Xray sighted Kaula to northward.'",
+    "fix": "placed 15 miles south of Kaula Island (21-40N 160-32W) (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -160.5333,
+     21.4167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrived Pearl Harbor",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-03-28T22:30Z",
+    "lat_raw": "21-21N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-03-28 1200(WX)",
+    "page": "rg38-134361636/p15",
+    "note": "'proceeded to Pearl Harbor zig-zagging.'",
+    "fix": "placed at Pearl Harbor; the report's period ends 28 March, no arrival time typed, noon assumed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.35
+    ]
+   }
+  }
+ ]
+}

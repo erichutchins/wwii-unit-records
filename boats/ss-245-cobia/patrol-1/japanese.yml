@@ -1,0 +1,53 @@
+# The Japanese record of COBIA's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's day-by-day summary of escort and anti-submarine events, July 1944
+# (jacar:C16120659800; its ship losses also in convoys/attacked-ships.csv). Zone I (Tokyo time), which COBIA also kept
+# in her area. The summary has nothing for 9 July (Attack 1), 13 July (Attack 2, the ship JANAC lists as TAISHI MARU),
+# 20 July (Gun Attack 2) or 5 August (Attack 6, a day of carrier strikes on the Bonins, jacar:C16120659900 p01-p02).
+# The 1st Surface Escort Division's convoy charts (convoys/marks.csv) do not cover the Bonin route.
+- id: J01
+  source: jacar:C16120659800
+  page: p06
+  ship: Daiichi Unkai Maru (第一雲海丸), 851 tons (as written)
+  event: status
+  date: 1944-07-17
+  time: 夜
+  zone: I
+  place: north-west of Chichi Jima (父島西北方)
+  original: 15日東京湾ヲ出航セル第一雲海丸(B 851t 小型機材共(?)他)ハ父島西北方ニ於テ護衛ノ消息不明トナレリ … 被雷沈没セル疑アリ
+  translation: >-
+    Daiichi Unkai Maru (B, 851 t, small equipment and other (cargo)), which left Tokyo Bay on the 15th, has been out of
+    touch north-west of Chichi Jima … suspected torpedoed and sunk
+  note: >-
+    Entered under the night (夜) of the 17th; the ship is missing, not reported sunk. A pencil note in the margin, partly legible, begins '7-18?' and names a
+    雲海丸. 一 (one) and 十 (ten) are close in this hand; JANAC lists UNKAI MARU NO 10, 855 tons, on 18 July
+- id: J02
+  source: jacar:C16120659800
+  page: p06
+  ship: Nisshū Maru (日?丸), Army-chartered (A徴), 7,785 tons
+  event: torpedoed
+  date: 1944-07-18
+  time: '0705'
+  zone: I
+  place: about 150 nm north-west of Chichi Jima (父島ノNW 150′附近)
+  original: 日?丸(A徴 7785t 陸軍部隊 戦車 火砲等搭載)ハ父島ノNW 150′附近ニ於テ敵潜ノ雷撃ヲ受ク … 沈没
+  translation: >-
+    Nisshū Maru (Army-chartered, 7,785 t, carrying Army troops, tanks, guns etc.) torpedoed by an enemy submarine about
+    150 nm north-west of Chichi Jima … sunk
+  note: >-
+    The second character of the name is unclear in the pencil; JANAC's NISSHU MARU has the same tonnage
+- id: J03
+  source: jacar:C16120659800
+  page: p06
+  ship: Kaibōkan No. 4 (CD4)
+  event: claim
+  date: 1944-07-18
+  time: '0659'
+  zone: I
+  place: north-west of Chichi Jima (父島北西方)
+  original: CD4ハ父島北西方ニ於テ日?丸ヲ護衛(?)セルモ潜ヲ探知攻撃 … 重油 広範囲ニ拡大スルヲ認ム 戦果確実(?)
+  translation: >-
+    CD4, escorting Nisshū Maru north-west of Chichi Jima, detected and attacked a submarine … saw heavy oil spreading
+    over a wide area; result certain(?)
+  note: >-
+    The escort's hunt for the boat that sank J02, with a kill claimed from the oil. COBIA was not lost; she logged 48
+    close charges and 22 more distant after Attack 4 (p12). Left unpaired in claims.yml, as a hunt, not a loss

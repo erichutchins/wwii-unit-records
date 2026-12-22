@@ -1,0 +1,18 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# JANAC credits CREVALLE with three ships off Henashi Saki (janac:4/p91, appendix janac:6/p11): HOKUTO MARU (9 June,
+# Attack 1, at the report's own position), DAIKI MARU (10 June, Attack 3, at its position) and HAKUSAN MARU (11 June,
+# Attack 4B; the full list gives 40-43N 139-51E, the report's position, where the appendix types 40-34N). Only the first
+# has an entry in the Naval General Staff's summaries, so Attacks 3 and 4B are not paired here. Attack 10 (22 June, a
+# warship of about 1,500 tons, claimed sunk and credited in the Navy Cross citation as "a valuable combatant unit") has
+# neither a JANAC credit nor a Japanese entry. Gun Action 1 (13 June, two luggers off Motsuta Saki) has neither.
+- attack: Torpedo Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    Two Mark 18 torpedoes at 2151 I on 9 June at 40-54N 139-48E, at a 2,300-ton engines-aft freighter running south
+    unescorted; two hits, a loud explosion at 2205 and only a pall of smoke where the target had been (p08-p09). The
+    summary has ? Maru torpedoed and sunk at the western entrance of the Tsugaru Strait on the 9th, about 40 nm north
+    of the attack; JANAC credits CREVALLE with HOKUTO MARU at her position the same day
+  janac:
+    - {ship: HOKUTO MARU, date: 1945-06-09, type: Cargo, tons: "2,215", lat_raw: 40-54N, lon_raw: 139-48E,
+       agent: CREVALLE, probable: false, ref: janac:4/p91, appendix: janac:6/p11}

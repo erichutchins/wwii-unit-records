@@ -182,6 +182,30 @@
   {
    "type": "Feature",
    "properties": {
+    "kind": "air",
+    "ref": "Air 1",
+    "patrol": 10,
+    "on_track": false,
+    "utc": "1944-05-08T02:00Z",
+    "lat_raw": "13-27N",
+    "lon_raw": "144-38E",
+    "typed": " ",
+    "local": "1944-05-08 1200(K)",
+    "page": "rg38-74848422/p294",
+    "note": "Aircraft contacts (date typed \"May 8\"): PORT APRA: Various, Various, P; \"Many planes sighted throughout day over harbor.\" (no time typed)",
+    "fix": "placed at Port Apra, Guam (the table names the place, no position); time not typed, noon assumed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.6333,
+     13.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "kind": "ship",
     "ref": "Ship 2",
     "patrol": 10,

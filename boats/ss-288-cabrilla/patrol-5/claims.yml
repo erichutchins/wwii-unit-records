@@ -1,0 +1,16 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# CABRILLA kept zone H (-8); the Japanese record keeps zone I (-9). JANAC (janac:6/p9) credits her with MAYA MARU
+# alone for this patrol (17 Jul, 3,145 tons, 7-40N 122-03E, janac:4/p63), at Attack 2's form position. Attack 1
+# (1729 H 16 July, 8-15N 122-50E, an AP claimed sunk) has no Japanese record and no JANAC credit, so it is not
+# paired; the citations' "convoy of four ships" and 27,900 tons rest on her own claims.
+- attack: Attack 2
+  record: J01
+  relation: hit
+  note: >-
+    CABRILLA fired ten torpedoes on the surface at 0128 H (0228 I) on 17 July at the convoy she had chased down the
+    coast from Sindangan Bay, and claimed an AO and an AK sunk and a second AK damaged (p45). The summary has Maya Maru
+    torpedoed and sunk at 0230 I about 60 nm north of Zamboanga, two minutes later; her form position, 7-40N 122-03E,
+    is about 50 nm NNW of Zamboanga
+  janac:
+    - {ship: MAYA MARU, date: 1944-07-17, type: Passenger-Cargo, tons: "3,145", lat_raw: 7-40N, lon_raw: 122-03E,
+       agent: CABRILLA, probable: false, ref: janac:4/p63, appendix: janac:6/p9}

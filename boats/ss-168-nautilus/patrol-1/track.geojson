@@ -1,0 +1,1031 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "track",
+    "patrol": 1,
+    "start": "1942-05-24T18:30Z",
+    "end": "1942-07-11T21:00Z"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -157.9667,
+      21.3667
+     ],
+     [
+      -179.4167,
+      30.0
+     ],
+     [
+      -179.4,
+      30.0167
+     ],
+     [
+      -179.3833,
+      30.05
+     ],
+     [
+      -179.2833,
+      30.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      -177.3667,
+      28.2
+     ],
+     [
+      141.825,
+      34.5417
+     ],
+     [
+      140.9167,
+      34.7167
+     ],
+     [
+      140.3833,
+      34.8
+     ],
+     [
+      140.3667,
+      34.8
+     ],
+     [
+      140.05,
+      34.6167
+     ],
+     [
+      140.3333,
+      34.325
+     ],
+     [
+      140.4333,
+      34.5667
+     ],
+     [
+      140.4333,
+      34.5667
+     ],
+     [
+      139.9167,
+      34.5333
+     ],
+     [
+      140.1333,
+      34.6333
+     ],
+     [
+      139.9333,
+      34.5167
+     ],
+     [
+      139.9333,
+      34.6667
+     ],
+     [
+      140.2167,
+      34.5667
+     ],
+     [
+      145.2,
+      35.1667
+     ],
+     [
+      -179.6167,
+      29.0833
+     ],
+     [
+      -167.9333,
+      23.825
+     ],
+     [
+      -162.2667,
+      22.8167
+     ],
+     [
+      -157.9667,
+      21.3667
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "departed Pearl Harbor",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-05-24T18:30Z",
+    "lat_raw": "21-22N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-05-24 0900(VW)",
+    "page": "rg38-74827528/p35",
+    "note": "'Underway from Submarine Base. U.S.S. WASMUTH escorted this vessel until dark.'",
+    "fix": "Pearl Harbor, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.3667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "NAUTILUS position 4 June",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-04T19:10Z",
+    "lat_raw": "30-00N",
+    "lon_raw": "179-25W",
+    "typed": "30 - 00 N 179 - 25 W.",
+    "local": "1942-06-04 0710(Y)",
+    "page": "rg38-74827528/p35",
+    "note": "'Sighted bombing on bearing 331\u00b0T. NAUTILUS position Lat. 30 - 00 N, Long. 179 - 25 W. Changed course to 340\u00b0T and went to battle stations submerged.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -179.4167,
+     30.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ships 4 June 0800",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-06-04T20:00Z",
+    "lat_raw": "30-00N",
+    "lon_raw": "179-25W",
+    "typed": "Lat. 30-00 N. Long. 179-25 W.",
+    "local": "1942-06-04 0800(Y)",
+    "page": "rg38-74827528/p46",
+    "note": "Description of enemy vessels: 'One cruiser of Jintsu class, one BB of Ise class, two cruisers of Yubari class', 250 T. and various, 25 knots.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -179.4167,
+     30.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 1",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-04T20:25Z",
+    "lat_raw": "30-01N",
+    "lon_raw": "179-24W",
+    "typed": " ",
+    "local": "1942-06-04 0825(Y)",
+    "page": "rg38-74827528/p36",
+    "note": "'Fired #1 tube at battleship followed by #2 tube with a 1\u00b0 right offset. After firing #2 it was found that #1 had not fired.' Range about 4,500 yards; attack table (p48): one torpedo, track 80 S, BB of ISE class, results not observed.",
+    "fix": "near the 0710 and 0800 positions, placed (assumed); the report gives no position for the attack"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -179.4,
+     30.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ships 4 June 0900",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-06-04T21:00Z",
+    "lat_raw": "30-05N",
+    "lon_raw": "179-22W",
+    "typed": "Lat.30-05 N. Long.179-22 W.",
+    "local": "1942-06-04 0900(Y)",
+    "page": "rg38-74827528/p46",
+    "note": "Description of enemy vessels: 'One CV of Soryu class', 250 T. and various. The narrative: 'Carrier was distant 16000 yards and was changing course continuously' (p36).",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -179.3667,
+     30.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 2",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-04T21:10Z",
+    "lat_raw": "30-03N",
+    "lon_raw": "179-23W",
+    "typed": " ",
+    "local": "1942-06-04 0910(Y)",
+    "page": "rg38-74827528/p36",
+    "note": "'When cruiser reached 2500 yards fired #? torpedo tube. Cruiser was observed to change course.' Attack table (p48): one torpedo at a JINTSU class CL, results not observed.",
+    "fix": "between the 0800 and 0900 targets' positions, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -179.3833,
+     30.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ships 4 June 1029",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-06-04T22:29Z",
+    "lat_raw": "30-13N",
+    "lon_raw": "179-18W",
+    "typed": "Lat.30-13 N. Long.179-18 W.",
+    "local": "1942-06-04 1029(Y)",
+    "page": "rg38-74827528/p46",
+    "note": "Description of enemy vessels: 'One CV of Soryu class, one cruiser of Jintsu class, one cruiser of Yubari class', 50 T., speed 0.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -179.3,
+     30.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Burning carrier",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-06-04T23:45Z",
+    "lat_raw": "30-13N",
+    "lon_raw": "179-17W",
+    "typed": "30\u00b0-13' N. 179\u00b017' W.",
+    "local": "1942-06-04 1145(Y)",
+    "page": "rg38-74827528/p37",
+    "note": "'Identified the source of smoke as a burning carrier. The carrier was still about 8 miles away and was in latitude 30\u00b0-13' N., Longitude 179\u00b017' W.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -179.2833,
+     30.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 3",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-05T01:59Z",
+    "lat_raw": "30-12N",
+    "lon_raw": "179-17W",
+    "typed": " ",
+    "local": "1942-06-04 1359(Y)",
+    "page": "rg38-74827528/p37",
+    "note": "'Fired three torpedoes at the carrier from periscope depth ... Mean run of torpedoes was 2700 yards ... Red flames appeared along the length of the ship from the bow to amidships.' The narrative names her a carrier of the SORYU class; attack table (p48): three torpedoes, 3 hits.",
+    "fix": "about 2,700 yards from the burning carrier's 1145 position, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -179.2833,
+     30.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrived Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-08T07:30Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1942-06-07 1930(Y)",
+    "page": "rg38-74827528/p38",
+    "note": "'Arrived Midway, fueled, moved four torpedoes from after room to forward room.'",
+    "fix": "Midway, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "departed Midway",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-10T06:00Z",
+    "lat_raw": "28-12N",
+    "lon_raw": "177-22W",
+    "typed": " ",
+    "local": "1942-06-09 1800(Y)",
+    "page": "rg38-74827528/p38",
+    "note": "'Departed Midway for patrol area. Made trim dive.'",
+    "fix": "Midway, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3667,
+     28.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "dived 20 June",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-20T06:30Z",
+    "lat_raw": "34-32.5N",
+    "lon_raw": "141-49.5E",
+    "typed": "34 - 32.5 141 - 49.5 E.",
+    "local": "1942-06-20 1530(I)",
+    "page": "rg38-74827528/p39",
+    "note": "'Nothing in sight but thinking this might be submarine dived lat. 34 - 32.5 long. 141 - 49.5 E.' (times typed INT)",
+    "fix": "the narrative's INT taken as zone I"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.825,
+     34.5417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Two ships 20 June",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-06-20T07:45Z",
+    "lat_raw": "34-32.5N",
+    "lon_raw": "141-49.5E",
+    "typed": "Lat.34-32.5N. Long.141-49.5E.",
+    "local": "1942-06-20 1645(I)",
+    "page": "rg38-74827528/p46",
+    "note": "Description of enemy vessels: 'Two ships resembling the raider Narvik', 290 T., 10 knots.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.825,
+     34.5417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged 21 June",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-20T18:46Z",
+    "lat_raw": "34-43N",
+    "lon_raw": "140-55E",
+    "typed": "34 - 43 140 - 55 E.",
+    "local": "1942-06-21 0346(I)",
+    "page": "rg38-74827528/p39",
+    "note": "'Submerged latitude 34 - 43, longitude 140 - 55 E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.9167,
+     34.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged 22 June",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-21T18:45Z",
+    "lat_raw": "34-48N",
+    "lon_raw": "140-23E",
+    "typed": "34 - 48 N. 140 - 23 E.",
+    "local": "1942-06-22 0345(I)",
+    "page": "rg38-74827528/p39",
+    "note": "'Submerged latitude 34 - 48 N., longitude 140 - 23 E. Periscope patrol.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3833,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Destroyer 22 June",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-06-22T02:25Z",
+    "lat_raw": "34-48N",
+    "lon_raw": "140-22E",
+    "typed": "Lat.34-48 N. Long.140-22 E.",
+    "local": "1942-06-22 1125(I)",
+    "page": "rg38-74827528/p46",
+    "note": "Description of enemy vessels: 'Large DD. Similiar Shinonome', 221 T., 16 knots.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3667,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 4",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-22T02:33Z",
+    "lat_raw": "34-48N",
+    "lon_raw": "140-22E",
+    "typed": " ",
+    "local": "1942-06-22 1133(I)",
+    "page": "rg38-74827528/p39",
+    "note": "'One torpedo was fired ... Sound tracked torpedo to target and torpedo room reported hit. Seven minutes after torpedo was fired a loud explosion was heard and felt throughout ship ... In the opinion of the commanding officer a hit was made on this destroyer and she sank at 1210 INT.'",
+    "fix": "at the destroyer's 1125 position, about 1,000 yards off, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3667,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Sampan 22 June",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-06-22T08:22Z",
+    "lat_raw": "34-55N",
+    "lon_raw": "140-18E",
+    "typed": "Lat.34-55 N. Long.140-18 E.",
+    "local": "1942-06-22 1722(I)",
+    "page": "rg38-74827528/p46",
+    "note": "Description of enemy vessels: 'Sampan about 1500 tons, clipper bow', 060 T., 7 knots.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3,
+     34.9167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged 23 June",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-22T18:45Z",
+    "lat_raw": "34-37N",
+    "lon_raw": "140-03E",
+    "typed": "34 - 37 140 - 03 E.",
+    "local": "1942-06-23 0345(I)",
+    "page": "rg38-74827528/p40",
+    "note": "'Submerged latitude 34 - 37, longitude 140 - 03 E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.05,
+     34.6167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged 24 June",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-23T18:45Z",
+    "lat_raw": "34-19.5N",
+    "lon_raw": "140-20E",
+    "typed": "34 - 19.5 140 - 20 E.",
+    "local": "1942-06-24 0345(I)",
+    "page": "rg38-74827528/p40",
+    "note": "'Submerged latitude 34 - 19.5, longitude 140 - 20 E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3333,
+     34.325
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Tanker 25 June",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-06-24T18:30Z",
+    "lat_raw": "34-34N",
+    "lon_raw": "140-26E",
+    "typed": "Lat.34-34 N. Long.140-26 E.",
+    "local": "1942-06-25 0330(I)",
+    "page": "rg38-74827528/p46",
+    "note": "Description of enemy vessels: 'One tanker at least 10,000 tons with large DD as escort', 310 T., 11 knots.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4333,
+     34.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 5",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-24T18:45Z",
+    "lat_raw": "34-34N",
+    "lon_raw": "140-26E",
+    "typed": " ",
+    "local": "1942-06-25 0345(I)",
+    "page": "rg38-74827528/p40",
+    "note": "'Fired two torpedoes at this large ship and went deep because depth charges were getting closer. Sound tracked torpedoes to target then reported rumbling sound and crackling noise and screws stopped.'",
+    "fix": "at the tanker's 0330 position, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4333,
+     34.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Destroyer 25 June 0522",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-06-24T20:22Z",
+    "lat_raw": "34-34N",
+    "lon_raw": "140-26E",
+    "typed": "Lat. 34-34 N. Long.140-26 E.",
+    "local": "1942-06-25 0522(I)",
+    "page": "rg38-74827528/p46",
+    "note": "Description of enemy vessels: 'One large destroyer', 200 T., 18 knots.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4333,
+     34.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Destroyer 25 June 0831",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-06-24T23:31Z",
+    "lat_raw": "34-34N",
+    "lon_raw": "140-26E",
+    "typed": "Lat.34-34 N. Long.140-26 E.",
+    "local": "1942-06-25 0831(I)",
+    "page": "rg38-74827528/p46",
+    "note": "Description of enemy vessels: 'One large destroyer; white band on funnel', 226 T., 12 knots.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4333,
+     34.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 6",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-24T23:54Z",
+    "lat_raw": "34-34N",
+    "lon_raw": "140-26E",
+    "typed": " ",
+    "local": "1942-06-25 0854(I)",
+    "page": "rg38-74827528/p41",
+    "note": "'Fired first of 2 torpedoes. First torpedo was seen to be a bull's eye ... Fifteen seconds later the second torpedo hit forward and the damage was terrific ... 0905 INT Heard several explosions and destroyer sunk.'",
+    "fix": "at the destroyer's 0831 position, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4333,
+     34.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged 26 June",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-25T18:39Z",
+    "lat_raw": "34-32N",
+    "lon_raw": "139-55E",
+    "typed": "34 - 32 N. 139 - 55 E.",
+    "local": "1942-06-26 0339(I)",
+    "page": "rg38-74827528/p41",
+    "note": "'Submerged latitude 34 - 32 N., longitude 139 - 55 E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9167,
+     34.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged 27 June",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-26T18:46Z",
+    "lat_raw": "34-38N",
+    "lon_raw": "140-08E",
+    "typed": "34 - 38 140 - 08 E.",
+    "local": "1942-06-27 0346(I)",
+    "page": "rg38-74827528/p41",
+    "note": "'Submerged latitude 34 - 38, longitude 140 - 08 E., further east than we had intended.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.1333,
+     34.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Sampan 27 June",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-06-27T13:24Z",
+    "lat_raw": "34-31N",
+    "lon_raw": "139-56E",
+    "typed": "Lat.34-31 N. Long.139-56 E.",
+    "local": "1942-06-27 2224(I)",
+    "page": "rg38-74827528/p47",
+    "note": "Description of enemy vessels: 'One 1500 ton Sampan; two masts', 342 T., 15 knots.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9333,
+     34.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 7",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-27T13:44Z",
+    "lat_raw": "34-31N",
+    "lon_raw": "139-56E",
+    "typed": " ",
+    "local": "1942-06-27 2244(I)",
+    "page": "rg38-74827528/p41",
+    "note": "'Fired one stern tube. 2245 INT Saw flames aft and heard explosion of torpedo about same time. Sampan was seen to sink by stern.'",
+    "fix": "at the sampan's 2224 position, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9333,
+     34.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "submerged 28 June",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-27T18:40Z",
+    "lat_raw": "34-40N",
+    "lon_raw": "139-56E",
+    "typed": "34 - 40 139 - 56.",
+    "local": "1942-06-28 0340(I)",
+    "page": "rg38-74827528/p41",
+    "note": "'Submerged latitude 34 - 40, longitude 139 - 56.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9333,
+     34.6667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Ships 28 June",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-06-28T07:04Z",
+    "lat_raw": "34-34N",
+    "lon_raw": "140-13E",
+    "typed": "Lat.34-34 N. Long. 140-13 E.",
+    "local": "1942-06-28 1604(I)",
+    "page": "rg38-74827528/p47",
+    "note": "Description of enemy vessels: 'One ship similiar to Kamakura Maru, one ship similiar to Arimasan Maru. One three stack cruiser escort', 115 T., 13.5 knots.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2167,
+     34.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "attack",
+    "ref": "Attack 8",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-06-28T07:21Z",
+    "lat_raw": "34-34N",
+    "lon_raw": "140-13E",
+    "typed": " ",
+    "local": "1942-06-28 1621(I)",
+    "page": "rg38-74827528/p42",
+    "note": "'Fired three torpedoes and found that the cruiser had apparently sighted air bubbles and was headed in our direction. Ordered deep submergence.'",
+    "fix": "at the ships' 1604 position, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2167,
+     34.5667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "ship",
+    "ref": "Freighter 29 June",
+    "patrol": 1,
+    "on_track": false,
+    "utc": "1942-06-28T22:50Z",
+    "lat_raw": "34-14N",
+    "lon_raw": "140-07E",
+    "typed": "Lat.34-14 N. Long. 140-07 E.",
+    "local": "1942-06-29 0750(I)",
+    "page": "rg38-74827528/p47",
+    "note": "Description of enemy vessels: 'Single stack freighter; 2 masts about 2500 tons', 040 T., 12 knots.",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.1167,
+     34.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "radar contact 2 July",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-01T23:48Z",
+    "lat_raw": "35-10N",
+    "lon_raw": "145-12E",
+    "typed": "35 - 10 N. 145 - 12 E.",
+    "local": "1942-07-02 0848(I)",
+    "page": "rg38-74827528/p42",
+    "note": "'Picked up radar contact distant 8 miles and followed it in to six miles, then dived. Position at time latitude 35 - 10 N., longitude 145 - 12 E.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.2,
+     35.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Navy PBY 7 July",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-07T17:43Z",
+    "lat_raw": "29-05N",
+    "lon_raw": "179-37W",
+    "typed": "29 - 05 N. 179 - 37",
+    "local": "1942-07-07 0543(Y)",
+    "page": "rg38-74827528/p43",
+    "note": "'Sighted Navy PBY bearing 030 T. distant 12 miles heading west. NAUTILUS position latitude 29 - 05 N., longitude 179 - 37.' Planes seen taking off from Midway at 1507 (Y).",
+    "fix": "as typed with a space or full stop before the letter; hemisphere not typed; W, 2\u00b0 west of Midway, which she raised that afternoon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -179.6167,
+     29.0833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Navy PBY 9 July",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-09T22:31Z",
+    "lat_raw": "23-49.5N",
+    "lon_raw": "167-56W",
+    "typed": "23 - 49.5 167 - 56 W.",
+    "local": "1942-07-09 1131(X)",
+    "page": "rg38-74827528/p43",
+    "note": "'Radar contact 3 miles. Exchanged recognition signals. Our position latitude 23 - 49.5, longitude 167 - 56 W.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -167.9333,
+     23.825
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "Navy PBY 10 July",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-11T00:48Z",
+    "lat_raw": "22-49N",
+    "lon_raw": "162-16W",
+    "typed": "22 - 49 162 - 16 W.",
+    "local": "1942-07-10 1518(VW)",
+    "page": "rg38-74827528/p43",
+    "note": "'Latitude 22 - 49, longitude 162 - 16 W., sighted Navy PBY distant eight miles on starboard quarter heading east.'",
+    "fix": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -162.2667,
+     22.8167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "narrative",
+    "ref": "arrived Pearl Harbor",
+    "patrol": 1,
+    "on_track": true,
+    "utc": "1942-07-11T21:00Z",
+    "lat_raw": "21-22N",
+    "lon_raw": "157-58W",
+    "typed": " ",
+    "local": "1942-07-11 1130(VW)",
+    "page": "rg38-74827528/p43",
+    "note": "'Arrived Pearl Harbor.'",
+    "fix": "Pearl Harbor, placed (assumed)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.9667,
+     21.3667
+    ]
+   }
+  }
+ ]
+}

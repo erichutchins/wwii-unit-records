@@ -1,0 +1,29 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# POMPANO typed zone H (-8) on 25 May and I (-9) on 30 May; the Japanese record keeps zone I. JANAC (janac:6/p31)
+# credits her with TOKYO MARU (25 May) and ATSUTA MARU (30 May), both at her own positions. ComSubPac's endorsement
+# (p36) credited a transport of 10,935 tons, a tanker of 5,000, an inter-island vessel of 400, a trawler of 100 and a
+# sampan of 50 (16,485 tons); the last three (Gun Attacks 1-3, 24 May, 3 and 5 June) have no Japanese record found.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    POMPANO sighted a tanker at 0617 H on 25 May, chased it on the surface from 0844, dived for a biplane at 1447
+    and sank it at 1601 H (1701 I) at 27-03-30N 127-03-30E 'with violent explosion', surfacing among survivors at 1612
+    (p38, p42); the report gives no torpedoes. The summary has Tokyo Maru, 900 tons, torpedoed and sunk 50 miles 300°
+    from Naha at 1650 I, eleven minutes earlier and about 27 nm away; JANAC's TOKYO MARU is a 902-ton tanker. The
+    endorsement's 5,000 tons was the claim
+  janac:
+    - {ship: TOKYO MARU, date: 1942-05-25, type: Tanker, tons: "902", lat_raw: 27-03N, lon_raw: 127-03E,
+       agent: POMPANO, probable: false, ref: janac:4/p31, appendix: janac:6/p31}
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    POMPANO fired two torpedoes at 1725 I on 30 May at a large transport escorted by a destroyer, at 750 yards, saw
+    both hit and judged it sank 2½ hours later; 22 depth charges followed (p39, p42, p44). The summary has the Army's
+    Atsuta Maru torpedoed 65 miles 85° from Okinawa at 1730 I, flooding and disabled, her people taken off by the
+    escort Kuretake: the same five minutes and about 17 nm from POMPANO's position. The summary stops short of a
+    sinking; JANAC credits it
+  janac:
+    - {ship: ATSUTA MARU, date: 1942-05-30, type: Transport, tons: "7,983", lat_raw: 26-07N, lon_raw: 129-06E,
+       agent: POMPANO, probable: false, ref: janac:4/p32, appendix: janac:6/p31}

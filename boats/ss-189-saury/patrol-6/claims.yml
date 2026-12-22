@@ -1,0 +1,42 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# SAURY's attacks and the Navy General Staff's summary are both in zone I (-9). Attacks 2-5 were all on one tanker
+# (Remarks, p22); Attack 6 (29 May, 2228 I) claimed no hit. JANAC (janac:6/p37) credits SAURY with KAGI MARU, AKATSUKI
+# MARU, and TAKAMISAN MARU and SHOKO MARU (5,335 tons), both on 30 May at Attack 7's position (janac:4/p41).
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    SAURY fired three torpedoes at 1030 I on 26 May at the largest ship of a five-ship convoy escorted by a destroyer,
+    saw one contact hit and an influence hit that 'broke her back', and heard her break up (p13), 10 nm north-west of
+    Amami O Shima (Part VIII, p22). The summary has the Nansei Shoto steamer Kagi Maru torpedoed 30 nm north of Amami O
+    Shima at 1000 I with 500 passengers, escorted; the positions differ by about 20 nm and the times by half an hour
+  janac:
+    - {ship: KAGI MARU, date: 1943-05-26, type: Transport, tons: "2,343", lat_raw: 28-45N, lon_raw: 129-37E,
+       agent: United States Submarine, probable: false, ref: janac:4/p41, appendix: janac:6/p37}
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    SAURY's hit at 1724 I on 28 May 'stopped him cold' (p14); her stern-tube hits at 1753 and 1853 I left the tanker
+    settling, and at 1940 I her forward half capsized (p15). The summary records the navy tanker Akatsuki Maru
+    torpedoed west of Okinawa, machinery hit and drifting, with no time and no sinking. JANAC lists AKATSUKI MARU
+    (tanker, 10,216 tons, 28 May, 27-32N 126-08E, United States Submarine, janac:4/p41) as sunk, at SAURY's position
+- attack: Attack 4
+  record: J02
+  relation: hit
+  note: >-
+    'Subsequently sunk by attack #4' (Remarks, p22). The summary has the damage only
+- attack: Attack 7
+  record: J03
+  relation: no_loss
+  note: >-
+    SAURY fired two stern torpedoes at 0040 I on 30 May at a loaded tanker she took for Genyo Maru, scattered from the
+    convoy she had attacked at 2228 I, heard two hits and lost her on radar (p18), at 30-07N 124-32E. JANAC credits
+    SAURY there with TAKAMISAN MARU and SHOKO MARU. The summary has no ship attacked there that night; it has Takamisan
+    Maru sunk and a ?saki Maru of 3,948 tons disabled, apparently by a mine, at 1650 I on 30 May about 120 nm to the
+    north-west, off the Yangtze. Shoko Maru is not in the summary
+  janac:
+    - {ship: TAKAMISAN MARU, date: 1943-05-30, type: Cargo, tons: "1,992", lat_raw: 30-07N, lon_raw: 124-32E,
+       agent: United States Submarine, probable: false, ref: janac:4/p41, appendix: janac:6/p37}
+    - {ship: SHOKO MARU, date: 1943-05-30, type: Cargo, tons: "5,335", lat_raw: 30-07N, lon_raw: 124-32E,
+       agent: United States Submarine, probable: false, ref: janac:4/p41, appendix: janac:6/p37}

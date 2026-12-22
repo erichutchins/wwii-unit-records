@@ -1,0 +1,45 @@
+# The Japanese record of CROAKER's Second War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the 1st Surface Escort Division's war diary for October 1944 (jacar:C08030141600), its list of the month's
+# losses to submarines (p52-p53) and its convoy chart (p56), transcribed in convoys/marks.csv. Zone I (Tokyo time), as
+# CROAKER kept it. The Navy General Staff's daily summary for October 1944 (jacar:C16120660100, in
+# convoys/attacked-ships.csv) has nothing off the west coast of Kyushu on 9 or 12 October, or off Korea on 23-24
+# October: no Japanese record was found for Attack 1 (JANAC's SHINKI MARU), Attack 2 (a minesweeper) or Attack 3
+# (JANAC's BYAKURAN MARU).
+- id: J01
+  source: jacar:C08030141600
+  page: p52
+  ship: Mikage Maru (御影丸), 2,741 tons, convoy MOMA-06 (モマ06)
+  event: sank
+  date: 1944-10-24
+  time: '0430'
+  zone: I
+  lat_raw: N32-5?
+  lon_raw: E125-5?
+  original: 御影丸(2741) 24日0430 ... モマ06
+  translation: Mikage Maru (2,741 tons), 24th, 0430, convoy MOMA-06, sunk by submarine
+  note: the division's convoy chart (p56) gives the same time at N32-56 E125-54
+- id: J02
+  source: jacar:C08030141600
+  page: p56
+  ship: Mikage Maru (御影丸?) and ?yama Maru (?山丸), convoy MOMA-06
+  event: sank
+  date: 1944-10-24
+  time: '0430'
+  zone: I
+  lat_raw: N32-56
+  lon_raw: E125-54
+  original: 24日0430 N32-56 E125-54 御?丸(沈没) ?山丸(小破)
+  translation: 24th, 0430, 32-56N 125-54E, Mi?(Mikage) Maru sunk, ?yama Maru slightly damaged
+  note: names faint on the chart
+- id: J03
+  source: jacar:C08030141600
+  page: p53
+  ship: Nichizan Maru (日山丸), convoy MOMA-06
+  event: damaged
+  date: 1944-10-24
+  time: '0430'
+  zone: I
+  lat_raw: N32-56
+  lon_raw: E125-54
+  original: (小破) 日山丸 24日0430 N32-56 E125-54 モマ06
+  translation: Nichizan Maru, slightly damaged, 24th, 0430, 32-56N 125-54E, convoy MOMA-06

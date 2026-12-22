@@ -1,0 +1,75 @@
+# The Seventh War Patrol's attack data (section H, scan p30-p35), as typed. Hand-edited; the numbers are in
+# attacks.csv. Times zone L (-11): the narrative is headed 'All times are "Love" unless otherwise stated' (p03).
+# Halves typed as fractions are written as decimals in attacks.csv.
+- attack: Attack 1
+  time: "2133 L"
+  date: 25 October 1943
+  position: "Lat. 2-26 S. Long. 149-53 E."
+  description: >-
+    'Attack number one was made on a large merchant vessel in a convoy of two merchant vessels and a subchaser. The
+    ship attacked was a 7000 ton vessel similar to TOYOOKA MARU. Contact was made by periscope with ALBACORE submerged
+    late in the afternoon. The attack was made at night in a heavy rainstorm with zero visibility.'
+  sunk: None.
+  damaged: None.
+  determined_by: None.
+  target_line: "Target Draft 26 ft. Course 129 Speed 8.5 Range 1260 yds. (at firing)"
+  own_ship: "Speed 10 Course 080 Depth Surface Angle Surface (at firing)"
+  type_attack: >-
+    'Attack number one was made on the surface at night using SJ radar ranges and bearings in conjunction with the
+    plotting board and TDC to solve course and speed. The attack was made in a heavy rainstorm and at no time during
+    the attack was the target sighted. The radar bearings were somewhat erratic.'
+  torpedo_detail: "Mark Exploder 6-1; Actuation Set Mag. Contact; Mark Warhead 16; Explosive Torpex; Firing Interval 10 sec; Type Spread 1.5° Diverg; Sea Conditions Calm; Overhaul Activity FULTON"
+  page: rg38-74800647/p30
+  note: >-
+    The narrative (p07): '2133 Lat. 2-26 S., Long. 149-53 E. Commenced firing six torpedoes entirely by radar, hand
+    matching gyros (see section K), none of which was heard to hit ... 2138 Two muffled explosions.'
+- attack: Attack 2
+  time: "1222 L"
+  date: 25 November 1943
+  position: "Lat. 0-51 N. Long. 145-56 E."
+  description: >-
+    'Attack number two was made on a large able king in a convoy of three marus, two PC boats and a trawler. The ship
+    attacked was a 9000 ton vessel similar to ANYO MARU. Contact was made when ALBACORE sighted smoke when cruising on
+    the surface. Visibility conditions were good.'
+  sunk: "One merchant vessel of 9000 tons similar to ANYO MARU."
+  damaged: None.
+  determined_by: "Saw ship going down by the stern. Returned to scene of attack and found water littered with wreckage."
+  target_line: "Target Draft 30 ft. Course 098 Speed 8 Range 1500 yds. (at firing)"
+  own_ship: "Speed 3 Course 278 Depth 64 ft. Angle 0 (at firing)"
+  type_attack: >-
+    'Attack number two was made at periscope depth using periscope observations to solve course and speed with the
+    TDC and plotting board. Torpedoes were fired with a small divergent spread at zero bearing and zero angle on the
+    bow. The target turned when the first torpedo exploded prematurely and swung his stern into the spread, two of
+    which hit and sank him.'
+  torpedo_detail: "Mark Exploder 6-1; Actuation Set Magnetic Contact, Actual Contact (tubes 4 and 6); Mark Warhead 16; Explosive Torpex; Sea Conditions Glassy Calm; Overhaul Activity FULTON; Remarks: tube 1 Premature"
+  page: rg38-74800647/p32
+  note: >-
+    The narrative (p22) disagrees with the sheet on which tubes fired and hit: '1221 Fired four torpedoes ... One
+    premature midway between us. Target swung right, # 4 torpedo hit on port quarter ... 1222 Fired # 5 and # 6 ... # 5
+    failed to fire electrically or by hand, # 6 possibly hit as an explosion was heard'. The sheet (p33) lists tubes
+    1, 2, 3, 4 and 6, tube 1 erratic and premature, tubes 4 and 6 hits. JANAC credits ALBACORE with KENZAN MARU, cargo,
+    4,705 tons, at 0-51N, 145-56E on 25 November 1943. Tube 6's track (20P) is wider than own course, gyro and target
+    course give (5P): 'The target turned when the first torpedo exploded prematurely', so the sheet's track takes in
+    the turn. The spread typed '0' (tubes 1 and 6) is written as the offset in attacks.csv.
+- attack: Attack 2A
+  time: "1224 L"
+  date: 25 November 1943
+  position: "Lat. 0-51 N. Long. 145-56 E."
+  description: >-
+    'Attack number two able was made on a medium maru of the convoy mentioned in attack number two. The ship attacked
+    was a 4500 ton vessel.'
+  sunk: None.
+  damaged: None.
+  determined_by: None.
+  target_line: "Target Draft 24 ft. Course 132 Speed 8 Range 2200 yds. (at firing)"
+  own_ship: "Speed 6 Course 344 Depth 64 ft. Angle 0 (at firing)"
+  type_attack: >-
+    'Attack number two able was made immediately after attack number two. A quick set up was made on the TDC and two
+    torpedoes fired with the ship swinging.'
+  torpedo_detail: "Mark Exploder 6-1; Actuation Set Magnetic Contact; Mark Warhead 16; Explosive Torpex; Firing Interval 10 sec; Type Spread 1° Diverg; Sea Conditions Glassy Calm; Overhaul Activity FULTON"
+  page: rg38-74800647/p34
+  note: >-
+    The narrative (p22): '1224 Swung right and fired two torpedoes, stern shots at AK in far column, angle shots, 2000
+    yards, results not observed, but neither heard to hit.' Tubes 7 and 8 are stern tubes, fired 'with the ship
+    swinging': the tracks typed (101P, 103P) come from the stern's heading, not the course at firing (344), so the check
+    from own course reads them about 180 degrees off.

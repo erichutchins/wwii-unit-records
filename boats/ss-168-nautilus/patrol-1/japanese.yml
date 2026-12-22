@@ -1,0 +1,49 @@
+# The Japanese record of NAUTILUS's First War Patrol, as written. Hand-edited; fields in records/SCHEMA.md (A patrol's Japanese record).
+# Source: the Navy General Staff's daily summary for June 1942 (大東亜戦争経過概要（護衛対潜関係）, jacar:C16120657000;
+# convoys/attacked-ships.csv), handwritten, the day written in the left margin beside its first line. Its times are
+# taken as zone I (-9). Its lines for these attacks stand a day earlier than NAUTILUS's own dates (see claims.yml).
+# Midway (4 June) is not paired: the First Air Fleet's action report (jacar:C08030023800-C08030024100), whose
+# chronological table (C08030023900) runs 0509-0545 I on p13-p15 without a submarine line, was not read for the
+# hours of Attacks 1-3 (0525-1059 I).
+- id: J01
+  source: jacar:C16120657000
+  page: p08
+  ship: Yamakaze (山風), destroyer, 24th Destroyer Division
+  event: missing
+  date: 1942-06-23
+  time: '1310'
+  zone: I
+  place: on passage from Ōminato to Yokosuka
+  original: 山風(24dg/5sd)大湊発 横須賀回航中 1945以後消息不明
+  translation: Yamakaze (24th Destroyer Division, 5th Destroyer Squadron), left Ōminato for Yokosuka; not heard from after 1945
+  note: >-
+    Under the 23rd. The remarks: the Northern Force's operation over, she reached Ōminato at 1130 on the 23rd and left
+    without refuelling; whether she went into the Sea of Japan or down the east coast of Honshu is unknown
+- id: J02
+  source: jacar:C16120657000
+  page: p08
+  ship: Keiyō Maru (慶洋丸)
+  event: attacked
+  date: 1942-06-24
+  time: '0345'
+  zone: I
+  place: 35 miles 127° from Nojima-zaki (野島埼127°35′)
+  original: 野島埼127°35′ニテ慶洋丸ハ敵潜×1ノ雷撃ヲ受ク 帆風(5F附)之ヲ攻撃 / 2回爆雷攻撃 被害ナシ 効果不明
+  translation: >-
+    Keiyō Maru torpedoed by an enemy submarine 35 miles 127° from Nojima-zaki; Hokaze (attached to the Fifth Fleet)
+    attacked it; two depth-charge attacks; no damage; result unknown
+  note: >-
+    Under the 24th. 35 miles 127° from Nojima-zaki is about 34-34N 140-26E, NAUTILUS's position for the tanker
+- id: J03
+  source: jacar:C16120657000
+  page: p09
+  ship: Chiyoda (千代田), seaplane carrier
+  event: attacked
+  date: 1942-06-27
+  time: '1600'
+  zone: I
+  place: off Nojima-zaki to the south-east (野島埼SE沖)
+  original: 野島埼SE沖ニテ千代田 敵潜ノ攻撃ヲ受ク 魚雷2本艦尾通過 被害ナシ
+  translation: Chiyoda attacked by an enemy submarine off Nojima-zaki to the south-east; two torpedoes passed astern; no damage
+  note: >-
+    Read from convoys/attacked-ships.csv (its reading of p09); the scan's line not re-read for this entry

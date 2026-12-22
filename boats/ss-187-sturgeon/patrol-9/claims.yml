@@ -1,0 +1,36 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# STURGEON's narrative and forms are in zone I (-9), the summary's zone. Attack 5 (26 January, off the Izu coast)
+# claimed nothing and has no Japanese record found. JANAC (janac:6/p47) credits STURGEON with ERIE MARU and CHOSEN MARU
+# on this patrol, nothing for 16 January.
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    STURGEON fired four torpedoes at 1248 I on 11 January at the leading ship of a seven-ship convoy rounding Tsurumi
+    Saki and heard one hit at 1249, which she took to be on a tanker (narrative p05); 51 depth charges followed. The
+    summary has Erie Maru torpedoed and sunk south of the Bungo Channel at 1250 I. JANAC credits STURGEON with ERIE
+    MARU at the form's position
+  janac:
+    - {ship: ERIE MARU, date: 1944-01-11, type: Cargo, tons: "5,493", lat_raw: 32-56N, lon_raw: 132-02E,
+       agent: STURGEON, probable: false, ref: janac:4/p49, appendix: janac:6/p47}
+- attack: Attack 2
+  record: J02
+  relation: hit
+  note: >-
+    STURGEON fired four torpedoes at 1043 I on 16 January at 'large AK with a large destroyer escort' and counted
+    three hits on the freighter and the fourth on the destroyer, 1,000 yards beyond it (narrative p07; the form claims
+    the freighter sunk and the destroyer damaged, p16). The summary has the destroyer Suzutsuki, escorting Akagi Maru,
+    torpedoed about 40 miles off the Bungo Channel the same day, bow blown off and stern towed to Sukumo; it writes no
+    time and no hit on Akagi Maru, and JANAC credits no ship sunk that day. STURGEON was about 40 miles south of the
+    channel's mouth (32-11N 132-22E)
+- attack: Attacks 3 and 4
+  record: J03
+  relation: hit
+  note: >-
+    STURGEON fired four bow torpedoes at 0225 I on 24 January at the second ship of a three-ship convoy off Shimanoura
+    (one hit; 'the target sank in less than two minutes') and three stern torpedoes at 0234 I at the second ship (two
+    hits; the pip vanished three minutes later) (narrative p09). The summary has Chōsen Maru torpedoed by a submarine
+    off the Bungo Channel and sunk at 0245 I. JANAC credits STURGEON with CHOSEN MARU
+  janac:
+    - {ship: CHOSEN MARU, date: 1944-01-24, type: Cargo, tons: "3,110", lat_raw: 32-25N, lon_raw: 133-00E,
+       agent: STURGEON, probable: false, ref: janac:4/p51, appendix: janac:6/p47}

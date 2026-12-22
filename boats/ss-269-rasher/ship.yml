@@ -1,0 +1,16 @@
+# USS RASHER (SS-269). Hand-edited; see boats/ss-385-bang/ship.yml.
+name: RASHER
+hull: SS-269
+class: Gato
+silhouette: gato     # her class's profile in silhouettes/silhouettes.yml (ONI 222-US)
+kind: submarine
+plain: "a fleet submarine of the Gato class: her first war patrol, from Darwin to Ambon and Manipa Strait, the Molucca Passage and Makassar Strait, ending at Fremantle (Oct-Nov 1943); her fourth war patrol, from Fremantle by Darwin to Ceram, the Java Sea off Soerabaja (lifeguard), Halmahera, Davao Gulf and the Celebes Sea in April-June 1944, when she sank the fleet oiler Shioya; and her fifth war patrol, in a coordinated attack group with BLUEFISH off western Luzon, who attacked convoy HI-71 on the night of 18 August 1944 (Jul-Sep 1944)"   # what she was, in a line, ours (guides/OPERATIONS-VIEWER.md 2.1)
+max_kts: 20.5          # surfaced maximum, about 21 kn (Gato); the check allows 30 nm of DR on top
+dives: false
+
+map:
+  # dates: the first and last transcribed fix, not the report's departure and arrival
+  periods:
+    - { n: 1, name: First War Patrol, dates: 3 Oct 1943 – 24 Nov 1943, area: "Darwin to Ambon and Manipa Strait, the Molucca Passage, the Celebes Sea and Makassar Strait off Balikpapan and Tarakan, back by the Molucca Passage and Wetar to Fremantle" }
+    - { n: 4, name: Fourth War Patrol, dates: 30 Apr 1944 – 23 Jun 1944, area: "Fremantle by Darwin to Ceram and Buru, the Java Sea north of Soerabaja (lifeguard, 17 May), Darwin, Manipa Strait, Halmahera and Morotai, Davao Gulf, the Celebes Sea and Ambon, back by Ombai Strait" }
+    - { n: 5, name: Fifth War Patrol, dates: 22 Jul 1944 – 3 Sep 1944 }

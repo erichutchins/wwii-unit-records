@@ -1,0 +1,24 @@
+# Which attack goes with which Japanese record (japanese.yml). Hand-edited; fields in records/SCHEMA.md (A patrol's claims).
+# POLLACK kept King (-10); the summary's tables are taken as zone I (-9). Attack 1 matches its line to the hour and
+# within 13 miles. Attacks 2 and 3 (25 March, a destroyer and two freighters in a large convoy) have no line in the
+# summary; JANAC credits Attack 2 with SUBMARINE CHASER NO 54 at the sheet's position (janac:3/p10, janac:6/p31).
+- attack: Attack 1
+  record: J01
+  relation: hit
+  note: >-
+    At 0230 K (0130 I) POLLACK fired two torpedoes at a medium tanker or oil-carrying freighter with one escort and saw
+    her blow up in a billow of flame and disappear in about a minute (p05, p19). The table has Hakuyō Maru torpedoed and
+    sunk at 0130 I at 30-40N 140-42E; the sheet types 30-53N 140-42E
+  janac:
+    - {ship: HAKUYO MARU, date: 1944-03-20, type: Cargo, tons: "1,327", lat_raw: 30-53N, lon_raw: 140-42E,
+       agent: United States Submarine, probable: false, ref: janac:4/p56, appendix: janac:6/p31}
+- attack: Attack 4
+  record: J02
+  relation: hit
+  note: >-
+    At 1553 K (1453 I) POLLACK fired four torpedoes at a passenger-freighter of about 7,000 tons in a convoy of about
+    20 ships, heard two hits and the noises of a ship sinking (p11-p13, p25). April's table has the army ship Tōsei
+    Maru of convoy Higashi-Matsu No. 4 sunk about 60 miles south-west of Tori-shima at 1500 I
+  janac:
+    - {ship: TOSEI MARU, date: 1944-04-03, type: Passenger-Cargo, tons: "2,814", lat_raw: 30-00N, lon_raw: 139-44E,
+       agent: United States Submarine, probable: false, ref: janac:4/p57, appendix: janac:6/p31}
