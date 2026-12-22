@@ -1939,10 +1939,16 @@ nara-t312:
   cite: t312-<roll>/f<frame>, both four digits, e.g. t312-0090/f0003 (Bezugspunktkarte 1:100000, 4. Ausgabe, Section 5)
   match: '^t312-(\d{4})/f(\d{4})$'
   link: https://catalog.archives.gov/medialz/dc-metro/rg-242/12007587/T312-{1}/T312-{1}-{2}.jpg
-  used_for: reference/bezugspunkte (the Bezugspunktkarte, roll 90, A.O.K. 10's attachments for March 1944, naId 333528157); guides/BEZUGSPUNKTE.md
+  used_for: >-
+    reference/bezugspunkte (the Bezugspunktkarte, roll 90, A.O.K. 10's attachments for March 1944, naId 333528157);
+    guides/BEZUGSPUNKTE.md; army/actions.csv notes (Seventh Army's war diary, roll 1568, the German side of the 313th
+    Infantry's attack of 11 July 1944)
   note: >-
     Frames are the catalog's file numbers (its objectPage). Rolls 88-90 have no OCR; rolls 91-92 (April-May 1944;
-    roll 92 is naId 333531002) have.
+    roll 92 is naId 333531002) have. Roll 1568 (naId 335371660, OCR) has the Seventh Army's (A.O.K. 7) war diary for
+    Normandy in draft, 6 June to 16 August 1944, and its log of calls, 6 June to 31 July; roll 1569 (naId 335372743) films another copy (the pages for 11 July are the same).
+    The rolls' contents are listed in naId 333412136. A translation of the diary by day, not word for word, is at
+    siggitranslates.blogspot.com (CC BY 4.0).
 
 nara-t314:
   title: Records of German Field Commands, Corps (NARA microfilm publication T-314)
