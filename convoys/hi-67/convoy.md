@@ -90,7 +90,7 @@ ships:
     source: combinedfleet:Shirataka_t
     basis: secondary
     note: >-
-      Subchaser. Named by combinedfleet.com (secondary). The chart's sixth escort is written 駆 over an unclear
+      Subchaser. Named by combinedfleet.com (secondary). The chart's sixth escort reads 駆 over an unclear
       figure with (8): possibly 駆潜 (subchaser), not read with confidence (jacar:C08030141000 p34)
     sil: escort
   - ship: Asagao
@@ -271,7 +271,8 @@ ships:
     page: p34
     basis: reported
     note: >-
-      Written みりい丸 さらわく丸 (小破) beside the torpedo mark on the ヒ67 track, which ends at (マニラ). Detached at Manila
+      Written さらわく丸, after みりい丸 and before (小破), beside the torpedo mark on the ヒ67 track, which ends at
+      (マニラ). Detached at Manila
       (combinedfleet:Miri_t). Which Sarawak Maru: the 5,136-ton Type 1TM standard tanker completed by Mitsubishi, Yokohama, on 20 Nov 1943, whose record has her in HI-67 and hit by BANG on 29 June (combinedfleet:Sarawak_t, secondary); ONI 208-J Supplement 3, p. 12 lists SARAWAK MARU 5,135 GT under Type TM (oni-208-j-sup3). She was not Miri Maru's sister: Miri Maru is in the Type TL list (p. 11), and combinedfleet pairs the two only as the ships hit
     sil: type-tm-tanker
     sil_basis: class
