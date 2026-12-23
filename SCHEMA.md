@@ -637,3 +637,81 @@ its tones in classes `tone`).
 The boxes were found by laying the outline on the scan's thresholded ink at the scale, flip and place that fit best,
 so they are as close as the outline is to the drawing. An entry with no `crop` says why in a comment: drawn by hand to
 printed heights, traced from a vector drawing, or a scan not yet matched.
+
+## 3D models (models/<id>.yml)
+
+One ship, class or aircraft in three dimensions: `<id>.yml` is hand-edited, measurements in feet, each part from a drawing
+the file cites; `<id>.glb` is generated from it by `tools/build_models.py` and never edited. A `.glb` is glTF 2.0 in one
+file, an open format that three.js (its `GLTFLoader`), Blender and most 3D programs read.
+
+| Field | Meaning |
+|---|---|
+| `name`, `kind` | What it is, in words; `aircraft`, `submarine`, `destroyer` or another kind of ship. `aircraft` sets the frame (below) |
+| `silhouette` | Its entry in `silhouettes/silhouettes.yml` |
+| `sources` | `SOURCES.yml` ids |
+| `drawn_from` | A list: what was measured, and the page it was read from in the source's citation form |
+| `assumed` | A list: what no drawing gives, and what stands in for it. A model is only as good as this list is honest |
+| `note` | Anything a user should know: what is left off, which mark or date it is |
+| `origin` | `[x, y]`: the point of the drawings' frame that is the `.glb`'s zero |
+| `paints` | name -> a paint (below) |
+| `tables` | name -> `[[x, height], ...]`: a height that runs along the hull (the deck at the side), straight between its rows |
+| `shapes` | name -> `{parts, moving}`: something placed more than once, or that turns (a gun, a propeller), in its own frame |
+| `parts` | The model, a list of parts (below) |
+
+**The frame.** Feet, as the drawings are read. A ship's `x` runs forward from the stern, `y` up from the drawn waterline, `z` to
+starboard. An aircraft's `x` runs aft from the nose, `y` up from the thrust line, `z` to starboard. The `.glb` is in metres, `y`
+up, the bow or the nose toward `+z` and starboard toward `-x`, as glTF asks.
+
+**What turns** is a node of its own in the `.glb`, named (`Mount 51`, `Mount 51, guns`, `propeller`), its pivot at its own zero. A gun
+trains to starboard by a negative turn about `y` and elevates by a negative turn about `x`; a propeller turns about `z`. `asset.extras`
+carries `made_from`, `drawn_from`, `sources` and `assumed`, so the file still says where it came from when it is away from this folder.
+
+**A paint** has a `color` (`"#rrggbb"`) and as needed `rough`, `metal` and `alpha` (0 to 1). `top` names another paint for the faces that look
+up (a deck on a grey house). Or it is `bands`, `[[up to, paint], ...]` along `axis` (`y` unless given): the hull's colours, cut where they meet.
+
+### Parts
+
+A part is one kind, its paint, and what the kind needs. Any part may have:
+
+| Field | Meaning |
+|---|---|
+| `paint` | A name in `paints` |
+| `mirror` | `true`: the same again on the other side |
+| `repeat` | `[how many, [dx, dy, dz]]` |
+| `sides`, `crease` | How many sides a round thing has; the angle in degrees past which an edge is drawn sharp |
+| `from`, `assumed`, `note` | Where this part was read, or that it is assumed and on what ground |
+
+A height may be a number, a table (`deck`) or a table and a sum (`deck+2.5`), read at the part's own `x`.
+
+| Kind | Value | Fields |
+|---|---|---|
+| `box` | `[x0, x1, y0, y1, z0, z1]` | |
+| `rod` | `[from, to, radius, radius at to]`: a cylinder or a cone | |
+| `lathe` | `[[radius, distance along the axis], ...]`: a turned shape | `at`; `axis` (`x`, `y`, `z` or a direction) |
+| `tube` | points: a pipe | `r`; `closed` |
+| `block` | `[[x, z], ...]`: an outline seen from above, stood up | `y` `[bottom, top]`; `both`: the outline is one side of a symmetrical whole |
+| `side` | `[[x, y], ...]`: an outline seen from the side | `z` `[near, far]`, either a list with one value a point |
+| `wall` | `[[x, z], ...]`: plating along a path (a bulwark, a gun tub) | `y` `[bottom, top]`; `thick`; `both`; `closed` |
+| `oval` | `[radius along, radius across]`: a raked casing (a stack) | `rows` `[[x, y, scale, tilt], ...]` |
+| `wire` | points: a line with no thickness (a stay, an aerial) | |
+| `rail` | `[[x, z], ...]`: posts and lines | `y`; `h` (the lines' heights); `every` (the posts' spacing); `line` (the lines' paint); `both`; `closed` |
+| `ladder` | `[foot, top]` | `wide`; `every`; `across` (`x` or `z`); `rungs_only` |
+| `loft` | `[{x, at: [[half breadth, y], ...]}, ...]`: a hull from its cross sections, keel to deck | `points` (resample each section to so many); `smooth`; `step`; `span` `[x0, x1]`; `edge` (a table of the plan's half breadths) and `sheer` (a table of the deck's height), which the sections are scaled to; `stem` and `stern` `[[y, x], ...]`, the profile's ends, `blunt` for round ones; `name` |
+| `ports` | `[first x, last x, how many]`: openings laid on a side | `over` (a loft's name) or `at_z`; `y`; `size` `[long, high]`; `off` |
+| `figures` | `[text, x, y, height]`: a hull number | `over` |
+| `place` | a name in `shapes`, stood at a point as a node | `at`; `train` and `elevate` in degrees; `name`, or `[starboard's, port's]` with `mirror` |
+| `blades` | `[how many, tip radius, root radius, widest chord, pitch]`: a propeller about `x` | `hand` (`-1` turns the other way); `fullest` |
+
+For aircraft:
+
+| Kind | Value | Fields |
+|---|---|---|
+| `fuselage` | `[[x, half breadth, bottom, top, height of the widest line], ...]` | `square` (how full the section is; 2 is an ellipse); `hood`: `width` and `top` of the glass along `x`, `well` (the cockpit's ends), `floor`, `inside` (its paint) |
+| `canopy` | the hoops' `x`s | `frame` (paint); `rails` `[[angle round from starboard, x0, x1], ...]` |
+| `wing` | `[[out, leading edge, trailing edge], ...]`: a wing or tailplane, both sides | `height` (a number or `[[out, y], ...]`); `thick` `[at the root, at the tip]`; `fillet`; `steps`; `under` (paint); `name` |
+| `fin` | `[[x, y], ...]`, front edge, top, rear edge | `thick` |
+| `hinge` | `[out from, out to, fraction of the chord, the same at the far end]`: a line on a wing | `over` |
+| `marking` | `hinomaru` or `star-and-bar` | `r`; `over` a wing (`out`, `chord`, `faces`) or the `body` (`x`, `y`); its paints: `edge` and `field`, or `white` and `field` |
+
+A shape's `moving` is name -> `{at, elevates, parts}`: what moves on it, about `at`. YAML reads a bare `on` as true and `-.6` as text, so
+a field is `over` and a number below one is written `-0.6`.
