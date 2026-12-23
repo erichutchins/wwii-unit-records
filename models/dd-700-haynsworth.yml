@@ -1,0 +1,501 @@
+# USS Haynsworth (DD-700) as she was in April 1945. The hull is the Sumner class's, eleven cross sections traced from the
+# class's booklet of general plans; the superstructure is from the Bureau of Ships' 1947 arrangement of the class's
+# superstructure deck and bridges (its long hull's sheet, which gives both), set fore and aft by the kit's profile of her
+# (../silhouettes/level6/sumner-haynsworth.svg) and checked against 1945 photographs of three sister hulls. Hand-edited.
+# `uv run tools/build_models.py` writes dd-700-haynsworth.glb. Fields: ../SCHEMA.md, "3D models".
+#
+# Frame: feet; x forward from the stern, y up from the designed waterline (13.1 ft above the keel), z to starboard.
+name: "USS Haynsworth (DD-700), April 1945"
+kind: destroyer
+silhouette: sumner
+sources: [ia-dd692bogp1968, ia-dd710ga1947v2, ia-dm24gad1945, ia-dm28gad1945]
+drawn_from:
+  - "Hull sections and deck edge: ia-dd692bogp1968/sheet04, ia-dd692bogp1968/sheet05 (the 1943 hull; the topside there is of the 1960s)"
+  - "Superstructure, bridge, gun platforms, stacks, torpedo tubes: ia-dd710ga1947v2/sheet02"
+  - "Heights and rake: ia-dd710ga1947v2/sheet01"
+  - "Shape of the bridge, stacks and mount 41's block: photographs, ia-dm24gad1945/sheet00, ia-dm28gad1945/sheet00"
+  - "Mounts 41 and 42 on the forward 40 mm platform: rg38-78679858/p04"
+assumed:
+  - "That her fit matched the class's: no 1945 plan of Haynsworth herself has been found"
+  - "The places of seven of the eleven 20 mm guns: the bridge platforms' four are the plan's"
+  - "Lockers, vents, pipes, doors, rails and the whaleboat's lines"
+  - "Colours: haze grey over navy blue, from the two tones of an October 1945 photograph; decks deck blue"
+origin: [188, 0]        # the .glb's zero: amidships, at the designed waterline
+
+paints:
+  haze: { color: "#858c92", rough: 0.62, top: deck }
+  grey: { color: "#858c92", rough: 0.62 }
+  navy: { color: "#3d4550", rough: 0.55 }
+  boot: { color: "#1c1e20", rough: 0.5 }
+  red: { color: "#6d2a20", rough: 0.6 }
+  deck: { color: "#38424d", rough: 0.85 }
+  # navy blue to the lowest point of the main deck, haze grey above it
+  hull: { bands: [[-2.6, red], [2, boot], [8.45, navy], [99, haze]] }
+  dark: { color: "#303438", rough: 0.55 }
+  black: { color: "#17181a", rough: 0.6 }
+  soot: { color: "#0a0b0b", rough: 1 }
+  canvas: { color: "#222427", rough: 0.95 }
+  raft: { color: "#747b7f", rough: 0.8 }
+  net: { color: "#4b4f4e", rough: 0.9 }
+  wood: { color: "#6d5b43", rough: 0.85 }
+  bronze: { color: "#8a6a34", rough: 0.35, metal: 0.8 }
+  glass: { color: "#aab4b8", rough: 0.08, metal: 0.4 }
+  white: { color: "#e9ebe8", rough: 0.6 }
+  line: { color: "#22262a", rough: 0.8 }
+
+tables:
+  # the main deck at the side, the half breadth of its edge, and the superstructure deck above it
+  deck: [[0, 9.5], [10.3, 9.5], [55.8, 8.49], [87.3, 8.55], [129.3, 9.44], [167.8, 9.38], [197.55, 10.2],
+          [244.8, 12], [262.3, 12.82], [283.3, 14.25], [314.8, 15.91], [348.05, 17.69], [363.8, 18.5],
+          [376.2, 19.1]]
+  edge: [[0, 0], [0.4, 4.2], [1.3, 6.7], [1.9, 7.9], [4.5, 10.9], [4.9, 11.3], [8.8, 13.3], [14.4, 14.8],
+          [15, 15.2], [19.6, 15.6], [21, 15.9], [74, 19], [92, 19.6], [112, 20.1], [144, 20.3], [191, 20.1],
+          [236, 19.1], [263, 18], [285, 16.5], [314, 13.9], [323, 13], [335, 11.3], [346, 9.5], [357, 7.3],
+          [366, 5], [369, 3.9], [375, 1.1], [376, 0]]
+  top: [[72, 15.82], [80, 15.85], [120, 16.6], [160, 16.79], [197.55, 17.79], [222, 18.84], [244.8, 19.82],
+          [260, 20.61], [286, 22.42], [300, 23.23]]
+  # the top of the open bridge's bulwark
+  bridge: [[229.7, 33.05], [229.85, 35.3], [254.9, 35.3], [267.9, 35.3]]
+  # the bulwark that curves up from the main deck to the 20 mm platform
+  curve: [[230, 14.7], [243.5, 15.5], [246, 16], [248, 17.4], [249.5, 19], [250.5, 20.3], [253, 20.6]]
+
+parts:
+  # ---- the hull
+  - loft:
+      - {x: 0, at: [[0, 1.81], [0.95, 1.87], [1.91, 1.92], [2.86, 1.98], [3.82, 2.04], [4.77, 2.09],
+                  [5.73, 2.15], [6.68, 2.21], [7.64, 2.26], [8.59, 2.32], [9.55, 2.38], [10.5, 2.43],
+                  [11.45, 2.49], [12.41, 2.54], [13.14, 3.07], [13.42, 3.71], [13.62, 4.36], [13.79, 5],
+                  [13.93, 5.64], [14.07, 6.29], [14.19, 6.93], [14.3, 7.57], [14.41, 8.21], [14.51, 8.86],
+                  [14.6, 9.5]]}
+      - {x: 10.3, at: [[0, -2.9], [0.95, -2.81], [1.91, -2.72], [2.86, -2.63], [3.82, -2.54], [4.77, -2.45],
+                  [5.73, -2.35], [6.68, -2.26], [7.64, -2.17], [8.59, -2.08], [9.55, -1.99], [10.5, -1.9],
+                  [11.45, -1.81], [12.41, -1.72], [13.14, -0.87], [13.42, 0.17], [13.62, 1.2], [13.79, 2.24],
+                  [13.93, 3.28], [14.07, 4.31], [14.19, 5.35], [14.3, 6.39], [14.41, 7.43], [14.51, 8.46],
+                  [14.6, 9.5]]}
+      - {x: 55.8, at: [[0, -7.83], [2.35, -7.68], [4.83, -7.15], [7.3, -6.56], [9.72, -5.81], [12.09, -4.92],
+                  [14.4, -3.91], [16.19, -2.3], [17.01, -0.01], [18.03, 1.91], [17.65, 3.87], [17.71, 6.38],
+                  [17.71, 8.43]]}
+      - {x: 87.3, at: [[0, -10.75], [3.49, -10.6], [5.94, -10.09], [8.32, -9.37], [10.67, -8.54], [12.97, -7.6],
+                  [15.32, -6.9], [15.33, -6.37], [17.06, -4.6], [18.21, -2.48], [18.8, -0.14], [19.26, 1.76],
+                  [19.19, 4.07], [19.22, 6.52], [19.22, 8.49]]}
+      - {x: 129.3, at: [[0, -12.45], [1.2, -12.4], [6.05, -11.55], [7.69, -11.24], [9.31, -10.87], [10.92, -10.43],
+                  [12.5, -9.91], [13.99, -9.17], [15.35, -8.22], [16.57, -7.09], [17.64, -5.84],
+                  [18.46, -4.47], [19.15, -3.03], [19.66, -1.49], [19.96, 0.1], [20.08, 1.74], [20.11, 3.4],
+                  [20.11, 5.04], [20.11, 6.7], [20.14, 8.35], [20.14, 9.38]]}
+      - {x: 167.8, at: [[0, -13.22], [1.2, -13.17], [9.04, -12.26], [10.78, -11.84], [12.48, -11.3], [14.11, -10.6],
+                  [15.63, -9.66], [16.96, -8.5], [17.99, -7.13], [18.85, -5.59], [19.47, -4], [19.99, -2.39],
+                  [20.29, -0.67], [20.44, 1.06], [20.5, 2.84], [20.5, 4.61], [20.44, 6.39], [20.36, 8.16],
+                  [20.36, 9.32]]}
+      - {x: 197.55, at: [[0, -13.22], [1.2, -13.17], [8.31, -12.42], [10.04, -12], [11.77, -11.48], [13.33, -10.63],
+                  [14.82, -9.63], [16.16, -8.42], [17.3, -7.04], [18.24, -5.55], [18.95, -3.94],
+                  [19.46, -2.28], [19.75, -0.53], [19.96, 1.21], [20.02, 3], [19.99, 4.77], [19.99, 6.57],
+                  [19.9, 8.36], [19.9, 10.15]]}
+      - {x: 244.8, at: [[0, -13.22], [1.2, -13.17], [4.78, -12.37], [6.8, -11.82], [8.76, -11.1], [10.63, -10.17],
+                  [12.32, -8.97], [13.81, -7.51], [15.06, -5.87], [16.01, -4.1], [16.73, -2.18], [17.17, -0.2],
+                  [17.56, 1.78], [17.86, 3.8], [18.09, 5.84], [18.24, 7.88], [18.39, 9.94], [18.39, 11.99]]}
+      - {x: 262.3, at: [[0, -13.22], [1.2, -13.17], [5.05, -12.16], [6.98, -11.44], [8.82, -10.56], [10.51, -9.41],
+                  [12, -8.01], [13.25, -6.42], [14.23, -4.68], [14.92, -2.84], [15.48, -0.96], [16, 0.93],
+                  [16.43, 2.88], [16.82, 4.82], [17.11, 6.8], [17.41, 8.79], [17.62, 10.8], [17.65, 12.76]]}
+      - {x: 283.3, at: [[0, -13.04], [1.2, -12.99], [4.01, -11.67], [5.79, -10.81], [7.45, -9.74], [8.92, -8.42],
+                  [10.21, -6.92], [11.26, -5.29], [12.1, -3.62], [12.75, -1.8], [13.35, 0.01], [13.9, 1.84],
+                  [14.34, 3.71], [14.77, 5.59], [15.13, 7.47], [15.51, 9.36], [15.9, 11.24], [16.4, 13.08],
+                  [16.4, 14.25]]}
+      - {x: 314.8, at: [[0, -13.16], [0.88, -13.11], [2.19, -12.27], [3.63, -11.15], [4.83, -9.8], [5.88, -8.34],
+                  [6.76, -6.81], [7.47, -5.22], [8.07, -3.56], [8.57, -1.85], [8.99, -0.13], [9.35, 1.62],
+                  [9.73, 3.37], [10.15, 5.11], [10.65, 6.83], [11.16, 8.5], [11.72, 10.2], [12.35, 11.83],
+                  [13.04, 13.46], [13.81, 15.01], [13.81, 15.91]]}
+      - {x: 348.05, at: [[0, -13.16], [0.5, -13.11], [1.25, -11.76], [2.08, -10.34], [2.67, -8.81], [3.11, -7.24],
+                  [3.38, -5.6], [3.54, -3.94], [3.62, -2.26], [3.77, -0.58], [3.9, 1.1], [4.09, 2.77],
+                  [4.3, 4.42], [4.57, 6.06], [4.92, 7.67], [5.36, 9.25], [5.88, 10.82], [6.48, 12.33],
+                  [7.18, 13.83], [8, 15.23], [8.94, 16.63], [9.2, 17.69]]}
+      - {x: 363.8, at: [[0, -13.16], [0.3, -13.11], [0.75, -10], [1.33, -8.31], [1.51, -6.51], [1.42, -4.69],
+                  [1.27, -2.85], [1.25, -1], [1.25, 0.86], [1.3, 2.72], [1.41, 4.55], [1.54, 6.38],
+                  [1.75, 8.2], [2.02, 9.99], [2.36, 11.78], [2.87, 13.53], [3.45, 15.21], [4.16, 16.87],
+                  [4.98, 18.46]]}
+    edge: edge
+    sheer: deck
+    points: 28
+    paint: hull
+    name: hull
+    stem: [[-13.1, 369.6], [-10.1, 370.7], [-5.1, 371.3], [1.9, 372.4], [10.9, 374.2], [19.1, 376.2]]
+    from: "ia-dd692bogp1968/sheet05 (sections), sheet04 (deck edge). The traces are cleared of the keel's own plates, which the sheet draws at the foot of each; the two aftermost sections are ours, faired to the stern"
+  - { side: [[36, -5], [56, -12.9], [129, -12.7], [129, -11], [36, -3.5]], z: [-0.6, 0.6], paint: red, assumed: "the skeg's fore and aft shape" }
+  - figures: ["700", 344.7, 12.6, 5]
+    over: hull
+    paint: white
+    mirror: true
+  # rudders and screws, from the class's plans; under water
+  - { side: [[4.6, -1.5], [13.2, -1.5], [12.4, -10.5], [5.6, -10.5]], z: [6.1, 6.9], paint: red, mirror: true, assumed: "outline and places" }
+  - { place: screw-starboard, at: [21.5, -9, 7.6], name: starboard screw, from: "12 ft across: ia-dd692bogp1968/sheet01" }
+  - { place: screw-port, at: [21.5, -9, -7.6], name: port screw }
+  - { rod: [[22, -9, 7.6], [72, -8, 6.4], 0.6], paint: red, mirror: true }
+  - { side: [[25, -9], [27, -9], [28, -1.5], [26, -1.5]], z: [[7.4, 7.4, 6.4, 6.4], [7.8, 7.8, 6.9, 6.9]], paint: red, mirror: true }
+
+  # ---- the superstructure deck and the house under it
+  - block: [[72, 5], [80, 10.4], [160, 10.3], [222, 10.2], [286, 9.9], [289, 9.7], [299, 3.4]]
+    both: true
+    y: [deck-0.6, top]
+    paint: haze
+    from: "ia-dd710ga1947v2/sheet02"
+  - block: [[72, 5.4], [80, 10.9], [160, 10.8], [222, 10.7], [286, 10.4], [289, 10.2], [299.5, 3.6]]
+    both: true
+    y: [top-0.3, top+0.06]
+    paint: haze
+  # the bridge house, and the open bridge round the pilot house
+  - { block: [[221.6, 10.1], [230, 10.1]], both: true, y: [top-0.8, 25.7], paint: haze }
+  - { block: [[229.8, 10.1], [257, 10.1], [268.2, 3.4]], both: true, y: [top-1.2, 28.6], paint: haze }
+  - { block: [[229.8, 12.4], [254.9, 11.4], [267.9, 3.4]], both: true, y: [28.25, 29.05], paint: haze }
+  - wall: [[229.8, 4], [229.8, 12.4], [254.9, 11.4], [267.9, 3.4], [267.9, 0]]
+    both: true
+    y: [28.2, bridge]
+    paint: haze
+    from: "ia-dd710ga1947v2/sheet02; faceted front: ia-dm28gad1945/sheet00"
+  - { block: [[253.5, 11.4], [254.9, 11.4], [267.9, 3.4]], both: true, y: [top-0.6, 28.4], paint: haze }
+  - { block: [[247.8, 6.2], [256.8, 6.2], [261.2, 3.9]], both: true, y: [29.05, 37.4], paint: haze, note: pilot house }
+  - { block: [[247.5, 6.5], [257, 6.5], [261.6, 4.1]], both: true, y: [37.3, 37.6], paint: haze }
+  - { block: [[234, -4.4], [241.5, -4.4], [241.5, 5], [234, 5]], y: [29.05, 37.1], paint: haze, note: sea cabin }
+  - { rod: [[245.4, 29.05, 0], [245.4, 37.4, 0], 4.7], paint: haze, sides: 36 }
+  - { rod: [[250, 35.5, 6.1], [250, 35.5, 6.32], 0.62], paint: black, sides: 16, mirror: true, repeat: [3, [2.4, 0, 0]], note: "round ports, as in the photographs of her sisters" }
+  - { rod: [[257.8, 35.5, 5.5], [257.95, 35.5, 5.8], 0.62], paint: black, sides: 16, mirror: true, repeat: [2, [1.95, 0, -1]] }
+  - { rod: [[261, 35.5, -2.8], [261.35, 35.5, -2.8], 0.62], paint: black, sides: 16, repeat: [5, [0, 0, 1.4]] }
+  # pelorus, sky lookouts' seats, signal lamps and flag bags on the open bridge
+  - { rod: [[235.5, 29.05, 10.2], [235.5, 33.4, 10.2], 0.65, 0.5], paint: dark, mirror: true }
+  - { rod: [[240.6, 29.05, 10], [240.6, 32.6, 10], 0.75, 0.6], paint: dark, mirror: true }
+  - { rod: [[250.8, 29.05, 9.8], [250.8, 33, 9.8], 0.7, 0.55], paint: dark, mirror: true }
+  - { rod: [[261.4, 29.05, 5.4], [261.4, 33.2, 5.4], 0.52, 0.4], paint: dark, mirror: true }
+  - { box: [227.8, 229.4, 25.7, 29.6, 4.9, 10.3], paint: dark, mirror: true }
+  - { rod: [[231.1, 36, 13.4], [232.2, 36, 13.4], 0.75], paint: dark, sides: 18, mirror: true }
+  - { rod: [[263, 36, 7.4], [264.1, 36, 7.4], 0.75], paint: dark, sides: 18, mirror: true }
+
+  # ---- mounts 41 and 42: each on a tall block at the ship's side, open beneath at the main deck
+  - block: [[230.3, 19.5], [213.9, 19.7], [213.9, 10], [230.3, 10]]
+    y: [top-0.5, 25.65]
+    paint: haze
+    mirror: true
+    from: "ia-dd710ga1947v2/sheet02; ia-dm24gad1945/sheet00"
+  - { block: [[230.2, 19.4], [214, 19.6], [212.4, 13.4], [214, 7.7], [221.2, 7], [230.2, 12.7]], y: [25.4, 25.85], paint: haze, mirror: true }
+  - { wall: [[230.2, 19.4], [214, 19.6], [212.4, 13.4], [214, 7.7], [221.2, 7], [230.2, 12.7]], closed: true, y: [24.85, 30.75], paint: haze, mirror: true }
+  - { side: [[214, deck-0.3], [230.3, deck-0.3], [230.3, top], [214, top]], z: [19.25, 19.45], paint: haze, mirror: true }
+  - { ports: [215.8, 215.8, 1], y: 15.2, size: [1.7, 3.4], at_z: 19.46, paint: black, mirror: true, note: lightening holes }
+  - { ports: [218.1, 220, 2], y: 15.2, size: [1.1, 3.4], at_z: 19.46, paint: black, mirror: true }
+  - { ports: [223.1, 228.4, 2], y: 15.4, size: [2.1, 3.4], at_z: 19.46, paint: black, mirror: true }
+  - { ports: [226, 226, 1], y: 15.3, size: [1.1, 3.4], at_z: 19.46, paint: black, mirror: true }
+  - { wall: [[230.3, 18.9], [237, 18.7], [243.5, 18.45], [246, 18.35], [248, 18.25], [249.5, 18.2], [250.5, 18.1], [253, 18]], y: [deck-0.1, curve], paint: haze, mirror: true }
+  - { box: [251.4, 255, deck, top, 17.6, 17.8], paint: haze, mirror: true }
+  # the 20 mm platforms either side of the bridge, their round-fronted bulwarks, their posts
+  - block: [[240.4, 9.7], [240.4, 18.2], [241.4, 19.1], [262.6, 17.7], [263.2, 15.8], [267.2, 15.8], [269.2, 15.4], [270.9, 14.2], [272, 12.4], [272.2, 10.5], [272.1, 9.7]]
+    y: [top-0.65, top-0.15]
+    paint: haze
+    mirror: true
+    from: "ia-dd710ga1947v2/sheet02"
+  - { wall: [[240.4, 18.2], [241.4, 19.1], [262.6, 17.7], [263.2, 15.8], [267.2, 15.8], [269.2, 15.4], [270.9, 14.2], [272, 12.4], [272.2, 10.5]], y: [top-0.65, top+3.4], paint: haze, mirror: true }
+  - { rod: [[255.5, deck, 16.8], [255.5, top-0.5, 16.8], 0.16], paint: haze, mirror: true }
+  - { rod: [[261, deck, 16.4], [261, top-0.5, 16.4], 0.16], paint: haze, mirror: true }
+  - { rod: [[266.5, deck, 14], [266.5, top-0.5, 14], 0.16], paint: haze, mirror: true }
+  - { rod: [[271, deck, 12.6], [271, top-0.5, 12.6], 0.16], paint: haze, mirror: true }
+
+  # ---- the stacks: oval, raked, with the class's hooded cap, whose opening looks up and aft
+  - oval: [5.7, 4.6]
+    rows: [[216.2, 16, 1.1, 0], [216, 17.2, 1.02, 0], [215.9, 18.4, 1, 0.05], [213.07, 39.5, 1, 0.13], [213.06, 39.55, 1.05, 0.13], [212.94, 40.45, 1.05, 0.13], [212.93, 40.5, 1, 0.13]]
+    paint: grey
+    from: "ia-dd710ga1947v2/sheet01, sheet02"
+  - { oval: [4.6, 4.3], rows: [[212.9, 40.4, 1.2, 0.13], [210.7, 43.7, 0.95, 0.62]], paint: dark }
+  - { oval: [3.9, 3.7], rows: [[211.2, 43, 1, 0.62], [210.64, 43.85, 1.01, 0.62]], paint: soot }
+  - oval: [5.7, 4.6]
+    rows: [[167.5, 16.5, 1.1, 0], [167.4, 17.7, 1.02, 0], [167.2, 18.9, 1, 0.05], [165.07, 35.1, 1, 0.13], [165.06, 35.15, 1.05, 0.13], [164.94, 36.05, 1.05, 0.13], [164.93, 36.1, 1, 0.13]]
+    paint: grey
+  - { oval: [4.6, 4.3], rows: [[164.9, 36, 1.2, 0.13], [162.7, 39.3, 0.95, 0.62]], paint: dark }
+  - { oval: [3.9, 3.7], rows: [[163.2, 38.6, 1, 0.62], [162.64, 39.45, 1.01, 0.62]], paint: soot }
+  - { ladder: [[221.5, 19, 0], [219, 41, 0]], across: z, wide: 1.2, paint: dark }
+  - { ladder: [[173, 19, 0], [171, 36.6, 0]], across: z, wide: 1.2, paint: dark }
+  - { rod: [[209, 18, 1.2], [206.3, 41.5, 1.2], 0.42], paint: grey }
+  - { rod: [[160.5, 18, 1.2], [158.4, 37.1, 1.2], 0.42], paint: grey }
+  # round the after stack: the 20 mm platform to port, the searchlight ahead of it
+  - { block: [[172.4, -4.6], [172.4, -12.4], [170.5, -13.6], [157, -11.6], [155.2, -9.5], [155.2, -4.6]], y: [24.05, 24.45], paint: haze }
+  - { wall: [[172.4, -4.8], [172.4, -12.4], [170.5, -13.6], [157, -11.6], [155.2, -9.5], [155.2, -4.6]], y: [24.05, 28.1], paint: haze }
+  - { rod: [[157, top, -8.9], [157, 24.2, -10.8], 0.2], paint: haze }
+  - { rod: [[171.5, top, -10.2], [171.5, 24.2, -12.4], 0.2], paint: haze }
+  - { rod: [[175.8, 23.1, 0], [175.8, 23.5, 0], 3.4], paint: haze }
+  - { rail: [[179, 0], [178.1, 2.3], [175.8, 3.2], [173.5, 2.3], [172.6, 0]], both: true, y: 23.4, h: [1.4, 2.8], every: 2, paint: dark }
+  - { rod: [[173.8, top, 2], [173.8, 23.2, 2], 0.16], paint: haze, mirror: true }
+  - { rod: [[177.8, top, 2], [177.8, 23.2, 2], 0.16], paint: haze, mirror: true }
+  - { rod: [[175.8, 23.4, 0], [175.8, 25.7, 0], 0.6], paint: haze }
+  - { place: searchlight, at: [175.8, 27.4, 0], train: 90, name: searchlight }
+
+  # ---- the mast, its yards and radar, the stays
+  - { rod: [[229.65, 21, 0], [225.74, 84, 0], 0.95, 0.42], paint: grey, sides: 14, from: "ia-dd710ga1947v2/sheet01" }
+  - { rod: [[220.7, 25, 6], [227.35, 58, 0], 0.32, 0.22], paint: grey, mirror: true }
+  - { rod: [[227.8, 62, 0], [227.8, 62, 10], 0.24, 0.14], paint: dark, mirror: true }
+  - { rod: [[226.55, 79, -4.4], [226.55, 79, 4.4], 0.16], paint: dark }
+  - { ladder: [[230.1, 27, 0], [226.8, 78, 0]], across: z, wide: 1.1, every: 1.6, paint: dark }
+  - { rod: [[228, 72.9, 0], [228, 73.1, 0], 1.7, 2], paint: grey, sides: 18 }
+  - { lathe: [[0, 0.7], [0.9, 0.6], [1.6, 0.2], [1.9, -0.3], [1.6, 0], [0, 0.4]], axis: x, at: [226.2, 75.4, 0], paint: grey, crease: 60 }
+  - { rod: [[225.74, 83.6, 0], [225.74, 83.9, 0], 1.9, 2.1], paint: grey, sides: 18 }
+  - { place: air-search, at: [225.74, 86.6, 0], name: air-search radar, note: "her war diary names the SC-3" }
+  - { rod: [[165.5, 40, 0], [164, 55, 0], 0.28, 0.16], paint: dark }
+  - { wire: [[226.55, 79, 4.2], [164, 54.8, 0.3]], paint: line, mirror: true }
+  - { wire: [[227.8, 62, 9.6], [250, 37.9, 5]], paint: line, mirror: true }
+  - { wire: [[227.8, 62, 7.6], [246, 37.9, 5]], paint: line, mirror: true }
+  - { wire: [[227.8, 62, 9.6], [232, 34, 11.6]], paint: line, mirror: true }
+  - { wire: [[226.2, 76, 0], [203, top, 9.6]], paint: line, mirror: true }
+  - { wire: [[227.2, 60, 0], [212, top, 9.4]], paint: line, mirror: true }
+  - { wire: [[226.2, 76, 0], [236, 29, 11.8]], paint: line, mirror: true }
+  - { wire: [[164, 50, 0], [150, top, 9]], paint: line, mirror: true }
+  - { wire: [[226.4, 74, 0], [374.6, 24, 0]], paint: line }
+  - { rod: [[374.6, deck, 0], [374.6, 25, 0], 0.1], paint: dark }
+  - { rod: [[1.2, deck, 0], [0.4, 18.5, 0], 0.12], paint: dark }
+
+  # ---- guns
+  - { rod: [[313, deck-0.6, 0], [313, deck+0.4, 0], 6.4], paint: haze, sides: 40 }
+  - { rod: [[284.3, top-0.4, 0], [284.3, top+2, 0], 6.6], paint: haze, sides: 40 }
+  - { rod: [[59.5, deck-0.4, 0], [59.5, deck+0.4, 0], 6.4], paint: haze, sides: 40 }
+  - { place: five-inch, at: [313, deck+0.4, 0], name: Mount 51 }
+  - { place: five-inch, at: [284.3, top+1.9, 0], name: Mount 52 }
+  - { place: five-inch, at: [59.5, deck+0.4, 0], train: 180, name: Mount 53 }
+  - { place: forty-twin, at: [221.4, 25.85, 14.2], train: 90, mirror: true, name: [Mount 41, Mount 42] }
+  # the quadruple mounts aft: one on the centre line, one hung out over the port side
+  - { lathe: [[0, 0], [8.6, 0], [8.6, 4.1], [8.4, 4.1], [8.4, 0.25], [0, 0.25]], at: [83.5, top+0.2, 0], sides: 36, paint: haze }
+  - { lathe: [[0, 0], [8.8, 0], [8.8, 4.1], [8.6, 4.1], [8.6, 0.25], [0, 0.25]], at: [115.5, top+0.1, -11.4], sides: 36, paint: haze, from: "ia-dd710ga1947v2/sheet02" }
+  - { place: forty-quad, at: [83.5, top+0.4, 0], train: 180, name: Mount 43 }
+  - { place: forty-quad, at: [115.5, top+0.3, -11.4], train: -90, name: Mount 44 }
+  - { rod: [[110, deck, -18.8], [110, top, -18.6], 0.3], paint: grey }
+  - { rod: [[121, deck, -18.8], [121, top, -18.6], 0.3], paint: grey }
+  - { rod: [[110, deck+0.5, -18.8], [121, top-0.2, -18.6], 0.14], paint: grey }
+  # their directors, each in a tub
+  - { rod: [[104.7, top, 0], [104.7, top+3.8, 0], 2.6], paint: haze, sides: 24 }
+  - { place: director-tub, at: [104.7, top+3.7, 0], name: 40 mm director }
+  - { place: director-tub, at: [127.7, top+8.2, -5.7], name: 40 mm director }
+  - { rod: [[125.7, top, -7.7], [125.7, top+8.3, -7.7], 0.22], paint: grey, repeat: [2, [4, 0, 0]] }
+  - { rod: [[125.7, top, -3.7], [125.7, top+8.3, -3.7], 0.22], paint: grey, repeat: [2, [4, 0, 0]] }
+  # the 20 mm guns: the bridge platforms' four from the plan, the others assumed, so that five bear to starboard as her
+  # action form counts them (rg38-140065945/p20)
+  - { place: twenty, at: [257.9, top, 15], train: 90, mirror: true, name: [20 mm gun, 20 mm gun] }
+  - { place: twenty, at: [266.8, top, 11.4], train: 90, mirror: true, name: [20 mm gun, 20 mm gun] }
+  - block: [[108.6, 7], [108.6, 11], [109.6, 13.5], [111.5, 15.1], [114.3, 15.7], [117.1, 15.1], [119, 13.5], [120, 11], [120, 7]]
+    y: [top-0.4, top+0.15]
+    paint: haze
+    assumed: true
+  - { wall: [[108.6, 8.4], [108.6, 11], [109.6, 13.5], [111.5, 15.1], [114.3, 15.7], [117.1, 15.1], [119, 13.5], [120, 11], [120, 8.4]], y: [top-0.4, top+3.6], paint: haze }
+  - { rod: [[110.6, deck, 14.4], [110.6, top-0.3, 14.4], 0.2], paint: grey, repeat: [2, [7.4, 0, 0]] }
+  - { place: twenty, at: [111.6, top+0.2, 11.6], train: 90, name: 20 mm gun, assumed: true }
+  - { place: twenty, at: [117, top+0.2, 11.6], train: 90, name: 20 mm gun, assumed: true }
+  - { place: twenty, at: [159, 24.5, -8.2], train: -90, name: 20 mm gun, assumed: true }
+  - { place: twenty, at: [168.6, 24.5, -9.4], train: -90, name: 20 mm gun, assumed: true }
+  - { place: twenty, at: [33, deck+0.3, 9.2], train: 90, mirror: true, name: [20 mm gun, 20 mm gun], assumed: true }
+  - { place: twenty, at: [27, deck+0.3, -4.6], train: -90, name: 20 mm gun, assumed: true }
+  - { place: main-director, at: [245.4, 37.4, 0], name: main battery director }
+  # torpedo tubes: two quintuple mounts, trained fore and aft
+  - { place: tubes, at: [191, top, 0], name: forward torpedo tubes, from: "ia-dd710ga1947v2/sheet02" }
+  - { place: tubes, at: [138, top, 0], name: after torpedo tubes }
+
+  # ---- depth charges aft
+  - { rod: [[4, deck+0.4, 4.3], [24, deck+0.9, 4.3], 0.13], paint: dark, mirror: true, repeat: [2, [0, 0, 3]] }
+  - { rod: [[4, deck+2.9, 4.3], [24, deck+3.4, 4.3], 0.13], paint: dark, mirror: true, repeat: [2, [0, 0, 3]] }
+  - { rod: [[4, 9.5, 4.3], [4, 12.7, 4.3], 0.1], paint: dark, mirror: true, repeat: [6, [4, 0, 0]] }
+  - { rod: [[4, 9.5, 7.3], [4, 12.7, 7.3], 0.1], paint: dark, mirror: true, repeat: [6, [4, 0, 0]] }
+  - { rod: [[5, 11.2, 4.6], [5, 11.2, 7], 0.88], paint: dark, sides: 14, mirror: true, repeat: [9, [2.35, 0.02, 0]] }
+  - { place: thrower, at: [82, deck, 15.7], mirror: true, name: [depth charge thrower, depth charge thrower] }
+  - { place: thrower, at: [91, deck, 16.2], mirror: true, name: [depth charge thrower, depth charge thrower] }
+  - { place: thrower, at: [100, deck, 16.3], mirror: true, name: [depth charge thrower, depth charge thrower] }
+
+  # ---- rafts, net baskets, the boat, and what else stands about a deck
+  - { place: raft, at: [235.4, 20.4, 17.4], mirror: true, name: [raft, raft], from: "ia-dd710ga1947v2/sheet02" }
+  - { place: raft, at: [267.6, 18, 17.4], mirror: true, name: [raft, raft] }
+  - { place: raft, at: [159, 14.4, 11.6], mirror: true, name: [raft, raft] }
+  - { box: [274, 286, top+0.2, top+2.4, 10.4, 11.9], paint: net, mirror: true, note: floater nets in their baskets }
+  - { box: [238.4, 250, 28.8, 30.5, 12.4, 14.1], paint: net, mirror: true }
+  - { box: [92, 101, top+0.1, top+1.7, 10.7, 12.1], paint: net, mirror: true }
+  - { box: [128, 138, top+0.1, top+1.7, 10.7, 12.1], paint: net, mirror: true }
+  - { box: [148.2, 151.8, top, top+2.3, 7.7, 9.5], paint: haze, mirror: true, assumed: "lockers" }
+  - { box: [176.2, 179.8, top, top+2.3, 7.5, 9.3], paint: haze, mirror: true, assumed: true }
+  - { box: [201.2, 204.8, top, top+2.3, 7.7, 9.5], paint: haze, mirror: true, assumed: true }
+  - { box: [92.7, 96.3, top, top+2.3, 7.7, 9.5], paint: haze, mirror: true, assumed: true }
+  - { box: [241.2, 244.8, top, top+2.3, 11.7, 13.5], paint: haze, mirror: true, assumed: true }
+  - { box: [36, 40, deck, deck+2.4, 6.1, 7.9], paint: haze, mirror: true, assumed: true }
+  - { box: [299.3, 301.9, deck, deck+3, 5.4, 7.4], paint: haze, mirror: true, assumed: true }
+  - { place: vent, at: [181, top, 5], mirror: true, name: [vent, vent], assumed: true }
+  - { place: vent, at: [206, top, 6.4], mirror: true, name: [vent, vent], assumed: true }
+  - { place: vent, at: [153, top, 5.6], mirror: true, name: [vent, vent], assumed: true }
+  - { place: vent, at: [122, top, 4.6], mirror: true, name: [vent, vent], assumed: true }
+  - { place: vent, at: [98, top, 5], mirror: true, name: [vent, vent], assumed: true }
+  - { place: vent, at: [43, deck, 8.5], mirror: true, name: [vent, vent], assumed: true }
+  - { box: [86.8, 89.2, deck+1, deck+6.4, 10.3, 10.5], paint: dark, mirror: true, assumed: "doors" }
+  - { box: [110.8, 113.2, deck+1, deck+6.4, 10.3, 10.5], paint: dark, mirror: true, assumed: true }
+  - { box: [132.8, 135.2, deck+1, deck+6.4, 10.3, 10.5], paint: dark, mirror: true, assumed: true }
+  - { box: [188.8, 191.2, deck+1, deck+6.4, 10.2, 10.4], paint: dark, mirror: true, assumed: true }
+  - { box: [277.8, 280.2, deck+1, deck+6.4, 9.9, 10.1], paint: dark, mirror: true, assumed: true }
+  - { ladder: [[107, deck, 10.9], [107, top+3, 10.9]], paint: dark, mirror: true, assumed: true }
+  - { ladder: [[184, deck, 10.9], [184, top+3, 10.9]], paint: dark, mirror: true, assumed: true }
+  - { ladder: [[276, deck, 10.7], [276, top+3, 10.7]], paint: dark, mirror: true, assumed: true }
+  - { rod: [[92, deck, 10.5], [92, top, 10.5], 0.14], paint: grey, mirror: true, repeat: [2, [26, 0, 0]], assumed: true }
+  - { rod: [[327, deck+1.1, 0.4], [321.5, deck+1.1, 12], 0.2], paint: haze, mirror: true, note: the breakwater's cap }
+  - { side: [[327.2, deck-0.2], [327.2, deck+1.2], [321.6, deck+1.2], [321.6, deck-0.2]], z: [[0, 0, 12, 12], [0.3, 0.3, 12.3, 12.3]], paint: haze, mirror: true }
+  - { rod: [[344, deck, 0], [344, deck+2.6, 0], 2.1, 1.7], paint: dark, sides: 20, note: capstan }
+  - { rod: [[344, deck+0.5, 2], [360, deck+0.5, 2.6], 0.22], paint: dark, mirror: true, note: anchor chains }
+  - { side: [[356, 10.4], [358, 10.4], [358.4, 13], [356.8, 14], [355.6, 13]], z: [[4, 3.6, 4.4, 4.9, 5], [4.6, 4.2, 5, 5.5, 5.6]], paint: dark, mirror: true, assumed: true }
+  - { rod: [[23.2, deck, 14.6], [23.2, deck+1.7, 14.6], 0.32], paint: dark, mirror: true, repeat: [2, [1.6, 0, 0]] }
+  - { rod: [[139.2, deck, 16.7], [139.2, deck+1.7, 16.7], 0.32], paint: dark, mirror: true, repeat: [2, [1.6, 0, 0]] }
+  - { rod: [[305.2, deck, 12.7], [305.2, deck+1.7, 12.7], 0.32], paint: dark, mirror: true, repeat: [2, [1.6, 0, 0]] }
+  - { place: whaleboat, at: [146, 18, -15.6], name: whaleboat, from: "its place: ia-dd710ga1947v2/sheet02; its lines are assumed" }
+  - { tube: [[135, deck, -12.2], [135, 21.8, -12.2], [135, 23.6, -13], [135, 24.7, -14.4], [135, 25.1, -15.8]], r: 0.36, paint: grey, note: davits }
+  - { tube: [[157.5, deck, -12.2], [157.5, 21.8, -12.2], [157.5, 23.6, -13], [157.5, 24.7, -14.4], [157.5, 25.1, -15.8]], r: 0.36, paint: grey }
+  - { wire: [[135, 25.1, -15.8], [136.5, 18.6, -15.6]], paint: line }
+  - { wire: [[157.5, 25.1, -15.8], [156, 18.6, -15.6]], paint: line }
+
+  # ---- lifelines
+  - { rail: [[6, 11.4], [14, 14.3], [50, 16.65], [92, 19.2], [150, 18.3], [212, 17.3]], y: deck, h: [1.8, 3.3], every: 8, paint: dark, line: line, mirror: true, assumed: true }
+  - { rail: [[272, 16.3], [285, 16.1], [335, 10.9], [346, 9.1], [357, 6.9], [366, 4.6]], y: deck, h: [1.8, 3.3], every: 8, paint: dark, line: line, mirror: true, assumed: true }
+  - { rail: [[122, 10.6], [160, 10.5], [212, 10.4]], y: top, every: 8, paint: dark, line: line, mirror: true, assumed: true }
+  - { rail: [[274, 10.2], [286, 10.1], [289, 9.9], [299, 3.6], [299, 0]], both: true, y: top, every: 7, paint: dark, line: line, assumed: true }
+
+shapes:
+  screw-starboard:
+    parts:
+      - { lathe: [[0, -2.4], [0.6, -1.6], [1, -0.2], [1, 1.2], [0, 1.2]], axis: x, paint: bronze, crease: 60 }
+      - { blades: [4, 6, 0.9, 3.4, 11], hand: -1, paint: bronze, crease: 60, assumed: "blades' number and shape" }
+  screw-port:
+    parts:
+      - { lathe: [[0, -2.4], [0.6, -1.6], [1, -0.2], [1, 1.2], [0, 1.2]], axis: x, paint: bronze, crease: 60 }
+      - { blades: [4, 6, 0.9, 3.4, 11], paint: bronze, crease: 60 }
+  searchlight:
+    parts:
+      - { rod: [[-0.9, 0, 0], [1, 0, 0], 1.5, 1.75], paint: grey, sides: 24 }
+      - { rod: [[1, 0, 0], [1.06, 0, 0], 1.55], paint: glass, sides: 24 }
+      - { side: [[-0.4, -1.9], [0.4, -1.9], [0.3, 0.2], [-0.3, 0.2]], z: [1.75, 1.95], paint: grey, mirror: true }
+      - { box: [-0.4, 0.4, -2, -1.8, -1.95, 1.95], paint: grey }
+  air-search:             # a flat lattice, 15 ft wide
+    parts:
+      - { rod: [[0.7, -1.9, -7.5], [0.5, 2.1, -7.5], 0.09], paint: dark, repeat: [11, [0, 0, 1.5]] }
+      - { rod: [[0.7, -1.9, -7.5], [0.7, -1.9, 7.5], 0.09], paint: dark, repeat: [5, [-0.05, 1, 0]] }
+      - { rod: [[-0.9, 0, 5], [0.6, 1.6, 5], 0.09], paint: dark, mirror: true }
+      - { rod: [[-0.9, 0, 5], [0.6, -1.6, 5], 0.09], paint: dark, mirror: true }
+      - { rod: [[-0.9, 0, -6], [-0.9, 0, 6], 0.14], paint: dark }
+      - { rod: [[0, -2.8, 0], [-0.4, 0, 0], 0.4], paint: dark }
+  five-inch:              # the 5-inch/38 twin mount: side view from the outboard profile, 14.5 ft across
+    parts:
+      - side: [[-8.8, 0.6], [-8.8, 9.7], [-3.7, 9.9], [3, 8.5], [6, 2.6], [4.9, 0.5]]
+        z: [-6.6, 6.6]
+        paint: haze
+        from: "ia-dd710ga1947v2/sheet01"
+      - side: [[-8.3, 0.8], [-8.3, 8.9], [-3.6, 9.1], [2.6, 7.9], [5.4, 2.7], [4.6, 0.8]]      # the sides, leaned in to the roof
+        z: [6.5, 7.15]
+        paint: haze
+        mirror: true
+      - { rod: [[0, -0.9, 0], [0, 0.7, 0], 6.4, 6.2], paint: haze, sides: 36 }
+      - { rod: [[-5.6, 9.5, 3.2], [-5.6, 11, 3.2], 1.25, 1.1], paint: haze, sides: 16 }
+      - { box: [-6.05, -4.35, 10.8, 11.5, 2.35, 4.05], paint: haze }
+      - { box: [-6.85, -4.35, 1.5, 6.5, 7.1, 7.24], paint: grey, mirror: true }
+      - { box: [-1.95, -0.45, 5.6, 6.7, 7.1, 7.3], paint: dark, mirror: true }
+      - { side: [[5.05, 4.2], [5.2, 4.2], [3.05, 8.3], [2.9, 8.3]], z: [2.2, 4.6], paint: canvas, mirror: true }
+    moving:
+      guns:
+        at: [2.4, 6.1, 0]
+        elevates: true
+        parts:
+          - { rod: [[0, 0, 3.4], [12.8, 0, 3.4], 0.46, 0.33], paint: dark, sides: 14, mirror: true }
+          - { rod: [[1.8, 0, 3.4], [4.4, 0, 3.4], 1.15, 0.62], paint: canvas, sides: 14, mirror: true }
+  forty-twin:             # the 40 mm twin
+    parts:
+      - { rod: [[0, 0, 0], [0, 0.85, 0], 2.6, 2.4], paint: dark, sides: 24 }
+      - { box: [-3.9, 0.7, 0.95, 1.2, -3, 3], paint: dark }
+      - { box: [-0.9, 1.3, 1, 3.6, 1.35, 1.65], paint: grey, mirror: true }
+      - { box: [0.35, 1.25, 2.4, 2.65, 2.25, 3.15], paint: dark, mirror: true }
+      - { rod: [[1.6, 1.2, 2.5], [1.6, 3.2, 2.5], 0.4, 0.3], paint: dark, mirror: true }
+      - { rail: [[-0.2, 2.9], [-3.6, 2.9], [-3.6, 0]], both: true, y: 1.2, h: [1.6, 3.2], every: 2.4, paint: dark }
+    moving:
+      guns:
+        at: [0, 3.5, 0]
+        elevates: true
+        parts:
+          - { box: [-2.4, 1.2, -0.55, 0.55, -1, 1], paint: dark }
+          - { rod: [[1.2, 0.15, 0.5], [9.2, 0.15, 0.5], 0.19, 0.14], paint: dark, mirror: true }
+          - { rod: [[1.1, 0.15, 0.5], [3.5, 0.15, 0.5], 0.3, 0.22], paint: black, mirror: true }
+          - { rod: [[8.95, 0.15, 0.5], [9.85, 0.15, 0.5], 0.2, 0.32], paint: dark, mirror: true }
+          - { box: [-1.4, -0.4, 0.35, 1.85, 0.25, 0.75], paint: dark, mirror: true }
+  forty-quad:             # the 40 mm quadruple
+    parts:
+      - { rod: [[0, 0, 0], [0, 0.85, 0], 3.2, 3], paint: dark, sides: 28 }
+      - { box: [-4.9, 1.7, 0.95, 1.2, -4.1, 4.1], paint: dark }
+      - { box: [-0.9, 1.3, 1, 3.6, 2.25, 2.55], paint: grey, mirror: true }
+      - { box: [0.35, 1.25, 2.4, 2.65, 3.15, 4.05], paint: dark, mirror: true }
+      - { rod: [[1.6, 1.2, 3.4], [1.6, 3.2, 3.4], 0.4, 0.3], paint: dark, mirror: true }
+      - { rail: [[-0.2, 4], [-4.6, 4], [-4.6, 0]], both: true, y: 1.2, h: [1.6, 3.2], every: 2.6, paint: dark }
+    moving:
+      guns:
+        at: [0, 3.5, 0]
+        elevates: true
+        parts:
+          - { box: [-2.4, 1.2, -0.55, 0.55, -1.9, 1.9], paint: dark }
+          - { rod: [[1.2, 0.15, 0.475], [9.2, 0.15, 0.475], 0.19, 0.14], paint: dark, mirror: true, repeat: [2, [0, 0, 0.95]] }
+          - { rod: [[1.1, 0.15, 0.475], [3.5, 0.15, 0.475], 0.3, 0.22], paint: black, mirror: true, repeat: [2, [0, 0, 0.95]] }
+          - { rod: [[8.95, 0.15, 0.475], [9.85, 0.15, 0.475], 0.2, 0.32], paint: dark, mirror: true, repeat: [2, [0, 0, 0.95]] }
+          - { box: [-1.4, -0.4, 0.35, 1.85, 0.225, 0.725], paint: dark, mirror: true, repeat: [2, [0, 0, 0.95]] }
+  twenty:                 # the 20 mm Oerlikon with its shield
+    parts:
+      - { rod: [[0, 0, 0], [0, 3.1, 0], 0.62, 0.36], paint: dark }
+      - { side: [[1.05, 2.7], [1.15, 2.7], [1.15, 5.7], [1.05, 5.7]], z: [0.25, 1.75], paint: grey, mirror: true }
+    moving:
+      barrel:
+        at: [0, 4, 0]
+        elevates: true
+        parts:
+          - { rod: [[1.3, 0, 0], [5.5, 0, 0], 0.13, 0.08], paint: dark }
+          - { rod: [[-1.2, 0, 0], [1.4, 0, 0], 0.2], paint: dark }
+          - { lathe: [[0, -0.28], [0.62, -0.28], [0.62, 0.28], [0, 0.28]], axis: z, at: [0.1, 0.55, 0], sides: 16, paint: dark }
+          - { box: [-2.3, -1.1, -0.15, -0.05, 0.45, 0.55], paint: dark, mirror: true }
+  director-tub:
+    parts:
+      - { lathe: [[0, 0], [3.5, 0], [3.5, 3.7], [3.3, 3.7], [3.3, 0.25], [0, 0.25]], sides: 26, paint: haze }
+      - { rod: [[0, 0.2, 0], [0, 3.9, 0], 0.4], paint: dark }
+      - { box: [-1, 1, 3.8, 4.7, -0.9, 0.9], paint: dark }
+  main-director:          # the main battery's director, its rangefinder and its radar
+    parts:
+      - { side: [[-4.7, 0.3], [-4.7, 7.1], [1.6, 7.3], [4.6, 4.2], [4.6, 0.3]], z: [-4.3, 4.3], paint: haze }
+      - { rod: [[0, -0.2, 0], [0, 0.35, 0], 4.8], paint: haze, sides: 36 }
+      - { rod: [[0.8, 4.6, -7.5], [0.8, 4.6, 7.5], 0.62], paint: grey, sides: 16 }
+      - { rod: [[0.8, 4.6, 5.75], [0.8, 4.6, 7.55], 0.85], paint: dark, sides: 16, mirror: true }
+      - { rod: [[-2.8, 7, 2.2], [-2.8, 7.75, 2.2], 0.9], paint: haze, sides: 16, mirror: true }
+      - { rod: [[-1.8, 7.1, 1.4], [-0.6, 10.6, 0.6], 0.16], paint: dark, mirror: true }
+      - { rod: [[1, 7.2, 1.4], [-0.6, 10.6, 0.6], 0.16], paint: dark, mirror: true }
+      - { rod: [[-0.6, 9.2, -3.5], [-1.7, 14.4, -3.5], 0.07], paint: dark, repeat: [8, [0, 0, 1]] }
+      - { rod: [[-0.6, 9.2, -3.5], [-0.6, 9.2, 3.5], 0.07], paint: dark, repeat: [7, [-0.183, 0.867, 0]] }
+      - { rod: [[-0.9, 11.8, -4.2], [-0.9, 11.8, 4.2], 0.3], paint: dark }
+  tubes:                  # five 21-inch tubes on one mount
+    parts:
+      - { rod: [[0, 0, 0], [0, 2.4, 0], 4.6, 4.4], paint: haze, sides: 28 }
+      - { rod: [[-12, 3.5, -4.1], [11, 3.5, -4.1], 0.95], paint: grey, sides: 14, repeat: [5, [0, 0, 2.05]] }
+      - { rod: [[10.9, 3.5, -4.1], [11.4, 3.5, -4.1], 1.02], paint: dark, sides: 14, repeat: [5, [0, 0, 2.05]] }
+      - { box: [-5.7, -2.3, 4.2, 6.6, -1.5, 1.5], paint: haze }
+  thrower:
+    parts:
+      - { rod: [[-1.15, 2.9, 0.9], [1.15, 2.9, 0.9], 0.85], paint: dark, sides: 14 }
+      - { rod: [[0, 0, 0], [0, 2.3, 0.8], 0.42], paint: dark }
+      - { box: [1.9, 3.3, 0, 3, -1.9, 0.7], paint: grey }
+  raft:
+    parts:
+      - tube: [[-2.5, 0, -1.9], [2.5, 0, -1.9], [3.35, 0, -1.55], [3.7, 0, -0.7], [3.7, 0, 0.7], [3.35, 0, 1.55], [2.5, 0, 1.9], [-2.5, 0, 1.9], [-3.35, 0, 1.55], [-3.7, 0, 0.7], [-3.7, 0, -0.7], [-3.35, 0, -1.55]]
+        r: 0.56
+        closed: true
+        sides: 8
+        crease: 60
+        paint: raft
+      - { box: [-3.4, 3.4, -0.06, 0.06, -1.6, 1.6], paint: net }
+  vent:
+    parts:
+      - { rod: [[0, 0, 0], [0, 2.6, 0], 0.72], paint: grey, sides: 12 }
+      - { lathe: [[0, 3.3], [0.6, 3.2], [1.05, 2.9], [1.2, 2.55], [0, 2.55]], sides: 14, paint: grey, crease: 60 }
+  whaleboat:              # a 26 ft motor whaleboat, its lines generic
+    parts:
+      - loft:
+          - { x: -11, at: [[0, -2.2], [1, -1.6], [1.6, -0.6], [1.9, 0.75]] }
+          - { x: -6, at: [[0, -3], [1.9, -2.3], [2.8, -1], [3.1, 0.25]] }
+          - { x: 0, at: [[0, -3.3], [2.2, -2.6], [3.2, -1.2], [3.5, 0]] }
+          - { x: 6, at: [[0, -3], [1.9, -2.3], [2.8, -1], [3.1, 0.25]] }
+          - { x: 11, at: [[0, -2.2], [1, -1.6], [1.6, -0.6], [1.9, 0.75]] }
+        stern: [[-2.2, -11.6], [0.75, -13]]
+        stem: [[-2.2, 11.6], [0.75, 13]]
+        smooth: true
+        step: 1
+        paint: grey
+      - { box: [-7.5, -6.5, 0.2, 0.42, -2.9, 2.9], paint: wood, repeat: [4, [4.6, 0, 0]] }
+      - { box: [-1.3, 2.1, 0, 1.3, -1, 1], paint: haze }
