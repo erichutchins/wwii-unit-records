@@ -1,0 +1,554 @@
+# The Balao class fleet submarine as the Navy Yard, Portsmouth, built her in 1943: USS Sand Lance (SS-381), whose
+# booklet of general plans gives the outboard profile, the main deck and the hold. BANG (SS-385) came from the same yard
+# after her. The hull's cross sections are from a sister's booklet, Roncador's (SS-301, William Cramp & Sons), which
+# prints eleven of them; Sand Lance's has none. Measured on the scans; hand-edited. `uv run tools/build_models.py`
+# writes ss-balao.glb. Fields: ../SCHEMA.md, "3D models".
+#
+# Frame: feet; x forward from the stern, y up from the drawn waterline, z to starboard. On Sand Lance's profile the sheet
+# is 37.3 px to the foot along and 37.9 up (its own printed heights: bridge deck 29'-4 1/4", periscope supports
+# 47'-3 1/2" and a raised periscope 66'-9 5/8" above the lowest point of the keel), which puts the drawn waterline 16.6 ft above the
+# lowest point of the keel. The two booklets agree at frames 10, 17, 26 and 113 to within 0.4 ft.
+name: "BALAO class submarine, as Portsmouth built her in 1943"
+kind: submarine
+silhouette: balao
+sources: [ia-ss381bogp1943, ia-ss301bogp1945, ia-ss298bogp1944]
+drawn_from:
+  - "Length, beam, printed heights: ia-ss381bogp1943/plate02"
+  - "Side view (hull, deck line, bridge, periscope supports, guns, openings, rudder, screws): ia-ss381bogp1943/plate03"
+  - "Plan of the hull, deck and bridge; bow planes rigged out: ia-ss381bogp1943/plate05"
+  - "Stern planes, shafts and screws from above: ia-ss381bogp1943/plate07"
+  - "Hull and superstructure in section at frames 10 to 128: ia-ss301bogp1945/plate08"
+  - "Paint, in tone only: the photograph on the cover of Lionfish's booklet (ia-ss298bogp1944)"
+assumed:
+  - "Colours. A black and white photograph gives light sides, a dark deck and a dark after part, no more"
+  - "The breadth of the two gun platforms, the lookouts' platforms and the periscope supports above the bridge"
+  - "The 4-inch and 20 mm guns across the boat: the plans draw them from the side and above, without sizes"
+  - "The screws' blades: the plans give their number, place and diameter"
+  - "That BANG or any other boat matched her: fits differed by yard and changed at every refit"
+note: "The torpedo derricks and the flags that the profile draws are left off: they were for harbour"
+origin: [155.8, 0]      # the .glb's zero: amidships, at the drawn waterline
+
+paints:
+  side: { color: "#6d757a", rough: 0.62, top: deck }
+  aft: { color: "#34383b", rough: 0.65, top: deck }
+  casing: { axis: x, bands: [[95, aft], [400, side]] }
+  hull: { color: "#26292b", rough: 0.5 }
+  deck: { color: "#212427", rough: 0.85 }
+  dark: { color: "#1d1f21", rough: 0.55 }
+  hole: { color: "#070808", rough: 1 }
+  gun: { color: "#2b2f32", rough: 0.45, metal: 0.3 }
+  bronze: { color: "#8a6a34", rough: 0.35, metal: 0.8 }
+  steel: { color: "#8b9093", rough: 0.35, metal: 0.6 }
+  glass: { color: "#9fb4b8", rough: 0.05, alpha: 0.45 }
+  line: { color: "#2a2d30", rough: 0.8 }
+
+tables:
+  # the deck's height at the side, from the profile
+  deck: [[25.1, 4.7], [26.3, 5.3], [27.8, 5.8], [29.3, 6.1], [35, 6.15], [49.5, 6.25], [90.5, 6.3], [159.5, 6.35], [179.5, 6.7], [194.5, 7.1], [212, 7.7], [237, 8.65], [245, 9.1], [255, 9.8], [265, 10.35], [273, 10.8], [280, 11.15], [287, 11.45], [295, 11.9], [300, 12.3], [306, 12.7], [310, 12.7]]
+  # the top of the plating round the bridge
+  bulwark: [[186.9, 13.6], [188, 15], [188.6, 16.8], [189, 17.3], [197.2, 17.3], [198, 16.8], [199.6, 16.6]]
+
+parts:
+  # ---- the hull: ballast tanks and the ends of the pressure hull
+  - loft:
+      - {x: 19.5, at: [[0.4, -8.8], [0.5, -7.8], [0.7, -6.6], [1.5, -5.1], [2.9, -3.8], [4.1, -2.5], [4.7, -0.6], [4.5, 1.2], [3.6, 3], [2.2, 4.2], [0, 4.6]]}      # frame 128
+      - {x: 25.5, at: [[0.4, -7.3], [2.5, -5.8], [4, -4.3], [5, -2.6], [5.3, -0.7], [5.1, 0.9], [4.3, 2.6], [3.2, 3.8], [1.5, 4.6], [0, 4.7]]}      # frame 125
+      - {x: 49.5, at: [[0, -11.9], [2, -11.4], [4, -10.4], [5.5, -8.7], [6.7, -6.8], [7.3, -4.6], [7.4, -3.4], [7.1, -1.6], [6.2, 0.5], [5, 2.1], [3.2, 3.4], [1.4, 3.9], [0, 4]]}      # frame 113
+      - {x: 90.5, at: [[0, -16.6], [3.5, -15.5], [6.3, -13.7], [8.9, -11], [10.4, -7.9], [11, -4.8], [10.8, -2.8], [9.6, -0.5], [7.9, 1], [6, 1.9], [2.6, 2.7], [0, 3.2]]}      # frame 95
+      - {x: 128, at: [[0, -16.6], [2.3, -16.35], [4.5, -15.7], [6.5, -14.8], [8.3, -13.6], [10.2, -11.8], [11.5, -9.9], [12.4, -7.6], [12.8, -5.1], [12.6, -2.6], [11.7, -0.6], [10.3, 0.6], [8, 1.7], [5, 2.6], [2.5, 3.2], [0, 3.4]]}      # frame 80
+      - {x: 155.5, at: [[0, -16.6], [2.5, -16.2], [4.9, -15.4], [7.3, -14.3], [9.2, -13], [10.9, -11.3], [12.2, -9.4], [13, -7.3], [13.3, -4.8], [13, -2.6], [12, -0.6], [10.6, 0.7], [8, 1.9], [4.5, 2.8], [2, 3.3], [0, 3.4]]}      # frame 69
+      - {x: 179.5, at: [[0, -16.6], [2.5, -16.1], [5, -15.1], [7.3, -13.9], [9.4, -12.1], [11, -10.1], [12.2, -7.7], [12.7, -4.9], [12.4, -2.8], [11.5, -0.8], [9.9, 0.8], [7.6, 1.9], [5, 2.4], [2.5, 3.1], [0, 3.3]]}      # frame 58
+      - {x: 192, at: [[0, -16.6], [3.5, -15.7], [6.2, -14.4], [8.6, -12.6], [10.5, -10.3], [11.7, -7.9], [12.3, -4.8], [11.9, -2.6], [11, -0.7], [9.6, 0.7], [8, 1.8], [6, 2.3], [4.5, 2.4], [2, 3.3], [0, 3.5]]}      # frame 53
+      - {x: 212, at: [[0, -16.6], [3, -15.7], [5.8, -14.3], [8, -12.6], [9.8, -10.2], [10.9, -7.9], [11.4, -5.2], [11.2, -3], [10.5, -1.4], [9, 0.4], [7.6, 1.4], [6, 1.8], [4.5, 2], [2, 2.9], [0, 3.2]]}      # frame 45
+      - {x: 237, at: [[0, -15.2], [0.9, -14.8], [3.5, -13.1], [6.7, -10.5], [8.2, -8.3], [9.1, -6], [9.4, -3.7], [9.1, -1.7], [8.1, 0.5], [6.7, 2.2], [4.9, 3.4], [2.5, 4.3], [0, 4.6]]}      # frame 35
+      - {x: 255, at: [[0, -13.2], [0.5, -13.1], [3.7, -11.5], [5.2, -9.9], [6.7, -7.5], [7.5, -5.3], [7.7, -3.4], [7.4, -1.2], [6.6, 0.9], [5, 2.7], [3.2, 3.8], [1.4, 4.2], [0, 4.3]]}      # frame 26
+      - {x: 273, at: [[0, -11.9], [0.8, -11.9], [2.2, -10.6], [3.8, -8.8], [5, -6.6], [5.5, -4.4], [5.6, -3], [5.3, -1.2], [4.7, 0.7], [4, 1.9], [2.5, 3.4], [0, 4.1]]}      # frame 17
+      - {x: 287, at: [[0.3, -9.6], [1.9, -8], [3.2, -5.3], [3.6, -2.6], [3.65, -1.1], [3.5, 0.9], [3.3, 2], [2, 2.6], [0, 2.9]]}      # frame 10
+    paint: hull
+    points: 30
+    smooth: true
+    name: hull
+    stem: [[-9.6, 287], [-8.5, 291.7], [-6.8, 295.4], [-4.9, 298.8], [-1.8, 302.5], [0, 304.3], [2.9, 306.4]]
+    from: "ia-ss301bogp1945/plate08; heights and the stem: ia-ss381bogp1943/plate03"
+  # the stern over the rudder
+  - loft:
+      - {x: 4.6, at: [[0, -4.4], [1, -3.7], [1.7, -2.4], [2, -0.6], [1.8, 1.4], [1.1, 3.2], [0, 3.9]]}
+      - {x: 10.1, at: [[0, -5.4], [1, -4.9], [2.2, -3.6], [2.9, -2], [3.1, -0.4], [2.9, 1.4], [1.9, 3.5], [0, 4.3]]}
+      - {x: 19.6, at: [[0, -5.6], [2, -5.2], [3.6, -4], [4.5, -2], [4.7, -0.6], [4.5, 1.2], [3.6, 3], [2.2, 4.2], [0, 4.6]]}
+    paint: hull
+    points: 20
+    smooth: true
+    step: 1
+    blunt: true
+    stern: [[-4.4, 3.8], [-3.5, 2.1], [-2.3, 0.8], [-1.4, 0.2], [-0.2, 0], [1.4, 0.6], [2.7, 1.5], [3.5, 2.7], [3.9, 4]]
+    from: "ia-ss381bogp1943/plate03 (side), plate05 (from above)"
+  # the free-flooding superstructure and its deck
+  - loft:
+      - {x: 26.3, at: [[0.9, 0.4], [0.9, 2.35], [0.9, 4.94], [0.79, 5.21], [0.54, 5.3], [0, 5.3]]}
+      - {x: 27.8, at: [[1.3, 0.4], [1.3, 2.6], [1.3, 5.28], [1.14, 5.67], [0.78, 5.8], [0, 5.8]]}
+      - {x: 29.3, at: [[1.75, 0.4], [1.75, 2.75], [1.75, 5.4], [1.54, 5.92], [1.05, 6.1], [0, 6.1]]}
+      - {x: 35, at: [[3.1, 0.4], [3.1, 2.77], [3.1, 5.15], [2.8, 5.9], [2.1, 6.15], [0, 6.15]]}
+      - {x: 40, at: [[4.1, 0.4], [4.1, 2.8], [4.1, 5.2], [3.8, 5.95], [3.1, 6.2], [0, 6.2]]}
+      - {x: 49.5, at: [[5.4, 0.4], [5.4, 2.82], [5.4, 5.25], [5.1, 6], [4.4, 6.25], [0, 6.25]]}
+      - {x: 60, at: [[6.4, 0.4], [6.4, 2.82], [6.4, 5.25], [6.1, 6], [5.4, 6.25], [0, 6.25]]}
+      - {x: 70, at: [[7.2, 0.4], [7.2, 2.82], [7.2, 5.25], [6.9, 6], [6.2, 6.25], [0, 6.25]]}
+      - {x: 90.5, at: [[7.5, 0.4], [7.5, 2.85], [7.5, 5.3], [7.2, 6.05], [6.5, 6.3], [0, 6.3]]}
+      - {x: 128, at: [[7.9, 0.4], [7.9, 2.85], [7.9, 5.3], [7.6, 6.05], [6.9, 6.3], [0, 6.3]]}
+      - {x: 159.5, at: [[8, 0.4], [8, 2.87], [8, 5.35], [7.7, 6.1], [7, 6.35], [0, 6.35]]}
+      - {x: 179.5, at: [[8, 0.4], [8, 3.05], [8, 5.7], [7.7, 6.45], [7, 6.7], [0, 6.7]]}
+      - {x: 194.5, at: [[8, 0.4], [8, 3.25], [8, 6.1], [7.7, 6.85], [7, 7.1], [0, 7.1]]}
+      - {x: 212, at: [[8, 0.4], [8, 3.55], [8, 6.7], [7.7, 7.45], [7, 7.7], [0, 7.7]]}
+      - {x: 237, at: [[8, 0.4], [8, 4.02], [8, 7.65], [7.7, 8.4], [7, 8.65], [0, 8.65]]}
+      - {x: 245, at: [[7.4, 0.6], [7.73, 4.35], [8, 8.1], [7.7, 8.85], [7, 9.1], [0, 9.1]]}
+      - {x: 255, at: [[6.5, 0.8], [7.19, 4.8], [7.75, 8.8], [7.45, 9.55], [6.75, 9.8], [0, 9.8]]}
+      - {x: 265, at: [[5.3, 0.9], [6.32, 5.12], [7.15, 9.35], [6.85, 10.1], [6.15, 10.35], [0, 10.35]]}
+      - {x: 273, at: [[4.5, 1.2], [5.6, 5.5], [6.5, 9.8], [6.2, 10.55], [5.5, 10.8], [0, 10.8]]}
+      - {x: 280, at: [[4, 1.2], [5.05, 5.67], [5.9, 10.15], [5.6, 10.9], [4.9, 11.15], [0, 11.15]]}
+      - {x: 287, at: [[3.45, 1.4], [4.36, 5.92], [5.1, 10.45], [4.8, 11.2], [4.1, 11.45], [0, 11.45]]}
+      - {x: 295, at: [[2.5, 1.4], [3.38, 6.15], [4.1, 10.9], [3.8, 11.65], [3.1, 11.9], [0, 11.9]]}
+      - {x: 300, at: [[1.6, 1.4], [2.54, 6.35], [3.3, 11.3], [3, 12.05], [2.3, 12.3], [0, 12.3]]}
+      - {x: 306, at: [[0.12, 1.8], [1.24, 6.75], [2.15, 11.84], [1.89, 12.48], [1.29, 12.7], [0, 12.7]]}
+    paint: casing
+    smooth: true
+    name: casing
+    blunt: true
+    stem: [[1.8, 305.6], [9.5, 311.2], [11, 311.7], [12.1, 311.3], [12.7, 310.2]]
+    from: "breadth: ia-ss381bogp1943/plate05; heights: plate03; shape: ia-ss301bogp1945/plate08"
+  # the after end of it, running down to the hull
+  - side: [[24.6, 4.4], [25.2, 4.8], [26.4, 5.3], [26.4, 4]]
+    z: [-0.85, 0.85]
+    paint: aft
+
+  # ---- openings that let the sea in and out of it
+  - ports: [57, 263, 80]
+    y: [[57, 2.9], [130, 2.9], [200, 3.3], [263, 3.7]]
+    size: [1.5, 0.62]
+    over: casing
+    paint: hole
+    mirror: true
+    from: "ia-ss381bogp1943/plate03, the row's ends and spacing; evened out between"
+  - ports: [211, 263, 24]
+    y: [[211, 2.5], [263, 2.8]]
+    size: [1.5, 0.4]
+    over: casing
+    paint: hole
+    mirror: true
+  - ports: [276.2, 278.6, 2]
+    y: 4.1
+    size: [1.4, 0.7]
+    over: casing
+    paint: hole
+    mirror: true
+  - ports: [289.1, 303.2, 8]
+    y: 2.5
+    size: [1.2, 1.1]
+    over: casing
+    paint: hole
+    mirror: true
+  - side: [[280.6, 3.2], [284.6, 3.2], [284.6, 6], [280.6, 6]]        # the anchor in its pocket, to port as the launching photograph shows
+    z: [-5.1, -3]
+    paint: hole
+    from: "ia-ss381bogp1943/plate03; the photograph on the booklet's cover"
+  - side: [[281.2, 3.6], [284, 3.6], [284.2, 5.6], [283.2, 5.8], [282.6, 4.6], [282, 5.8], [281, 5.6]]
+    z: [-5.35, -4.6]
+    paint: dark
+
+  # ---- the bridge
+  - block: [[176.4, 0], [178.8, 2.1], [181.1, 3.4], [183.4, 4.2], [185.8, 4.65], [202.3, 4.65], [204.4, 4.2], [206.2, 2.9], [207.1, 0]]
+    both: true
+    y: [deck-0.4, 12.4]
+    paint: side
+    crease: 50
+    from: "ia-ss381bogp1943/plate05 (outline), plate03 (height)"
+  - block: [[171.2, 0], [171.4, 2.6], [173, 4.2], [180, 4.75], [196, 4.75], [205, 4.4], [207.6, 3], [208.3, 0]]
+    both: true
+    y: [12.4, 12.7]
+    paint: side
+    assumed: "the platforms' breadth; their ends are from plate03"
+  - wall: [[186.9, 4.1], [195.5, 4.1], [197.6, 3.4], [199, 2], [199.6, 0]]
+    both: true
+    y: [12.6, bulwark]
+    paint: side
+    crease: 50
+    from: "ia-ss381bogp1943/plate05 (outline), plate03 (height)"
+  - block: [[195.2, 0], [195.2, 3.6], [197.4, 3], [198.7, 1.7], [199.2, 0]]      # the shelf inside the bridge's front
+    both: true
+    y: [16.3, 16.5]
+    paint: side
+    assumed: true
+  # legs and cones under the gun platforms
+  - rod: [[172.8, deck, 0], [172.8, 12.4, 0], 0.28]
+    paint: side
+  - lathe: [[0, 11], [0.3, 11], [2.9, 12.45], [0, 12.45]]
+    at: [176, 0, 0]
+    paint: side
+    crease: 25
+  - lathe: [[0, 11.3], [0.3, 11.3], [2.3, 12.45], [0, 12.45]]
+    at: [206, 0, 0]
+    paint: side
+    crease: 25
+  - ladder: [[185.8, deck, 4.75], [185.8, 12.4, 4.75]]
+    paint: dark
+    every: 1.1
+    mirror: true
+  - rail: [[187, 4], [180, 4.55], [173, 4], [171.4, 2.4], [171.3, 0]]
+    both: true
+    y: 12.7
+    h: [1.1, 3]
+    every: 3.4
+    paint: dark
+    from: "ia-ss381bogp1943/plate03"
+  - rail: [[199.8, 4.35], [205, 4.2], [207.4, 2.9], [208.1, 0]]
+    both: true
+    y: 12.7
+    h: [1.1, 3]
+    every: 3.2
+    paint: dark
+  - rod: [[181.7, 12.7, 0], [181.7, 17.2, 0], 0.72, 0.34]          # the pedestal abaft the bridge
+    paint: side
+  - lathe: [[0, 0], [0.3, 0], [0.3, 0.35], [0, 0.35]]
+    at: [181.7, 17.2, 0]
+    paint: dark
+  - rod: [[185.2, 17.4, 0], [183, 17.6, 0], 0.07]                # a bearing transmitter on its arm
+    paint: dark
+  - rod: [[183, 17.6, 0], [183, 18.6, 0], 0.06]
+    paint: dark
+  - lathe: [[0, -0.75], [0.42, -0.6], [0.52, 0], [0.42, 0.6], [0, 0.75]]
+    axis: x
+    at: [182.8, 19, 0]
+    paint: dark
+    crease: 60
+
+  # ---- the periscope supports, the lookouts' platforms, the masts
+  - side: [[186.9, 12.6], [190.5, 12.6], [189.2, 30.4], [187.9, 30.4]]
+    z: [[-2.5, -2.5, -0.9, -0.9], [2.5, 2.5, 0.9, 0.9]]
+    paint: side
+    from: "ia-ss381bogp1943/plate03; breadth from ia-ss301bogp1945/plate08, frame 53"
+  - side: [[189.8, 12.6], [193.2, 12.6], [191.95, 30.4], [190.75, 30.4]]
+    z: [[-2.5, -2.5, -0.9, -0.9], [2.5, 2.5, 0.9, 0.9]]
+    paint: side
+  - rod: [[188.5, 30, 0], [188.5, 31, 0], 0.62]
+    paint: side
+  - rod: [[191.4, 30, 0], [191.4, 31, 0], 0.62]
+    paint: side
+  - box: [186.4, 191.4, 30.15, 30.45, -0.7, 0.7]
+    paint: side
+  - ladder: [[193.3, 17.8, 0], [192.2, 28, 0]]
+    across: z
+    paint: dark
+    every: 1.3
+    rungs_only: true
+  - block: [[185.6, 0], [185.7, 1.9], [186.8, 3.1], [190.6, 3.1], [191.9, 2], [192.4, 0]]
+    both: true
+    y: [25.4, 25.6]
+    paint: side
+    assumed: "breadth; height and length are the profile's"
+  - rail: [[185.7, 0], [185.8, 1.8], [186.8, 3], [190.6, 3], [191.9, 1.9], [192.4, 0]]
+    both: true
+    y: 25.6
+    h: [3]
+    every: 2.4
+    paint: dark
+  - block: [[184.9, 0], [185, 2.2], [186.2, 3.6], [189.6, 3.6], [189.6, 0]]
+    both: true
+    y: [20, 20.2]
+    paint: side
+    assumed: "breadth; height and length are the profile's"
+  - rail: [[189.4, 3.5], [186.2, 3.5], [185.1, 2.1], [185, 0]]
+    both: true
+    y: 20.2
+    h: [1.4, 3]
+    every: 2.4
+    paint: dark
+  - rod: [[185.1, 12.7, 0], [185.1, 33.6, 0], 0.34]                   # the mast that carries the aerial
+    paint: side
+  - rod: [[185.1, 33.6, 0], [185.1, 38.6, 0], 0.2]
+    paint: dark
+  - lathe: [[0, 0], [0.55, 0], [0.55, 0.15], [0.15, 0.8], [0, 1.1]]
+    at: [185.1, 38.6, 0]
+    paint: dark
+  - rod: [[186.8, 12.7, 0], [186.8, 29.4, 0], 0.36]                    # the surface-search radar's
+    paint: side
+  - rod: [[186.8, 29.4, 0], [186.8, 30.6, 0], 0.5]
+    paint: side
+  - place: radar
+    at: [186.8, 30.6, 0]
+    name: SJ radar
+    from: "drawn on ia-ss381bogp1943/plate03, named on ia-ss301bogp1945/plate03"
+  - place: periscope
+    at: [191.4, 31, 0]
+    name: No. 1 periscope
+    from: "raised, as the profile draws them; numbered on ia-ss301bogp1945/plate05"
+  - place: periscope
+    at: [188.5, 31, 0]
+    name: No. 2 periscope
+  - wire: [[185.1, 38.4, 0], [180.9, 35.6, 0], [160, 28, 0], [120, 18.6, 0], [77.5, 15.8, 0]]
+    paint: line
+    from: "ia-ss381bogp1943/plate03"
+  - rod: [[77.5, deck, 0], [77.5, 15.8, 0], 0.12]
+    paint: dark
+  - rod: [[81, deck, 0], [77.5, 15.6, 0], 0.08]
+    paint: dark
+  # running lights
+  - lathe: [[0, -0.5], [0.45, -0.4], [0.55, 0], [0.45, 0.4], [0, 0.5]]
+    at: [186.8, 16, 4.3]
+    axis: z
+    paint: dark
+    mirror: true
+    crease: 60
+
+  # ---- the deck: gun, hatches, capstans, cleats, lines
+  - place: four-inch
+    at: [218, deck, 0]
+    name: 4-inch gun
+    from: "ia-ss381bogp1943/plate03, plate05"
+  - place: twenty
+    at: [203, 12.7, 0]
+    name: 20 mm gun, forward
+  - place: twenty
+    at: [176, 12.7, 0]
+    train: 180
+    name: 20 mm gun, aft
+  - lathe: [[0, 0.55], [0.8, 0.5], [1.35, 0.2], [1.5, -0.3], [0, -0.3]]          # escape hatch
+    at: [251.4, deck, 0]
+    paint: dark
+    crease: 25
+  - lathe: [[0, 0.55], [0.8, 0.5], [1.35, 0.2], [1.5, -0.3], [0, -0.3]]
+    at: [43.8, deck, 0]
+    paint: dark
+    crease: 25
+  - lathe: [[0, 0.3], [1, 0.3], [1.05, -0.3], [0, -0.3]]                      # hatch to the crew's space
+    at: [163.4, deck, 3.1]
+    paint: dark
+  - lathe: [[0, 0.16], [1.4, 0.16], [1.5, 0.1], [1.5, -0.2], [0, -0.2]]        # marker buoys
+    at: [262.5, deck, -2.5]
+    paint: dark
+  - lathe: [[0, 0.16], [1.4, 0.16], [1.5, 0.1], [1.5, -0.2], [0, -0.2]]
+    at: [64, deck, -4.1]
+    paint: dark
+  - lathe: [[0, 1.5], [0.8, 1.5], [0.8, 1.25], [0.55, 1.15], [0.55, 0.35], [0.85, 0.15], [0.85, -0.2], [0, -0.2]]     # capstans
+    at: [273.7, deck, 1.3]
+    paint: dark
+  - lathe: [[0, 1.5], [0.8, 1.5], [0.8, 1.25], [0.55, 1.15], [0.55, 0.35], [0.85, 0.15], [0.85, -0.2], [0, -0.2]]
+    at: [37.4, deck, 0.5]
+    paint: dark
+  - rod: [[32, deck, 0], [32, 9.6, 0], 0.16]                              # the stern light
+    paint: dark
+  - lathe: [[0, 0], [0.3, 0], [0.3, 0.6], [0, 0.8]]
+    at: [32, 9.6, 0]
+    paint: glass
+  - rod: [[284.6, deck, 0], [284.6, 14.4, 0], 0.14]                       # the jackstaff's stump
+    paint: dark
+  - block: [[229.6, 0.55], [243.8, 0.55]]                                 # the torpedo skid
+    both: true
+    y: [deck-0.3, deck+0.06]
+    paint: dark
+  - place: cleat
+    at: [279, deck, 3.7]
+    mirror: true
+    name: [cleat, cleat]
+  - place: cleat
+    at: [205, deck, 6]
+    mirror: true
+    name: [cleat, cleat]
+  - place: cleat
+    at: [120, deck, 6.2]
+    mirror: true
+    name: [cleat, cleat]
+  - place: cleat
+    at: [49, deck, 3.6]
+    mirror: true
+    name: [cleat, cleat]
+  - rail: [[96, 6.3], [130, 6.5], [170, 6.5], [204, 6.5], [212, 7.7], [218, 8.7], [224, 7.7], [232, 6.4]]
+    y: deck
+    h: [1.6, 3.1]
+    every: 12
+    paint: dark
+    line: line
+    mirror: true
+    from: "ia-ss381bogp1943/plate03, plate05"
+  - wire: [[232, 11.6, 6.4], [245, 12.3, 0], [264, 13.7, 0], [284.6, 14.4, 0], [307, 13, 0]]
+    paint: line
+  - wire: [[96, 9.4, 6.3], [77.5, 9.3, 0], [54.4, 9.3, 0], [32, 8, 0]]
+    paint: line
+  - rod: [[264, deck, 0], [264, 13.7, 0], 0.08]
+    paint: dark
+  - rod: [[54.4, deck, 0], [54.4, 9.3, 0], 0.08]
+    paint: dark
+
+  # ---- planes, rudder, screws
+  - place: bow-plane
+    at: [269, 1.9, 5.2]
+    mirror: true
+    name: [starboard bow plane, port bow plane]
+    from: "ia-ss381bogp1943/plate03 (folded, as she ran on the surface), plate05 (rigged out: 13.5 ft from the centre)"
+  - block: [[6, 2.2], [6, 7.1], [6.8, 7.8], [13.4, 7.8], [14.2, 7], [14.2, 1.6]]
+    y: [-8.75, -8.25]
+    paint: hull
+    mirror: true
+    crease: 20
+    from: "ia-ss381bogp1943/plate07; height from plate03"
+  - lathe: [[0, 0], [0.3, 0.8], [0.42, 3], [0.3, 6.5], [0, 8.4]]              # the bossing the stern planes turn in
+    axis: x
+    at: [6.4, -8.5, 0]
+    paint: hull
+    crease: 60
+  - place: rudder
+    at: [10.9, -11, 0]
+    name: rudder
+    from: "ia-ss381bogp1943/plate03"
+  - side: [[9.9, -10.2], [16.5, -10.4], [20.2, -8.3], [30, -7.6], [34, -9], [26, -5], [10, -5.3]]   # the skeg
+    z: [-0.42, 0.42]
+    paint: hull
+  - rod: [[20.2, -8.6, 5.9], [67, -7.4, 4.3], 0.34]
+    paint: steel
+    mirror: true
+    from: "ia-ss381bogp1943/plate02: the shafts diverge at 1 deg 39 min from 4'-3 1/2\" off the centre line at frame 104"
+  - rod: [[19.4, -8.6, 5.95], [23.6, -8.5, 5.85], 0.62]
+    paint: hull
+    mirror: true
+  - side: [[20.6, -8.4], [22.2, -8.4], [22.2, -4.2], [20.6, -4.2]]       # the strut
+    z: [[5.7, 5.7, 3.4, 3.4], [6, 6, 3.8, 3.8]]
+    paint: hull
+    mirror: true
+  - place: screw-starboard
+    at: [18.3, -8.6, 5.95]
+    name: starboard screw
+    from: "ia-ss381bogp1943/plate03, plate07: 8.2 ft across, four blades"
+  - place: screw-port
+    at: [18.3, -8.6, -5.95]
+    name: port screw
+
+shapes:
+  periscope:              # above its support: 19 ft to the head
+    parts:
+      - rod: [[0, -0.5, 0], [0, 12.7, 0], 0.34]
+        paint: steel
+      - rod: [[0, 12.7, 0], [0, 15.9, 0], 0.34, 0.13]
+        paint: steel
+      - rod: [[0, 15.9, 0], [0, 18.7, 0], 0.13]
+        paint: steel
+      - box: [-0.1, 0.2, 18.5, 19, -0.12, 0.12]
+        paint: dark
+  radar:
+    parts:
+      - rod: [[0, 0, 0], [0, 0.9, 0], 0.3]
+        paint: dark
+      - side: [[-0.55, 0.5], [0.1, 0.7], [0.35, 1.4], [0.4, 2.2], [0.2, 2.9], [0, 2.9], [0.12, 2.2], [0.05, 1.5], [-0.15, 1], [-0.55, 0.8]]
+        z: [-1.1, 1.1]
+        paint: dark
+      - rod: [[0.1, 1.7, 0], [1, 1.9, 0], 0.1]
+        paint: dark
+  four-inch:              # the 4-inch gun: the profile's outline of slide, barrel and mount
+    parts:
+      - lathe: [[0, -0.2], [1.8, -0.2], [1.8, 0.4], [1.35, 0.7], [1.25, 1.7], [0, 1.7]]
+        paint: gun
+      - side: [[-1, 1.6], [1, 1.6], [0.8, 3.9], [-0.6, 4.4]]
+        z: [0.75, 1]
+        paint: gun
+        mirror: true
+      - lathe: [[0.5, -0.05], [0.58, 0], [0.5, 0.05], [0.42, 0], [0.5, -0.05]]      # handwheels
+        axis: z
+        at: [0.5, 3, 1.7]
+        paint: gun
+        mirror: true
+        sides: 16
+      - lathe: [[0, -0.1], [0.42, -0.1], [0.42, 0.1], [0, 0.1]]                 # the pointer's and trainer's seats
+        at: [-1.9, 2.2, 1.6]
+        paint: gun
+        mirror: true
+      - rod: [[-1.9, 2.1, 1.6], [-0.6, 1.4, 0.7], 0.1]
+        paint: gun
+        mirror: true
+    moving:
+      barrel:
+        at: [0, 4, 0]
+        elevates: true
+        parts:
+          - side: [[-5.4, -0.9], [-1, -0.9], [1.1, -0.55], [1.1, 1.1], [-3.2, 1.1], [-3.4, 0.85], [-5.4, 0.8]]
+            z: [-0.62, 0.62]
+            paint: gun
+          - rod: [[-6.1, 0, 0], [-5.4, 0, 0], 0.4, 0.55]
+            paint: gun
+          - rod: [[1.1, 0, 0], [3.4, 0, 0], 0.5, 0.44]
+            paint: gun
+            sides: 20
+          - rod: [[3.4, 0, 0], [11.3, 0, 0], 0.36, 0.24]
+            paint: gun
+            sides: 20
+          - rod: [[11.3, 0, 0], [11.55, 0, 0], 0.3]
+            paint: gun
+          - rod: [[-3, 0.7, 0.7], [-1.6, 0.7, 0.7], 0.14]                     # telescope
+            paint: gun
+            mirror: true
+  twenty:                 # the 20 mm Oerlikon on its tripod mount
+    parts:
+      - rod: [[-1.3, 0, 0], [-0.35, 2.4, 0], 0.16, 0.12]
+        paint: gun
+      - rod: [[1, 0, 0.9], [0.3, 2.4, 0.2], 0.16, 0.12]
+        paint: gun
+        mirror: true
+      - rod: [[0, 2.2, 0], [0, 3.7, 0], 0.36, 0.28]
+        paint: gun
+      - lathe: [[0, 0], [1.6, 0], [1.6, 0.12], [0, 0.12]]
+        paint: gun
+    moving:
+      barrel:
+        at: [0, 4.1, 0]
+        elevates: true
+        parts:
+          - box: [-1.7, 0.9, -0.25, 0.3, -0.22, 0.22]
+            paint: gun
+          - rod: [[0.9, 0.05, 0], [1.6, 0.05, 0], 0.2]
+            paint: gun
+          - rod: [[1.6, 0.05, 0], [4.7, 0.05, 0], 0.16, 0.09]
+            paint: gun
+          - lathe: [[0, -0.28], [0.5, -0.28], [0.5, 0.28], [0, 0.28]]           # the drum
+            axis: z
+            at: [-0.1, 0.75, 0]
+            paint: gun
+          - tube: [[-1.7, 0.35, -0.45], [-2.5, 0.3, -0.6], [-2.5, 0.3, -0.25]]   # shoulder rests
+            r: 0.07
+            paint: gun
+          - tube: [[-1.7, 0.35, 0.45], [-2.5, 0.3, 0.6], [-2.5, 0.3, 0.25]]
+            r: 0.07
+            paint: gun
+  cleat:
+    parts:
+      - rod: [[-1.1, 0.55, 0], [1.1, 0.55, 0], 0.14]
+        paint: dark
+      - rod: [[-0.4, -0.1, 0], [-0.4, 0.55, 0], 0.13]
+        paint: dark
+      - rod: [[0.4, -0.1, 0], [0.4, 0.55, 0], 0.13]
+        paint: dark
+  bow-plane:              # folded up against the side; hinged along its foot
+    parts:
+      - side: [[-4.7, 1.4], [-3.9, 0.75], [1.8, 0.4], [4.9, 0.6], [0.9, 7.9], [0.4, 8.3], [-4.3, 8.3], [-4.8, 7.9]]
+        z: [[0.18, 0.1, 0.05, 0.08, 1.5, 1.6, 1.6, 1.5], [0.55, 0.5, 0.45, 0.45, 1.8, 1.9, 1.9, 1.8]]
+        paint: side
+      - rod: [[-0.6, 0.1, 0], [3.6, 0.1, 0], 0.42]
+        paint: side
+  rudder:
+    parts:
+      - side: [[-6, -2.4], [-5.9, 2], [-5.4, 3], [-4.8, 3.4], [-1.2, 2], [0.4, 1.9], [0.4, -1.6], [-1.2, -1.8], [-1.2, 0.6], [5, 0.4], [5.3, -0.2], [1.2, -4.4], [0.6, -4.9], [-5.4, -4.9], [-6, -4.3]]
+        z: [-0.3, 0.3]
+        paint: hull
+  screw-starboard:
+    parts:
+      - lathe: [[0, -1.7], [0.35, -1.2], [0.7, -0.2], [0.68, 0.9], [0, 0.9]]
+        axis: x
+        paint: bronze
+        crease: 60
+      - blades: [4, 4.1, 0.6, 2.2, 7]
+        hand: -1
+        paint: bronze
+        crease: 60
+  screw-port:
+    parts:
+      - lathe: [[0, -1.7], [0.35, -1.2], [0.7, -0.2], [0.68, 0.9], [0, 0.9]]
+        axis: x
+        paint: bronze
+        crease: 60
+      - blades: [4, 4.1, 0.6, 2.2, 7]
+        paint: bronze
+        crease: 60

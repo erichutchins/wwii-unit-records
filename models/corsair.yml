@@ -1,0 +1,172 @@
+# The F4U-1 Corsair, from the front, side and plan views of the recognition manual FM 30-30 / BuAer 3 (April 1943; Internet
+# Archive leaf n62). The manual draws the first F4U-1's framed hood; the raised hood here is the later F4U-1's, drawn by eye and
+# assumed. Measured on the scan; hand-edited. `uv run tools/build_models.py` writes corsair.glb. Fields: ../SCHEMA.md,
+# "3D models".
+#
+# Frame: feet; x aft from the nose, y up from the thrust line, z to starboard. The .glb is turned to fly toward +z.
+name: "F4U-1 Corsair, US Navy and Marine fighter"
+kind: aircraft
+silhouette: corsair
+sources: [fm-30-30]
+drawn_from:
+  - "Front, side and plan views: fm-30-30/n62"
+assumed:
+  - "The raised hood (the manual draws the earlier one), its height and its frames"
+  - "Colours: overall sea blue, as from 1944; markings: the form of September 1943, no squadron's"
+  - "The hinge lines, the cockpit's fittings, the exhausts and the engine behind the cowl's mouth"
+note: "The cockpit is drawn empty. The F4U-1 had a three-blade propeller; the F4U-4's had four"
+origin: [12.65, 0]      # the .glb's zero: on the thrust line, 38 per cent of the length back, near the centre of gravity
+
+paints:
+  blue: { color: "#182338", rough: 0.48 }
+  inside: { color: "#5c6b45", rough: 0.7 }
+  dark: { color: "#1b1c1c", rough: 0.55 }
+  metal: { color: "#6c6f70", rough: 0.38, metal: 0.6 }
+  glass: { color: "#a9bfc0", rough: 0.04, alpha: 0.28 }
+  insignia: { color: "#0f1626", rough: 0.55 }
+  white: { color: "#c9ccca", rough: 0.55 }
+
+parts:
+  - fuselage: [[1.93, 1.72, -1.72, 1.72, 0], [2.2, 1.98, -1.96, 1.94, 0], [3.1, 2.12, -2.1, 2.08, 0],
+      [4.7, 2.16, -2.14, 2.12, 0], [4.9, 2.1, -2.08, 2.06, 0], [5.6, 2.1, -2.1, 2.08, 0],
+      [5.8, 2.18, -2.24, 2.16, 0], [7.1, 2.16, -2.3, 2.2, 0], [10, 2.12, -2.32, 2.3, 0],
+      [12.5, 2.08, -2.32, 2.38, 0], [14.5, 2.04, -2.3, 2.2, 0], [17.2, 1.95, -2.18, 2.2, 0],
+      [17.6, 1.94, -2.16, 2.9, 0], [19.7, 1.78, -1.96, 3.02, 0], [22.7, 1.46, -1.62, 2.66, 0.1],
+      [25.4, 1.12, -1.22, 2.24, 0.3], [27.7, 0.8, -0.82, 1.9, 0.5], [30.8, 0.42, -0.2, 1.56, 0.7],
+      [32.4, 0.22, 0.12, 1.18, 0.7], [33.1, 0.1, 0.36, 0.86, 0.62], [33.3, 0.02, 0.5, 0.7, 0.6]]
+    paint: blue
+    hood:
+      width: [[12.6, 0.5], [13.4, 0.95], [14.5, 1.2], [16, 1.22], [17.5, 1.08], [18, 1.02]]
+      top: [[12.6, 2.38], [13.4, 3.02], [14.3, 3.62], [15.2, 3.84], [16.2, 3.8], [17.5, 3.42], [18, 3.24]]
+      well: [13.4, 17.3]
+      floor: -0.55
+      inside: inside
+  - canopy: [14.3, 14.6, 17.55]
+    paint: glass
+    frame: blue
+    rails: [[3, 12.7, 17.9], [177, 12.7, 17.9], [58, 12.8, 14.3], [122, 12.8, 14.3]]
+  - wing: [[0, 7.42, 15.96], [5, 7.42, 15.96], [9.8, 7.42, 15.81], [12.8, 7.51, 15.3], [15.7, 7.65, 14.91],
+      [17.7, 7.8, 14.4], [18.9, 8.05, 13.75], [19.8, 8.6, 13], [20.3, 9.4, 11.9], [20.5, 10.2, 10.6]]
+    # the gull: down to the bend, then up
+    height: [[0, -0.71], [2, -1.29], [4, -1.85], [5, -2.04], [5.5, -2.02], [6, -1.97], [6.5, -1.9], [7, -1.83], [8, -1.69], [10, -1.39], [14, -0.8], [20.5, 0.18]]
+    thick: [1.3, 0.4]
+    fillet: 1.9
+    steps: 44
+    paint: blue
+    name: wing
+  - wing: [[0, 28.2, 32.3], [3, 28.6, 32.2], [6, 28.9, 32.15], [7.4, 29.2, 31.9], [8.1, 29.8, 31.4],
+      [8.35, 30.5, 30.9]]
+    height: 1.1
+    thick: [0.42, 0.34]
+    steps: 16
+    paint: blue
+    name: tailplane
+  - fin: [[25.4, 2.1], [26.7, 5.9], [26.95, 6.6], [27.3, 6.88], [27.9, 6.98], [28.8, 6.9], [29.4, 6.6],
+      [29.8, 6.1], [30.2, 5.28], [30.5, 3.6], [30.85, 1.5]]
+    paint: blue
+  - hinge: [10.3, 18.4, 0.8, 0.8]
+    over: wing
+    paint: dark
+  - hinge: [2.6, 10, 0.82, 0.82]
+    over: wing
+    paint: dark
+  - hinge: [10.15, 10.15, 0.8, 0.99]
+    over: wing
+    paint: dark
+  - hinge: [18.4, 18.4, 0.8, 0.99]
+    over: wing
+    paint: dark
+  - hinge: [0.9, 7.8, 0.6, 0.6]
+    over: tailplane
+    paint: dark
+  - box: [27.68, 27.72, 2.2, 6.5, -0.24, 0.24]          # the rudder's hinge
+    paint: dark
+  # the cowl's mouth and the engine
+  - lathe: [[1.7, 0], [1.6, -0.16], [1.44, -0.2], [1.3, -0.1], [1.22, 0.6], [0, 0.9]]
+    axis: x
+    at: [1.93, 0, 0]
+    sides: 40
+    paint: dark
+    crease: 60
+  - lathe: [[1.75, 0.05], [1.62, -0.18], [1.44, -0.24], [1.38, -0.1]]
+    axis: x
+    at: [1.93, 0, 0]
+    sides: 40
+    paint: blue
+    crease: 60
+  - lathe: [[0, -0.1], [0.3, -0.05], [0.55, 0.3], [0.6, 0.9], [0, 0.9]]
+    axis: x
+    at: [1.95, 0, 0]
+    paint: metal
+    crease: 60
+  - rod: [[2.5, 0.45, 0], [2.5, 1.5, 0], 0.24]
+    paint: metal
+  - rod: [[2.5, -0.45, 0], [2.5, -1.5, 0], 0.24]
+    paint: metal
+  - rod: [[2.5, 0.4, 0.4], [2.5, 1.06, 1.06], 0.24]
+    paint: metal
+    mirror: true
+  - rod: [[2.5, -0.4, 0.4], [2.5, -1.06, 1.06], 0.24]
+    paint: metal
+    mirror: true
+  - rod: [[2.5, 0, 0.45], [2.5, 0, 1.5], 0.24]
+    paint: metal
+    mirror: true
+  - place: propeller
+    at: [1.05, 0, 0]
+    name: propeller
+  # the coolers' slots in the wing roots, the guns' ports, the exhausts, the aerial's mast
+  - side: [[7.36, -1.85], [7.6, -1.85], [7.6, -1.45], [7.36, -1.45]]
+    z: [[2.4, 2.4, 2.4, 2.4], [4.2, 4.2, 4.2, 4.2]]
+    paint: dark
+    mirror: true
+  - rod: [[7.3, -1.76, 7.6], [7.7, -1.76, 7.6], 0.14]
+    paint: dark
+    mirror: true
+    repeat: [3, [0.02, 0.12, 0.8]]
+  - rod: [[6, -2.02, 1.25], [6.8, -2.1, 1.25], 0.16]
+    paint: dark
+    mirror: true
+    repeat: [3, [0, -0.1, -0.32]]
+  - rod: [[9.8, 2.1, 0.5], [9.8, 3.8, 0.5], 0.07, 0.04]
+    paint: blue
+  - place: seat
+    at: [15.8, -0.05, 0]
+    name: seat
+  - box: [13.85, 14, 1, 2.2, -0.85, 0.85]
+    paint: dark
+  - marking: star-and-bar
+    over: wing
+    out: 13.9
+    chord: 0.46
+    r: 1.95
+    faces: [upper left, lower right]
+    white: white
+    field: insignia
+  - marking: star-and-bar
+    over: body
+    x: 23.2
+    y: 0.4
+    r: 0.95
+    white: white
+    field: insignia
+
+shapes:
+  seat:
+    parts:
+      - side: [[0.35, 0], [0.55, 0], [0.8, 2], [0.62, 2]]
+        z: [-0.62, 0.62]
+        paint: dark
+      - box: [-0.55, 0.5, 0.2, 0.4, -0.6, 0.6]
+        paint: dark
+  propeller:              # three blades; the diameter, 13 ft, is scaled from the front view
+    parts:
+      - rod: [[-0.95, 0, 0], [-0.35, 0, 0], 0.12, 0.3]
+        paint: metal
+      - rod: [[-0.35, 0, 0], [0.4, 0, 0], 0.42]
+        paint: metal
+      - rod: [[0.4, 0, 0], [1.1, 0, 0], 0.3]
+        paint: metal
+      - blades: [3, 6.5, 0.4, 0.95, 10]
+        paint: dark
+        crease: 60

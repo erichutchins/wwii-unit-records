@@ -1,0 +1,167 @@
+# JUDY 33 (Yokosuka D4Y3, 彗星三三型), from the Navy's own three-view and table: TAIC Manual No. 1, pages 206C-1 to 206C-4
+# (1945; Internet Archive leaves n113 to n116). Measured on the scan; hand-edited. `uv run tools/build_models.py` writes
+# judy.glb. Fields: ../SCHEMA.md, "3D models".
+#
+# Frame: feet; x aft from the nose, y up from the thrust line, z to starboard. The .glb is turned to fly toward +z.
+name: "JUDY 33, Japanese Navy dive bomber"
+kind: aircraft
+silhouette: judy
+sources: [taic-1]
+drawn_from:
+  - "Three-view, dimensions, photographs: taic-1, pages 206C-1 to 206C-4"
+assumed:
+  - "Colours and markings: the usual late-war dark green over grey, no unit's"
+  - "The hinge lines, the cockpit's fittings and the exhausts' exact places"
+  - "The propeller's blades: the table gives their number and diameter"
+note: "The cockpits are drawn empty"
+origin: [12.77, 0]      # the .glb's zero: on the thrust line, 38 per cent of the length back, near the centre of gravity
+
+paints:
+  green: { color: "#2b3627", rough: 0.5 }
+  grey: { color: "#868c84", rough: 0.5 }
+  body: { bands: [[-1.18, grey], [99, green]] }
+  inside: { color: "#4d5a45", rough: 0.7 }
+  dark: { color: "#1b1c1c", rough: 0.55 }
+  metal: { color: "#6c6f70", rough: 0.38, metal: 0.6 }
+  brown: { color: "#4a3a2c", rough: 0.5 }
+  glass: { color: "#a9bfc0", rough: 0.04, alpha: 0.28 }
+  red: { color: "#641510", rough: 0.55 }
+  white: { color: "#b9b7ad", rough: 0.55 }
+
+parts:
+  - fuselage: [[2.5, 1.62, -1.55, 1.55, 0], [2.75, 1.86, -1.78, 1.74, 0], [3.4, 2.06, -1.98, 1.9, 0],
+      [5.3, 2.2, -2.24, 2.02, 0], [6.4, 2.2, -2.45, 2.06, 0], [7.8, 2.06, -2.7, 2.08, 0],
+      [9.8, 1.9, -2.92, 2.04, -0.1], [11.6, 1.76, -3, 1.72, -0.2], [14.8, 1.62, -2.9, 1.58, -0.25],
+      [17.9, 1.5, -2.6, 1.55, -0.2], [21, 1.34, -2.36, 1.52, -0.1], [24.3, 1.15, -2.13, 1.34, 0],
+      [27.8, 0.9, -1.72, 1.13, 0.1], [30.5, 0.56, -1.42, 0.98, 0.1], [32.6, 0.28, -1.05, 0.84, 0.1],
+      [33.4, 0.1, -0.75, 0.55, 0.1], [33.6, 0.02, -0.4, 0.2, 0]]
+    paint: body
+    # the cockpit: its glass's half breadth and top along x, and the well sunk between two x's to a floor
+    hood:
+      width: [[9.8, 0.55], [11.05, 1.02], [12.6, 1.12], [15.9, 1.08], [17.9, 0.95], [19.6, 0.62], [21.2, 0.2]]
+      top: [[9.8, 2.02], [10.4, 2.58], [11.05, 3.1], [11.6, 3.14], [13.5, 3.1], [15.9, 3.04], [17.9, 2.68],
+        [19.6, 2.16], [21.2, 1.62]]
+      well: [10.6, 17.7]
+      floor: -0.55
+      inside: inside
+  - canopy: [11.05, 11.65, 12.65, 13.7, 14.8, 15.9, 16.9, 17.9]
+    paint: glass
+    frame: green
+    rails: [[38, 11.05, 17.9], [142, 11.05, 17.9], [90, 11.05, 17.9], [3, 9.9, 21.1], [177, 9.9, 21.1], [62, 9.9, 11.05], [118, 9.9, 11.05], [50, 17.9, 20.6], [130, 17.9, 20.6]]
+  - wing: [[0, 8.7, 17.3], [4.5, 8.94, 17.13], [9, 9.23, 16.47], [13.6, 9.62, 15.76], [16.3, 9.95, 15.4],
+      [17.5, 10.25, 15], [18.3, 10.75, 14.3], [18.75, 11.5, 13.5], [18.9, 12.3, 12.7]]
+    height: [[0, -1.2], [18.9, 0.085]]
+    thick: [1.45, 0.42]
+    fillet: 1.6
+    paint: green
+    under: grey
+    name: wing
+  - wing: [[0, 27.3, 32.4], [1, 27.6, 32.4], [4.5, 28.75, 32.3], [6.5, 29.4, 32.1], [7.6, 29.85, 31.8],
+      [8.2, 30.4, 31.4], [8.42, 30.85, 31]]
+    height: 0.62
+    thick: [0.42, 0.34]
+    steps: 16
+    paint: green
+    under: grey
+    name: tailplane
+  - fin: [[27.5, 1.05], [28.3, 2.35], [29.5, 4.38], [30, 4.95], [30.5, 5.25], [31.1, 5.36], [31.7, 5.2],
+      [32.1, 4.9], [32.6, 4.2], [32.85, 3], [33.1, 0.8]]
+    paint: green
+  - hinge: [9.45, 17, 0.8, 0.8]
+    over: wing
+    paint: dark
+  - hinge: [2.6, 9.3, 0.82, 0.82]
+    over: wing
+    paint: dark
+  - hinge: [9.38, 9.38, 0.8, 0.99]
+    over: wing
+    paint: dark
+  - hinge: [17, 17, 0.8, 0.99]
+    over: wing
+    paint: dark
+  - hinge: [0.9, 7.9, 0.6, 0.6]
+    over: tailplane
+    paint: dark
+  - box: [31.05, 31.09, 1.2, 4.8, -0.24, 0.24]          # the rudder's hinge
+    paint: dark
+  # the cowl's mouth, the engine behind it, the spinner
+  - lathe: [[1.62, 0], [1.52, -0.16], [1.36, -0.2], [1.2, -0.1], [1.12, 0.6], [0, 0.85]]
+    axis: x
+    at: [2.5, 0, 0]
+    sides: 40
+    paint: dark
+    crease: 60
+  - lathe: [[1.65, 0.05], [1.55, -0.18], [1.36, -0.24], [1.3, -0.1]]
+    axis: x
+    at: [2.5, 0, 0]
+    sides: 40
+    paint: green
+    crease: 60
+  - place: propeller
+    at: [1.3, 0, 0]
+    name: propeller
+  - lathe: [[0, 0], [0.62, 0], [0.72, 1.2], [0.62, 2.1], [0, 2.1]]                # the scoop on the cowl's chin
+    axis: x
+    at: [5.1, -2.25, 0]
+    paint: grey
+    crease: 60
+  - lathe: [[0, 0], [0.5, 0]]
+    axis: x
+    at: [5.08, -2.25, 0]
+    paint: dark
+  - rod: [[7.35, -1.05, 1.9], [8.1, -1.05, 2.05], 0.15]         # exhausts
+    paint: dark
+    mirror: true
+    repeat: [4, [0, 0.42, 0.05]]
+  - rod: [[7.9, 2.42, 0], [10, 2.42, 0], 0.13]                  # the sight ahead of the windscreen
+    paint: dark
+  - box: [8.15, 8.3, 1.95, 2.4, -0.05, 0.05]
+    paint: dark
+  - box: [9.35, 9.5, 1.95, 2.4, -0.05, 0.05]
+    paint: dark
+  - rod: [[15.75, 2.9, 0], [15.75, 4.6, 0], 0.09, 0.05]         # the aerial's mast
+    paint: green
+  - place: seat
+    at: [12.9, -0.4, 0]
+    name: pilot's seat
+  - place: seat
+    at: [16.2, -0.4, 0]
+    name: observer's seat
+  - box: [10.95, 11.1, 0.4, 1.6, -0.85, 0.85]                   # instrument panels
+    paint: dark
+  - box: [14.35, 14.5, 0.4, 1.6, -0.85, 0.85]
+    paint: dark
+  - marking: hinomaru
+    over: wing
+    out: 12.5
+    chord: 0.46
+    r: 2.15
+    faces: [upper left, upper right, lower left, lower right]
+    edge: white
+    field: red
+  - marking: hinomaru
+    over: body
+    x: 23.6
+    y: -0.35
+    r: 1.15
+    edge: white
+    field: red
+
+shapes:
+  seat:
+    parts:
+      - side: [[0.35, 0], [0.55, 0], [0.8, 2], [0.62, 2]]
+        z: [-0.62, 0.62]
+        paint: dark
+      - box: [-0.55, 0.5, 0.2, 0.4, -0.6, 0.6]
+        paint: dark
+  propeller:              # three blades, 10.5 ft across
+    parts:
+      - lathe: [[0, -1.3], [0.25, -1.2], [0.55, -0.88], [0.84, -0.33], [1.02, 0.32], [1.1, 0.82], [1.12, 1.12], [0, 1.12]]
+        axis: x
+        sides: 32
+        paint: brown
+        crease: 60
+      - blades: [3, 5.25, 0.8, 0.85, 9]
+        paint: brown
+        crease: 60
