@@ -9,14 +9,29 @@
     report says, because the boat had already gone far outbound.)
   source: B.d.U. situation report 760, 6 Feb 1945 (English rendering)
   ref: bdu-feb45/760
-- at: 1945-02-17 0955 Z
+- at: 1945-02-17 0000 A
+  actor: kearny
+  kind: log
+  words: Set clocks to zone minus one time.
+  source: USS Kearny, war diary, Feb 1945, p. 3 (Fowler and Francis M. Robinson log the same)
+  ref: rg38-139903752/p04
+- at: 1945-02-17 0950 A
+  actor: kearny
+  kind: log
+  words: >-
+    At 0900 Convoy changed course to 079°T. At 0950 Convoy began forming four column front to pass through Straits of
+    Gibraltar. Escorts ordered to screen as follows: KEARNY Ahead of convoy, SOLAR Starboard side of convoy, forward,
+    KNOXVILLE Starboard side of convoy, rear, ROBINSON Port side of convoy, FOWLER Astern of convoy.
+  source: Commander Task Group 60.9 (in Kearny), war diary, Feb 1945, p. 7
+  ref: rg38-139907458/p19
+- at: 1945-02-17 0955 A
   actor: solar
   kind: log
   words: Entering Straits of Gibraltar. Convoy in four columns.
   source: Solar war diary, Feb 1945, p. 3
   ref: rg38-139905513/p03
   basis: assumed
-  note: The diary types no zone; zone Z is taken from her longitude, as her track takes it (assumed).
+  note: The diary types no zone; zone A is taken from the rest of the task group, which set its clocks to it at midnight.
 - at: 1945-02-17 0955 Z
   actor: michael-j-stone
   kind: hit
@@ -27,7 +42,7 @@
   source: Op-16-B-5, summary of statements by survivors of the SS Michael J. Stone, 26 Mar 1945 ("ALL TIMES GMT")
   ref: marad:MichaelJStone_3359_002
   pos: hit-survivors
-- at: 1945-02-17 1055 Z
+- at: 1945-02-17 1055 A
   actor: solar
   kind: hit
   words: SS Regent Lion in column one struck by torpedo or mine, settling by the stern but not sinking.
@@ -35,7 +50,46 @@
   ref: rg38-139905513/p03
   pos: hit-solar
   basis: assumed
-  note: Zone Z assumed, as above.
+  note: Zone A assumed, as above.
+- at: 1945-02-17 1055 A
+  actor: knoxville
+  kind: hit
+  words: >-
+    Ship number 33, S.S. REGENT LION, on port flank of convoy in position about seven miles north of Point Malabata
+    suffered underwater explosion, lost way, and began to settle by the stern. KNOXVILLE was at this time about 3 miles
+    distant on opposite side of convoy.
+  source: USS Knoxville, war diary, Feb 1945, p. 5
+  ref: rg38-139903788/p05
+  pos: hit-regent-lion
+- at: 1945-02-17 1058 A
+  actor: robinson
+  kind: attack
+  words: >-
+    At 1058 shallow pattern of Mk VIII depth charges was dropped near tanker for a "distracting barrage". At 1100 S.S. MIKE
+    J. STONE was torpedoed. At 1104 reached area of torpedoings and commenced searching for submarine. At 1110 sonar
+    contact 340° T, 900 yards.
+  source: USS Francis M. Robinson, war diary, Feb 1945, p. 6
+  ref: rg38-633401031/p06
+- at: 1945-02-17 1058 A
+  actor: kearny
+  kind: hit
+  words: >-
+    At 1058 Merchant ship, S.S. MIKE J. STONE, reported torpedoed, position 35° 56' N; 05° 46.5' W. C.T.G. 60.9, less
+    KEARNY, left screen to search area. ComCortDiv 30, in KNOXVILLE, in charge. S.S. REGENT LION dead in water, S.S. MIKE
+    J. STONE remained underway at reduced speed.
+  source: Commander Task Group 60.9 (in Kearny), war diary, Feb 1945, p. 7
+  ref: rg38-139907458/p19
+  pos: hit-stone
+  note: Kearny's own diary says 1056, Fowler's 1059, Knoxville's and Robinson's 1100, Solar's 1105.
+- at: 1945-02-17 1059 A
+  actor: fowler
+  kind: hit
+  words: >-
+    S.S. MICHAEL J. STONE damaged by underwater explosion thought to be Magnetic torpedoes. U.S.S. ROBINSON (DE 220) fired
+    an urgent shallow pattern and two more explosions were seen, having appearance of countermining of torpedoes or
+    mines.
+  source: USS Fowler, war diary, Feb 1945, p. 4
+  ref: rg38-139903409/p12
 - at: 1945-02-17 1100 A
   actor: u-300
   kind: attack
@@ -63,7 +117,7 @@
   note: >-
     The diary's 1100 carries no zone; German time (MEZ) is taken as zone A (−1) (assumed). The only entry on the attack
     in the month's volume; U 300 is not named in it.
-- at: 1945-02-17 1105 Z
+- at: 1945-02-17 1105 A
   actor: solar
   kind: hit
   words: SS Michael J. Stone in column one struck by torpedo or mine, settling by the stern but not sinking.
@@ -71,8 +125,8 @@
   ref: rg38-139905513/p03
   pos: hit-solar
   basis: assumed
-  note: Zone Z assumed, as above.
-- at: 1945-02-17 1121 Z
+  note: Zone A assumed, as above.
+- at: 1945-02-17 1121 A
   actor: solar
   kind: order
   words: >-
@@ -81,31 +135,65 @@
   source: Solar war diary, Feb 1945, p. 3
   ref: rg38-139905513/p03
   basis: assumed
-  note: Zone Z assumed, as above.
-- at: 1945-02-17 1304 Z
+  note: Zone A assumed, as above.
+- at: 1945-02-17 1145 A
+  actor: robinson
+  kind: attack
+  words: >-
+    At 1145 dropped shallow pattern on possible sonar contact. Sonar gear went out. At 1153 recrossed spot of dropping
+    charges and dropped a dye marker to aid U.S.S. SOLAR (DE-221) in searching for contact. At 1155 British A/S craft and
+    aircraft joined in searching the vicinity for a submarine.
+  source: USS Francis M. Robinson, war diary, Feb 1945, p. 6
+  ref: rg38-633401031/p06
+- at: 1945-02-17 1238 A
+  actor: fowler
+  kind: attack
+  words: >-
+    At 1238 a sound contact was made evaluated as non-sub, and a full Magnetic pattern dropped. Four explosions occurred. No
+    evidence of damage.
+  source: USS Fowler, war diary, Feb 1945, p. 4
+  ref: rg38-139903409/p12
+- at: 1945-02-17 1304 A
   actor: solar
   kind: order
   words: Ordered by CTG 60.9 to relieve USS KEARNY (DD-432) and escort SS Michael J. Stone to Gibraltar.
   source: Solar war diary, Feb 1945, p. 3
   ref: rg38-139905513/p03
   basis: assumed
-  note: Zone Z assumed, as above.
-- at: 1945-02-17 1545 Z
+  note: Zone A assumed, as above.
+- at: 1945-02-17 1352 A
+  actor: knoxville
+  kind: attack
+  words: >-
+    1331 - Aircraft began dropping smoke floats close ahead of GUS-72 which was then coming out. At 1352 dropped 13 charge
+    shallow pattern on sonar contact in immediate vicinity of float markers. Convoy was then passing about 1000 yards from
+    point of attack.
+  source: USS Knoxville, war diary, Feb 1945, p. 5
+  ref: rg38-139903788/p05
+- at: 1945-02-17 1501 A
+  actor: robinson
+  kind: rescue
+  words: >-
+    At 1501 British tug ROLLICKER alongside tanker securing tow lines to bow. ... At 1524 ... commenced pumping from tankers'
+    after compartments. At 1525 took aboard twenty (20) British merchant seamen from S.S. REGENT LION.
+  source: USS Francis M. Robinson, war diary, Feb 1945, p. 6
+  ref: rg38-633401031/p06
+- at: 1945-02-17 1545 A
   actor: solar
   kind: arrival
   words: Arrived Gibraltar Bay. 1700 departed Gibraltar Bay to overtake USS KEARNY escorting Southern France section of UGS 72.
   source: Solar war diary, Feb 1945, p. 3
   ref: rg38-139905513/p03
   basis: assumed
-  note: Zone Z assumed, as above.
-- at: 1945-02-17 2348 Z
+  note: Zone A assumed, as above.
+- at: 1945-02-17 2348 A
   actor: solar
   kind: log
   words: Rejoined KEARNY.
   source: Solar war diary, Feb 1945, p. 3
   ref: rg38-139905513/p03
   basis: assumed
-  note: Zone Z assumed, as above.
+  note: Zone A assumed, as above.
 - at: 1945-02-22
   placed: The day; no time in the account
   actor: u-300
