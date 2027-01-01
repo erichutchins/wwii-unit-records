@@ -12,6 +12,13 @@
   ref: marad:MichaelJStone_3359_002
   note: '"torpedoed at 0955 GMT". From her survivors, five weeks later'
 
+- question: What hit the two ships?
+  answer: '"thought to be Magnetic torpedoes" (Fowler)'
+  weight: record
+  source: USS Fowler, war diary, Feb 1945, p. 4
+  ref: rg38-139903409/p12
+  note: Kearny, the task group and Francis M. Robinson write "torpedoed"; Knoxville, "underwater explosion"
+
 - question: Which U-boat?
   answer: U-300 (Oblt.z.S. Fritz Hein)
   weight: secondary
@@ -47,14 +54,19 @@
   ref: marad:MichaelJStone_3359_002
   note: The memorandum is headed "ALL TIMES GMT"
 - question: When were the ships hit, by one clock?
-  answer: Solar's diary was an hour ahead of GMT (zone A)
-  weight: inference
-  source: Solar war diary, Feb 1945, p. 3
-  ref: rg38-139905513/p03
+  answer: Regent Lion at 1055 and Michael J. Stone at 1056 to 1100 zone A, 0955 to 1000 GMT
+  weight: record
+  source: Kearny war diary, Feb 1945, p. 3; the task group's, Fowler's, Knoxville's and Francis M. Robinson's agree
+  ref: rg38-139903752/p04
   note: >-
-    Her 1105 for Michael J. Stone is 1005 GMT in zone A, ten minutes from the survivors' 0955 GMT, and seventy in
-    zone Z, which her track assumes; the Naval Staff's 1100, German time, is 1000 GMT. Nothing in the diary names its
-    zone, so her track keeps Z until a record does
+    Kearny, Fowler and Francis M. Robinson log setting their clocks to zone minus one at midnight. Solar's 1105 for
+    Michael J. Stone is the latest of six; her diary types no zone, and the same clock is assumed for her
+- question: What became of Regent Lion?
+  answer: In tow of the British tug Rollicker by about 1600 on the day she was hit
+  weight: record
+  source: USS Fowler, war diary, Feb 1945, p. 4 ("1600"); Francis M. Robinson has the tug securing lines at 1501
+  ref: rg38-139903409/p12
+  note: The postwar account below has the tow taken on 19 February
 - question: What became of Regent Lion?
   answer: Grounded on Perl Rock, a mile south of Carnero Point, and declared a total loss
   weight: secondary

@@ -50,7 +50,9 @@ refresher training at Guantanamo (Sep 1945), schoolship at NTC Miami and Navy Da
   `fix_note` says so. The diary's own positions for its berths are used where it gives them (South Boston, Casco
   Bay, New York Navy Yard).
 - **Zones are assumed.** The diaries type no zone letter. Each row is given the nautical zone of its own longitude
-  (A, Z, N to R); rows without a position take the zone of the row before them. A ship in port may in fact have kept
+  (A, Z, N to R); rows without a position take the zone of the row before them. The passage out with UGS-72 and the
+  start home, 2-28 February 1945, are the exception: they take the clock of her task group, whose changes of zone are
+  logged by its commander in KEARNY (rg38-139903752, rg38-139907458), on the assumption that she kept it too. A ship in port may in fact have kept
   local war time, which can shift a port row by an hour.
 - Corrections in 1944 before September: 4 May 1200 longitude (typed ashore east of Casablanca) and 4 Jun 0800
   longitude (typed 28-46W on an eastbound leg) read in `lon_fix`; 19 Aug 0800 latitude (typed ashore in Algeria) read

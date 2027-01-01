@@ -11,6 +11,10 @@ participants:
     kind: destroyer escort
     hull: DE-221
     track: de-221-solar
+  - {id: kearny, name: USS Kearny, of: us, kind: destroyer, hull: DD-432}
+  - {id: robinson, name: USS Francis M. Robinson, of: us, kind: destroyer escort, hull: DE-220, sil: buckley}
+  - {id: fowler, name: USS Fowler, of: us, kind: destroyer escort, hull: DE-222, sil: buckley}
+  - {id: knoxville, name: USS Knoxville, of: us, kind: frigate, hull: PF-64}
   - id: u-300
     name: U-300
     of: de
@@ -44,16 +48,28 @@ both as "struck by torpedo or mine" and took Michael J. Stone into Gibraltar Bay
 
 ## Outcome
 
-Solar's war diary for February 1945 records Regent Lion "struck by torpedo or mine, settling by the stern but not
-sinking" at 1055, and Michael J. Stone the same at 1105, at 35°-57'N 5°-50'W, the convoy in four columns
-([[cite:rg38-139905513/p03|war diary, p. 3]]). At 1121 Solar was sent to search under the escort division's
-commander; at 1304 she was ordered to relieve USS Kearny (DD-432) and escort Michael J. Stone to Gibraltar, where she
-arrived at 1545, leaving again at 1700 to overtake the convoy's Southern France section.
+Six ships' and commands' diaries cover the hour, and they agree on its shape. At 0950 the convoy began forming four
+columns for the Strait, on course 079°, with Kearny ahead, Solar and Knoxville on its starboard side, Francis M.
+Robinson to port and Fowler astern ([[cite:rg38-139907458/p19|Task Group 60.9's war diary]]). At 1055 the tanker
+Regent Lion, "on port flank of convoy in position about seven miles north of Point Malabata", was hit, "lost way, and
+began to settle by the stern" ([[cite:rg38-139903788/p05|Knoxville]]). Michael J. Stone was hit next: at 1056 by
+[[cite:rg38-139903752/p04|Kearny]], 1058 by the task group, 1059 by [[cite:rg38-139903409/p12|Fowler]], 1100 by
+Knoxville and [[cite:rg38-633401031/p06|Robinson]], and 1105 by [[cite:rg38-139905513/p03|Solar]]. She kept about four
+knots.
+
+At 1058 Robinson dropped a shallow pattern near the tanker as a "distracting barrage"; Fowler saw "two more explosions
+... having appearance of countermining of torpedoes or mines". Four escorts then searched under Commander Escort
+Division 30, in Knoxville, while Kearny went on with the convoy. Robinson had a sonar contact at 1110 and dropped on a
+possible one at 1145. British craft and aircraft joined at 1155. Nobody saw a submarine, and no attack showed a result:
+Fowler judged her own contact at 1238 not to be one. Solar took Michael J. Stone into Gibraltar Bay at 1545. Robinson
+put a party and pumps aboard Regent Lion and took off twenty of her seamen, and the tug Rollicker had her in tow by about 1600.
 
 The Navy's summary of Michael J. Stone's survivors' statements, of 26 March 1945, has her "torpedoed at 0955 GMT, 17
 Feb 45, in 35.55N - 05.51W", struck on the starboard side between holds 4 and 5, third ship in the fourth column of
 about 86; the torpedo's track was not seen, "The sub was not sighted", and all 73 aboard survived
-([[cite:marad:MichaelJStone_3359_002|Op-16-B-5]]).
+([[cite:marad:MichaelJStone_3359_002|Op-16-B-5]]). The diaries don't say whether
+anyone died in Regent Lion. The postwar account gives seven of her crew lost, of 52 aboard
+([uboat.net](https://uboat.net/allies/merchants/ship/3446.html)).
 
 The German Naval Staff's war diary for the day credits the sinking, from a radio-intelligence report, "probably" to
 U 869 ([[cite:skl66/p183|vol. 66, p. 183]]). U-869's wreck lies off New Jersey, so that credit cannot stand. On 6
@@ -66,11 +82,18 @@ not name her.
 
 ## The clocks
 
-The survivors' summary is headed "ALL TIMES GMT": 0955. The Naval Staff's 1100 is German time, an hour ahead of GMT
-(zone A, −1), so 1000 GMT, assumed. Solar's diary types no zone, and her track takes zone Z from her longitude
-(assumed): her 1105 for Michael J. Stone is then seventy minutes after the survivors' time. In zone A it would be
-1005 GMT, ten minutes after it, which points to her clock being an hour ahead of GMT entering the Strait; no record
-says so, and her track keeps zone Z until one does.
+The escorts kept zone A (−1), an hour ahead of GMT. Kearny, Fowler and Francis M. Robinson each set their clocks to it
+at midnight on the 16th-17th, and the task group's diary heads the day "Time Zone minus 1". Solar's diary types no
+zone; as one of the group she is taken to have kept the same clock (assumed). So 1055 is 0955 GMT, the survivors' time
+for Michael J. Stone, and the escorts' own times for her run from one to ten minutes later. The Naval Staff's 1100 is
+German time, taken as zone A too, so 1000 GMT (assumed).
+
+## Where it was
+
+The task group's diary gives 35°56.5'N 5°46.5'W for Regent Lion and 35°56'N 5°46.5'W for Michael J. Stone, seven
+and a half miles north of Point Malabata by today's chart, which is Knoxville's "about seven". Kearny's diary types 35°36'30"N for the first, which is
+ashore in Morocco: a slip for 56 (the same command's two diaries, one position). Solar's and the survivors' positions
+lie three to four miles west of these.
 
 ## Still to find
 
@@ -78,6 +101,6 @@ says so, and her track keeps zone Z until one does.
   Archives, ADM 186 or ADM 199): the boat's own account of the attack.
 - The U-boat command's war diary for 17-22 February 1945.
 - Michael J. Stone's Armed Guard report (NARA, RG 38) and Regent Lion's master's report.
-- Kearny's and the escort commander's war diaries for 17 February, which may give the convoy's own clock and the
-  search.
+- Task Group 60.9's action report, serial 02 of 24 February 1945, which its diary cites. It was not found in the National
+  Archives catalogue's war diaries series (searched 23 December 2026).
 - A recognition silhouette of U-300's type, traced from a plate.
