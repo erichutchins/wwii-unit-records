@@ -121,7 +121,7 @@ president: {min_len: 30, inset: 6, drop: [[0, -5, 600, 1]]}
 arcturus: {min_len: 30, inset: 6, drop: [[0, -5, 600, 1]]}
 fulton: {min_len: 60, inset: 6, drop: [[0, -5, 600, 1]]}
 pt103: {method: none, note: "ONI 222-US draws the PT boat as a solid black silhouette with a speckled hull: no key lines inside the outline"}
-victory: {search: 120, rules: false, dark: 110, min_len: 30, drop: [[0, -5, 455, 1]], note: "the crop's box sits about 89 px high and 15 px left of the drawing: aligned by a 120 px search"}
+victory: {method: none, note: "read by hand from HAER CA-345, a line drawing of the whole ship: drawn solid, with no lines knocked out"}
 lst1: {offset: [0, 4], dark: 140, min_len: 60, drop: [[0, -5, 328, 1]], note: "the outline is cut at the waterline, so a correlation slides it down onto the keel; held at the offset where it sits on the profile"}
 
 # TAIC (Bulletin 105-45), the Journal of Recognition, ONI 208 merchants and TM 9-2800. ONI 208's upper works are line
