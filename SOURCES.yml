@@ -1224,7 +1224,7 @@ usanjor:
   cite: usanjor-<item>/n<leaf>     # the Internet Archive item and leaf, e.g. usanjor-194501/n55 (Me-262, January 1945, p. 15)
   match: '^usanjor-(\d{6})/n(\d+)$'
   link: https://archive.org/details/USANJOR{1}/page/n{2}/mode/1up
-  used_for: silhouettes/silhouettes.yml (ME-262, January 1945 issue p. 15, leaf n55 of USANJOR194501; the MANHATTAN entry's note on USS Wakefield's wartime fit, January 1944 issue p. 11, leaf n6 of USANJOR194401)
+  used_for: silhouettes/silhouettes.yml (ME-262, January 1945 issue p. 15, leaf n55 of USANJOR194501; the MANHATTAN entry's note on USS Wakefield's wartime fit, and the WEST POINT entry, drawn from its photograph, January 1944 issue pp. 10-11, leaf n6 of USANJOR194401)
 
 galland-1953:
   title: Adolf Galland, Die Ersten und die Letzten. Die Jagdflieger im Zweiten Weltkrieg (Franz Schneekluth, Darmstadt, 1953)
@@ -1454,7 +1454,7 @@ oni-222-us:
     silhouettes/silhouettes.yml (GATO class plate, p. 113; BALAO class plate, p. 109; FLETCHER class plate, p. 89; BUCKLEY class plate,
     p. 117; SOUTH DAKOTA, p. 1; NORTH CAROLINA, p. 5; ESSEX, p. 25; INDEPENDENCE, p. 37; CLEVELAND, p. 71; SUMNER, p. 83;
     PT-103 class, p. 135; ARCTURUS class AKA, p. 191; "PRESIDENT" class AP-APA, p. 209; HASKELL class APA, p. 213; BAYFIELD
-    class APA, p. 217; FULTON class AS, p. 235; BOULDER VICTORY class AK, drawn as the VICTORY type, p. 183; a copy of the PDF is in the cache, sources/googlebooks/ONI_222_US.pdf)
+    class APA, p. 217; FULTON class AS, p. 235; a copy of the PDF is in the cache, sources/googlebooks/ONI_222_US.pdf)
 
 tc-overseas:
   title: "The Transportation Corps: Operations Overseas (United States Army in World War II: The Technical Services)"
@@ -1918,6 +1918,17 @@ oss-967:
     agree with the drawing (fitted to them, towns land 11–36 km off; the 7°E tick on the lower edge is
     about 10 km out of line with the rest), so the scan is fitted to 33 of its town rings instead
     (roads/oss967-gcps.csv), 2nd-order polynomial: 3.2 km rms, 3.9 km leave-one-out, worst 12 km (Mascara).
+
+haer-ca345:
+  title: Winthrop Victory, Suisun Bay Reserve Fleet, Benicia, Solano County, California (HAER CA-345), measured drawings
+  by: Historic American Engineering Record, National Park Service
+  kind: reference
+  of: us
+  held: Library of Congress, Prints and Photographs Division
+  url: https://www.loc.gov/item/ca3462/
+  rights: Public domain (U.S. government work)
+  used_for: >-
+    silhouettes/silhouettes.yml (the VICTORY type, from sheet 2, Outboard Profile)
 
 loc-12ag:
   title: HQ Twelfth Army Group situation maps, 6 June 1944 – 26 July 1945 (to accompany the G-3 reports)

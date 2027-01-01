@@ -1781,6 +1781,50 @@ ships:
       - ["mast", 641.9, 41.7, 35.5, 0.9]   # post
     level6: {view: profile}
     crop: {scan: "ia:MerchShipRecogManual/83", box: [953, 2350, 2524, 470], mirrored: true, turn: 0.716, turn_centre: [2225, 2625], px_per_ft: 3.615}
+  # USS WEST POINT, the liner AMERICA: ONI 208 has no profile of her, so she is drawn from a wartime recognition photograph.
+  # No ship file in the records, so linked from none.
+  west-point:
+    name: "USS West Point (AP-23; the liner AMERICA of 1940)"
+    length: 723
+    plate: "U.S. Army-Navy Journal of Recognition, January 1944, pp. 10-11 (Internet Archive, USANJOR194401 leaf n6): a photograph of her from the starboard beam in wartime paint, captioned as the ex-America. Not a plate, and it gives no dimensions: the scan is turned 0.74 degrees to level her waterline and the outline measured at her overall length, 723 ft (Wikipedia, \"SS America (1939)\"), 4.455 px/ft. The picture crosses the magazine's gutter, which hides part of the after deck; 15 px are added there, from the even spacing of the life rafts along her side (inferred). Heights come from the same scale, so they are approximate. Cargo booms, rigging, rails and rafts are left out; the king posts, gun tubs and platforms are as the photograph shows them"
+    sources: ["usanjor"]
+    # read by hand on the photograph, part by part
+    parts:
+      - ["poly", [[21.1, 0.0], [8.1, 8.5], [3.1, 15.3], [0.4, 21.3], [0.0, 44.9], [96.7, 44.9], [114.7, 52.7], [228.1, 52.7], [582.7, 52.7], [634.3, 52.7], [665.8, 49.8], [690.5, 52.1], [723.0, 54.3], [716.9, 41.5], [712.9, 30.3], [710.9, 19.1], [710.0, 11.2], [710.2, 0.0]]]   # hull: spoon stern, flush sheer, raked and flared stem
+      - ["box", 67.6, 90.0, 54.3, 44.4]   # after gun platform
+      - ["box", 90.0, 115.8, 52.7, 44.4]   # after deckhouse
+      - ["box", 114.7, 219.1, 55.2, 51.6]   # after hatch deck
+      - ["box", 152.4, 173.5, 64.4, 53.9]   # derrick house
+      - ["mast", 160.7, 104.4, 63.7, 3.6]   # after king post
+      - ["box", 157.3, 163.4, 103.3, 98.8]   # its head
+      - ["box", 216.8, 229.2, 62.0, 51.6]   # superstructure, after end
+      - ["box", 228.1, 576.4, 73.6, 51.6]   # superstructure to the boat tops
+      - ["box", 322.3, 576.4, 77.9, 73.0]   # sun deck
+      - ["box", 321.4, 350.4, 83.5, 76.8]   # after deckhouse, top
+      - ["box", 330.4, 350.2, 89.8, 83.1]   # director and gun tub
+      - ["box", 351.1, 367.7, 84.6, 76.8]   # house by the after funnel
+      - ["box", 425.1, 442.6, 81.3, 76.8]   # house between the funnels
+      - ["box", 458.1, 488.9, 82.6, 76.8]   # house before the forward funnel's foot
+      - ["box", 487.3, 567.0, 84.4, 76.8]   # pilot house
+      - ["box", 562.5, 578.9, 86.4, 79.9]   # forward gun tub
+      - ["poly", [[574.9, 65.1], [579.6, 65.5], [582.7, 55.0], [582.7, 51.2], [574.9, 51.2]]]   # front of the superstructure
+      - ["poly", [[369.9, 76.3], [366.8, 92.0], [362.7, 117.4], [381.8, 121.2], [399.1, 124.4], [402.9, 122.8], [405.2, 118.5], [408.1, 103.3], [411.4, 76.3]]]   # after funnel
+      - ["poly", [[489.8, 76.3], [487.8, 92.0], [482.8, 120.3], [503.0, 124.4], [519.9, 126.8], [522.3, 125.3], [523.7, 120.1], [526.8, 103.3], [529.5, 83.1], [529.5, 76.3]]]   # forward funnel
+      - ["poly", [[236.6, 73.0], [240.2, 73.0], [232.3, 113.4], [224.5, 149.9], [224.0, 149.9], [230.3, 113.4]]]   # mainmast
+      - ["box", 229.4, 232.8, 114.5, 112.7]   # mainmast crosstrees
+      - ["poly", [[547.7, 83.1], [551.1, 83.1], [546.3, 121.2], [543.2, 143.7], [540.5, 167.9], [539.8, 167.9], [541.4, 143.7], [544.6, 121.2]]]   # foremast
+      - ["box", 541.2, 543.9, 144.3, 141.4]   # foremast lookout
+      - ["box", 548.6, 556.0, 100.3, 97.6]   # radar platform
+      - ["box", 597.3, 633.2, 57.5, 51.6]   # forward hatch house
+      - ["box", 605.2, 617.7, 61.3, 56.1]   # winch house
+      - ["mast", 612.1, 104.4, 60.6, 2.5]   # king post
+      - ["mast", 609.0, 117.8, 60.6, 0.9]   # its topmast
+      - ["box", 608.3, 614.6, 103.7, 100.8]   # its head
+      - ["mast", 625.4, 106.6, 57.0, 2.9]   # king post
+      - ["mast", 622.7, 121.2, 57.0, 0.9]   # its topmast
+      - ["box", 622.4, 627.8, 106.4, 103.3]   # its head
+      - ["box", 634.3, 664.4, 54.3, 48.9]   # forward gun and stowed boom
+    crop: {scan: "ia:USANJOR194401/6", box: [1703, 1264, 3620, 911], turn: 0.74, turn_centre: [3503, 2064], px_per_ft: 4.455}
   # The Liberty ships: the plate draws the type, not a named ship.
   liberty:
     name: "EC-2 (LIBERTY) cargo ship"
@@ -1818,53 +1862,193 @@ ships:
       - ["box", 401.4, 408.0, 27.6, 22.0]   # windlass
     crop: {scan: "ia:MerchShipRecogManual/91", box: [920, 864, 1558, 227], mirrored: false, turn: 0.57, turn_centre: [1700, 950], px_per_ft: 3.56}
     level6: {view: profile}   # the plate is a small solid silhouette: redrafted as clean shapes at its positions and heights (masts, booms, stays to the deck; the house's tier breaks)
-  # The Victory ships (VC2-S-AP2/AP3): the plate draws the Navy's BOULDER VICTORY class AKs, cargo Victories taken over by the
-  # Navy, not a merchant or troop-carrying Victory. It stands for the type; no ship links to it yet.
+  # The Victory ships (VC2-S-AP2/AP3), merchant ships in their wartime fit. AP2 and AP3 differ in the engine, not the profile.
   victory:
     name: "VC2 (VICTORY) cargo ship"
-    length: 455
-    plate: "ONI 222-US, 1 Sep 1945, p. 183 (PDF p. 204): BOULDER VICTORY Class (AK 227-236, BOULDER VICTORY to LAKEWOOD VICTORY), statistical summary length 455' (oa), beam 62', draft 28' (max), completed 1944; photograph of AK 230 MANDERSON VICTORY, 1945, on p. 184. Traced from the profile (rendered at 400 dpi; threshold 160, opened 4 px to drop the stays and booms, the waterline levelled by 0.33 degrees) and scaled to the printed length. The plate's own 0-60 ft height scale does not agree with that length: read on it, every height is about 1.56 times lower (the funnel top 42 ft, not 67 ft). Scaled to the length, as the other entries are, the funnel and kingposts come within a few feet of the LIBERTY's (ONI 208, measured on its scale bar). The kingposts, the posts at each end of the house, the mast over the funnel and the foremast, thinned away by the opening, are drawn back as masts at the plate's positions to their tops as drawn. This is the Navy's fit: a 5\"/38 aft and a 3\"/50 forward in gun tubs, with 40 mm and 20 mm mounts; a merchant Victory's Armed Guard guns stood in the same places, but no plate of a merchant or troop-carrying Victory was found"
-    sources: ["oni-222-us"]
-    # read by hand on the plate, part by part, each edge straight where the plate rules it
+    length: 455.25
+    plate: "Historic American Engineering Record CA-345, Winthrop Victory (built by California Shipbuilding, Los Angeles), sheet 2 of 6, Outboard Profile (Library of Congress, hhh.ca3462.sheet, 00002a.tif, 14400 x 9600): a measured drawing of the ship in her wartime fit, a 5-inch/38 gun aft, a 3-inch/50 forward and 20 mm guns in tubs, with life rafts and boats. Scaled on the sheet's own dimension line, 455 ft 3 in overall, 25.0 px to the foot; the draft then measures 28.4 ft to the base line, and the funnel's top 61.7 ft above the load waterline, as drawn (its lettered height, 88 ft 6 in above the base line, would put it at 60.1). Read by hand part by part, then laid over the sheet to check. Left out: the flags, signal halyards, antenna wires but two, the accommodation ladder, and the hull below the load waterline. A troop-carrying Victory carried more rafts; no profile of one was found"
+    sources: ["haer-ca345"]
+    # read by hand on the drawing, part by part
     parts:
-      - ["poly", [[5.9, 2.7], [0.3, 10.0], [0.3, 20.8], [50.0, 20.3], [100.0, 19.7], [165.3, 17.4], [254.0, 16.5], [300.0, 17.1], [350.0, 19.0], [360.0, 19.6], [370.5, 25.1], [407.8, 25.7], [407.8, 31.2], [454.9, 31.2], [449.4, 0.0], [8.0, 0.0]]]   # hull: poop, well decks, forecastle and the raked stem
-      - ["box", 9.4, 63.3, 27.3, 19.0]   # poop deckhouse
-      - ["box", 1.2, 30.5, 32.0, 27.0]   # after gun platform
-      - ["box", 10.0, 23.0, 34.0, 32.0]   # 5-in gun mount
-      - ["box", 0.0, 21.0, 35.5, 33.6]   # its barrel
-      - ["box", 31.7, 32.7, 33.8, 27.3]   # post
-      - ["box", 41.6, 49.8, 30.2, 27.3]   # deckhouse
-      - ["box", 47.3, 48.3, 35.5, 30.2]   # post
-      - ["box", 105.0, 110.8, 67.8, 19.0]   # mainmast (king post)
-      - ["mast", 106.1, 88.3, 67.8, 1.0]   # topmast
-      - ["mast", 114.3, 85.3, 19.0, 1.0]   # pole
-      - ["box", 165.3, 249.0, 22.6, 16.0]   # midships house
-      - ["box", 171.2, 249.0, 30.2, 22.6]   # midships house
-      - ["box", 180.0, 249.0, 34.9, 30.2]   # midships house
-      - ["box", 189.3, 249.0, 40.8, 34.9]   # boat deck
-      - ["poly", [[200.0, 40.8], [200.5, 45.0], [203.0, 46.1], [207.5, 46.1], [209.8, 45.0], [209.8, 40.8]]]   # boat
-      - ["box", 229.2, 248.6, 49.6, 40.8]   # bridge
-      - ["box", 234.7, 248.7, 52.0, 49.6]   # wheelhouse top
-      - ["mast", 234.9, 91.8, 52.0, 0.9]   # radar mast
-      - ["mast", 245.7, 55.0, 52.0, 0.8]   # post
-      - ["box", 216.9, 229.2, 67.3, 40.8]   # funnel
-      - ["box", 167.0, 168.0, 41.4, 22.6]   # post
-      - ["box", 173.5, 178.2, 58.4, 22.6]   # king post
-      - ["mast", 174.4, 71.3, 58.4, 1.0]   # topmast
-      - ["box", 249.6, 254.3, 59.4, 16.5]   # king post
-      - ["mast", 253.9, 71.6, 59.4, 1.0]   # topmast
-      - ["box", 317.2, 322.8, 67.3, 17.1]   # foremast (king post)
-      - ["mast", 322.1, 88.1, 67.3, 1.0]   # topmast
-      - ["mast", 314.2, 82.0, 17.1, 0.8]   # pole
-      - ["box", 360.7, 369.2, 31.8, 19.6]   # mast house
-      - ["box", 362.5, 366.8, 71.6, 31.8]   # mast
-      - ["box", 363.7, 368.6, 78.3, 71.6]   # crow's nest
-      - ["box", 362.0, 408.0, 32.3, 31.3]   # rail
-      - ["box", 421.2, 426.7, 37.3, 31.2]   # deckhouse
-      - ["box", 430.4, 446.9, 38.6, 31.2]   # forward gun platform
-      - ["box", 434.0, 450.6, 42.8, 41.6]   # 3-in gun
-      - ["box", 436.0, 440.0, 41.6, 38.6]   # its mount
-    crop: {scan: "gbooks:Epii9ppEzeYC/p204", box: [1100, 820, 1600, 340], mirrored: false, px_per_ft: 3.46}
+      - ["poly", [[0.1, 16.9], [0.3, 14.0], [0.9, 10.0], [1.9, 6.0], [3.2, 3.5], [5.0, 1.4], [6.8, 0.0], [450.2, 0.0], [455.2, 28.1], [407.7, 26.1], [405.0, 23.6], [402.0, 22.6], [398.0, 21.9], [362.8, 20.9], [360.0, 18.4], [358.0, 17.2], [355.0, 16.0], [351.0, 15.2], [346.0, 14.7], [333.0, 14.4], [314.0, 14.2], [252.0, 14.2], [174.0, 14.3], [164.0, 14.5], [126.0, 15.5], [100.0, 16.2], [63.0, 17.5], [44.5, 18.3], [43.0, 17.3], [41.0, 16.4], [36.0, 15.7], [4.0, 16.7]]]   # hull: cruiser stern, bulwarks, forecastle and the raked stem
+      - ["poly", [[1.0, 15.0], [1.0, 23.7], [25.0, 23.2], [63.0, 22.9], [63.0, 17.0], [45.0, 15.0]]]   # after deckhouse and gun deck
+      - ["box", 1.4, 24.9, 27.9, 23.0]   # 5-inch gun tub
+      - ["poly", [[-1.2, 30.2], [-1.2, 31.1], [-0.2, 30.9], [7.7, 31.0], [7.8, 31.3], [11.2, 31.4], [12.0, 32.1], [15.1, 32.1], [15.2, 32.5], [18.0, 32.5], [18.0, 31.8], [19.1, 31.8], [19.1, 29.6], [18.4, 29.2], [16.4, 29.2], [16.4, 29.5], [14.0, 29.5], [14.0, 27.9], [9.3, 27.9], [10.8, 29.9]]]   # 5-inch gun
+      - ["poly", [[25.0, 26.75], [41.4, 26.35], [41.4, 26.05], [25.0, 26.45]]]   # rail
+      - ["poly", [[25.0, 25.15], [41.4, 24.75], [41.4, 24.45], [25.0, 24.85]]]   # rail
+      - ["box", 27.85, 28.15, 26.53, 23.33]   # rail post
+      - ["box", 36.75, 37.05, 26.31, 23.11]   # rail post
+      - ["poly", [[31.1, 23.0], [31.1, 26.4], [31.8, 27.6], [32.7, 28.4], [33.7, 28.6], [33.2, 25.8], [32.6, 25.6], [32.6, 23.0]]]   # ventilator cowl
+      - ["poly", [[33.95, 23.0], [33.95, 26.4], [34.65, 27.6], [35.550000000000004, 28.4], [36.550000000000004, 28.6], [36.050000000000004, 25.8], [35.45, 25.6], [35.45, 23.0]]]   # ventilator cowl
+      - ["box", 41.4, 51.9, 26.2, 21.7]   # 20 mm gun tub
+      - ["poly", [[43.2, 26.2], [43.2, 26.9], [43.9, 27.0], [44.4, 27.6], [43.8, 28.5], [44.6, 28.5], [45.6, 27.5], [46.2, 27.9], [46.2, 27.3], [50.9, 27.1], [50.9, 26.8], [47.1, 26.7], [47.1, 26.2]]]   # 20 mm gun
+      - ["box", 50.8, 51.2, 29.6, 26.2]   # signal light post
+      - ["box", 49.5, 50.5, 30.9, 29.5]   # signal light
+      - ["poly", [[51.91, 26.15], [57.01, 25.95], [56.99, 25.65], [51.89, 25.85]]]   # rail
+      - ["poly", [[51.91, 24.9], [57.01, 24.7], [56.99, 24.4], [51.89, 24.6]]]   # rail
+      - ["box", 53.75, 54.05, 25.92, 23.42]   # rail post
+      - ["poly", [[57.0, 22.9], [57.0, 27.0], [63.5, 26.9], [63.0, 26.2], [63.0, 22.9]]]   # screen at the end of the gun deck
+      - ["poly", [[63.0, 23.2], [104.8, 21.6], [104.8, 20.8], [63.0, 22.4]]]   # 5-ton boom, stowed
+      - ["box", 102.0, 114.0, 19.8, 15.0]   # mast house
+      - ["box", 104.9, 111.1, 23.8, 19.0]   # king post foot
+      - ["box", 106.4, 109.6, 43.6, 19.0]   # after king post
+      - ["box", 106.5, 109.3, 62.3, 43.6]   # after king post
+      - ["poly", [[104.0, 36.9], [104.3, 37.1], [111.7, 37.1], [112.0, 36.9], [112.0, 25.0], [111.4, 24.0], [108.0, 22.8], [104.6, 24.0], [104.0, 25.0]]]   # life raft on its skid
+      - ["box", 104.9, 105.9, 82.3, 52.9]   # after topmast
+      - ["box", 104.4, 107.0, 61.6, 61.0]   # its upper step
+      - ["box", 104.8, 106.5, 54.1, 53.3]   # its lower step
+      - ["poly", [[109.3, 59.5], [109.3, 61.9], [110.0, 61.5], [111.4, 61.5], [111.4, 60.4], [110.1, 59.8]]]   # boom block
+      - ["poly", [[106.5, 58.3], [113.1, 58.3], [113.1, 57.7], [112.0, 57.7], [109.3, 56.7], [106.5, 56.0]]]   # platform
+      - ["poly", [[110.6, 21.5], [111.2, 38.0], [112.2, 62.4], [113.1, 80.5], [114.3, 80.5], [113.7, 62.4], [112.7, 38.0], [112.5, 34.3], [112.2, 34.3], [111.6, 21.5]]]   # heavy boom (30 tons), stowed upright
+      - ["poly", [[94.14, 78.14], [105.14, 67.34], [104.86, 67.06], [93.86, 77.86]]]   # ensign gaff
+      - ["poly", [[110.2, 21.1], [111.0, 21.6], [152.0, 20.5], [165.0, 19.8], [173.0, 19.3], [173.8, 19.0], [173.0, 18.7], [140.0, 19.7], [111.0, 20.8]]]   # 5-ton boom, stowed
+      - ["box", 126.75, 127.25, 20.9, 15.3]   # boom crutch
+      - ["poly", [[125.43, 15.35], [126.73, 19.75], [127.07, 19.65], [125.77, 15.25]]]   # its brace
+      - ["box", 165.2, 174.0, 18.9, 14.0]   # access hatch
+      - ["poly", [[165.2, 22.15], [169.5, 22.15], [169.5, 21.85], [165.2, 21.85]]]   # rail
+      - ["poly", [[165.2, 20.6], [169.5, 20.6], [169.5, 20.3], [165.2, 20.3]]]   # rail
+      - ["box", 165.25, 165.55, 22.0, 18.9]   # rail post
+      - ["box", 167.85, 168.15, 22.0, 18.9]   # rail post
+      - ["box", 169.5, 240.0, 26.6, 14.0]   # house: boat deck
+      - ["poly", [[169.5, 29.95], [179.0, 29.95], [179.0, 29.65], [169.5, 29.65]]]   # rail
+      - ["poly", [[169.5, 28.35], [179.0, 28.35], [179.0, 28.05], [169.5, 28.05]]]   # rail
+      - ["box", 169.45, 169.75, 29.8, 26.6]   # rail post
+      - ["box", 172.85, 173.15, 29.8, 26.6]   # rail post
+      - ["box", 178.75, 179.05, 29.8, 26.6]   # rail post
+      - ["box", 174.0, 252.0, 18.6, 11.0]   # house: main deck
+      - ["box", 191.9, 240.0, 34.3, 26.0]   # house: cabin deck
+      - ["box", 173.9, 176.7, 35.5, 18.0]   # king post at the house's after end
+      - ["box", 174.0, 176.6, 50.8, 35.5]   # king post
+      - ["box", 173.6, 177.2, 54.4, 50.8]   # ventilator head
+      - ["poly", [[173.3, 54.4], [175.2, 55.6], [177.5, 54.4]]]   # its cap
+      - ["box", 174.9, 175.6, 67.2, 55.0]   # its topmast
+      - ["poly", [[174.0, 48.3], [174.0, 49.5], [173.3, 49.3], [172.6, 49.2], [172.6, 48.5]]]   # boom block
+      - ["poly", [[178.3, 30.6], [178.5, 29.3], [179.2, 27.8], [180.3, 26.6], [182.0, 25.8], [184.0, 25.4], [197.0, 25.3], [200.0, 26.2], [201.6, 28.0], [202.3, 30.6]]]   # lifeboat
+      - ["mast", 179.9, 32.3, 24.0, 0.8]   # davit
+      - ["box", 179.2, 180.5, 33.8, 32.6]   # davit head
+      - ["poly", [[186.98, 30.72], [189.98, 33.72], [190.62, 33.08], [187.62, 30.08]]]   # ladder
+      - ["poly", [[187.9, 33.1], [187.9, 37.3], [197.9, 37.3], [197.9, 33.1], [192.0, 32.3]]]   # 20 mm gun tub
+      - ["poly", [[188.9, 38.1], [188.9, 38.4], [193.5, 38.5], [193.4, 39.3], [194.0, 38.8], [195.0, 39.8], [196.0, 40.3], [196.0, 39.2], [195.7, 38.8], [196.4, 38.2], [196.4, 37.3], [192.4, 37.3], [192.4, 38.0]]]   # 20 mm gun
+      - ["box", 197.8, 240.0, 37.3, 34.0]   # house: bridge deck
+      - ["poly", [[197.8, 37.0], [197.8, 42.0], [199.9, 43.2], [199.4, 43.5], [200.1, 44.1], [203.9, 44.1], [204.6, 43.4], [204.0, 43.1], [206.2, 42.0], [206.2, 37.0]]]   # engine casing ventilator
+      - ["box", 210.2, 211.8, 40.7, 37.0]   # locker
+      - ["box", 211.7, 215.4, 41.7, 37.0]   # fan house
+      - ["box", 216.3, 227.4, 61.0, 37.0]   # funnel
+      - ["poly", [[215.6, 60.9], [215.6, 61.1], [216.3, 61.7], [220.2, 61.7], [220.3, 61.9], [225.7, 61.9], [225.8, 61.7], [227.6, 61.7], [228.2, 61.1], [228.2, 60.9]]]   # its cap
+      - ["box", 227.4, 228.0, 57.3, 54.6]   # whistle platform
+      - ["poly", [[228.0, 55.4], [229.8, 54.9], [229.8, 56.6], [228.0, 56.1]]]   # whistle
+      - ["box", 228.0, 240.0, 42.0, 37.0]   # house behind the wheelhouse
+      - ["poly", [[228.1, 45.25], [239.3, 45.25], [239.3, 44.95], [228.1, 44.95]]]   # rail
+      - ["poly", [[228.1, 43.7], [239.3, 43.7], [239.3, 43.4], [228.1, 43.4]]]   # rail
+      - ["box", 228.05, 228.35, 45.1, 42.0]   # rail post
+      - ["box", 231.35, 231.65, 45.1, 42.0]   # rail post
+      - ["box", 236.35, 236.65, 45.1, 42.0]   # rail post
+      - ["mast", 234.0, 82.2, 42.0, 0.45]   # signal mast
+      - ["box", 233.5, 234.6, 74.3, 73.7]   # its band
+      - ["box", 240.0, 249.6, 40.5, 14.0]   # wheelhouse front and bridge side
+      - ["box", 239.3, 249.7, 45.1, 40.4]   # top of the wheelhouse
+      - ["box", 249.0, 252.0, 21.5, 11.0]   # front of the house
+      - ["poly", [[234.1, 47.65], [239.3, 47.65], [239.3, 47.35], [234.1, 47.35]]]   # rail
+      - ["poly", [[234.1, 46.45], [239.3, 46.45], [239.3, 46.15], [234.1, 46.15]]]   # rail
+      - ["poly", [[239.3, 47.65], [245.8, 47.65], [245.8, 47.35], [239.3, 47.35]]]   # rail
+      - ["poly", [[239.3, 46.45], [245.8, 46.45], [245.8, 46.15], [239.3, 46.15]]]   # rail
+      - ["box", 245.55, 245.85, 47.5, 45.1]   # rail post
+      - ["poly", [[239.4, 45.1], [239.4, 46.4], [239.0, 48.0], [239.6, 49.2], [240.2, 49.0], [240.3, 46.4], [240.3, 45.1]]]   # compass
+      - ["box", 237.9, 238.7, 47.4, 45.0]   # signal lamp
+      - ["poly", [[241.1, 45.1], [241.1, 46.4], [242.0, 46.8], [241.7, 47.8], [242.6, 47.6], [243.3, 46.7], [244.1, 47.0], [244.3, 46.3], [248.6, 46.1], [248.6, 45.9], [245.0, 45.7], [245.0, 45.1]]]   # 20 mm gun
+      - ["box", 243.4, 243.8, 48.3, 45.1]   # searchlight post
+      - ["box", 243.0, 244.2, 49.8, 48.2]   # searchlight
+      - ["box", 249.2, 251.9, 35.4, 21.0]   # king post at the house's forward end
+      - ["box", 249.3, 251.9, 50.8, 35.4]   # king post
+      - ["box", 248.8, 252.4, 54.4, 50.8]   # ventilator head
+      - ["poly", [[248.4, 54.4], [250.7, 55.6], [252.7, 54.4]]]   # its cap
+      - ["box", 250.4, 251.1, 67.2, 55.0]   # its topmast
+      - ["poly", [[251.9, 48.3], [251.9, 49.5], [252.6, 49.3], [253.3, 49.2], [253.3, 48.5]]]   # boom block
+      - ["poly", [[252.4, 19.3], [253.2, 19.7], [264.5, 19.7], [266.0, 19.9], [288.0, 19.9], [290.0, 19.7], [315.4, 19.7], [316.2, 19.3], [315.4, 18.9], [290.0, 18.9], [288.0, 18.8], [266.0, 18.8], [264.5, 18.9], [253.2, 18.9]]]   # 5-ton booms, stowed
+      - ["box", 260.25, 260.75, 18.9, 14.0]   # boom crutch
+      - ["poly", [[261.93, 14.06], [260.83, 18.26], [261.17, 18.34], [262.27, 14.14]]]   # its brace
+      - ["box", 301.85, 302.35, 18.9, 14.0]   # boom crutch
+      - ["poly", [[300.33, 14.14], [301.43, 18.34], [301.77, 18.26], [300.67, 14.06]]]   # its brace
+      - ["box", 315.2, 321.3, 22.2, 14.0]   # king post foot
+      - ["box", 316.7, 319.9, 43.8, 20.0]   # forward king post
+      - ["box", 316.9, 319.7, 62.3, 43.8]   # forward king post
+      - ["box", 317.1, 319.5, 62.6, 62.2]   # its cap
+      - ["poly", [[314.3, 35.0], [314.6, 35.2], [322.0, 35.2], [322.3, 35.0], [322.3, 23.4], [321.6, 22.2], [318.3, 20.9], [315.0, 22.2], [314.3, 23.4]]]   # life raft on its skid
+      - ["box", 320.2, 321.2, 82.3, 53.0]   # forward topmast
+      - ["box", 319.7, 321.7, 61.8, 61.1]   # its upper step
+      - ["box", 319.7, 321.7, 54.3, 53.5]   # its lower step
+      - ["poly", [[321.2, 80.7], [321.2, 81.4], [323.8, 81.4], [323.8, 81.1]]]   # light platform
+      - ["box", 321.5, 322.2, 82.4, 81.4]   # masthead light
+      - ["poly", [[317.0, 59.8], [317.0, 62.2], [316.2, 61.8], [315.0, 61.6], [315.0, 60.3]]]   # boom block
+      - ["poly", [[313.0, 58.0], [313.0, 58.5], [319.7, 58.5], [319.7, 56.3], [317.0, 56.9], [314.3, 58.0]]]   # platform
+      - ["poly", [[311.9, 78.6], [313.3, 78.6], [313.4, 76.9], [314.2, 76.4], [313.4, 75.6], [314.1, 60.0], [315.1, 38.0], [315.3, 16.0], [314.4, 17.2], [313.6, 36.0], [312.6, 58.0], [312.0, 76.3], [311.1, 77.1], [311.9, 77.9]]]   # heavy boom, stowed upright
+      - ["poly", [[320.4, 19.3], [321.3, 19.7], [333.5, 20.1], [335.0, 20.5], [361.7, 21.8], [362.9, 21.6], [362.9, 20.9], [361.7, 20.6], [335.0, 19.4], [321.3, 18.9]]]   # 5-ton boom, stowed
+      - ["box", 360.0, 364.9, 29.5, 18.0]   # mast house
+      - ["box", 362.9, 373.5, 24.2, 20.9]   # 20 mm gun tub
+      - ["poly", [[362.0, 29.4], [362.1, 32.5], [362.7, 34.3], [363.7, 35.3], [365.3, 36.0], [365.0, 32.4], [364.6, 32.3], [364.6, 29.4]]]   # ventilator cowl
+      - ["box", 365.8, 366.2, 33.5, 24.0]   # vent pipe
+      - ["poly", [[364.7, 24.2], [364.7, 25.1], [365.5, 25.2], [365.9, 25.8], [365.4, 26.7], [366.3, 26.7], [367.2, 25.8], [367.7, 26.2], [368.0, 25.5], [372.6, 25.3], [372.6, 25.1], [368.7, 25.0], [368.7, 24.2]]]   # 20 mm gun
+      - ["box", 361.3, 364.7, 39.5, 29.0]   # foremast
+      - ["box", 361.5, 364.6, 66.0, 39.5]   # foremast
+      - ["box", 361.7, 363.4, 66.4, 65.9]   # its cap
+      - ["box", 360.65, 360.95, 65.5, 29.5]   # ladder
+      - ["box", 360.8, 361.5, 40.9, 40.699999999999996]   # ladder bracket
+      - ["box", 360.8, 361.5, 44.6, 44.4]   # ladder bracket
+      - ["box", 360.8, 361.5, 48.5, 48.3]   # ladder bracket
+      - ["box", 360.8, 361.5, 56.4, 56.199999999999996]   # ladder bracket
+      - ["box", 360.8, 361.5, 62.300000000000004, 62.1]   # ladder bracket
+      - ["box", 364.1, 366.6, 71.4, 65.0]   # crow's nest
+      - ["poly", [[363.3, 70.3], [367.3, 70.3], [366.7, 70.8], [366.6, 71.4], [364.1, 71.4], [364.0, 70.8]]]   # its lip
+      - ["poly", [[363.6, 71.9], [363.9, 72.4], [364.4, 72.6], [365.4, 72.6], [366.7, 72.4], [366.9, 71.9]]]   # its hood
+      - ["box", 364.3, 364.6, 72.0, 71.3]   # post
+      - ["box", 366.1, 366.4, 72.0, 71.3]   # post
+      - ["poly", [[364.6, 65.0], [364.6, 65.9], [369.2, 66.0], [369.2, 65.7], [365.8, 65.0]]]   # light platform
+      - ["poly", [[364.6, 59.0], [364.6, 59.8], [368.1, 59.8], [368.0, 59.6], [365.4, 59.0]]]   # light platform
+      - ["box", 367.0, 367.9, 67.2, 65.9]   # light
+      - ["box", 367.0, 367.9, 60.9, 59.7]   # light
+      - ["box", 366.8, 367.9, 73.2, 71.8]   # light
+      - ["poly", [[364.9, 29.5], [366.0, 29.9], [377.7, 30.3], [379.0, 30.5], [408.0, 31.3], [420.0, 31.4], [420.0, 30.7], [408.0, 30.0], [379.0, 29.3], [366.0, 29.1]]]   # 5-ton booms, stowed
+      - ["box", 377.2, 377.6, 22.6, 21.0]   # boom crutch
+      - ["poly", [[373.5, 24.75], [398.0, 25.45], [398.0, 25.15], [373.5, 24.45]]]   # rail
+      - ["poly", [[373.5, 23.1], [398.0, 23.8], [398.0, 23.5], [373.5, 22.8]]]   # rail
+      - ["box", 380.15, 380.45, 24.79, 21.49]   # rail post
+      - ["box", 384.75, 385.05, 24.93, 21.63]   # rail post
+      - ["box", 389.35, 389.65, 25.06, 21.76]   # rail post
+      - ["box", 393.85, 394.15, 25.19, 21.89]   # rail post
+      - ["box", 397.75, 398.05, 25.3, 22.0]   # rail post
+      - ["poly", [[397.97, 25.05], [407.27, 27.05], [407.33, 26.75], [398.03, 24.75]]]   # rail
+      - ["poly", [[397.97, 23.6], [407.27, 25.6], [407.33, 25.3], [398.03, 23.3]]]   # rail
+      - ["box", 403.05, 403.35, 26.02, 23.12]   # rail post
+      - ["box", 408.0, 446.9, 29.5, 25.0]   # forecastle deckhouse
+      - ["box", 407.5, 438.5, 30.4, 29.4]   # forward gun platform
+      - ["box", 430.6, 446.9, 34.2, 29.4]   # 3-inch gun tub
+      - ["poly", [[407.6, 33.75], [430.6, 33.75], [430.6, 33.45], [407.6, 33.45]]]   # rail
+      - ["poly", [[407.6, 32.15], [430.6, 32.15], [430.6, 31.85], [407.6, 31.85]]]   # rail
+      - ["box", 407.95, 408.25, 33.6, 30.4]   # rail post
+      - ["box", 411.95, 412.25, 33.6, 30.4]   # rail post
+      - ["box", 415.45, 415.75, 33.6, 30.4]   # rail post
+      - ["box", 418.85, 419.15, 33.6, 30.4]   # rail post
+      - ["box", 423.35, 423.65, 33.6, 30.4]   # rail post
+      - ["box", 427.85, 428.15, 33.6, 30.4]   # rail post
+      - ["box", 410.65, 411.15, 36.0, 30.4]   # davit
+      - ["box", 410.1, 411.1, 36.4, 36.0]   # its arm
+      - ["poly", [[434.6, 34.9], [434.6, 35.5], [435.4, 36.0], [435.4, 36.6], [436.2, 36.5], [436.4, 37.1], [437.1, 36.7], [437.6, 37.3], [438.3, 37.0], [439.6, 36.5], [439.9, 36.1], [447.4, 35.8], [447.4, 35.3], [442.6, 35.1], [442.6, 34.9], [440.5, 34.8], [440.5, 34.1], [436.8, 34.1], [436.5, 34.9]]]   # 3-inch gun
+      - ["box", 452.5, 452.9, 39.6, 27.9]   # jackstaff
+      - ["poly", [[105.12, 60.34], [52.12, 23.04], [51.88, 23.36], [104.88, 60.66]]]   # stay
+      - ["poly", [[112.12, 60.36], [164.72, 20.16], [164.48, 19.84], [111.88, 60.04]]]   # stay
+      - ["poly", [[172.11, 48.83], [128.61, 20.53], [128.39, 20.87], [171.89, 49.17]]]   # stay
+      - ["poly", [[105.92, 82.2], [250.42, 67.2], [250.38, 66.8], [105.88, 81.8]]]   # stay
+      - ["poly", [[320.52, 82.2], [175.62, 66.7], [175.58, 67.1], [320.48, 82.6]]]   # stay
+      - ["poly", [[253.5, 48.97], [301.1, 19.97], [300.9, 19.63], [253.3, 48.63]]]   # stay
+      - ["poly", [[315.32, 60.44], [261.72, 19.64], [261.48, 19.96], [315.08, 60.76]]]   # stay
+      - ["poly", [[321.41, 61.36], [376.61, 22.76], [376.39, 22.44], [321.19, 61.04]]]   # stay
+      - ["poly", [[365.02, 64.96], [408.62, 30.16], [408.38, 29.84], [364.78, 64.64]]]   # stay
+      - ["poly", [[366.11, 65.37], [420.11, 31.57], [419.89, 31.23], [365.89, 65.03]]]   # stay
+      - ["poly", [[107.2, 55.96], [100.0, 16.06], [99.6, 16.14], [106.8, 56.04]]]   # stay
+      - ["poly", [[109.2, 56.04], [116.8, 15.74], [116.4, 15.66], [108.8, 55.96]]]   # stay
+      - ["poly", [[317.5, 56.46], [309.8, 14.26], [309.4, 14.34], [317.1, 56.54]]]   # stay
+      - ["poly", [[319.5, 56.53], [326.8, 14.33], [326.4, 14.27], [319.1, 56.47]]]   # stay
+    crop: {scan: "haer-ca345/2", box: [1550, 1092, 11381, 2150], mirrored: false, px_per_ft: 25.0}
   # Junyō (the plate's HAYATAKA, alternative naval name JUNYO; merchant name IZUMO MARU) and her sister Hiyō (HITAKA).
   hayataka:
     name: "HAYATAKA (JUNYO) class CV"
