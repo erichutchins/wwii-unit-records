@@ -1781,6 +1781,50 @@ ships:
       - ["mast", 641.9, 41.7, 35.5, 0.9]   # post
     level6: {view: profile}
     crop: {scan: "ia:MerchShipRecogManual/83", box: [953, 2350, 2524, 470], mirrored: true, turn: 0.716, turn_centre: [2225, 2625], px_per_ft: 3.615}
+  # USS WEST POINT, the liner AMERICA: ONI 208 has no profile of her, so she is drawn from a wartime recognition photograph.
+  # No ship file in the records, so linked from none.
+  west-point:
+    name: "USS West Point (AP-23; the liner AMERICA of 1940)"
+    length: 723
+    plate: "U.S. Army-Navy Journal of Recognition, January 1944, pp. 10-11 (Internet Archive, USANJOR194401 leaf n6): a photograph of her from the starboard beam in wartime paint, captioned as the ex-America. Not a plate, and it gives no dimensions: the scan is turned 0.74 degrees to level her waterline and the outline measured at her overall length, 723 ft (Wikipedia, \"SS America (1939)\"), 4.455 px/ft. The picture crosses the magazine's gutter, which hides part of the after deck; 15 px are added there, from the even spacing of the life rafts along her side (inferred). Heights come from the same scale, so they are approximate. Cargo booms, rigging, rails and rafts are left out; the king posts, gun tubs and platforms are as the photograph shows them"
+    sources: ["usanjor"]
+    # read by hand on the photograph, part by part
+    parts:
+      - ["poly", [[21.1, 0.0], [8.1, 8.5], [3.1, 15.3], [0.4, 21.3], [0.0, 44.9], [96.7, 44.9], [114.7, 52.7], [228.1, 52.7], [582.7, 52.7], [634.3, 52.7], [665.8, 49.8], [690.5, 52.1], [723.0, 54.3], [716.9, 41.5], [712.9, 30.3], [710.9, 19.1], [710.0, 11.2], [710.2, 0.0]]]   # hull: spoon stern, flush sheer, raked and flared stem
+      - ["box", 67.6, 90.0, 54.3, 44.4]   # after gun platform
+      - ["box", 90.0, 115.8, 52.7, 44.4]   # after deckhouse
+      - ["box", 114.7, 219.1, 55.2, 51.6]   # after hatch deck
+      - ["box", 152.4, 173.5, 64.4, 53.9]   # derrick house
+      - ["mast", 160.7, 104.4, 63.7, 3.6]   # after king post
+      - ["box", 157.3, 163.4, 103.3, 98.8]   # its head
+      - ["box", 216.8, 229.2, 62.0, 51.6]   # superstructure, after end
+      - ["box", 228.1, 576.4, 73.6, 51.6]   # superstructure to the boat tops
+      - ["box", 322.3, 576.4, 77.9, 73.0]   # sun deck
+      - ["box", 321.4, 350.4, 83.5, 76.8]   # after deckhouse, top
+      - ["box", 330.4, 350.2, 89.8, 83.1]   # director and gun tub
+      - ["box", 351.1, 367.7, 84.6, 76.8]   # house by the after funnel
+      - ["box", 425.1, 442.6, 81.3, 76.8]   # house between the funnels
+      - ["box", 458.1, 488.9, 82.6, 76.8]   # house before the forward funnel's foot
+      - ["box", 487.3, 567.0, 84.4, 76.8]   # pilot house
+      - ["box", 562.5, 578.9, 86.4, 79.9]   # forward gun tub
+      - ["poly", [[574.9, 65.1], [579.6, 65.5], [582.7, 55.0], [582.7, 51.2], [574.9, 51.2]]]   # front of the superstructure
+      - ["poly", [[369.9, 76.3], [366.8, 92.0], [362.7, 117.4], [381.8, 121.2], [399.1, 124.4], [402.9, 122.8], [405.2, 118.5], [408.1, 103.3], [411.4, 76.3]]]   # after funnel
+      - ["poly", [[489.8, 76.3], [487.8, 92.0], [482.8, 120.3], [503.0, 124.4], [519.9, 126.8], [522.3, 125.3], [523.7, 120.1], [526.8, 103.3], [529.5, 83.1], [529.5, 76.3]]]   # forward funnel
+      - ["poly", [[236.6, 73.0], [240.2, 73.0], [232.3, 113.4], [224.5, 149.9], [224.0, 149.9], [230.3, 113.4]]]   # mainmast
+      - ["box", 229.4, 232.8, 114.5, 112.7]   # mainmast crosstrees
+      - ["poly", [[547.7, 83.1], [551.1, 83.1], [546.3, 121.2], [543.2, 143.7], [540.5, 167.9], [539.8, 167.9], [541.4, 143.7], [544.6, 121.2]]]   # foremast
+      - ["box", 541.2, 543.9, 144.3, 141.4]   # foremast lookout
+      - ["box", 548.6, 556.0, 100.3, 97.6]   # radar platform
+      - ["box", 597.3, 633.2, 57.5, 51.6]   # forward hatch house
+      - ["box", 605.2, 617.7, 61.3, 56.1]   # winch house
+      - ["mast", 612.1, 104.4, 60.6, 2.5]   # king post
+      - ["mast", 609.0, 117.8, 60.6, 0.9]   # its topmast
+      - ["box", 608.3, 614.6, 103.7, 100.8]   # its head
+      - ["mast", 625.4, 106.6, 57.0, 2.9]   # king post
+      - ["mast", 622.7, 121.2, 57.0, 0.9]   # its topmast
+      - ["box", 622.4, 627.8, 106.4, 103.3]   # its head
+      - ["box", 634.3, 664.4, 54.3, 48.9]   # forward gun and stowed boom
+    crop: {scan: "ia:USANJOR194401/6", box: [1703, 1264, 3620, 911], turn: 0.74, turn_centre: [3503, 2064], px_per_ft: 4.455}
   # The Liberty ships: the plate draws the type, not a named ship.
   liberty:
     name: "EC-2 (LIBERTY) cargo ship"
