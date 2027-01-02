@@ -1475,6 +1475,81 @@ ships:
       - ["box", 304.0, 305.0, 26.0, 24.3]   # its gun
       - ["mast", 321.8, 40.9, 23.9, 0.7]   # jackstaff
     crop: {scan: "ia:allied-landing-craft-and-ships-world-war-ii-recognition-guide/111", box: [258, 961, 1508, 336], mirrored: false, px_per_ft: 4.54}
+  # LSM-221, which carried part of the 713th Tank Battalion to Okinawa in April 1945. The plate shows an earlier ship of the
+  # class, with a 20 mm tub on an open frame at the bow; LSM-221 has the later high forecastle, read from two photographs of her.
+  lsm1:
+    name: "LSM (Landing Ship, Medium)"
+    length: 203.5
+    plate: "ONI 226, Allied Landing Craft and Ships, 7 Apr 1944, pp. 104-106: length 203'6\" (oa), beam 34'0\"; sea-going draft 4'5\" fwd, 7'11\" aft. Conning tower, mast, deckhouse and deck read on the broadside photograph, p. 106 (11.9 px a foot at the printed length, turned level by 1.2 degrees), with the boat and life rafts from the profile on p. 104; the vehicles and men on her deck left out. Forecastle, bow mast and gun from two photographs of LSM-221 (navsource:10/14/14221), the broadside one taken after the war, its perspective corrected by the tower's place on the plate. No heights are printed: they are measured, to about 1 ft aft and 2 ft forward"
+    sources: ["oni-226", "navsource"]
+    # read by hand, part by part, each edge straight where the photograph shows it straight
+    parts:
+      - ["poly", [[0.2, 0], [0, 14], [140.5, 14], [146, 18.7], [163.5, 18.8], [163.5, 24.8], [178.8, 24.6], [186.6, 21.3], [190.4, 19.8], [203.5, 19.2], [195.5, 0]]]   # hull: the flat deck, the bulwark, the forecastle LSM-221 carried and the bow doors
+      - ["mast", 1.0, 20.5, 14, 0.5]   # ensign staff
+      - ["poly", [[1.3, 14.1], [3.6, 23.1], [4.2, 22.9], [1.9, 13.9]]]   # stern anchor's frame
+      - ["poly", [[5.6, 13.9], [3.6, 22.9], [4.2, 23.1], [6.2, 14.1]]]   # stern anchor's frame
+      - ["box", 2.2, 5.4, 18.3, 17.7]   # its crosspiece
+      - ["box", 6.8, 9.2, 16.6, 14]   # anchor winch
+      - ["box", 24.5, 33.5, 17.2, 14]   # 20 mm tub, aft
+      - ["mast", 28.5, 19.4, 16.2, 1.2]   # 20 mm gun: its mount
+      - ["poly", [[30.6, 18.4], [23.8, 20.6], [24.0, 21.0], [30.8, 18.8]]]   # its barrel
+      - ["box", 28.2, 29.4, 20.8, 18.2]   # its shield
+      - ["box", 48.8, 50.0, 21.8, 14.0]   # exhaust pipe
+      - ["mast", 54, 18, 14, 0.6]   # rail post
+      - ["poly", [[58.6, 18.4], [59.6, 15.8], [61, 15], [68.5, 15], [70.6, 16.2], [71.8, 18.8], [66, 18]]]   # boat
+      - ["box", 61.5, 62.4, 15.2, 14]   # its chock
+      - ["box", 67.3, 68.2, 15.2, 14]   # its chock
+      - ["poly", [[74.5, 14], [74.5, 18.4], [75.5, 19.3], [79.8, 19.3], [80.8, 18.4], [80.8, 14]]]   # life rafts in their rack
+      - ["box", 81.4, 98.9, 20.6, 14.0]   # deckhouse, lower part
+      - ["box", 88.3, 99.3, 25.3, 14.0]   # deckhouse
+      - ["poly", [[85.9, 26.3], [88.6, 25.3], [88.7, 21.3], [87.3, 21.8], [86.3, 23.0], [86.0, 24.1]]]   # air intake aft
+      - ["poly", [[93.4, 25.3], [96.0, 32.4], [96.7, 32.4], [98.3, 31.0], [99.7, 31.1], [99.9, 25.1], [93.4, 25.0]]]   # ladder to the conning tower
+      - ["poly", [[96.4, 32.3], [96.3, 35.7], [98.3, 36.6], [98.3, 36.2], [96.8, 35.5], [96.8, 32.3]]]   # ladder's rail
+      - ["poly", [[97.9, 35.7], [98.7, 13.6], [108.7, 13.8], [108.5, 35.9]]]   # conning tower
+      - ["poly", [[97.7, 37.2], [98.7, 37.9], [108.7, 37.9], [109.4, 37.3], [109.4, 35.9], [97.8, 35.7]]]   # open bridge at its top
+      - ["box", 105.9, 108.4, 39.5, 37.9]   # lookout's shield
+      - ["box", 100.3, 101.1, 38.9, 37.7]   # pelorus
+      - ["box", 102.3, 102.9, 38.8, 37.8]   # pelorus
+      - ["mast", 99.7, 56.3, 37.6, 1.1]   # mast
+      - ["mast", 98.6, 55.5, 37.5, 0.4]   # its ladder
+      - ["poly", [[98.4, 58.8], [100.9, 58.8], [100.9, 57.4], [100.1, 56.3], [99.3, 56.2], [98.4, 57.3]]]   # radar
+      - ["box", 97.3, 102.1, 55.8, 55.3]   # platform
+      - ["box", 96.5, 103.3, 52.2, 51.7]   # yard
+      - ["mast", 96.7, 54.6, 52.2, 0.4]   # aerial
+      - ["mast", 103.1, 53.2, 52.2, 0.4]   # aerial
+      - ["box", 99.7, 102.7, 48.3, 47.8]   # bracket
+      - ["box", 99.9, 100.6, 49.4, 47.7]   # lamp
+      - ["box", 99.7, 103.1, 46.0, 45.5]   # bracket
+      - ["poly", [[99.0, 51.6], [89.9, 25.1], [89.5, 25.3], [98.6, 51.8]]]   # halyards
+      - ["poly", [[99.1, 48.3], [92.8, 25.3], [92.4, 25.3], [98.7, 48.3]]]   # halyards
+      - ["box", 109.3, 111.8, 17, 14]   # locker
+      - ["box", 113.2, 123.3, 17.4, 14]   # 20 mm tub, amidships
+      - ["mast", 118.2, 19.5, 16.4, 1.2]   # 20 mm gun: its mount
+      - ["poly", [[115.9, 19.0], [122.7, 21.2], [122.9, 20.8], [116.1, 18.6]]]   # its barrel
+      - ["box", 117.9, 119.1, 21.0, 18.4]   # its shield
+      - ["box", 124.4, 127.4, 18.0, 14.0]   # locker
+      - ["mast", 128.5, 17.4, 14, 0.5]   # ventilator
+      - ["poly", [[128.3, 17.5], [130.3, 19.8], [130.7, 19.4], [128.7, 17.1]]]   # its bend
+      - ["mast", 130.4, 17.4, 14, 0.5]   # ventilator
+      - ["poly", [[130.2, 17.5], [132.2, 19.8], [132.6, 19.4], [130.6, 17.1]]]   # its bend
+      - ["mast", 131.5, 17.5, 14, 0.4]   # rail stanchion
+      - ["mast", 135.2, 17.5, 14, 0.4]   # rail stanchion
+      - ["mast", 138.9, 17.5, 14, 0.4]   # rail stanchion
+      - ["box", 125.5, 140, 17.6, 17.2]   # rail
+      - ["box", 125.5, 140, 16, 15.7]   # rail
+      - ["mast", 166.5, 41, 24.5, 0.6]   # bow mast
+      - ["box", 165, 168.6, 36.2, 35.4]   # its yard
+      - ["mast", 166.5, 40, 38.2, 1.2]   # its lamp
+      - ["box", 165.3, 170.3, 26.3, 24.6]   # gun platform
+      - ["box", 171.3, 173.8, 29.4, 24.6]   # gun mount
+      - ["poly", [[170.5, 29.2], [170.3, 33.6], [174.6, 34.8], [174.2, 29.2]]]   # its shield
+      - ["box", 176, 180, 26.6, 22.5]   # ready locker
+      - ["poly", [[193.3, 18.3], [193.5, 21.8], [195.0, 24.4], [196.8, 25.3], [197.1, 23.8], [196.3, 20.0], [195.6, 17.5]]]   # top of the bow ramp
+      - ["mast", 202.8, 22.6, 19, 0.4]   # jackstaff
+      - ["mast", 199, 22, 19, 0.4]   # rail stanchion
+      - ["mast", 195.2, 22, 19, 0.4]   # rail stanchion
+      - ["box", 195.2, 202.8, 21.9, 21.5]   # rail
+    crop: {scan: "ia:allied-landing-craft-and-ships-world-war-ii-recognition-guide/107", box: [200, 860, 2520, 760], mirrored: false, px_per_ft: 11.88}
   # NOBLE (APA-218): in the plate's list of the HASKELL class.
   haskell:
     name: "HASKELL class APA"
